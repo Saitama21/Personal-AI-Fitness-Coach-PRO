@@ -1,0 +1,61 @@
+{
+  "id": "diana-gym-barbell-chest-support",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Грудь в зале: жим с упорами и тренажёр",
+  "description": "Горизонтальный жим штанги с ограничением нагрузки, наклонный жим гантелей и пек-дек.",
+  "difficulty": "advanced",
+  "durationMinutes": 41,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "flat_bench",
+    "incline_bench",
+    "dumbbells",
+    "pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Для жима штанги установи страховочные упоры или тренируйся со страхующим; не доводи подход до отказа.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-barbell-chest-support.webp",
+    "alt": "Диана выполняет наклонный жим двух гантелей",
+    "exerciseId": "incline_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 3,
+      "repsMin": 5,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 150
+    },
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "pec_deck",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}
