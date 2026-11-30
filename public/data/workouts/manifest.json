@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "targetCount": 200,
+  "completeCount": 9,
+  "byTrainer": {
+    "ivan": 4,
+    "diana": 5
+  },
+  "cards": [
+    {
+      "id": "diana-core-posterior-chain",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Мышцы кора",
+        "Косые мышцы живота",
+        "Ягодичные",
+        "Задняя поверхность бедра"
+      ],
+      "record": "/data/workout-pilots/diana-core-posterior-chain.json",
+      "recordSha256": "2911f07fce91606c22810d5bbb2415d915db915dab1815eed84adf8f8abd22b7",
+      "cover": "/assets/workout-pilots/diana-core-bridge.webp",
+      "coverSha256": "60bbafe504e1a1537597c52fbff528f02580cd7a1f2b4bda1c682ad3c7e44a74",
+      "coverBytes": 30262,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-legs-glutes-calves",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Икроножные"
+      ],
+      "record": "/data/workout-pilots/diana-legs-glutes-calves.json",
+      "recordSha256": "056cd1be87ce27001edf88b98c5224719547ad971ba5ce4d350196e7b1c4c673",
+      "cover": "/assets/workout-pilots/diana-legs-goblet.webp",
+      "coverSha256": "d76ffd1dba759d3c572c6b1b7a9d42d6eb45f1058e31681abc688f418b349adb",
+      "coverBytes": 38786,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-shoulders-upper-back",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Дельты",
+        "Верх спины"
+      ],
+      "record": "/data/workout-pilots/diana-shoulders-upper-back.json",
+      "recordSha256": "c2677e24678fda4c494b192dfa7e1d40a18cb6b3f09850566c876160f261679a",
+      "cover": "/assets/workout-pilots/diana-shoulder-press.webp",
+      "coverSha256": "e6df27541e399e449282b55b59841deca836001880b22ba20af04efab0c66381",
+      "coverBytes": 25704,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-back-rear-delts-biceps",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Широчайшие",
+        "Ромбовидные",
+        "Задние дельты",
+        "Бицепс"
+      ],
+      "record": "/data/workout-pilots/ivan-back-rear-delts-biceps.json",
+      "recordSha256": "6e8af3e4cdec6ec8de62b46b5d14260ce74991d5d800e63b4a74909cc8a1ecc5",
+      "cover": "/assets/workout-pilots/ivan-back-row.webp",
+      "coverSha256": "f38b4f0d7835e7239c61b176f387a6580431c230b581ff9118105008b3d55b56",
+      "coverBytes": 48924,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-chest-triceps",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Грудные",
+        "Трицепс"
+      ],
+      "record": "/data/workout-pilots/ivan-chest-triceps.json",
+      "recordSha256": "97e464e7d81a7f428e3cd365ce8556309dbc74b01f534a501633bb53f221f54c",
+      "cover": "/assets/workout-pilots/ivan-chest-incline.webp",
+      "coverSha256": "5d6b78466438b57b98d68f8e95023a4a0fe164b8f04209d181cdbd4bafe45093",
+      "coverBytes": 48430,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-core-stability",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Мышцы кора",
+        "Косые мышцы живота",
+        "Разгибатели спины"
+      ],
+      "record": "/data/workouts/diana-home-core-stability.json",
+      "recordSha256": "643643af6acb33b92d694b18e0b1ab71ffc50f4b348e131e348fc7c1a8b5f0cf",
+      "cover": "/assets/workouts/diana-home-core-stability.webp",
+      "coverSha256": "9acf5724a5b79633c9b3faa3491d00e1a83c1f6c99a377b62bbcbb34b285a51a",
+      "coverBytes": 35882,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-platform-legs",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Икроножные"
+      ],
+      "record": "/data/workouts/diana-home-platform-legs.json",
+      "recordSha256": "da4c450c09692aef8a4db5a12b17cd40073725c85d05f740f784a6e5193ed744",
+      "cover": "/assets/workouts/diana-home-platform-legs.webp",
+      "coverSha256": "9efcc3be40284bd16f130e69be54cd10eed540cbe883779eb9869b10ee278607",
+      "coverBytes": 30652,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-gym-neutral-back",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Мышцы спины",
+        "Задние дельты",
+        "Бицепс"
+      ],
+      "record": "/data/workouts/ivan-gym-neutral-back.json",
+      "recordSha256": "c352b1fb2915a7c26cceda220f5dd68f4be2151426a4294beeab442d5d0df20d",
+      "cover": "/assets/workouts/ivan-gym-neutral-back.webp",
+      "coverSha256": "16026e5e7a301137c0e17de76ecd2d7271b7d4de9bfeae7e9e0899aaac4a4b0a",
+      "coverBytes": 41008,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-home-floor-press",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Грудные",
+        "Трицепс"
+      ],
+      "record": "/data/workouts/ivan-home-floor-press.json",
+      "recordSha256": "1c863e3f1347b20c6371f98f3fb68b29aeefc3a77ac17d10c187dcb74b7b5ffe",
+      "cover": "/assets/workouts/ivan-home-floor-press.webp",
+      "coverSha256": "c54275c8bb9c7585e2c21e568a5f0a34598827f056046271ea6bbff590145c17",
+      "coverBytes": 45068,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    }
+  ]
+}

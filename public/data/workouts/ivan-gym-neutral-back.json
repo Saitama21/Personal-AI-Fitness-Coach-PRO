@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-neutral-back",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Тяги на блоках нейтральным хватом",
+  "description": "Вертикальная и горизонтальная тяги с завершающей работой задних дельт.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Мышцы спины",
+    "Задние дельты",
+    "Бицепс"
+  ],
+  "safety": [
+    "Зафиксируй бёдра под валиками и не раскачивайся. Начни с лёгкого веса и возвращай рукоять плавно.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-neutral-back.webp",
+    "alt": "Иван тянет верхний блок нейтральным хватом к верхней части груди",
+    "exerciseId": "neutral_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "seated_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "face_pull",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
