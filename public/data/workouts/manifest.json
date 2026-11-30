@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "targetCount": 200,
-  "completeCount": 13,
+  "completeCount": 17,
   "byTrainer": {
-    "ivan": 6,
-    "diana": 7
+    "ivan": 8,
+    "diana": 9
   },
   "cards": [
     {
@@ -93,6 +93,23 @@
       "coverHeight": 800
     },
     {
+      "id": "diana-gym-chest-cables",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Грудные",
+        "Трицепс",
+        "Передние дельты"
+      ],
+      "record": "/data/workouts/diana-gym-chest-cables.json",
+      "recordSha256": "3f0718e04103ebe649e76721b6080b33df10934a50d63c468ae415d83db22f1c",
+      "cover": "/assets/workouts/diana-gym-chest-cables.webp",
+      "coverSha256": "288eb5fb04c7d898508f68090de16ee93eb535b5ddfd7375c421be47bfef505c",
+      "coverBytes": 55760,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "diana-gym-hamstrings-hips",
       "trainerId": "diana",
       "difficulty": "intermediate",
@@ -122,6 +139,23 @@
       "cover": "/assets/workouts/diana-home-core-stability.webp",
       "coverSha256": "9acf5724a5b79633c9b3faa3491d00e1a83c1f6c99a377b62bbcbb34b285a51a",
       "coverBytes": 35882,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-lower-balance",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Икроножные"
+      ],
+      "record": "/data/workouts/diana-home-lower-balance.json",
+      "recordSha256": "3ccbc1eefe5a29d3d935416f79158e2e0c7875a32968298c32625c98bf40c424",
+      "cover": "/assets/workouts/diana-home-lower-balance.webp",
+      "coverSha256": "29b0a429e4333000efaaf0afdbf0468a29216027c2c482da5ada0a444bac983c",
+      "coverBytes": 32274,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -177,6 +211,23 @@
       "coverHeight": 800
     },
     {
+      "id": "ivan-gym-shoulder-control",
+      "trainerId": "ivan",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Передние дельты",
+        "Задние дельты",
+        "Верх спины"
+      ],
+      "record": "/data/workouts/ivan-gym-shoulder-control.json",
+      "recordSha256": "bce84e14d5bb2eed6f17fa675ddc5cc25040a56cb7591a0eeb67207ebab36800",
+      "cover": "/assets/workouts/ivan-gym-shoulder-control.webp",
+      "coverSha256": "805f33f8c0be1471ee78da6f38cdaee98119f4fe397307cb98ed0ae923b0606c",
+      "coverBytes": 31852,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "ivan-gym-squat-alternative",
       "trainerId": "ivan",
       "difficulty": "intermediate",
@@ -191,6 +242,23 @@
       "cover": "/assets/workouts/ivan-gym-squat-alternative.webp",
       "coverSha256": "8a5ff1555dd151dfb9c4af1ea682ef7adc5b0ac60f3f41da1f0ee4f5d506ed7c",
       "coverBytes": 47708,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-home-core-strength",
+      "trainerId": "ivan",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Мышцы кора",
+        "Косые мышцы живота",
+        "Предплечья"
+      ],
+      "record": "/data/workouts/ivan-home-core-strength.json",
+      "recordSha256": "a366fcbf5223542d1f6f28dadc20a7d70d700dc18db4e20bd66d43d9156cd918",
+      "cover": "/assets/workouts/ivan-home-core-strength.webp",
+      "coverSha256": "c9a1b29f4aa3c2aa246070fc9801204a6b832dd0fb20f45970b58f44d9530cc6",
+      "coverBytes": 37618,
       "coverWidth": 1200,
       "coverHeight": 800
     },
