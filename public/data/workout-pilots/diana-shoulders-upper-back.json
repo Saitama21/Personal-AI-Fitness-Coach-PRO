@@ -1,0 +1,51 @@
+{
+  "id": "diana-shoulders-upper-back",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Плечи и верх спины",
+  "description": "Жим стоя, разведения в стороны и разведение эластичной ленты.",
+  "difficulty": "beginner",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "band"
+  ],
+  "muscleGroups": [
+    "Дельты",
+    "Верх спины"
+  ],
+  "cover": {
+    "src": "/assets/workout-pilots/diana-shoulder-press.webp",
+    "alt": "Диана выполняет жим гантелей стоя, гантели на уровне плеч",
+    "exerciseId": "standing_dumbbell_press",
+    "width": 1200,
+    "height": 800
+  },
+  "exercises": [
+    {
+      "exerciseId": "standing_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
