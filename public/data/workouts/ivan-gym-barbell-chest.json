@@ -1,0 +1,60 @@
+{
+  "id": "ivan-gym-barbell-chest",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Грудь: силовой жим и контроль амплитуды",
+  "description": "Жим штанги, наклонный жим гантелей и сведение на блоках.",
+  "difficulty": "advanced",
+  "durationMinutes": 40,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "flat_bench",
+    "incline_bench",
+    "dumbbells",
+    "dual_cable_station"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс"
+  ],
+  "safety": [
+    "Для штанги используй страховочные упоры или страхующего. Не повышай нагрузку, если теряется контроль опускания.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-barbell-chest.webp",
+    "alt": "Иван удерживает гантели над грудью на наклонной скамье",
+    "exerciseId": "incline_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 4,
+      "repsMin": 5,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 150
+    },
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "cable_fly",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

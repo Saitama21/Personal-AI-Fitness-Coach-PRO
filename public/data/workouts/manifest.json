@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "targetCount": 200,
-  "completeCount": 17,
+  "completeCount": 25,
   "byTrainer": {
-    "ivan": 8,
-    "diana": 9
+    "ivan": 12,
+    "diana": 13
   },
   "cards": [
     {
@@ -93,6 +93,22 @@
       "coverHeight": 800
     },
     {
+      "id": "diana-gym-abdominal-control",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Мышцы кора",
+        "Косые мышцы живота"
+      ],
+      "record": "/data/workouts/diana-gym-abdominal-control.json",
+      "recordSha256": "e8338cec57fdbcd76aee1f6fa4c69701db097a81b518caac990ec8d439d264d7",
+      "cover": "/assets/workouts/diana-gym-abdominal-control.webp",
+      "coverSha256": "d78686600b128ef5be56832570216d0bbdf16f230e575ae4b7f1cec26efa5d5c",
+      "coverBytes": 42492,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "diana-gym-chest-cables",
       "trainerId": "diana",
       "difficulty": "intermediate",
@@ -122,6 +138,23 @@
       "cover": "/assets/workouts/diana-gym-hamstrings-hips.webp",
       "coverSha256": "89588689edcfc061b5ab2e2f4f2fb3c3321ec485b1059252d9eaface368ed4c5",
       "coverBytes": 31652,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-arms-neutral",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Бицепс",
+        "Предплечья",
+        "Трицепс"
+      ],
+      "record": "/data/workouts/diana-home-arms-neutral.json",
+      "recordSha256": "01c7a359d93cad42e973ceaffdf4007e958f981ab5cc898c2d09b699438a3fa2",
+      "cover": "/assets/workouts/diana-home-arms-neutral.webp",
+      "coverSha256": "d4f5eb712fbd6e87f134480d36de70a7f461af69c49825dbe7e31c648bbbf1db",
+      "coverBytes": 28606,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -177,6 +210,40 @@
       "coverHeight": 800
     },
     {
+      "id": "diana-home-squat-bridge",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Мышцы кора"
+      ],
+      "record": "/data/workouts/diana-home-squat-bridge.json",
+      "recordSha256": "1882c46374e872f1a92b466156642cd11ad0766292bb8ede5422ff026c914d7a",
+      "cover": "/assets/workouts/diana-home-squat-bridge.webp",
+      "coverSha256": "79f7bec0dfdeb656557ea7030903223598b3dff83f025f2e48c52c26d02a03c8",
+      "coverBytes": 33532,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-standing-shoulders",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Дельты",
+        "Верх спины",
+        "Мышцы кора"
+      ],
+      "record": "/data/workouts/diana-home-standing-shoulders.json",
+      "recordSha256": "3dda55b40db271b17bdaf3ed75e21e9d0e298e5f146bd2daba4f20c348e4a42e",
+      "cover": "/assets/workouts/diana-home-standing-shoulders.webp",
+      "coverSha256": "e05a40f433694de1458434f171c201b42d7452ff5b311479c1c96ebf9a2c80b9",
+      "coverBytes": 25430,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "diana-home-upper-push",
       "trainerId": "diana",
       "difficulty": "beginner",
@@ -190,6 +257,57 @@
       "cover": "/assets/workouts/diana-home-upper-push.webp",
       "coverSha256": "d04940c1fec72d84f85cc124a3dee8deceac1a6fd6f1962b6b4af37d40b46dab",
       "coverBytes": 34490,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-gym-barbell-chest",
+      "trainerId": "ivan",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Грудные",
+        "Трицепс"
+      ],
+      "record": "/data/workouts/ivan-gym-barbell-chest.json",
+      "recordSha256": "5c3004faab4d373372b1b937d162be7e5de6ff6b27ad96a29656c3ee3f881cbf",
+      "cover": "/assets/workouts/ivan-gym-barbell-chest.webp",
+      "coverSha256": "75d6c79bd442918a4616c2f51d9b493dd9997a8eaaafc176d80ff1212b6503ac",
+      "coverBytes": 83838,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-gym-forearms-pull",
+      "trainerId": "ivan",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Широчайшие",
+        "Ромбовидные",
+        "Бицепс",
+        "Предплечья"
+      ],
+      "record": "/data/workouts/ivan-gym-forearms-pull.json",
+      "recordSha256": "1023624e7e5d390eab99b7e1cfce22f1635a983f677a80898709bc921bf5aae4",
+      "cover": "/assets/workouts/ivan-gym-forearms-pull.webp",
+      "coverSha256": "30e275345071005ea328dd9edcaf0e2b9db9d2a0ac644ee0a91e27b579e9bdca",
+      "coverBytes": 83220,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-gym-hamstrings-back",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Задняя поверхность бедра",
+        "Ягодичные",
+        "Разгибатели спины"
+      ],
+      "record": "/data/workouts/ivan-gym-hamstrings-back.json",
+      "recordSha256": "ac48cc4f6da5185bfeb5b098a830f5846596fc1646224c9be8e400265b1b8e72",
+      "cover": "/assets/workouts/ivan-gym-hamstrings-back.webp",
+      "coverSha256": "50dca113cc349429e2687e2486eb966df13cbdd288121feaeb4fca2b41190375",
+      "coverBytes": 70592,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -242,6 +360,23 @@
       "cover": "/assets/workouts/ivan-gym-squat-alternative.webp",
       "coverSha256": "8a5ff1555dd151dfb9c4af1ea682ef7adc5b0ac60f3f41da1f0ee4f5d506ed7c",
       "coverBytes": 47708,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-home-bodyweight-push-core",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Грудные",
+        "Трицепс",
+        "Мышцы кора"
+      ],
+      "record": "/data/workouts/ivan-home-bodyweight-push-core.json",
+      "recordSha256": "acd547bdb9600f061a503d98096d3fdf2c6f3a0efe75a1ea378a45dd8d48f9d4",
+      "cover": "/assets/workouts/ivan-home-bodyweight-push-core.webp",
+      "coverSha256": "366051fb08c976f6efab8c734ed8abd59441ec8d2420d810dd8ec0d941cb494a",
+      "coverBytes": 64898,
       "coverWidth": 1200,
       "coverHeight": 800
     },

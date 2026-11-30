@@ -1,0 +1,56 @@
+{
+  "id": "ivan-home-bodyweight-push-core",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Жим и кор без гантелей",
+  "description": "Отжимания от пола, узкий вариант и короткие удержания планки.",
+  "difficulty": "intermediate",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Если поясница провисает, закончи подход или используй более высокую опору. Не выполняй повторения рывком.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-bodyweight-push-core.webp",
+    "alt": "Иван выполняет отжимание от пола",
+    "exerciseId": "pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "pushup",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

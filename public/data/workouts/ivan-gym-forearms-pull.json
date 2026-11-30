@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-forearms-pull",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Тяги и хват: верх спины и предплечья",
+  "description": "Подтягивания под перекладиной, тяга блока и односторонняя переноска.",
+  "difficulty": "advanced",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "secure_low_bar",
+    "cable",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Бицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "Проверь фиксацию перекладины. Для облегчения согни колени; не вытягивай подбородок к грифу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-forearms-pull.webp",
+    "alt": "Иван выполняет горизонтальные подтягивания под закреплённой перекладиной",
+    "exerciseId": "inverted_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "inverted_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}
