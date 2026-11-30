@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-hamstrings-hips",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Задняя поверхность бедра и ягодицы в зале",
+  "description": "Румынская тяга, сгибание ног сидя и отведение ноги в тренажёре.",
+  "difficulty": "intermediate",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "seated_leg_curl_machine",
+    "hip_abduction_machine"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные"
+  ],
+  "safety": [
+    "Веди гантели близко к ногам и опускай их только до сохранения нейтральной поясницы.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-hamstrings-hips.webp",
+    "alt": "Диана выполняет румынскую тягу с двумя гантелями",
+    "exerciseId": "romanian_deadlift",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "leg_abduction",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

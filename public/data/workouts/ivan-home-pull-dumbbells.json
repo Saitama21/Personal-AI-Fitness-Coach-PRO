@@ -1,0 +1,59 @@
+{
+  "id": "ivan-home-pull-dumbbells",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Тяги и хват с гантелями дома",
+  "description": "Тяга с опорой грудью, молотковые сгибания и переноска одной гантели.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Бицепс",
+    "Предплечья",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Не раскачивай корпус при сгибаниях и не наклоняйся в сторону гантели при переноске.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-pull-dumbbells.webp",
+    "alt": "Иван выполняет молотковое сгибание с гантелью стоя",
+    "exerciseId": "hammer_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}
