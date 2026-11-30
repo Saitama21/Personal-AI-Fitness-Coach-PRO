@@ -1,0 +1,61 @@
+{
+  "id": "ivan-gym-upper-chest-lats",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Верх тела: грудь и широчайшие",
+  "description": "Наклонный жим штанги, тяга верхнего блока и пуловер с гантелью.",
+  "difficulty": "advanced",
+  "durationMinutes": 42,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "incline_bench",
+    "flat_bench",
+    "lat_pulldown_machine",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Широчайшие",
+    "Трицепс"
+  ],
+  "safety": [
+    "Для жима используй страховку. В пуловере не уводи гантель дальше комфортной амплитуды.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-upper-chest-lats.webp",
+    "alt": "Иван выполняет тягу верхнего блока с прямой рукоятью",
+    "exerciseId": "lat_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_barbell_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 135
+    },
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_pullover",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

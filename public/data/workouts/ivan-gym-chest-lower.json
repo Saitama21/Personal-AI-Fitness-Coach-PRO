@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-chest-lower",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Грудь: жим на блоках и контроль сведения",
+  "description": "Жим стоя, жим гантелей на полу и сведение рук в тренажёре.",
+  "difficulty": "intermediate",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dual_cable_station",
+    "dumbbells",
+    "mat",
+    "pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс"
+  ],
+  "safety": [
+    "В жиме стоя сохраняй таз ровным. На полу мягко касайся локтями коврика, без отскока.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-chest-lower.webp",
+    "alt": "Иван выполняет жим двух гантелей на полу",
+    "exerciseId": "floor_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "cable_chest_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "pec_deck",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

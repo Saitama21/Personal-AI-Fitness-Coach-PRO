@@ -1,0 +1,55 @@
+{
+  "id": "ivan-home-shoulders-minimal",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Плечи: компактный комплекс с гантелями",
+  "description": "Жим стоя, разведения в стороны и подъёмы рук перед собой.",
+  "difficulty": "intermediate",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Средние дельты"
+  ],
+  "safety": [
+    "Поднимай руки не выше комфортной высоты, без рывка. Для разведений снизь нагрузку относительно жима.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-shoulders-minimal.webp",
+    "alt": "Иван разводит руки с гантелями в стороны",
+    "exerciseId": "lateral_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "standing_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "front_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
