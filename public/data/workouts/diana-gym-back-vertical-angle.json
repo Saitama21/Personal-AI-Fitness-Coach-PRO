@@ -1,0 +1,59 @@
+{
+  "id": "diana-gym-back-vertical-angle",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Широчайшие: вертикаль и длинный рычаг",
+  "description": "Верхняя тяга нейтральным хватом, тяга блока прямыми руками и тяга гантели.",
+  "difficulty": "advanced",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "cable",
+    "dumbbells",
+    "flat_bench"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Бицепс"
+  ],
+  "safety": [
+    "В верхней тяге держи бёдра под валиком. Сохраняй небольшое сгибание локтей в тяге прямыми руками.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-back-vertical-angle.webp",
+    "alt": "Диана тянет рукоять с параллельными ручками к груди",
+    "exerciseId": "neutral_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "straight_arm_pulldown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 90
+    }
+  ]
+}

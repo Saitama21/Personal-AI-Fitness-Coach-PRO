@@ -1,0 +1,65 @@
+{
+  "id": "ivan-home-floor-strength",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Силовой жим на полу и кор",
+  "description": "Жим гантелей с приведением, обычные отжимания, планка и разгибание на трицепс.",
+  "difficulty": "advanced",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Сохраняй запас повторений и не держи дыхание в планке. Не отталкивайся рывком.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-floor-strength.webp",
+    "alt": "Иван выполняет отжимание от пола",
+    "exerciseId": "pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_squeeze_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "pushup",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 40,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}
