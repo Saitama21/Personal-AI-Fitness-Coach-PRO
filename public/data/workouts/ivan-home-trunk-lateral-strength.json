@@ -1,0 +1,65 @@
+{
+  "id": "ivan-home-trunk-lateral-strength",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Кор дома: боковая нагрузка и переноска",
+  "description": "Боковая планка, dead bug, удержание полого корпуса и переноска одной гантели.",
+  "difficulty": "advanced",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Косые мышцы живота",
+    "Мышцы кора",
+    "Предплечья"
+  ],
+  "safety": [
+    "Оставляй таз ровным. Укороти рычаг в удержаниях, если спина теряет положение.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-trunk-lateral-strength.webp",
+    "alt": "Иван переносит одну гантель с ровными плечами",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "side_plank",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 70
+    },
+    {
+      "exerciseId": "dead_bug",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hollow_hold",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

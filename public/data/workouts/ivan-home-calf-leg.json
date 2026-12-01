@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-calf-leg",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги и икры с гантелями",
+  "description": "Сплит-присед, румынская тяга и подъёмы на носки на ровном полу.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра",
+    "Икроножные"
+  ],
+  "safety": [
+    "Поднимай пятки плавно и держи опору на передней части обеих стоп. При потере баланса делай без веса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-calf-leg.webp",
+    "alt": "Иван выполняет подъём на носки на ровном полу с гантелями",
+    "exerciseId": "calf_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "split_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

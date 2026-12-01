@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-arms-volume",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Руки с гантелями: сгибания и разгибания",
+  "description": "Молотковые сгибания, обычные сгибания и разгибание в наклоне.",
+  "difficulty": "beginner",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Трицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "В разгибании держи плечо неподвижным; выпрямляй руку плавно, без рывка в локте.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-arms-volume.webp",
+    "alt": "Иван выполняет разгибание руки с гантелью в наклоне",
+    "exerciseId": "triceps_kickback",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

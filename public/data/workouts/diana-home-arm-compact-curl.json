@@ -1,0 +1,56 @@
+{
+  "id": "diana-home-arm-compact-curl",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Руки: лёгкая домашняя серия",
+  "description": "Обычные и молотковые сгибания плюс разгибание над головой.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Трицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "Сохраняй локти рядом с корпусом, не помогай себе движением спины.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-arm-compact-curl.webp",
+    "alt": "Диана сгибает руки ладонями вверх, не поднимая плечи",
+    "exerciseId": "dumbbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-arms-plus-push",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Руки дома: бицепс и узкий жим",
+  "description": "Сгибания с гантелями, узкие отжимания и разгибание в наклоне.",
+  "difficulty": "intermediate",
+  "durationMinutes": 27,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Трицепс",
+    "Грудные"
+  ],
+  "safety": [
+    "Сохраняй нейтральное запястье. В отжиманиях держи корпус ровным, а кисти под плечами.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-arms-plus-push.webp",
+    "alt": "Диана сгибает руки с двумя гантелями ладонями вверх",
+    "exerciseId": "dumbbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 3,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

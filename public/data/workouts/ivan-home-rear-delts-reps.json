@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-rear-delts-reps",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Задние дельты дома: лёгкая амплитуда",
+  "description": "Разведения в наклоне, подъёмы Y и разведение ленты.",
+  "difficulty": "beginner",
+  "durationMinutes": 22,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "band"
+  ],
+  "muscleGroups": [
+    "Задние дельты",
+    "Ромбовидные",
+    "Нижняя трапеция"
+  ],
+  "safety": [
+    "Проверь состояние ленты; в Y-подъёмах не поднимай плечи к ушам.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-rear-delts-reps.webp",
+    "alt": "Иван разводит эластичную ленту стоя",
+    "exerciseId": "band_pull_apart",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "incline_y_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

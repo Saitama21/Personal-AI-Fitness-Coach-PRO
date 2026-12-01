@@ -1,0 +1,61 @@
+{
+  "id": "ivan-gym-press-and-posture",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Жим и лопатки: силовой верх",
+  "description": "Жим штанги лёжа, тяга горизонтального блока и тяга каната к лицу.",
+  "difficulty": "advanced",
+  "durationMinutes": 43,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "flat_bench",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Ромбовидные",
+    "Задние дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "Для жима установи страховочные упоры. В тяге каната не запрокидывай голову.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-press-and-posture.webp",
+    "alt": "Иван держит концы каната перед собой в начале тяги к лицу",
+    "exerciseId": "face_pull",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 4,
+      "repsMin": 5,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 150
+    },
+    {
+      "exerciseId": "seated_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "face_pull",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ivan-gym-vertical-horizontal-hinge",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина и задняя цепь: силовая тяга",
+  "description": "Тяга штанги, верхний блок, гиперэкстензия и сгибания рук.",
+  "difficulty": "advanced",
+  "durationMinutes": 43,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "lat_pulldown_machine",
+    "back_extension_bench",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Разгибатели спины",
+    "Бицепс"
+  ],
+  "safety": [
+    "Удерживай одинаковый угол туловища. Если поясница устаёт раньше спины, снизь вес и объём.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-vertical-horizontal-hinge.webp",
+    "alt": "Иван тянет штангу к нижним рёбрам в наклоне",
+    "exerciseId": "barbell_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_row",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 135
+    },
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "back_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

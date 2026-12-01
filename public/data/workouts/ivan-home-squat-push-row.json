@@ -1,0 +1,68 @@
+{
+  "id": "ivan-home-squat-push-row",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Всё тело дома: присед, жим и тяга",
+  "description": "Присед с гантелью, отжимания от высокой опоры, тяга с упором грудью и переноска.",
+  "difficulty": "intermediate",
+  "durationMinutes": 38,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Проверь, что опора не сдвигается. Останавливай подход до изменения линии корпуса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-squat-push-row.webp",
+    "alt": "Иван выполняет отжимание от высокой опоры",
+    "exerciseId": "incline_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-slow-push",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Домашний жим: медленное опускание",
+  "description": "Отжимания от опоры, на коленях и жим на полу.",
+  "difficulty": "beginner",
+  "durationMinutes": 26,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Опускайся управляемо. Если корпус теряет линию, выбери более высокую опору.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-slow-push.webp",
+    "alt": "Диана выполняет отжимание с опорой на колени",
+    "exerciseId": "knee_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "knee_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

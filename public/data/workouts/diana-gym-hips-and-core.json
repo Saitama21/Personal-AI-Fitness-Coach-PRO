@@ -1,0 +1,69 @@
+{
+  "id": "diana-gym-hips-and-core",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ягодицы и кор: таз под контролем",
+  "description": "Хип-траст, шаг на платформу, жим Палофа и боковая планка.",
+  "difficulty": "intermediate",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "bench",
+    "step_platform",
+    "cable",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Ягодичные",
+    "Квадрицепсы",
+    "Мышцы кора",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Закрепи скамью, удерживай гантель руками и не переразгибай поясницу в верхней точке.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-hips-and-core.webp",
+    "alt": "Диана выполняет хип-траст с гантелью и опорой лопаток",
+    "exerciseId": "hip_thrust",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hip_thrust",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

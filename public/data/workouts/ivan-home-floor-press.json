@@ -1,0 +1,56 @@
+{
+  "id": "ivan-home-floor-press",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Жим на полу и трицепс",
+  "description": "Домашний жимовой комплекс: жим с ограниченной амплитудой, узкие отжимания и разгибание руки.",
+  "difficulty": "intermediate",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс"
+  ],
+  "safety": [
+    "Опускай руки до мягкого касания пола. Не отбивай локти и оставляй 2–3 повторения в запасе.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-floor-press.webp",
+    "alt": "Иван выполняет жим двух гантелей лёжа на полу",
+    "exerciseId": "floor_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "floor_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

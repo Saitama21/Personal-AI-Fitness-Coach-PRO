@@ -1,0 +1,67 @@
+{
+  "id": "diana-gym-core-rotation-resist",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Кор: блок и удержания без раскачки",
+  "description": "Жим Палофа, подъём коленей в висе, переноска и боковая планка.",
+  "difficulty": "advanced",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "pullup_bar",
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Предплечья"
+  ],
+  "safety": [
+    "В висе останавливай раскачку. Уменьшай вес, если трос поворачивает плечи.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-core-rotation-resist.webp",
+    "alt": "Диана держит трос сбоку и выталкивает рукоять прямо перед собой",
+    "exerciseId": "pallof_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "pallof_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "hanging_knee_raise",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 70
+    }
+  ]
+}

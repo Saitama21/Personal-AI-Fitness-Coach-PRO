@@ -1,0 +1,67 @@
+{
+  "id": "ivan-gym-lower-freeweight-machine",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги: гантели и точная работа в тренажёрах",
+  "description": "Гоблет-присед, сгибания ног сидя, отведение ноги и подъёмы на носки.",
+  "difficulty": "intermediate",
+  "durationMinutes": 37,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "seated_leg_curl_machine",
+    "hip_abduction_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Не пружинь в нижней точке. В сгибаниях не отрывай таз от сиденья.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-lower-freeweight-machine.webp",
+    "alt": "Иван поднимает обе пятки с лёгкими гантелями",
+    "exerciseId": "calf_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "leg_abduction",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

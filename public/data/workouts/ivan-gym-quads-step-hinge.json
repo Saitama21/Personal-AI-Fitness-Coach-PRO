@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-quads-step-hinge",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Силовые ноги: жим, платформа и тяга",
+  "description": "Жим ногами, шаги с гантелями и румынская тяга со штангой.",
+  "difficulty": "advanced",
+  "durationMinutes": 44,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "step_platform",
+    "dumbbells",
+    "barbell"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Не округляй поясницу. В жиме не допускай отрыва таза от спинки.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-quads-step-hinge.webp",
+    "alt": "Иван выполняет румынскую тягу со штангой",
+    "exerciseId": "romanian_deadlift",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    }
+  ]
+}

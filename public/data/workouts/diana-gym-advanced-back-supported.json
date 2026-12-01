@@ -1,0 +1,67 @@
+{
+  "id": "diana-gym-advanced-back-supported",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Продвинутая тяга с опорой: спина и руки",
+  "description": "Тяга с упором и вертикальная тяга, затем задние дельты и сгибания нейтральным хватом.",
+  "difficulty": "advanced",
+  "durationMinutes": 42,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "lat_pulldown_machine"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты",
+    "Бицепс"
+  ],
+  "safety": [
+    "Не добирай повторения подъёмом плеч. Последний подход должен оставаться управляемым.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-advanced-back-supported.webp",
+    "alt": "Диана выполняет тягу гантелей с упором на наклонную скамью",
+    "exerciseId": "chest_supported_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_rear_delt_raise",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

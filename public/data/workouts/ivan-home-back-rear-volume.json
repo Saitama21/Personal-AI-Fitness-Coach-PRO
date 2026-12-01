@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-back-rear-volume",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина и задние дельты: объём дома",
+  "description": "Тяга с опорой грудью, разведения в наклоне и разведение эластичной ленты.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "band"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Держи спину нейтрально и не подбрасывай гантели корпусом.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-back-rear-volume.webp",
+    "alt": "Иван разводит лёгкие гантели в наклоне",
+    "exerciseId": "rear_delt_fly",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

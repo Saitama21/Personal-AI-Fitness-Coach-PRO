@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-quad-volume",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Квадрицепсы: объём и контроль",
+  "description": "Жим ногами, шаги на платформу и сплит-присед.",
+  "difficulty": "intermediate",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "step_platform",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные"
+  ],
+  "safety": [
+    "В жиме ногами сохраняй контакт таза со спинкой; в сплит-приседе не заваливай колено внутрь.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-quad-volume.webp",
+    "alt": "Диана выполняет сплит-присед с гантелями",
+    "exerciseId": "split_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "split_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    }
+  ]
+}

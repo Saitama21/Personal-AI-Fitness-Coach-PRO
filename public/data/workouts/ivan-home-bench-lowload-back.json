@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-bench-lowload-back",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина дома: опора и небольшие веса",
+  "description": "Тяга гантели, разведение ленты и подъём рук Y с опорой.",
+  "difficulty": "beginner",
+  "durationMinutes": 26,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "band"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Нижняя трапеция"
+  ],
+  "safety": [
+    "Не разворачивай таз. Подъёмы Y выполняй даже без веса, если теряется контроль лопаток.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-bench-lowload-back.webp",
+    "alt": "Иван тянет гантель к боку с опорой на скамью",
+    "exerciseId": "dumbbell_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "incline_y_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

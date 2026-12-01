@@ -1,0 +1,67 @@
+{
+  "id": "ivan-gym-lower-volume",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги в зале: объём и задняя поверхность",
+  "description": "Жим ногами, румынская тяга, сгибание ног и икры.",
+  "difficulty": "advanced",
+  "durationMinutes": 46,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "dumbbells",
+    "seated_leg_curl_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра",
+    "Икроножные"
+  ],
+  "safety": [
+    "В жиме ногами оставляй мягкие колени и контролируй глубину; в тяге держи гантели близко к ногам.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-lower-volume.webp",
+    "alt": "Иван выполняет румынскую тягу с гантелями",
+    "exerciseId": "romanian_deadlift",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

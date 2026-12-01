@@ -1,0 +1,56 @@
+{
+  "id": "diana-home-core-short-advanced",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Кор: короткие удержания и работа по сторонам",
+  "description": "Боковая планка, диагональное вытяжение и полый корпус.",
+  "difficulty": "advanced",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Разгибатели спины"
+  ],
+  "safety": [
+    "Отдыхай, пока можешь спокойно дышать. Согни колени в удержании полого корпуса, если теряешь положение поясницы.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-core-short-advanced.webp",
+    "alt": "Диана удерживает корпус в боковой планке",
+    "exerciseId": "side_plank",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "side_plank",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "bird_dog",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hollow_hold",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

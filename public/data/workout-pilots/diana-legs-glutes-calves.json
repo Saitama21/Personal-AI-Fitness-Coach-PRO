@@ -1,0 +1,45 @@
+{
+  "id": "diana-legs-glutes-calves",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги, ягодицы и икры",
+  "description": "Три упражнения на нижнюю часть тела: присед с гантелью, обратные выпады и подъёмы на носки.",
+  "difficulty": "beginner",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": ["dumbbells"],
+  "muscleGroups": ["Квадрицепсы", "Ягодичные", "Икроножные"],
+  "cover": {
+    "src": "/assets/workout-pilots/diana-legs-goblet.webp",
+    "alt": "Диана в нижней точке гоблет-приседа с гантелью перед грудью",
+    "exerciseId": "goblet_squat",
+    "width": 1200,
+    "height": 800
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 8,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

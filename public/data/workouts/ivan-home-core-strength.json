@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-core-strength",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Продвинутый кор: удержание и переноска",
+  "description": "Полый корпус, касания плеч из планки и односторонняя переноска гантели.",
+  "difficulty": "advanced",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Предплечья"
+  ],
+  "safety": [
+    "Не увеличивай вес, если плечи или таз начинают наклоняться. Для удержаний сократи рычаг, если поясница отрывается от коврика.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-core-strength.webp",
+    "alt": "Иван выполняет переноску одной гантели, удерживая корпус ровно",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hollow_hold",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "plank_shoulder_tap",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 75
+    }
+  ]
+}

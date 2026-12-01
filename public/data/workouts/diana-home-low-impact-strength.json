@@ -1,0 +1,68 @@
+{
+  "id": "diana-home-low-impact-strength",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Всё тело: спокойный темп с гантелями",
+  "description": "Гоблет-присед, тяга с опорой, жим на полу и боковая планка.",
+  "difficulty": "intermediate",
+  "durationMinutes": 38,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "flat_bench",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Широчайшие",
+    "Грудные",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Мягко опускай верх рук до коврика. Соблюдай паузы, чтобы все упражнения оставались подконтрольными.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-low-impact-strength.webp",
+    "alt": "Диана выполняет жим двух гантелей лёжа на коврике",
+    "exerciseId": "floor_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

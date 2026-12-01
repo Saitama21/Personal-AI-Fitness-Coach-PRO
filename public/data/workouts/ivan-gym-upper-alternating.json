@@ -1,0 +1,68 @@
+{
+  "id": "ivan-gym-upper-alternating",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Верх тела: чередование жима и тяги",
+  "description": "Жим гантелей, широкая горизонтальная тяга, разведение рук и разгибание на блоке.",
+  "difficulty": "intermediate",
+  "durationMinutes": 39,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "flat_bench",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Широчайшие",
+    "Средние дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "Отдыхай между упражнениями; для разведений бери лёгкий вес и не поднимай плечи к ушам.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-upper-alternating.webp",
+    "alt": "Иван поднимает гантели в стороны под углом чуть ниже плеч",
+    "exerciseId": "lateral_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_bench_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

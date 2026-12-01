@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-triceps-chest-contrast",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Трицепс после двух базовых жимов",
+  "description": "Жим от груди в тренажёре, узкие отжимания и разгибание на блоке.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "chest_press_machine",
+    "mat",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Трицепс",
+    "Грудные",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Держи локти у корпуса и не помогай разгибанию наклоном туловища.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-triceps-chest-contrast.webp",
+    "alt": "Иван разгибает руки с канатом на верхнем блоке",
+    "exerciseId": "triceps_pushdown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 3,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

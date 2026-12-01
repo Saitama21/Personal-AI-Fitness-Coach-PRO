@@ -1,0 +1,69 @@
+{
+  "id": "diana-gym-pull-curl-balance",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Спина и предплечья: смена хвата",
+  "description": "Верхняя тяга обратным хватом, широкая тяга блока, молотковые сгибания и тяга к лицу.",
+  "difficulty": "intermediate",
+  "durationMinutes": 38,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "cable",
+    "dumbbells",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Бицепс",
+    "Предплечья",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Не переноси движение в плечевой сустав. Держи гантель нейтральным хватом и не сгибай кисть.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-pull-curl-balance.webp",
+    "alt": "Диана выполняет молотковое сгибание без раскачки",
+    "exerciseId": "hammer_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "underhand_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "face_pull",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

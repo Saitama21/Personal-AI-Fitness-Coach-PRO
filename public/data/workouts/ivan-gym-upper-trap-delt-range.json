@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-upper-trap-delt-range",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Дельты и трапеция: работа в комфортной амплитуде",
+  "description": "Подъём гантелей к нижней части груди, жим в тренажёре и обратные разведения.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "shoulder_press_machine",
+    "reverse_pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Средние дельты",
+    "Верхняя трапеция",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Ограничь подъём гантелей комфортной высотой: не тяни локти выше плеч. При боли прекрати движение.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-upper-trap-delt-range.webp",
+    "alt": "Иван выполняет жим вверх в тренажёре",
+    "exerciseId": "machine_shoulder_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_shoulder_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "upright_row",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

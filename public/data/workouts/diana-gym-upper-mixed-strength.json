@@ -1,0 +1,59 @@
+{
+  "id": "diana-gym-upper-mixed-strength",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Верх тела: жим и вертикальная тяга",
+  "description": "Жим от груди, нейтральная тяга сверху и обратные разведения.",
+  "difficulty": "intermediate",
+  "durationMinutes": 33,
+  "warmupMinutes": 5,
+  "equipment": [
+    "chest_press_machine",
+    "lat_pulldown_machine",
+    "reverse_pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Широчайшие",
+    "Задние дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "Отрегулируй опоры до подхода; не раскачивайся при тяге и не своди плечи вперёд в жиме.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-upper-mixed-strength.webp",
+    "alt": "Диана выполняет верхнюю тягу нейтральным хватом",
+    "exerciseId": "neutral_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

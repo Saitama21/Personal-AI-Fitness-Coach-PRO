@@ -1,0 +1,66 @@
+{
+  "id": "ivan-home-posterior-calf-two-planes",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Задняя цепь и икры дома",
+  "description": "Румынская тяга, ягодичный мост, подъёмы на носки и dead bug.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Икроножные",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "В мосте не выгибай поясницу, на носки поднимайся плавно, без пружины.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-posterior-calf-two-planes.webp",
+    "alt": "Иван удерживает ягодичный мост без веса",
+    "exerciseId": "glute_bridge",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 95
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "dead_bug",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

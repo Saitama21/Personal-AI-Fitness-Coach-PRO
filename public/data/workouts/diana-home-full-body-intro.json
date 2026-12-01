@@ -1,0 +1,66 @@
+{
+  "id": "diana-home-full-body-intro",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Всё тело: первый домашний комплекс",
+  "description": "Присед без веса, отжимания от опоры, ягодичный мост и dead bug.",
+  "difficulty": "beginner",
+  "durationMinutes": 27,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Выбери такую высоту опоры, чтобы последние повторения не меняли положение корпуса. Не торопись между движениями.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-full-body-intro.webp",
+    "alt": "Диана выполняет отжимание от высокой устойчивой опоры",
+    "exerciseId": "incline_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bodyweight_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "dead_bug",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

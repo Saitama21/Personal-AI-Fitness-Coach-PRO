@@ -1,0 +1,60 @@
+{
+  "id": "diana-gym-triceps-and-chest",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Трицепс после жима",
+  "description": "Жим гантелей на скамье, разгибание на блоке и отжимания узким хватом.",
+  "difficulty": "advanced",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "flat_bench",
+    "cable",
+    "rope_attachment",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Трицепс",
+    "Грудные",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Не запирай локти рывком. Сократи объём узких отжиманий, если уже потеряла контроль корпуса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-triceps-and-chest.webp",
+    "alt": "Диана выполняет жим гантелей на горизонтальной скамье",
+    "exerciseId": "dumbbell_bench_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_bench_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    }
+  ]
+}

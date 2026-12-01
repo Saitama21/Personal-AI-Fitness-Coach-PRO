@@ -1,0 +1,66 @@
+{
+  "id": "ivan-gym-lower-power-step",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Силовые ноги: перенос на одну сторону",
+  "description": "Жим ногами, сплит-присед, шаги на платформу и икры.",
+  "difficulty": "advanced",
+  "durationMinutes": 45,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "dumbbells",
+    "step_platform"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Не повышай нагрузку, если в разножке теряешь равновесие. Выбирай невысокую платформу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-lower-power-step.webp",
+    "alt": "Иван выполняет сплит-присед с гантелями",
+    "exerciseId": "split_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "split_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 95
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 85
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

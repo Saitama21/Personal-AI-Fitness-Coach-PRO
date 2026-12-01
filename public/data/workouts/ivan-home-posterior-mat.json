@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-posterior-mat",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Задняя цепь: гантели и стабилизация",
+  "description": "Румынская тяга, ягодичный мост и боковая планка.",
+  "difficulty": "beginner",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Не поднимай таз за счёт прогиба в пояснице; остановись, когда плечи, таз и колени образуют линию.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-posterior-mat.webp",
+    "alt": "Иван выполняет ягодичный мост без веса",
+    "exerciseId": "glute_bridge",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

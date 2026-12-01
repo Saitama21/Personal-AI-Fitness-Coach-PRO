@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-shoulders-and-trunk",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Плечи и устойчивость с одной парой гантелей",
+  "description": "Жим одной рукой, боковые подъёмы и боковая планка.",
+  "difficulty": "intermediate",
+  "durationMinutes": 29,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Средние дельты",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Выполняй обе стороны с одинаковым контролем. Сократи вес, если наклоняешься под нагрузкой.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-shoulders-and-trunk.webp",
+    "alt": "Иван выполняет жим одной гантели над плечом",
+    "exerciseId": "single_arm_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "single_arm_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 85
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

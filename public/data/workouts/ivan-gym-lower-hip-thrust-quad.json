@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-lower-hip-thrust-quad",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги: разгибание таза и жим платформы",
+  "description": "Хип-траст, жим ногами и шаги с гантелями.",
+  "difficulty": "advanced",
+  "durationMinutes": 41,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "bench",
+    "leg_press_machine",
+    "step_platform"
+  ],
+  "muscleGroups": [
+    "Ягодичные",
+    "Квадрицепсы",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Упрись лопатками в закреплённую скамью, удерживай вес руками и не прогибай поясницу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-lower-hip-thrust-quad.webp",
+    "alt": "Иван выполняет хип-траст с гантелью",
+    "exerciseId": "hip_thrust",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hip_thrust",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    }
+  ]
+}

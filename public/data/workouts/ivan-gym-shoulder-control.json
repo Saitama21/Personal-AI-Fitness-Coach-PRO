@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-shoulder-control",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Плечи: жим и контроль лопаток",
+  "description": "Жим на плечи в тренажёре, разведения на задние дельты и тяга каната к лицу.",
+  "difficulty": "beginner",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "shoulder_press_machine",
+    "reverse_pec_deck_machine",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Задние дельты",
+    "Верх спины"
+  ],
+  "safety": [
+    "Направляй тягу к уровню глаз без запрокидывания головы. Если начинаешь раскачиваться, снизь вес.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-shoulder-control.webp",
+    "alt": "Иван выполняет тягу каната к лицу стоя",
+    "exerciseId": "face_pull",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_shoulder_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "face_pull",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

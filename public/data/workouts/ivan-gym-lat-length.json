@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-lat-length",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Широчайшие: длинная амплитуда",
+  "description": "Тяга прямыми руками, нейтральная верхняя тяга и пуловер.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "lat_pulldown_machine",
+    "dumbbells",
+    "flat_bench"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Бицепс",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Не раскачивайся и не превращай тягу прямыми руками в разгибание локтей.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-lat-length.webp",
+    "alt": "Иван тянет рукоять с параллельными ручками к верхней части груди",
+    "exerciseId": "neutral_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "straight_arm_pulldown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "dumbbell_pullover",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

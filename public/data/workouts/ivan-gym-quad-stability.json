@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-quad-stability",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Платформа и квадрицепсы: силовая база",
+  "description": "Жим ногами, шаги на платформу, подъёмы на носки.",
+  "difficulty": "advanced",
+  "durationMinutes": 38,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "step_platform",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Выбери невысокую платформу. Не ускоряй спуск и не отталкивайся рывком задней ногой.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-quad-stability.webp",
+    "alt": "Иван встаёт на низкую платформу с гантелями",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 16,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}
