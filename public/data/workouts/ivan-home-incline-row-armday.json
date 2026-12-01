@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-incline-row-armday",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Тяга с опорой и руки: короткий день",
+  "description": "Тяга гантелей с опорой грудью и отдельная работа на бицепс и трицепс.",
+  "difficulty": "intermediate",
+  "durationMinutes": 29,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Бицепс",
+    "Трицепс"
+  ],
+  "safety": [
+    "Не отрывай локти от корпуса при сгибаниях. В разгибании не компенсируй движением спины.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-incline-row-armday.webp",
+    "alt": "Иван сгибает руки с гантелями ладонями вверх",
+    "exerciseId": "dumbbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

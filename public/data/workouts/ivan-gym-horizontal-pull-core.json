@@ -1,0 +1,57 @@
+{
+  "id": "ivan-gym-horizontal-pull-core",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Тяга по горизонтали и устойчивость корпуса",
+  "description": "Широкая тяга блока, тяга одной рукой и жим Палофа.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "dual_cable_station"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Жим выполняй без поворота корпуса. Снизь натяжение, если уходят таз или плечи.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-horizontal-pull-core.webp",
+    "alt": "Иван удерживает рукоять перед грудью в жиме Палофа",
+    "exerciseId": "pallof_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "single_arm_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

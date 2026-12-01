@@ -1,0 +1,67 @@
+{
+  "id": "ivan-home-full-body-lowgear",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Всё тело дома: вес тела и лента",
+  "description": "Присед и отжимания, работа лопаток с лентой и базовая планка.",
+  "difficulty": "beginner",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "band",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Грудные",
+    "Задние дельты",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Проверь ленту и устойчивость опоры. Не задерживай дыхание при планке.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-full-body-lowgear.webp",
+    "alt": "Иван разводит ленту стоя",
+    "exerciseId": "band_pull_apart",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bodyweight_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

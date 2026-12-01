@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-shoulder-lat-light",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Плечи и верх спины с лёгкими гантелями",
+  "description": "Разведения в стороны и наклоне, тяга гантели одной рукой.",
+  "difficulty": "beginner",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "flat_bench"
+  ],
+  "muscleGroups": [
+    "Средние дельты",
+    "Задние дельты",
+    "Широчайшие"
+  ],
+  "safety": [
+    "Не поднимай плечи к ушам. Не используй рывок или заметный наклон корпуса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-shoulder-lat-light.webp",
+    "alt": "Диана разводит лёгкие гантели в стороны",
+    "exerciseId": "lateral_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
