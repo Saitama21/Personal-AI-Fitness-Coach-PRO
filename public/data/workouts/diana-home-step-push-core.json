@@ -1,0 +1,59 @@
+{
+  "id": "diana-home-step-push-core",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Короткая домашняя тренировка: шаг и жим",
+  "description": "Шаги на платформу, отжимания от опоры и dead bug.",
+  "difficulty": "beginner",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "step_platform",
+    "stable_support",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Пользуйся только устойчивой платформой и опорой. Спускайся без падения на вторую стопу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-step-push-core.webp",
+    "alt": "Диана поднимается на низкую нескользящую платформу",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "dead_bug",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

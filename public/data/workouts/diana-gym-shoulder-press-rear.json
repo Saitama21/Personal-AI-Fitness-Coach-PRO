@@ -1,0 +1,60 @@
+{
+  "id": "diana-gym-shoulder-press-rear",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Плечи в зале: жим и задняя дельта",
+  "description": "Жим Арнольда, обратные разведения в тренажёре и тяга каната к лицу.",
+  "difficulty": "advanced",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "reverse_pec_deck_machine",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Задние дельты",
+    "Верх спины"
+  ],
+  "safety": [
+    "Не форсируй разворот кистей и плеч. Выбирай амплитуду, в которой контроль сохраняется.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-shoulder-press-rear.webp",
+    "alt": "Диана подводит концы каната к вискам в тяге на блоке",
+    "exerciseId": "face_pull",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "arnold_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "face_pull",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}
