@@ -1,0 +1,69 @@
+{
+  "id": "ivan-gym-back-and-press-advanced",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Силовой верх: плечи и тяга",
+  "description": "Жим гантелей сидя, тяга штанги, нейтральный верхний блок и тяга каната к лицу.",
+  "difficulty": "advanced",
+  "durationMinutes": 45,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "barbell",
+    "lat_pulldown_machine",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Дельты",
+    "Широчайшие",
+    "Ромбовидные"
+  ],
+  "safety": [
+    "В жиме держи опору спины, в тяге не раскачивай туловище. Оставляй запас повторений.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-back-and-press-advanced.webp",
+    "alt": "Иван выполняет жим гантелей сидя",
+    "exerciseId": "shoulder_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "shoulder_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "barbell_row",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "face_pull",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

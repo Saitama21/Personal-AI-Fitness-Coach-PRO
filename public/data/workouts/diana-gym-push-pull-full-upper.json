@@ -1,0 +1,68 @@
+{
+  "id": "diana-gym-push-pull-full-upper",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Верх тела: жим, тяга и плечи",
+  "description": "Наклонный жим гантелей, горизонтальная тяга блока, жим одной рукой и тяга к лицу.",
+  "difficulty": "advanced",
+  "durationMinutes": 43,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Широчайшие",
+    "Дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "Держи запястье над локтем и таз ровно. Снизь нагрузку, если тело наклоняется в сторону.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-push-pull-full-upper.webp",
+    "alt": "Диана выполняет жим одной гантели стоя",
+    "exerciseId": "single_arm_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "seated_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "single_arm_dumbbell_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "face_pull",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

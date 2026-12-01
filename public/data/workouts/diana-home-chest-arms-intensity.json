@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-chest-arms-intensity",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Домашний жим: три движения без скамьи",
+  "description": "Жим с приведением, отжимания от опоры и узкие отжимания.",
+  "difficulty": "advanced",
+  "durationMinutes": 33,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Не дави гантели друг в друга чрезмерно. Оставь запас повторений перед узкими отжиманиями.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-chest-arms-intensity.webp",
+    "alt": "Диана выполняет жим лёжа на полу, соприкасаясь гантелями",
+    "exerciseId": "dumbbell_squeeze_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_squeeze_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 100
+    },
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    }
+  ]
+}
