@@ -1,0 +1,60 @@
+{
+  "id": "ivan-gym-push-incline-power",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Продвинутый жим: наклонная скамья и трицепс",
+  "description": "Наклонный жим штанги, жим от груди в тренажёре и разгибание на блоке.",
+  "difficulty": "advanced",
+  "durationMinutes": 42,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "incline_bench",
+    "chest_press_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Передние дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "Для наклонного жима выставь страховочные упоры или попроси страхующего. Не форсируй разгибание локтей.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-push-incline-power.webp",
+    "alt": "Иван выполняет жим от груди в тренажёре",
+    "exerciseId": "machine_chest_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_barbell_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 135
+    },
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-start-arms-chest",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Грудь и руки: короткий старт дома",
+  "description": "Отжимания с колен, сгибание рук и разгибание над головой.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Бицепс",
+    "Трицепс"
+  ],
+  "safety": [
+    "Не проваливай поясницу и держи предплечья устойчиво. Выбирай гантели с запасом повторений.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-start-arms-chest.webp",
+    "alt": "Диана выполняет отжимание с опорой на колени",
+    "exerciseId": "knee_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "knee_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

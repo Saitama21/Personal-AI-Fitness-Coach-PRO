@@ -1,0 +1,56 @@
+{
+  "id": "diana-home-shoulders-lean",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Плечи: разведения и контроль сверху",
+  "description": "Подъёмы перед собой, разведения в стороны и жим одной рукой.",
+  "difficulty": "intermediate",
+  "durationMinutes": 27,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Средние дельты",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Не раскачивайся и не поднимай руки выше комфортной высоты. Снизь вес, если включается поясница.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-shoulders-lean.webp",
+    "alt": "Диана выполняет подъём лёгких гантелей перед собой",
+    "exerciseId": "front_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "single_arm_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "front_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
