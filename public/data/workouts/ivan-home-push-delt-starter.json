@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-push-delt-starter",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Верх дома: короткий жимовой старт",
+  "description": "Отжимания от опоры, подъёмы гантелей в стороны и разгибание над головой.",
+  "difficulty": "beginner",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Средние дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "Уменьши вес в разведениях, если плечи начинают подниматься или корпус раскачивается.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-push-delt-starter.webp",
+    "alt": "Иван выполняет подъём лёгких гантелей в стороны",
+    "exerciseId": "lateral_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

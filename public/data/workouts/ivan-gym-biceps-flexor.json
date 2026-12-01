@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-biceps-flexor",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Бицепс и предплечья: опора перед сгибаниями",
+  "description": "Верхняя тяга обратным хватом, сгибания со штангой и молотковые сгибания.",
+  "difficulty": "advanced",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "barbell",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Предплечья",
+    "Широчайшие"
+  ],
+  "safety": [
+    "В тяге держи корпус устойчивым; при сгибаниях не дёргай штангу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-biceps-flexor.webp",
+    "alt": "Иван выполняет сгибание рук ладонями вверх на грифе",
+    "exerciseId": "barbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "underhand_pulldown",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "barbell_curl",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}
