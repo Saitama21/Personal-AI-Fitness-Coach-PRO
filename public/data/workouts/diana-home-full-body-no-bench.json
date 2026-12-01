@@ -1,0 +1,68 @@
+{
+  "id": "diana-home-full-body-no-bench",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Всё тело дома: отжимания и гантели",
+  "description": "Присед без веса, жим на полу, тяга гантели и планка.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Не выбирай глубину, где теряется равновесие. На тяге используй неподвижную опору.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-full-body-no-bench.webp",
+    "alt": "Диана выполняет присед без отягощения",
+    "exerciseId": "bodyweight_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bodyweight_squat",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

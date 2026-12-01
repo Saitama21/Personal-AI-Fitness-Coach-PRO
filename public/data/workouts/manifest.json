@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "targetCount": 200,
-  "completeCount": 138,
+  "completeCount": 150,
   "byTrainer": {
-    "ivan": 69,
-    "diana": 69
+    "ivan": 75,
+    "diana": 75
   },
   "cards": [
     {
@@ -178,6 +178,24 @@
       "coverHeight": 800
     },
     {
+      "id": "diana-gym-biceps-rope-lats",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Широчайшие",
+        "Ромбовидные",
+        "Бицепс",
+        "Трицепс"
+      ],
+      "record": "/data/workouts/diana-gym-biceps-rope-lats.json",
+      "recordSha256": "1d15f3f3e867a6d708b165103cd59cf43ccc4ef57fd042c3c080f6523c8c1e64",
+      "cover": "/assets/workouts/diana-gym-biceps-rope-lats.webp",
+      "coverSha256": "612d57f90e7f9fb28f6d530278fe8928845b744dc70a25b29683c3d1d275f2e1",
+      "coverBytes": 35824,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "diana-gym-chest-cables",
       "trainerId": "diana",
       "difficulty": "intermediate",
@@ -300,6 +318,24 @@
       "cover": "/assets/workouts/diana-gym-hamstrings-hips.webp",
       "coverSha256": "89588689edcfc061b5ab2e2f4f2fb3c3321ec485b1059252d9eaface368ed4c5",
       "coverBytes": 31652,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-gym-heavy-lower-bridge",
+      "trainerId": "diana",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Ягодичные",
+        "Квадрицепсы",
+        "Задняя поверхность бедра",
+        "Икроножные"
+      ],
+      "record": "/data/workouts/diana-gym-heavy-lower-bridge.json",
+      "recordSha256": "0eea2f20faa739cf354eaa79c05fcd21a043c611155541cc3cf22c106ff99388",
+      "cover": "/assets/workouts/diana-gym-heavy-lower-bridge.webp",
+      "coverSha256": "bf0a26ec2f6ee3d5b8071395db666f349216f8294806789792b8560d56caf754",
+      "coverBytes": 60406,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -474,6 +510,22 @@
       "cover": "/assets/workouts/diana-gym-push-pull-full-upper.webp",
       "coverSha256": "8c7a2a956336302759012c918b7a2dfe36c355ba02b15bc4d9583579a8c5949a",
       "coverBytes": 28840,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-gym-quad-posterior-split",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные"
+      ],
+      "record": "/data/workouts/diana-gym-quad-posterior-split.json",
+      "recordSha256": "7f585006e4d3b16be6e83d197a20809f906d943dacb1245c16512ca9451569de",
+      "cover": "/assets/workouts/diana-gym-quad-posterior-split.webp",
+      "coverSha256": "2494fafdc4ceca678a30c8e6558b118ef9e85cbba08175d890eb1a9a496daee3",
+      "coverBytes": 30774,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -799,6 +851,25 @@
       "cover": "/assets/workouts/diana-home-full-body-intro.webp",
       "coverSha256": "0427795ec95e20ac14368364504fda756473117916cea05c263ed1696597282e",
       "coverBytes": 34372,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-full-body-no-bench",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Грудные",
+        "Широчайшие",
+        "Мышцы кора"
+      ],
+      "record": "/data/workouts/diana-home-full-body-no-bench.json",
+      "recordSha256": "0e848e6c279e892d135e01ebb6efccf64408fed5023092133d3c6f9599f65ab0",
+      "cover": "/assets/workouts/diana-home-full-body-no-bench.webp",
+      "coverSha256": "42e9df3b584b882dedc5c11f5438a429c61848183dfe7a104fbe849f337c9e89",
+      "coverBytes": 34546,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1217,6 +1288,40 @@
       "coverHeight": 800
     },
     {
+      "id": "diana-home-trunk-rep-range",
+      "trainerId": "diana",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Мышцы кора",
+        "Косые мышцы живота"
+      ],
+      "record": "/data/workouts/diana-home-trunk-rep-range.json",
+      "recordSha256": "65d71a30a4ffd35f427c3362033973ddaa4a3243db10bb42333471240e9b1c8e",
+      "cover": "/assets/workouts/diana-home-trunk-rep-range.webp",
+      "coverSha256": "bbf419d5c3ff8b31edc924671ef2dbee9bf994a2d91e4850b2b91060ccd0ee68",
+      "coverBytes": 38396,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-upper-mix-no-bench",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Дельты",
+        "Широчайшие",
+        "Задние дельты",
+        "Бицепс"
+      ],
+      "record": "/data/workouts/diana-home-upper-mix-no-bench.json",
+      "recordSha256": "2203d2fcdc9c9a278e7444973a8a6f71e06dd4af51db244d9e8bb3c585254a5c",
+      "cover": "/assets/workouts/diana-home-upper-mix-no-bench.webp",
+      "coverSha256": "2827b7fdc38cd9e92c3828c20dde92fed7289addbb1daf2087b21568c3d5bf9e",
+      "coverBytes": 22422,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "diana-home-upper-push",
       "trainerId": "diana",
       "difficulty": "beginner",
@@ -1628,6 +1733,23 @@
       "coverHeight": 800
     },
     {
+      "id": "ivan-gym-oblique-floor-cable",
+      "trainerId": "ivan",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Косые мышцы живота",
+        "Мышцы кора",
+        "Предплечья"
+      ],
+      "record": "/data/workouts/ivan-gym-oblique-floor-cable.json",
+      "recordSha256": "1828e14ecdce09891af0be8a39ad0fdd5f76a6970c97ee9738dde1606e5ed017",
+      "cover": "/assets/workouts/ivan-gym-oblique-floor-cable.webp",
+      "coverSha256": "ec21cf454f94fdb78051fc6b3ff0b3e7be270066e869b9688d222364310215de",
+      "coverBytes": 52720,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "ivan-gym-press-and-posture",
       "trainerId": "ivan",
       "difficulty": "advanced",
@@ -1642,6 +1764,23 @@
       "cover": "/assets/workouts/ivan-gym-press-and-posture.webp",
       "coverSha256": "5103a8617036b1857ca5c0db6f48262342e637688e6ee11f8bc5d9d586c6366c",
       "coverBytes": 25940,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-gym-press-focus-machines",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Грудные",
+        "Трицепс",
+        "Передние дельты"
+      ],
+      "record": "/data/workouts/ivan-gym-press-focus-machines.json",
+      "recordSha256": "cf60bc55b4ed82fb2cd88598ac1028517241e38caee43c537faa8927b98556f4",
+      "cover": "/assets/workouts/ivan-gym-press-focus-machines.webp",
+      "coverSha256": "f14eea80c1b445dd2dd955140db57ac8f0b60dbcade354ed6a03b9539e6cfd0b",
+      "coverBytes": 65528,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1852,6 +1991,24 @@
       "coverHeight": 800
     },
     {
+      "id": "ivan-gym-vertical-horizontal-hinge",
+      "trainerId": "ivan",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Широчайшие",
+        "Ромбовидные",
+        "Разгибатели спины",
+        "Бицепс"
+      ],
+      "record": "/data/workouts/ivan-gym-vertical-horizontal-hinge.json",
+      "recordSha256": "7d886ab51a24457424d25d181b1f2e815a9b3a5be2b5f4dd38b7219ac546d0e8",
+      "cover": "/assets/workouts/ivan-gym-vertical-horizontal-hinge.webp",
+      "coverSha256": "57440c66b4396c3980fdf3df22a30c3857c1e4165ae15df705f17582ea133cc8",
+      "coverBytes": 42152,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "ivan-home-abdominal-isometrics",
       "trainerId": "ivan",
       "difficulty": "advanced",
@@ -1968,6 +2125,23 @@
       "cover": "/assets/workouts/ivan-home-bench-lowload-back.webp",
       "coverSha256": "499a8dd87a134900677782626a4b1a2bca8cbd5f29922c332a365f88da46e65c",
       "coverBytes": 85426,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-home-biceps-control",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Широчайшие",
+        "Бицепс",
+        "Предплечья"
+      ],
+      "record": "/data/workouts/ivan-home-biceps-control.json",
+      "recordSha256": "a414942c1eaad8c9a29a73b6e544fd5fb6d0a9c40d53852a7fe00c66048f9454",
+      "cover": "/assets/workouts/ivan-home-biceps-control.webp",
+      "coverSha256": "70c4a4853efb883981d71532e2ed87572661cf14dba4ca5ea4c80fb325daa257",
+      "coverBytes": 30040,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -2284,6 +2458,23 @@
       "coverHeight": 800
     },
     {
+      "id": "ivan-home-rear-delts-reps",
+      "trainerId": "ivan",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Задние дельты",
+        "Ромбовидные",
+        "Нижняя трапеция"
+      ],
+      "record": "/data/workouts/ivan-home-rear-delts-reps.json",
+      "recordSha256": "6b6a4ba21a2f54929af1a7f9511a4b106403401b269ee19d2972838cb40bef7e",
+      "cover": "/assets/workouts/ivan-home-rear-delts-reps.webp",
+      "coverSha256": "1aceef20011abf432ece1470a9cf802f047f7ef11a5f5cb2a3ac8a2d06e19554",
+      "coverBytes": 31802,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "ivan-home-shoulders-minimal",
       "trainerId": "ivan",
       "difficulty": "intermediate",
@@ -2296,6 +2487,23 @@
       "cover": "/assets/workouts/ivan-home-shoulders-minimal.webp",
       "coverSha256": "52c2dc2dd72e2abaf25a8d0a29368091aae2d147634165ccd6e949cf9e5ae957",
       "coverBytes": 42832,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-home-split-squat-bridge",
+      "trainerId": "ivan",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Икроножные"
+      ],
+      "record": "/data/workouts/ivan-home-split-squat-bridge.json",
+      "recordSha256": "1cf2abab43235ad9a6c08792c95a7741ad7fae8dfcc631b7e318b587b09fbb9e",
+      "cover": "/assets/workouts/ivan-home-split-squat-bridge.webp",
+      "coverSha256": "1f3b7937bf9230889b35d7c2f1b29fabfe7cdc5b2e708289e3c0783c4c080081",
+      "coverBytes": 21212,
       "coverWidth": 1200,
       "coverHeight": 800
     },

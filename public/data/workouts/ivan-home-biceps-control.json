@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-biceps-control",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Бицепс и спина: небольшой домашний объём",
+  "description": "Тяга гантели, сгибания ладонями вверх и молотковые сгибания.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Бицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "Не поднимай плечи в тяге. Сгибай локти без помощи корпуса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-biceps-control.webp",
+    "alt": "Иван выполняет сгибание с гантелями нейтральным хватом",
+    "exerciseId": "hammer_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

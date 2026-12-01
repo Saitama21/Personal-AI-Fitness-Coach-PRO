@@ -1,0 +1,68 @@
+{
+  "id": "diana-gym-heavy-lower-bridge",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Силовой низ: таз, колени и икры",
+  "description": "Хип-траст, жим ногами, сгибание ног и икры.",
+  "difficulty": "advanced",
+  "durationMinutes": 47,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "bench",
+    "leg_press_machine",
+    "seated_leg_curl_machine"
+  ],
+  "muscleGroups": [
+    "Ягодичные",
+    "Квадрицепсы",
+    "Задняя поверхность бедра",
+    "Икроножные"
+  ],
+  "safety": [
+    "Закрепи скамью и удерживай вес. Не форсируй верхнюю точку за счёт поясницы.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-heavy-lower-bridge.webp",
+    "alt": "Диана выполняет хип-траст с опорой лопатками",
+    "exerciseId": "hip_thrust",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hip_thrust",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 16,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}
