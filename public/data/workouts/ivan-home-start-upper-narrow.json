@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-start-upper-narrow",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Верх дома: отжимания и лента",
+  "description": "Отжимания от опоры, отжимания с колен и разведение ленты.",
+  "difficulty": "beginner",
+  "durationMinutes": 22,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "band",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Укорачивай подход, когда теряешь линию корпуса. Проверь ленту перед растяжением.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-start-upper-narrow.webp",
+    "alt": "Иван разводит эластичную ленту на высоте груди",
+    "exerciseId": "band_pull_apart",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "knee_pushup",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

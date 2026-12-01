@@ -1,0 +1,68 @@
+{
+  "id": "ivan-gym-full-body-balanced-foundation",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Всё тело в зале: базовый комплект",
+  "description": "Жим ногами, жим от груди, горизонтальная тяга и фронтальная планка.",
+  "difficulty": "beginner",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "chest_press_machine",
+    "cable",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Начинай с лёгкого веса. Если в планке провисает поясница, сократи удержание.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-full-body-balanced-foundation.webp",
+    "alt": "Иван держит фронтальную планку с опорой на предплечья",
+    "exerciseId": "plank",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "seated_cable_row",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
