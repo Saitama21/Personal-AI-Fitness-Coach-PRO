@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-push-balance-intro",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Домашний жим для старта",
+  "description": "Отжимания от опоры, жим с пола и короткая боковая планка.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Выбирай высоту, на которой шея и поясница остаются нейтральными; не ставь опору на скользкий пол.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-push-balance-intro.webp",
+    "alt": "Иван отжимается от устойчивой высокой опоры",
+    "exerciseId": "incline_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 25,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}
