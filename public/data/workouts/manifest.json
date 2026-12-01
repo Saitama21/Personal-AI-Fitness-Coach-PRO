@@ -1664,8 +1664,8 @@
       "record": "/data/workouts/diana-home-start-arms-chest.json",
       "recordSha256": "1f9e2f16e890ef8df3c46f5420d34bf4b3dbd782f6c4767d0f16aa50884b5d09",
       "cover": "/assets/workouts/diana-home-start-arms-chest.webp",
-      "coverSha256": "235ef5f6d053eb595cb221f43f82bec37269c921d354ba28f4be62c1b82f2941",
-      "coverBytes": 35126,
+      "coverSha256": "f2d044553290a358ff6333db3bd969b751bc8c86686fd12b2262384bd0ab0e07",
+      "coverBytes": 41994,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1992,8 +1992,8 @@
       "record": "/data/workouts/ivan-gym-chest-floor-support.json",
       "recordSha256": "d6c5026f24a89687bf52d90f06a2db9e4a1df24237ecb6ba944afd334a124b84",
       "cover": "/assets/workouts/ivan-gym-chest-floor-support.webp",
-      "coverSha256": "86b530aaa0b2e5eca11ab62a655634a8f16e7e1346a7c40bc482380f7e3766b3",
-      "coverBytes": 68620,
+      "coverSha256": "0816ba5f8ac70496567b997a9067b78b9ab90bc6b0d02c9f691721060492131b",
+      "coverBytes": 74236,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -3167,8 +3167,8 @@
       "record": "/data/workouts/ivan-home-posture-mat.json",
       "recordSha256": "3da185ffae50ab86926baa70ab0a3def5a19aa739ded65e5e7cf28c40510583b",
       "cover": "/assets/workouts/ivan-home-posture-mat.webp",
-      "coverSha256": "87a4958e30846b30c75f45a5776aa018602c587ccc03e08394c5e8930537cbcc",
-      "coverBytes": 34638,
+      "coverSha256": "f5e85d1f037cab278d7dca07392981fb2b8aa4f5ef7f400c21561b7c81e648ed",
+      "coverBytes": 38064,
       "coverWidth": 1200,
       "coverHeight": 800
     },
