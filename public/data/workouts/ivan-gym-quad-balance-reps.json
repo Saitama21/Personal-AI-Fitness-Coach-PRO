@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-quad-balance-reps",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Квадрицепсы: стабильные повторения",
+  "description": "Жим ногами, сплит-присед и сгибания ног для баланса нагрузки.",
+  "difficulty": "intermediate",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "dumbbells",
+    "seated_leg_curl_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Не отрывай таз от спинки и не блокируй колени. Останови платформу до потери нейтрального положения.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-quad-balance-reps.webp",
+    "alt": "Иван выполняет жим ногами с опорой спины и таза",
+    "exerciseId": "leg_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 110
+    },
+    {
+      "exerciseId": "split_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

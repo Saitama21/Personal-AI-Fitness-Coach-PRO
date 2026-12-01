@@ -1,0 +1,68 @@
+{
+  "id": "ivan-home-strength-antagonists",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Домашний силовой верх: жим и тяга",
+  "description": "Жим гантелей с пола, тяга с упором, молотковые сгибания и разводка ленты.",
+  "difficulty": "intermediate",
+  "durationMinutes": 37,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "incline_bench",
+    "band"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Широчайшие",
+    "Бицепс",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Не ударяй локтями о пол. На тяге оставляй грудь на опоре.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-strength-antagonists.webp",
+    "alt": "Иван выполняет жим гантелей лёжа на коврике",
+    "exerciseId": "floor_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "floor_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 95
+    },
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
