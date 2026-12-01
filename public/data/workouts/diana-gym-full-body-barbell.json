@@ -1,0 +1,70 @@
+{
+  "id": "diana-gym-full-body-barbell",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Всё тело: тяга со штангой и верх",
+  "description": "Румынская тяга, наклонный жим гантелей, верхний блок и жим Палофа.",
+  "difficulty": "advanced",
+  "durationMinutes": 47,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "dumbbells",
+    "incline_bench",
+    "lat_pulldown_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "В тяге веди гриф близко к ногам; в жиме не отрывай стопы от пола.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-full-body-barbell.webp",
+    "alt": "Диана выполняет наклонный жим двумя гантелями",
+    "exerciseId": "incline_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

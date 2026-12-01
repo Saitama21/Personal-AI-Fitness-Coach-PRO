@@ -1,0 +1,60 @@
+{
+  "id": "diana-gym-push-delt-press",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Жимовой день: грудь и средние дельты",
+  "description": "Наклонный жим гантелей, жим на плечи в тренажёре и отведения на блоке.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "shoulder_press_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Передние дельты",
+    "Средние дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "Оставляй небольшой запас, не дожимай гантели за счёт прогиба в пояснице.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-push-delt-press.webp",
+    "alt": "Диана выполняет жим на наклонной скамье",
+    "exerciseId": "incline_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 95
+    },
+    {
+      "exerciseId": "machine_shoulder_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "cable_lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}
