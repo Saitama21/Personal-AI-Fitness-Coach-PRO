@@ -724,7 +724,7 @@ export function auditDataIntegrity({ state, exercises }) {
     .filter((exercise) => exercise && exercise.visualReady === false)
     .map((exercise) => [exercise.id, { exerciseId: exercise.id, visualIssue: exercise.visualIssue || "visual_pending" }])).values()];
   push("data.plan_visual_readiness", visualPending.length ? "warn" : "pass",
-    visualPending.length ? "В плане есть корректные упражнения с забракованным или ещё неготовым visual pack; UI должен показывать placeholder, а не неправильное изображение." : "Все упражнения текущего плана имеют готовый visual pack.",
+    visualPending.length ? "В плане есть корректные упражнения с забракованным или ещё неготовым visual pack; интерфейс показывает текстовую технику вместо неподтверждённой фотографии." : "Все упражнения текущего плана имеют готовый visual pack.",
     { pending: visualPending });
 
   return tests;

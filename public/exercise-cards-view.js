@@ -1,5 +1,5 @@
-import { exerciseMuscles, equipmentFacets, exerciseEquipment, exerciseLevels, coaches, phases, findExerciseCards } from "./exercise-cards.js";
-import { icon } from "./forma-v2.js";
+import { exerciseMuscles, equipmentFacets, exerciseEquipment, exerciseLevels, coaches, phases, findExerciseCards } from "./exercise-cards.js?v=photos-2";
+import { icon } from "./forma-v2.js?v=photos-2";
 const esc = value=>String(value ?? "").replace(/[&<>'"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[c]));
 function filterSelect(key,label,options,selected){
  return `<label class="field">${label}<select data-exercise-facet="${key}"><option value="">Все</option>${Object.entries(options).map(([id,text])=>`<option value="${id}" ${id===selected?"selected":""}>${text}</option>`).join("")}</select></label>`;
@@ -26,7 +26,7 @@ export function exerciseCardView(card, workoutContext, count, legacy) {
  const linked=!workoutContext&&count>0?`<button class="primary-button wide" data-action="workouts-by-exercise" data-id="${card.id}">Тренировки с этим упражнением · ${count}</button>`:"";
  return `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet technique-sheet exercise-data-card" role="dialog" aria-modal="true" aria-labelledby="exerciseCardTitle">
  <div class="sheet-handle"></div><div class="sheet-head"><div><p class="eyebrow">Техника упражнения</p><h2 id="exerciseCardTitle">${esc(card.name)}</h2></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
- ${a?`<figure><img class="v2-photo" src="${esc(a.src)}" alt="${esc(a.alt)}" width="1200" height="800"><figcaption>${coaches[card.trainerId]} · ${phases[a.phase]}</figcaption></figure>`:`<p class="v2-network">Обложка на проверке. ${esc(card.review)}</p>`}
+ ${a?`<figure data-art-contract="exercise-3x2"><img class="v2-photo" src="${esc(a.src)}" alt="${esc(a.alt)}" width="1200" height="800"><figcaption>${coaches[card.trainerId]}${phases[a.phase]?" · "+phases[a.phase]:""}</figcaption></figure>`:`<p class="v2-network">Обложка на проверке. ${esc(card.review)}</p>`}
  <p>${esc(card.description)}</p>
  <dl class="exercise-data-facts"><div><dt>Уровень</dt><dd>${exerciseLevels[card.difficulty]}</dd></div><div><dt>Инвентарь</dt><dd>${esc(gear(card.equipmentOptions))}</dd></div>
  <div><dt>Основные мышцы</dt><dd>${esc(card.primaryMuscle.name)}</dd></div><div><dt>Дополнительные</dt><dd>${esc(card.secondaryMuscles.map(m=>m.name).join(", "))}</dd></div></dl>

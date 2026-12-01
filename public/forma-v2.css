@@ -211,3 +211,6 @@ progress::-moz-progress-bar {background:var(--orange);border-radius:99px}
 .exercise-data-facts dd { margin:2px 0 0; }
 .exercise-data-steps { padding-left:22px; }
 .exercise-data-steps li { padding:3px 0; }
+.v2-technique-label {display:grid;place-items:center;min-height:36px;padding:5px;color:var(--accent-text);font-size:12px;background:var(--surface-strong);border-radius:10px}
+.v2-technique-compact {display:flex;gap:8px;align-items:center;justify-content:center;min-height:44px;width:100%;margin-bottom:10px}
+.exercise-preview-art .v2-photo,.replacement-art .v2-photo {object-fit:contain;background:var(--surface-strong)}

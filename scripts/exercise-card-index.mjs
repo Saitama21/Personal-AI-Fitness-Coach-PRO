@@ -15,7 +15,7 @@ function tab(name, size){
  for(const id of map.keys())assert.ok(expected.has(id),id);
  return map;
 }
-const copy=tab("copy",4), steps=tab("steps",2), media=tab("media",4);
+const copy=tab("copy",4), steps=tab("steps",2), media=tab("media",4), newMedia=tab("photos",5);
 const manifest=json("public/data/workouts/manifest.json");
 const artSources=json("public/data/catalog-v2.json").cards;
 const allowed = {legs:/квадриц|бицепс бедра|задняя поверхность бедра|икроножн|камбаловидн|приводящ|сгибатели бедра/i, glutes:/ягодич/i, shoulders:/дельт|плечевой пояс/i, chest:/грудн/i, back:/ромбовид|широчай|трапец|спин/i, arms:/бицепс|трицепс|предплеч/i, core:/кор|живот|таз/i};
@@ -87,7 +87,18 @@ const out=exerciseList.map(e=>{
  assert.ok(facets.every(id=>equipmentFacets[id]),e.id);
  assert.ok(exerciseLevels[e.difficulty],e.id);
  let illustration=null, trainerId=null;
- if(media.has(e.id)){
+ if(newMedia.has(e.id)){
+   const [coach,phase,alt,wanted]=newMedia.get(e.id);
+   assert.ok(!media.has(e.id),"two canonical images "+e.id);
+   assert.ok(coaches[coach]&&phases[phase]&&alt.startsWith(coaches[coach])&&alt.length<=125,e.id);
+   const src="/assets/exercise-photos/"+e.id+".webp";
+   const blob=read("public"+src);
+   assert.equal(blob.subarray(8,12).toString(),"WEBP",e.id);
+   assert.equal(createHash("sha256").update(blob).digest("hex"),wanted,e.id);
+   readyImages.add(src);
+   trainerId=coach;
+   illustration={src,alt,phase,sourceWorkoutId:null,sourceOrdinal:null,origin:"reviewed-generated-photo"};
+ } else if(media.has(e.id)){
    const [ordinal,phase,alt]=media.get(e.id);
    const row=artSources[Number(ordinal)-1];
    assert.ok(row && row.ordinal===Number(ordinal)&&!row.visualReview&&row.cover.exerciseId===e.id,e.id);
@@ -106,7 +117,7 @@ const out=exerciseList.map(e=>{
    review:illustration?null:notes[e.id]||"Нет подтверждённой обложки именно этого движения и тренера."};
 });
 assert.equal(copy.size,exerciseList.length);
-assert.equal(media.size,readyImages.size);
+assert.equal(media.size+newMedia.size,readyImages.size);
 assert.equal(new Set(out.map(c=>c.id)).size,out.length);
 const output=new URL("../public/data/exercise-cards.json",import.meta.url);
 const encoded=JSON.stringify({schemaVersion:1,cards:out})+"\n";

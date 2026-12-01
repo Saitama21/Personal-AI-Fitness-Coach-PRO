@@ -6,6 +6,7 @@ const fs=require("node:fs");
 const dir=process.env.SCREENSHOT_DIR;
 if(dir)fs.mkdirSync(dir,{recursive:true});
 const origin="http://127.0.0.1:48786";
+const longCard=JSON.parse(fs.readFileSync("public/data/exercise-cards.json")).cards.find(c=>c.id==="incline_rear_delt_raise");
 (async()=>{
  const server=spawn(process.execPath,["server.js"],{env:{...process.env,PORT:"48786",OPENAI_API_KEY:""}});
  let browser;
@@ -31,8 +32,8 @@ const origin="http://127.0.0.1:48786";
    assert.match(await dialog.locator("h2").innerText(),/наклонной скамье/);
    assert.equal(await dialog.locator("ol li").count(),3);
    assert.equal(await dialog.locator("ul li").count(),2);
-   assert.match(await dialog.innerText(),/Обложка на проверке/);
-   assert.equal(await dialog.locator("img").count(),0);
+   if(longCard.illustration)await dialog.locator("img").evaluate(img=>img.decode());
+   else { assert.match(await dialog.innerText(),/Обложка на проверке/);assert.equal(await dialog.locator("img").count(),0); }
    const size=await dialog.evaluate(el=>({w:el.clientWidth,sw:el.scrollWidth,h:el.clientHeight,sh:el.scrollHeight,left:el.getBoundingClientRect().left,right:el.getBoundingClientRect().right}));
    assert.ok(size.sw<=size.w+1&&size.left>=0&&size.right<=width+1,JSON.stringify(size));
    if(dir&&(width===320||width===393))await page.screenshot({path:dir+"/"+width+"-long.png",animations:"disabled"});
@@ -68,7 +69,7 @@ const origin="http://127.0.0.1:48786";
     if(dir)await page.screenshot({path:dir+"/402-lat-pulldown-offline.png",animations:"disabled"});
    }
    await context.close();
-   console.log("PASS",width,scheme,"search, combined facets, long card scrolling, text-only state, photo, exact workout link",width===402?"+ offline photo":"");
+   console.log("PASS",width,scheme,"search, combined facets, long card scrolling, photo/fallback, exact workout link",width===402?"+ offline photo":"");
   }
   assert.deepEqual(errors,[]);
  }finally{await browser?.close();server.kill();}

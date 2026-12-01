@@ -1,7 +1,7 @@
-import { exerciseFilters } from "./exercise-cards.js";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js";
+import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=photos-2";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=photos-2";
 import { defaultFilters, catalogWorkout } from "./catalog.js";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=photos-2";
 import { addSetLog, removeLastSetLog } from "./workout-state.js";
 import {
   installRuntimeDiagnostics,
@@ -13,7 +13,7 @@ import {
   sanitizeAppState,
   summarizeReport,
   downloadAuditJson
-} from "./diagnostics.js";
+} from "./diagnostics.js?v=photos-2";
 
 installRuntimeDiagnostics();
 
@@ -47,7 +47,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я буду менять план по фактическим весам, повторениям и самочувствию. Что нужно скорректировать?" }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-preview.1" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-preview.2" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -127,7 +127,7 @@ function migrateProfile(profile) {
 
 function loadState() {
   try {
-    const saved = JSON.parse(localStorage.getItem("forma-ai-state") || "null");
+    const saved = removeRetiredVisuals(JSON.parse(localStorage.getItem("forma-ai-state") || "null"));
     if (!saved) return;
     state.trainer = saved.trainer === "ivan" ? "ivan" : "diana";
     state.theme = ["dark","light","system"].includes(saved.theme) ? saved.theme : "dark";
@@ -176,12 +176,12 @@ function formatTimer() {
   return `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
 }
 
-function exerciseArt(id, large = false) {
-  const exercise = state.exercises.find((item) => item.id === id);
-  if (!exercise?.visual) {
-    return `<div class="exercise-art-placeholder${large ? " is-large" : ""}" role="img" aria-label="Визуал упражнения обновляется"><span>FORMA</span><small>Визуал обновляется</small></div>`;
-  }
-  return `<img class="exercise-art-image${large ? " is-large" : ""}" src="${exercise.visual}" alt="Техника выполнения: ${escapeHtml(exercise.name)}" ${large ? 'loading="eager"' : 'loading="lazy"'} decoding="async" draggable="false">`;
+function exercisePicture(id, trainer = null, preferred = null) {
+  return resolveExercisePhoto(state.exerciseCards,state.catalog,id,trainer,preferred);
+}
+function exerciseArt(id, trainer = state.trainer) {
+  const selected = exercisePicture(id,trainer);
+  return selected ? photo(selected) : '<span class="v2-technique-label">Техника</span>';
 }
 
 function rpeLabel(value) {
@@ -344,7 +344,7 @@ async function openReplacement() {
     });
     modalRoot.innerHTML = `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet replacement-sheet"><div class="sheet-handle"></div>
       <div class="sheet-head"><div><p class="eyebrow">Замена упражнения</p><h2>${escapeHtml(exercise.name)}</h2><p class="subtle">Только варианты с тем же movement pattern и совместимым оборудованием. Замена действует на текущую тренировку.</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
-      <div class="replacement-list">${alternatives.length ? alternatives.map((item) => `<button class="replacement-option" data-replacement-id="${item.id}"><span class="replacement-art">${exerciseArt(item.id)}</span><span><b>${escapeHtml(item.name)}</b><small>${escapeHtml(item.muscle)} · ${escapeHtml(item.reason)}</small></span><span class="replacement-arrow">→</span></button>`).join("") : `<div class="empty-state"><div class="emoji">↺</div><h3>Совместимой замены пока нет</h3><p class="subtle">FORMA не будет подсовывать другое движение только ради заполнения карточки.</p></div>`}</div>
+      <div class="replacement-list">${alternatives.length ? alternatives.map((item) => `<button class="replacement-option" data-replacement-id="${item.id}"><span class="replacement-art">${exerciseArt(item.id,state.activeWorkout?.trainerId || state.trainer)}</span><span><b>${escapeHtml(item.name)}</b><small>${escapeHtml(item.muscle)} · ${escapeHtml(item.reason)}</small></span><span class="replacement-arrow">→</span></button>`).join("") : `<div class="empty-state"><div class="emoji">↺</div><h3>Совместимой замены пока нет</h3><p class="subtle">FORMA не будет подсовывать другое движение только ради заполнения карточки.</p></div>`}</div>
     </section></div>`;
   } catch (error) {
     modalRoot.innerHTML = "";
@@ -675,14 +675,15 @@ function renderWorkout() {
   const progress = (allSets.filter(item => item.done).length / Math.max(1, allSets.length)) * 100;
   const next = workout.exercises[state.workoutIndex + 1];
   const nextMarkup = next ? `<div class="v2-panel v2-up-next">${icon("next")} <span><small>Следующее упражнение</small><b>${escapeHtml(next.name)}</b></span></div>` : "";
-  const match = workout.cover?.exerciseId === exercise.id ? workout.cover :
-    state.catalog.find(c => c.trainerId === (workout.trainerId || state.trainer) && c.cover.exerciseId === exercise.id && !c.visualReview)?.cover;
-  const art = match ? photo(match, true) : exerciseArt(exercise.id, true);
+  const preferred=state.catalog.find(c=>c.id===workout.catalogId);
+  const match=exercisePicture(exercise.id,workout.trainerId || state.trainer,preferred);
+  const art=match ? `<button class="current-art exercise-art-frame" data-art-contract="exercise-3x2" data-exercise="${exercise.id}" aria-label="Открыть технику ${escapeHtml(exercise.name)}">${photo(match,true)}<span class="art-hint">Техника</span></button>` :
+    `<button class="secondary-button v2-technique-compact" data-exercise="${exercise.id}">${icon("info")} Техника</button>`;
   root.innerHTML = `<section class="workout-screen">
     <header class="v2-session-head"><button class="v2-ico" data-action="exit-workout" aria-label="Выйти из тренировки">${icon("arrow")}</button><div><b>Тренировка</b><small>${state.workoutIndex + 1} из ${workout.exercises.length}</small></div><time id="workoutTimer" aria-label="Время тренировки">${formatTimer()}</time></header>
     <progress class="v2-session-progress" max="100" value="${progress}" aria-label="Прогресс тренировки"></progress>
     <article class="current-exercise premium-card">
-      <button class="current-art exercise-art-frame" data-art-contract="exercise-3x2" data-exercise="${exercise.id}" aria-label="Открыть технику ${escapeHtml(exercise.name)}">${art}<span class="art-hint">Техника</span></button>
+      ${art}
       ${restTimerMarkup(exercise)}${nextMarkup}
       <h1>${escapeHtml(exercise.name)}</h1><p class="subtle v2-target">${escapeHtml(exercise.target)}</p>
       <div class="exercise-title-row"><div><div class="exercise-meta-row"><span class="muscle-pill">${escapeHtml(exercise.muscle)}</span><button class="rest-setting-button" data-action="edit-rest">Отдых ${exercise.rest} сек. · изменить</button></div></div><div class="exercise-title-actions"><button class="replace-button" data-action="open-replacement" aria-label="Заменить упражнение">${icons.rotate}<span>Заменить</span></button><button class="info-button" data-exercise="${exercise.id}" aria-label="Техника упражнения">i</button></div></div>
@@ -733,7 +734,11 @@ function openExercise(id) {
   const card = state.exerciseCards.find(c=>c.id===id);
   if (card) {
     const active = document.activeElement;
-    modalRoot.innerHTML = exerciseCardView(card,state.screen==="workout",state.catalog.filter(c=>c.exercises.some(e=>e.exerciseId===id)).length,state.exercises.find(e=>e.id===id));
+    const preferred = state.screen==="detail" ? currentCard() : state.screen==="workout" ? state.catalog.find(c=>c.id===state.activeWorkout?.catalogId) : null;
+    const trainer = state.screen==="exerciseLibrary" ? null : preferred?.trainerId || (state.screen==="workout" ? state.activeWorkout?.trainerId : null) || state.trainer;
+    const picture=exercisePicture(id,trainer,preferred);
+    const shown={...card,trainerId:picture?.trainerId||null,illustration:picture,review:picture?null:card.review || "Нет сверенного фото для этого тренера."};
+    modalRoot.innerHTML = exerciseCardView(shown,state.screen==="workout",state.catalog.filter(c=>c.exercises.some(e=>e.exerciseId===id)).length,state.exercises.find(e=>e.id===id));
     modalRoot.dataset.exerciseDialog = id;
     modalRoot.querySelector(".close-button")?.focus();
     modalRoot.restoreFocus = active;
@@ -743,7 +748,7 @@ function openExercise(id) {
   if (!exercise) return;
   const muscleGroups = exercise.muscleGroups?.length ? exercise.muscleGroups : [exercise.muscle];
   modalRoot.innerHTML = `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet technique-sheet" role="dialog" aria-modal="true" aria-label="Техника ${escapeHtml(exercise.name)}"><div class="sheet-handle"></div><div class="sheet-head"><div><p class="eyebrow">Техника выполнения</p><h2>${escapeHtml(exercise.name)}</h2><p class="subtle">${escapeHtml(exercise.muscle)}</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
-    <div class="instruction-art exercise-art-frame" data-art-contract="exercise-3x2">${exerciseArt(id, true)}</div>
+
     <div class="technique-strip">${exercise.cues.map((cue, index) => `<article class="technique-step"><span>${index + 1}</span><p>${escapeHtml(cue)}</p></article>`).join("")}</div>
     <div class="technique-columns">
       <div class="instruction-box muscle-box"><h3>Работающие мышцы</h3><div class="muscle-list">${muscleGroups.map((name, index) => `<span><i class="muscle-dot muscle-${(index % 3) + 1}"></i>${escapeHtml(name)}</span>`).join("")}</div></div>
@@ -851,7 +856,7 @@ function buildVisualTests(visualAudit) {
   tests.push({
     id: "visual.library_readiness",
     status: pendingVisuals.length ? "warn" : "pass",
-    message: pendingVisuals.length ? "В библиотеке есть упражнения с забракованным/не готовым media pack; они показываются только через безопасный placeholder." : "У всей библиотеки готовы visual packs.",
+    message: pendingVisuals.length ? "В библиотеке есть упражнения с забракованным/не готовым media pack; для них показывается текстовая техника." : "У всей библиотеки готовы visual packs.",
     details: { pending: pendingVisuals }
   });
 
@@ -1588,22 +1593,47 @@ document.addEventListener("keydown", event => {
   else if(!event.shiftKey && document.activeElement===last){event.preventDefault();first.focus();}
 });
 
+function reportPhotoWorker(){
+  const active=navigator.serviceWorker.controller;
+  if(!active || !("caches" in window))return;
+  const channel=new MessageChannel();
+  const timer=setTimeout(()=>channel.port1.close(),3000);
+  channel.port1.onmessage=async({data})=>{
+    clearTimeout(timer);channel.port1.close();
+    if(data.cache!=="forma-ai-v2-photo-cutover-2")return;
+    for(const key of await caches.keys()) {
+      if(key.startsWith("forma-ai-")&&key!==data.cache)await caches.delete(key);
+    }
+    document.documentElement.dataset.formaPhotoWorker=data.cache;
+  };
+  active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);
+}
+
 async function boot() {
   loadState();
   applyTheme();
   const staticJson = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
   const [catalog, library, config, cards] = await Promise.allSettled([
-    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json"), api("/api/config"), staticJson("/data/exercise-cards.json")
+    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json?v=photos-2"), api("/api/config"), staticJson("/data/exercise-cards.json?v=photos-2")
   ]);
   if (cards.status === "fulfilled") state.exerciseCards = cards.value.cards;
   if (catalog.status === "fulfilled") state.catalog = catalog.value.cards;
-  if (library.status === "fulfilled") state.exercises = library.value.exercises;
+  if (library.status === "fulfilled") state.exercises = removeRetiredVisuals(library.value.exercises);
   else if (state.online) state.exercises = (await api("/api/exercises").catch(()=>({}))).exercises || [];
   if (config.status === "fulfilled") state.config = config.value;
   if (state.online && !state.pending.length) await ensureCurrentPlanSchema().catch(console.warn);
+  if (state.profile) saveState();
   if (state.profile) $("#avatarText").textContent = (state.profile.name || "И").trim().charAt(0).toUpperCase();
   render();
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(console.warn);
+  if ("serviceWorker" in navigator) {
+    let controller = navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange",() => {
+      const next=navigator.serviceWorker.controller;
+      if(controller && next && controller!==next) { saveState(); location.reload(); }
+      controller=next;
+    });
+    navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).then(reportPhotoWorker).catch(console.warn);
+  }
   void synchronizePending();
 }
 

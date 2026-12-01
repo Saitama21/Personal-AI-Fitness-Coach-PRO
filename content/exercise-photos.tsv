@@ -1,0 +1,16 @@
+arnold_press	ivan	start	Иван сидит на скамье с двумя гантелями перед плечами, локти согнуты.	394ca48d5488e50af72f72e6ce2c36a72b05f238b841668517f4470017995d96
+back_extension	ivan	top	Иван опирается бёдрами на наклонную скамью и держит туловище в линии ног.	3693907d70f6220645f6d869ad15a1f39559f67aad9fd85d8b7f33cd39325295
+barbell_bench_press	ivan	bottom	Иван лежит на горизонтальной скамье, штанга над нижней частью груди.	d09b9ddf9d49841259c280b4d7f6548cc7d4255b646481baccdc87a20c6a0952
+cable_chest_press	diana	mid	Диана стоит в разножке и выжимает две рукояти блоков вперёд.	49d57f587c39fd02f163ef9c9fb56ae3b001308002a55fc23cb894c0947af737
+cable_curl	ivan	mid	Иван сгибает локти, рукоять нижнего блока удерживает хватом снизу.	2df486e2a43c3b348bcddbe0c763a10e9995f98f23b21955ec1033dbea3229d7
+close_grip_pushup	diana	bottom	Диана в нижней части отжимания, локти близко к туловищу.	e76230fea8278d414ebb80f0f2a98484ded15409bc46dd1e25260be07200f3b5
+crunch	diana	top	Диана приподняла лопатки, руки на груди, обе стопы на полу.	ca431410f1f733b662d24787eb8d2f83d4df77437c200d97588c14e58f3efc9c
+dead_bug	diana	mid	Диана лёжа вытянула противоположные руку и ногу; другая пара согнута или поднята.	4bdded3d1e4f3293814aea3a313c265fa23b90b8ff24ecc27e532083fae85cd3
+hollow_hold	diana	hold	Диана держит прямые ноги над ковриком, плечи слегка подняты, руки вытянуты к бёдрам.	d4898300c38bc5e83495b260aaf84e1ee3e59601fe29a0d4c3c0162bbadadd79
+incline_barbell_press	ivan	bottom	Иван опирается на наклонную скамью, держит штангу перед верхней частью груди.	4a6cdec8d5b8d55efd940e226a64d96403ed5e24a1f75b40b6dbef5db91ef720
+incline_rear_delt_raise	diana	top	Диана опирается грудью на наклонную скамью и разводит гантели в стороны.	d24a80c12c3ea276ca9d364c11d50b40d58916654af49c137d606859c08ca3dd
+leg_abduction	diana	top	Диана сидит с разведёнными бёдрами; валики снаружи коленей.	2770ebf27d5d00e4028891824420f82578fd3ddb2cc98b0e808e49a27e0ae920
+pec_deck	ivan	mid	Иван сидит в тренажёре «бабочка» и держит рычаги перед собой.	9babf90d4a5de4e96e1e42212818187c1b427b25efbfd74608eef7a11c2c5cac
+reverse_crunch	ivan	start	Иван лежит на коврике, руки на полу, бёдра подняты и колени согнуты.	c92167e36378a750cb0daaa858302ab82977a1b9b07415fc710564c3d92a81d9
+reverse_pec_deck	ivan	top	Иван сидит лицом к упору и разводит рычаги тренажёра в стороны.	6b1f667f4de7a0b9770561e6e62fea0c6764a129a2709f6aa4e7f6778e9931c4
+seated_cable_row	ivan	top	Иван сидит с опорой стоп и тянет рукоять нижнего блока к животу.	ca1bc7329bc1f942fa3cf2a1dd964c0c66c28f21ac59377d579d01807c227982

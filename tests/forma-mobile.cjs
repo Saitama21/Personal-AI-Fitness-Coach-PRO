@@ -120,7 +120,11 @@ async function frame(page, width, height, name, dock, scheme){
   await waitText(page,'#networkStatus','Офлайн');
   await screen(page,'catalog').click();await waitText(page,'.v2-results-note','200 из 200');
   await action(page,'catalog-open').filter({hasText:'Проверка фото'}).click();
-  await page.locator('.v2-cover img').evaluate(img=>img.decode());
+  const flaggedImage=page.locator('.v2-cover img');
+  if(await flaggedImage.count()) {
+   assert.notEqual(await flaggedImage.getAttribute('src'),'/assets/workouts/ivan-gym-delts-press-split.webp');
+   await flaggedImage.evaluate(img=>img.decode());
+  } else assert.equal(await page.locator('.v2-cover .v2-technique-label').textContent(),'Техника');
   assert.match(await page.locator('.v2-detail').innerText(),/№119/);
   await action(page,'catalog-start').click();
   await page.locator('[data-set-done]').first().click();

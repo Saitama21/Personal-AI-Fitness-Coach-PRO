@@ -1,3 +1,4 @@
+import { resolveExercisePhoto } from "./exercise-cards.js?v=photos-2";
 import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog } from './catalog.js';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).
@@ -26,7 +27,10 @@ const strokes = {
 export const icon = name => '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(strokes[name] || strokes.dumbbell)+'</svg>';
 const esc = value => String(value ?? '').replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
 export const photo = (cover, eager = false) => cover ? '<img class="v2-photo" src="'+esc(cover.src)+'" alt="'+esc(cover.alt)+'" width="'+cover.width+'" height="'+cover.height+'" loading="'+(eager ? 'eager' : 'lazy')+'" decoding="async">' : '<div class="v2-photo-placeholder"><b>FORMA</b></div>';
-const cardPhoto = (card, eager) => photo(card?.cover, eager);
+const cardPhoto = (card, eager, state) => {
+  const cover = card?.visualReview ? resolveExercisePhoto(state.exerciseCards,state.catalog,card.cover?.exerciseId,card.trainerId) : card?.cover;
+  return cover ? photo(cover,eager) : '<span class="v2-technique-label">Техника</span>';
+};
 const ico = (label, action, glyph, attrs = '') => '<button type="button" class="v2-ico" data-action="'+action+'" aria-label="'+esc(label)+'" '+attrs+'>'+icon(glyph)+'</button>';
 const cta = (label, action, attrs = '') => '<button type="button" class="primary-button v2-cta" data-action="'+action+'" '+attrs+'>'+label+'</button>';
 const header = (title, back = '', extra = '') => '<header class="v2-head">'+(back ? ico('Назад', back, 'arrow') : '')+'<h1>'+title+'</h1>'+extra+'</header>';
@@ -39,16 +43,15 @@ const minute = value => Math.round(value/60).toLocaleString('ru-RU')+' мин';
 
 export function homeView(s, today, library) {
   const relevant = s.catalog.find(c=>c.id===coverSamples[s.trainer]) || s.catalog[0];
-  const art = today?.exercises.map(e=>library.get(e.id)).find(e=>e?.visual);
-  const exactCover = today?.exercises.flatMap(e=>s.catalog.filter(c=>c.cover.exerciseId===e.id)).find(c=>c.trainerId===s.trainer);
-  const artMarkup = exactCover ? cardPhoto(exactCover,true) : art ? photo({src:art.visual,alt:art.name,width:1200,height:800},true) : cardPhoto(relevant,true);
+  const specific = today?.exercises.map(e=>resolveExercisePhoto(s.exerciseCards,s.catalog,e.id,s.trainer)).find(Boolean);
+  const artMarkup = specific ? photo(specific,true) : "";
   return '<section class="v2-page v2-home"><header class="v2-wordmark"><strong>FORMA <i>AI</i></strong>'+ico('Мой профиль','go-profile','person')+'</header>'
    +'<div class="v2-home-hero"><div class="v2-duet">'+trainerPhoto('diana')+trainerPhoto('ivan')+'</div><h1>Твой персональный<br>фитнес-тренер'+(s.config.aiEnabled?' с AI':'')+'</h1></div>'
    +'<div class="v2-quick">'+[['play','Подобрать тренировку','go-catalog'],['calendar','Моя программа','plan'],['bars','Прогресс','go-progress']].map(([i,l,a])=>'<button data-action="'+a+'">'+icon(i)+'<span>'+l+'</span></button>').join('')+'</div>'
    +(s.activeWorkout?cta('Продолжить тренировку','start-workout'):'')
    +'<h2 class="v2-section-label">'+(today ? 'Тренировка дня по программе' : 'Рекомендуем из каталога')+'</h2>'
    +(today ? '<button class="v2-feature" data-action="start-workout">'+artMarkup+'<span><b>'+esc(today.title)+'</b><small>'+today.exercises.length+' упражнений · '+today.duration+' мин</small></span></button>'
-   : relevant ? '<button class="v2-feature" data-action="catalog-open" data-id="'+relevant.id+'">'+cardPhoto(relevant,true)+'<span><b>'+esc(relevant.title)+'</b><small>'+relevant.exercises.length+' упражнений · '+relevant.durationMinutes+' мин</small></span></button>' : empty('Каталог загружается','Открой приложение с подключением к интернету.'))
+   : relevant ? '<button class="v2-feature" data-action="catalog-open" data-id="'+relevant.id+'">'+cardPhoto(relevant,true,s)+'<span><b>'+esc(relevant.title)+'</b><small>'+relevant.exercises.length+' упражнений · '+relevant.durationMinutes+' мин</small></span></button>' : empty('Каталог загружается','Открой приложение с подключением к интернету.'))
    +'<div class="v2-home-links"><button class="secondary-button" data-action="go-trainers">'+icon('person')+' Выбор тренера</button><button class="secondary-button" data-action="go-coach">'+icon('pulse')+' '+(s.config.aiEnabled?'AI-коуч':'Помощник')+'</button></div></section>';
 }
 
@@ -72,7 +75,7 @@ export function catalogResults(s, library) {
   const rows = filterCatalog(s.catalog,{...s.filters,saved:s.saved},library);
   return '<p class="v2-results-note" role="status">'+(!s.catalog.length?'Каталог недоступен':rows.length+' из '+s.catalog.length+' тренировок')+'</p>'
    +(!rows.length ? empty('Тренировки не найдены',s.catalog.length?'Измени запрос или фильтры.':'Для первого открытия нужно подключение к сети.')
-   : '<div class="v2-results">'+rows.map((c,i)=>'<article class="v2-result"><button class="v2-result-main" data-action="catalog-open" data-id="'+c.id+'">'+cardPhoto(c,i<5)+'<span><b>'+esc(c.title)+'</b><small>'+esc(c.trainerName)+' · '+esc(c.muscleGroups[0])+'</small><small class="v2-duration">'+c.durationMinutes+' мин'+(c.visualReview?' · Проверка фото':'')+'</small></span></button>'+saved(c.id,s)+'</article>').join('')+'</div>');
+   : '<div class="v2-results">'+rows.map((c,i)=>'<article class="v2-result"><button class="v2-result-main" data-action="catalog-open" data-id="'+c.id+'">'+cardPhoto(c,i<5,s)+'<span><b>'+esc(c.title)+'</b><small>'+esc(c.trainerName)+' · '+esc(c.muscleGroups[0])+'</small><small class="v2-duration">'+c.durationMinutes+' мин'+(c.visualReview?' · Проверка фото':'')+'</small></span></button>'+saved(c.id,s)+'</article>').join('')+'</div>');
 }
 
 export function filtersView(s, library) {
@@ -95,7 +98,7 @@ export function detailView(s, card, library) {
  if(s.detailTab==='overview') panel='<p>'+esc(card.description)+'</p><h2>Рабочие мышцы</h2><ul class="v2-muscles">'+card.muscleGroups.map(name=>'<li>'+esc(name)+'</li>').join('')+'</ul><p class="subtle">Разминка: '+card.warmupMinutes+' мин</p>';
  if(s.detailTab==='sets') panel=card.exercises.map(e=>'<button class="v2-menu-row" data-exercise="'+e.exerciseId+'"><span><b>'+esc(library.get(e.exerciseId)?.name || e.exerciseId)+'</b><small>'+e.sets+' × '+(e.holdSecondsMin != null ? e.holdSecondsMin+'–'+e.holdSecondsMax+' сек.' : e.repsMin+'–'+e.repsMax+' повт.')+(e.perSide?' на сторону':'')+' · отдых '+e.restSeconds+' сек.</small></span>'+icon('next')+'</button>').join('');
  if(s.detailTab==='tips') panel='<ul class="v2-muscles">'+[...(card.safety||[]),...(coverExercise?.cues||[])].map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
- return '<section class="v2-page v2-detail"><div class="v2-cover">'+cardPhoto(card,true)+ico('К каталогу','go-catalog','arrow')+'</div>'
+ return '<section class="v2-page v2-detail"><div class="v2-cover">'+cardPhoto(card,true,s)+ico('К каталогу','go-catalog','arrow')+'</div>'
   +'<header class="v2-detail-head"><h1>'+esc(card.title)+'</h1>'+saved(card.id,s)+'</header><p class="subtle">'+esc(card.trainerName)+' · '+esc(card.muscleGroups.join(', '))+'</p>'
   +'<div class="v2-detail-meta"><span>'+icon('time')+card.durationMinutes+' мин</span><span>'+icon('bars')+levels[card.difficulty]+'</span><span>'+icon('dumbbell')+esc(card.equipment.map(k=>equipmentLabels[k]||k).join(', ')||'Свой вес')+'</span></div>'
   +(card.visualReview?'<p class="v2-network" role="note">№119 · Иллюстрация ожидает визуальной проверки</p>':'')

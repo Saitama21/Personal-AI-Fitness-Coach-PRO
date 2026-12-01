@@ -1,3 +1,7 @@
+import { readFileSync } from "node:fs";
+// The checked-in projection is also the browser catalog and the sole media source.
+const reviewedMedia = new Map(JSON.parse(readFileSync(new URL("../public/data/exercise-cards.json",import.meta.url),"utf8")).cards.map(card=>[card.id,card.illustration]));
+
 export const exercises = {
   goblet_squat: {
     id: "goblet_squat",
@@ -3180,9 +3184,9 @@ for (const exercise of Object.values(exercises)) {
     recommendedRpeRange: [6, 9],
     progression: metadata.progression || "Сначала качество и повторения, затем нагрузка.",
     regression: metadata.regression || exercise.alternative,
-    visualReady: metadata.visualReady !== false,
-    visualIssue: metadata.visualIssue || null,
-    visual: metadata.visualReady === false ? null : `/assets/exercises/${exercise.id}.webp`,
+    visualReady: Boolean(reviewedMedia.get(exercise.id)),
+    visualIssue: reviewedMedia.get(exercise.id) ? null : "illustration_pending",
+    visual: reviewedMedia.get(exercise.id)?.src || null,
     productionReady: metadata.productionReady !== false
   });
 }

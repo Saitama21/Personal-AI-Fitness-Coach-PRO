@@ -32,3 +32,33 @@ export function findExerciseCards(cards, filters) {
    return words.every(w=>search.includes(w));
  });
 }
+
+// Archived workout covers are eligible only when the exercise, trainer and review state match.
+export function resolveExercisePhoto(cards, workouts, id, trainerId = null, preferred = null) {
+ const card = cards.find(row=>row.id===id);
+ if(!id)return null;
+ const normalized = (cover,trainer,phase=null) => cover?.src && /^\/assets\/(?:exercise-photos|workouts|workout-pilots)\/[a-z0-9_-]+\.webp$/.test(cover.src)
+  ? {...cover,trainerId:trainer,phase,width:cover.width || 1200,height:cover.height || 800}:null;
+ if(preferred && !preferred.visualReview && preferred.cover?.exerciseId===id && preferred.trainerId===trainerId) {
+   const photo=normalized(preferred.cover,trainerId);
+   if(photo)return photo;
+ }
+ if(card?.illustration && (!trainerId || card.trainerId===trainerId)){
+   const photo = normalized(card.illustration,card.trainerId,card.illustration.phase);
+   if(photo)return photo;
+ }
+ if(!trainerId)return null;
+ const source = workouts.find(w=>!w.visualReview && w.trainerId===trainerId && w.cover?.exerciseId===id);
+ return source ? normalized(source.cover,trainerId):null;
+}
+
+export function removeRetiredVisuals(value) {
+ if(!value || typeof value!=="object")return value;
+ for(const [key,item] of Object.entries(value)) {
+   if((key==="visual"||key==="src") && typeof item==="string" && /\/assets\/exercises(?:\/|%2f)/i.test(item)) {
+     value[key]=null;
+     if(key==="visual")value.visualReady=false;
+   }else if(item && typeof item==="object") removeRetiredVisuals(item);
+ }
+ return value;
+}

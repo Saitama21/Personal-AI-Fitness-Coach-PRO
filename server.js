@@ -117,7 +117,7 @@ async function handleApi(req, res, url) {
   if (req.method === "GET" && url.pathname === "/api/config") {
     return sendJson(res, 200, {
       appName: process.env.APP_NAME || "FORMA AI",
-      version: "2.0.0-preview.1",
+      version: "2.0.0-preview.2",
       aiEnabled: Boolean(process.env.OPENAI_API_KEY),
       aiModel: process.env.OPENAI_MODEL || "gpt-5-mini",
       mode: process.env.OPENAI_API_KEY ? "hybrid" : "local"
@@ -170,6 +170,7 @@ async function handleApi(req, res, url) {
 
 async function serveStatic(req, res, url) {
   let pathname = decodeURIComponent(url.pathname);
+  if (/^\/assets\/exercises(?:\/|$)/i.test(pathname)) return sendJson(res, 410, { error: "retired_asset" });
   if (pathname === "/") pathname = "/index.html";
   const requested = path.normalize(path.join(publicDir, pathname));
   if (!requested.startsWith(publicDir)) return sendJson(res, 403, { error: "forbidden" });
@@ -216,7 +217,7 @@ const server = http.createServer(async (req, res) => {
   if (req.method === "GET" && url.pathname === "/health") {
     return sendJson(res, 200, {
       status: "healthy",
-      version: "2.0.0-preview.1",
+      version: "2.0.0-preview.2",
       uptime: Math.round(process.uptime()),
       timestamp: new Date().toISOString()
     });
