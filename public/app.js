@@ -224,8 +224,8 @@ function startRestTimer(exercise, setIndex) {
 function restTimerMarkup(exercise) {
   if (!state.restTimer || state.restTimer.exerciseId !== exercise.id) return "";
   const left = restRemainingSeconds();
-  const elapsed = Math.max(0, 1 - left / (state.restTimer.duration || 1));
-  return `<section class="v2-rest" id="restTimerPanel"><div class="v2-rest-ring" style="--elapsed:${elapsed * 100}%">
+  const remaining = Math.min(1, left / (state.restTimer.duration || 1));
+  return `<section class="v2-rest" id="restTimerPanel"><div class="v2-rest-ring" style="--remaining:${remaining * 100}%">
     <div><output id="restTimerValue">${left ? formatCountdown(left) : "Готово"}</output><small id="restTimerLabel">${left ? "Отдых" : "Можно начинать"}</small>
     <button class="v2-ico" data-action="rest-pause" aria-label="${state.restTimer.pausedMs != null ? "Продолжить таймер" : "Приостановить таймер"}" ${left ? "" : "disabled"}>${icon(state.restTimer.pausedMs != null ? "play" : "pause")}</button></div>
     </div><div class="v2-rest-controls"><button class="secondary-button" data-action="rest-add">+15 сек.</button><button class="secondary-button" data-action="rest-skip">${left ? "Пропустить" : "Скрыть"}</button></div></section>`;
@@ -236,7 +236,7 @@ function updateRestTimerUi() {
   if (!panel || !state.restTimer) return;
   const left = restRemainingSeconds();
   $("#restTimerValue").textContent = left ? formatCountdown(left) : "Готово";
-  $(".v2-rest-ring", panel).style.setProperty("--elapsed", (100 * Math.max(0, 1 - left / (state.restTimer.duration || 1))) + "%");
+  $(".v2-rest-ring", panel).style.setProperty("--remaining", (100 * Math.min(1, left / (state.restTimer.duration || 1))) + "%");
   if (left || state.restTimer.notified) return;
   $("#restTimerLabel").textContent = "Можно начинать";
   $("[data-action=rest-pause]", panel).disabled = true;
@@ -670,7 +670,9 @@ function renderWorkout() {
   const progress = (allSets.filter(item => item.done).length / Math.max(1, allSets.length)) * 100;
   const next = workout.exercises[state.workoutIndex + 1];
   const nextMarkup = next ? `<div class="v2-panel v2-up-next">${icon("next")} <span><small>Следующее упражнение</small><b>${escapeHtml(next.name)}</b></span></div>` : "";
-  const art = workout.cover?.exerciseId === exercise.id ? photo(workout.cover, true) : exerciseArt(exercise.id, true);
+  const match = workout.cover?.exerciseId === exercise.id ? workout.cover :
+    state.catalog.find(c => c.trainerId === (workout.trainerId || state.trainer) && c.cover.exerciseId === exercise.id && !c.visualReview)?.cover;
+  const art = match ? photo(match, true) : exerciseArt(exercise.id, true);
   root.innerHTML = `<section class="workout-screen">
     <header class="v2-session-head"><button class="v2-ico" data-action="exit-workout" aria-label="Выйти из тренировки">${icon("arrow")}</button><div><b>Тренировка</b><small>${state.workoutIndex + 1} из ${workout.exercises.length}</small></div><time id="workoutTimer" aria-label="Время тренировки">${formatTimer()}</time></header>
     <progress class="v2-session-progress" max="100" value="${progress}" aria-label="Прогресс тренировки"></progress>

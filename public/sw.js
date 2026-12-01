@@ -1,4 +1,4 @@
-const CACHE = "forma-ai-v2-preview-1";
+const CACHE = "forma-ai-v2-preview-2";
 const SHELL = [
  "/", "/index.html", "/styles.css", "/forma-v2.css", "/app.js", "/catalog.js", "/forma-v2.js",
  "/diagnostics.js", "/workout-state.js", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png",

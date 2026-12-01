@@ -84,6 +84,7 @@ async function frame(page, width, height, name, dock, scheme){
    assert.equal(await action(page,'prev-exercise').isDisabled(),true);
    await page.locator('[data-set-done]').first().click();
    await action(page,'rest-pause').click();
+   assert.ok(await page.locator('.v2-rest-ring').evaluate(e=>parseFloat(e.style.getPropertyValue('--remaining'))>0));
    await frame(page,w,h,'06-active',false,theme);
    const rest=await page.locator('#restTimerValue').innerText();
    await new Promise(r=>setTimeout(r,1050));
@@ -155,7 +156,7 @@ async function frame(page, width, height, name, dock, scheme){
   await fresh.page.locator('[data-onboarding=next]').click();
   await fresh.page.locator('[data-goal=strength]').click();
   await fresh.page.locator('[data-onboarding=next]').click();
-  for(const d of [0,2,4])if((await fresh.page.locator('[data-training-day="'+d+'"]').getAttribute('class')).includes('active')===false)await fresh.page.locator('[data-training-day="'+d+'"]').click();
+  for(const d of [0,2,4])if((await fresh.page.locator('[data-training-day="'+d+'"]').getAttribute('class')).includes('selected')===false)await fresh.page.locator('[data-training-day="'+d+'"]').click();
   await fresh.page.locator('[data-onboarding=finish]').click();
   await action(fresh.page,'trainer-done').waitFor();
   await action(fresh.page,'trainer-done').click();
