@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "targetCount": 200,
-  "completeCount": 70,
+  "completeCount": 78,
   "byTrainer": {
-    "ivan": 35,
-    "diana": 35
+    "ivan": 39,
+    "diana": 39
   },
   "cards": [
     {
@@ -105,6 +105,24 @@
       "cover": "/assets/workouts/diana-gym-abdominal-control.webp",
       "coverSha256": "d78686600b128ef5be56832570216d0bbdf16f230e575ae4b7f1cec26efa5d5c",
       "coverBytes": 42492,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-gym-advanced-back-supported",
+      "trainerId": "diana",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Широчайшие",
+        "Ромбовидные",
+        "Задние дельты",
+        "Бицепс"
+      ],
+      "record": "/data/workouts/diana-gym-advanced-back-supported.json",
+      "recordSha256": "ac1d14a90f33fc12de33685c219c9a40a86c68d1fb29a89834714c4f2f303afe",
+      "cover": "/assets/workouts/diana-gym-advanced-back-supported.webp",
+      "coverSha256": "211b8ad4ba2fa8b5977a015e6e24f3b5b2baf3f852d90f454cbf1cf5f9ed05af",
+      "coverBytes": 46228,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -263,6 +281,23 @@
       "coverHeight": 800
     },
     {
+      "id": "diana-gym-lower-quad-heel",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Икроножные"
+      ],
+      "record": "/data/workouts/diana-gym-lower-quad-heel.json",
+      "recordSha256": "f9f65c4b5d375e8795f80e12b7d7f1044c946e05f7972d05d31ce5924a38368d",
+      "cover": "/assets/workouts/diana-gym-lower-quad-heel.webp",
+      "coverSha256": "d0356d1760b8ee09a78edf2abad46ff1f0bdb55a946e06b0cfa83fb461cc2b13",
+      "coverBytes": 36520,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "diana-gym-quad-volume",
       "trainerId": "diana",
       "difficulty": "intermediate",
@@ -309,6 +344,24 @@
       "cover": "/assets/workouts/diana-gym-upper-back-angles.webp",
       "coverSha256": "9bd99906a839e9bea2ff25947c998ce763a5fdec575c2f84a63cd415055639a1",
       "coverBytes": 43852,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-gym-upper-mixed-strength",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Грудные",
+        "Широчайшие",
+        "Задние дельты",
+        "Трицепс"
+      ],
+      "record": "/data/workouts/diana-gym-upper-mixed-strength.json",
+      "recordSha256": "fc0849b64d8a8c871a515d239054ce4fb116f731c4304133eed9a4aef5a3c502",
+      "cover": "/assets/workouts/diana-gym-upper-mixed-strength.webp",
+      "coverSha256": "453cf3c0359ba2fd9cc711c0038f3a69e5f5614074d0bcaf488c0cf5c26ebd73",
+      "coverBytes": 48146,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -430,6 +483,25 @@
       "cover": "/assets/workouts/diana-home-low-equipment-core.webp",
       "coverSha256": "d8b7db5286f04c6fec69a242845d35b316fb3ed7ffbf54fa9a082f78ff483b88",
       "coverBytes": 49712,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "diana-home-low-impact-strength",
+      "trainerId": "diana",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Широчайшие",
+        "Грудные",
+        "Косые мышцы живота"
+      ],
+      "record": "/data/workouts/diana-home-low-impact-strength.json",
+      "recordSha256": "347396125d5f90001bf750b81bfc5e391c8e3ab7ccdaa09749bc13e858b559ab",
+      "cover": "/assets/workouts/diana-home-low-impact-strength.webp",
+      "coverSha256": "1be0e276bbc007e0332ceb8960ee8c28447229585500b6f29f098e4aa5439c98",
+      "coverBytes": 41534,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -741,6 +813,23 @@
       "coverHeight": 800
     },
     {
+      "id": "ivan-gym-core-and-carry",
+      "trainerId": "ivan",
+      "difficulty": "advanced",
+      "muscleGroups": [
+        "Мышцы кора",
+        "Косые мышцы живота",
+        "Предплечья"
+      ],
+      "record": "/data/workouts/ivan-gym-core-and-carry.json",
+      "recordSha256": "692d6392f035831ceb0b8c06c2495bf4ec53d9a53fbc039116e0788a58451b39",
+      "cover": "/assets/workouts/ivan-gym-core-and-carry.webp",
+      "coverSha256": "0f1e0f50a948c7a688a9b42cacf8e3ffafed1e933bc4fb2eab6d14b0d83f7618",
+      "coverBytes": 48928,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "ivan-gym-delt-bench",
       "trainerId": "ivan",
       "difficulty": "intermediate",
@@ -914,6 +1003,23 @@
       "coverHeight": 800
     },
     {
+      "id": "ivan-gym-unilateral-lower",
+      "trainerId": "ivan",
+      "difficulty": "intermediate",
+      "muscleGroups": [
+        "Квадрицепсы",
+        "Ягодичные",
+        "Задняя поверхность бедра"
+      ],
+      "record": "/data/workouts/ivan-gym-unilateral-lower.json",
+      "recordSha256": "f7b21d11359d03ab4fa12d50649e3c8f9ba0973120de26a2b54c7c8f5aae6594",
+      "cover": "/assets/workouts/ivan-gym-unilateral-lower.webp",
+      "coverSha256": "75789a068070101d609c0f3b7ff9d5cd83b82c4a51cdcc08fbb5f2be276a76e8",
+      "coverBytes": 56016,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
       "id": "ivan-gym-upper-chest-lats",
       "trainerId": "ivan",
       "difficulty": "advanced",
@@ -962,6 +1068,23 @@
       "cover": "/assets/workouts/ivan-home-arm-forearm.webp",
       "coverSha256": "4a589e8bb05406815e193a721fd7570b13db7e838b513aad5f92d9033d1ba4b3",
       "coverBytes": 39032,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-home-arms-volume",
+      "trainerId": "ivan",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Бицепс",
+        "Трицепс",
+        "Предплечья"
+      ],
+      "record": "/data/workouts/ivan-home-arms-volume.json",
+      "recordSha256": "535fa3a81718f0312b819221ab023dba992edbef9d23d976930eecdc7b8ef975",
+      "cover": "/assets/workouts/ivan-home-arms-volume.webp",
+      "coverSha256": "478ea92a62540a4c0759d14be54e0dcbf5eb040d021e6f464a785076047dc435",
+      "coverBytes": 75728,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1153,6 +1276,23 @@
       "cover": "/assets/workouts/ivan-home-posterior-mat.webp",
       "coverSha256": "a50195d77a8f94a7c3c644e5b02d685650e3b3f3ae964e1216089351cd86665d",
       "coverBytes": 44030,
+      "coverWidth": 1200,
+      "coverHeight": 800
+    },
+    {
+      "id": "ivan-home-posture-mat",
+      "trainerId": "ivan",
+      "difficulty": "beginner",
+      "muscleGroups": [
+        "Верх спины",
+        "Задние дельты",
+        "Мышцы кора"
+      ],
+      "record": "/data/workouts/ivan-home-posture-mat.json",
+      "recordSha256": "3da185ffae50ab86926baa70ab0a3def5a19aa739ded65e5e7cf28c40510583b",
+      "cover": "/assets/workouts/ivan-home-posture-mat.webp",
+      "coverSha256": "87a4958e30846b30c75f45a5776aa018602c587ccc03e08394c5e8930537cbcc",
+      "coverBytes": 34638,
       "coverWidth": 1200,
       "coverHeight": 800
     },

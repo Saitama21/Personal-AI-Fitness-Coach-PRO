@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-posture-mat",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Лопатки и кор: работа без тяжёлых весов",
+  "description": "Разведение ленты, W-подъём лёжа и диагональное вытяжение.",
+  "difficulty": "beginner",
+  "durationMinutes": 20,
+  "warmupMinutes": 5,
+  "equipment": [
+    "band",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Верх спины",
+    "Задние дельты",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Предварительно проверь ленту. Не растягивай к лицу и не задерживай дыхание.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-posture-mat.webp",
+    "alt": "Иван разводит эластичную ленту перед грудью",
+    "exerciseId": "band_pull_apart",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "prone_w_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "bird_dog",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}
