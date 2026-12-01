@@ -1,0 +1,68 @@
+{
+  "id": "ivan-home-full-body-dumbbells",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Всё тело: гантели и коврик",
+  "description": "Присед, жим с пола, односторонняя тяга и диагональная стабилизация.",
+  "difficulty": "intermediate",
+  "durationMinutes": 38,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Начни с лёгкого веса; между упражнениями восстанови дыхание. Сократи амплитуду, если теряешь контроль.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-full-body-dumbbells.webp",
+    "alt": "Иван держит вертикальную гантель у груди в гоблет-приседе",
+    "exerciseId": "goblet_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "bird_dog",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

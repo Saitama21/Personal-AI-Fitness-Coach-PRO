@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-press-upper-chest-density",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Верх груди: наклон и сведение",
+  "description": "Наклонный жим гантелей, горизонтальный жим и разведение гантелей лёжа.",
+  "difficulty": "advanced",
+  "durationMinutes": 43,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "flat_bench"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Для разведения возьми меньший вес, чем для жима, и не заводи плечи в болезненную амплитуду.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-press-upper-chest-density.webp",
+    "alt": "Иван выполняет наклонный жим гантелей",
+    "exerciseId": "incline_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "dumbbell_bench_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "dumbbell_fly",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

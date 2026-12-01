@@ -1,0 +1,69 @@
+{
+  "id": "ivan-gym-upper-arm-back-dense",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Верх: тяга, жим и руки",
+  "description": "Горизонтальная тяга, жим гантелей лёжа, сгибание со штангой и разгибание на блоке.",
+  "difficulty": "advanced",
+  "durationMinutes": 44,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "dumbbells",
+    "flat_bench",
+    "barbell",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Грудные",
+    "Бицепс",
+    "Трицепс"
+  ],
+  "safety": [
+    "Переходи к изоляции после основного жима и тяги; не помогай корпусом.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-upper-arm-back-dense.webp",
+    "alt": "Иван выполняет сгибание рук с лёгкой штангой",
+    "exerciseId": "barbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "seated_cable_row",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "dumbbell_bench_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "barbell_curl",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

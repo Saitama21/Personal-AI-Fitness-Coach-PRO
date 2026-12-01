@@ -1,0 +1,62 @@
+{
+  "id": "ivan-gym-chest-floor-support",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Грудь и трицепс: штанга и жим на полу",
+  "description": "Жим штанги, жим гантелей на полу и разгибание на блоке.",
+  "difficulty": "advanced",
+  "durationMinutes": 42,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "flat_bench",
+    "dumbbells",
+    "mat",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Настрой страховочные упоры. На полу не отбивай локти о коврик.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-chest-floor-support.webp",
+    "alt": "Иван выполняет жим двух гантелей на полу",
+    "exerciseId": "floor_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 4,
+      "repsMin": 5,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 150
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

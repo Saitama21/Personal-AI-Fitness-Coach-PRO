@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-back-arms-supination",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина и бицепс: тяга обратным хватом",
+  "description": "Тяга сверху обратным хватом, тяга с упором и сгибание гантелей.",
+  "difficulty": "intermediate",
+  "durationMinutes": 33,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "chest_supported_row_machine",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Бицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "Держи запястья ровно. В верхней тяге не отклоняйся рывком назад.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-back-arms-supination.webp",
+    "alt": "Иван выполняет сгибание двух гантелей ладонями вверх",
+    "exerciseId": "dumbbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "underhand_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "machine_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

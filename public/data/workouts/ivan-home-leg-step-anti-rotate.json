@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-leg-step-anti-rotate",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги и устойчивость: платформа и переноска",
+  "description": "Шаги на платформу, сплит-присед и односторонняя переноска.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "step_platform",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Косые мышцы живота",
+    "Предплечья"
+  ],
+  "safety": [
+    "Используй низкую нескользящую платформу. При переноске не компенсируй нагрузку наклоном туловища.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-leg-step-anti-rotate.webp",
+    "alt": "Иван ставит всю стопу на платформу перед подъёмом",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "split_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

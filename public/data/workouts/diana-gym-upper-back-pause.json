@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-upper-back-pause",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Спина в зале: паузы в тяге",
+  "description": "Тяга блока одной рукой, тяга с упором и обратные разведения.",
+  "difficulty": "advanced",
+  "durationMinutes": 38,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "chest_supported_row_machine",
+    "reverse_pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Ромбовидные",
+    "Широчайшие",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Сделай короткую паузу, не отрывая грудь от опоры и не разворачивая плечи.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-upper-back-pause.webp",
+    "alt": "Диана выполняет тягу в тренажёре с упором грудью",
+    "exerciseId": "machine_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "single_arm_cable_row",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 85
+    },
+    {
+      "exerciseId": "machine_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 95
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

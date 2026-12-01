@@ -1,0 +1,56 @@
+{
+  "id": "diana-home-platform-legs",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги с низкой платформой",
+  "description": "Шаги на платформу, приседания и подъёмы на носки без дополнительного веса.",
+  "difficulty": "beginner",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "step_platform"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Используй низкую нескользящую платформу. Ставь на неё всю стопу и не отталкивайся задней ногой.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-platform-legs.webp",
+    "alt": "Диана поднимается на низкую платформу без отягощения",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "bodyweight_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

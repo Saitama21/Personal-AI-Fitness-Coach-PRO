@@ -1,0 +1,56 @@
+{
+  "id": "ivan-home-quad-feature",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Квадрицепсы дома: присед и разножка",
+  "description": "Гоблет-присед, сплит-присед и подъёмы на носки.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "В разножке оставляй переднюю стопу полностью на полу. Не сужай стойку до одной линии.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-quad-feature.webp",
+    "alt": "Иван выполняет сплит-присед с гантелями",
+    "exerciseId": "split_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "split_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

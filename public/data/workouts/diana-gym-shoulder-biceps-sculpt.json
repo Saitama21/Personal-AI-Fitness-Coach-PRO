@@ -1,0 +1,59 @@
+{
+  "id": "diana-gym-shoulder-biceps-sculpt",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Плечи и руки: нейтральный хват",
+  "description": "Жим сидя, отведение на блоке и молотковые сгибания.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Средние дельты",
+    "Бицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "Не помогай себе корпусом. В отведениях держи кисть нейтрально и не поднимай плечо к уху.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-shoulder-biceps-sculpt.webp",
+    "alt": "Диана выполняет молотковое сгибание с двумя гантелями",
+    "exerciseId": "hammer_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "shoulder_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "cable_lateral_raise",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

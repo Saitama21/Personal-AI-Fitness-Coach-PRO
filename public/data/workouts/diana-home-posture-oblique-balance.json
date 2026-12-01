@@ -1,0 +1,59 @@
+{
+  "id": "diana-home-posture-oblique-balance",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Лопатки и боковая устойчивость дома",
+  "description": "Тяга одной гантели, разведение ленты и боковая планка.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support",
+    "band",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Задние дельты",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Используй устойчивую опору. Во время тяги не разворачивай плечи и таз.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-posture-oblique-balance.webp",
+    "alt": "Диана тянет одну гантель к боку с опорой",
+    "exerciseId": "dumbbell_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 25,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

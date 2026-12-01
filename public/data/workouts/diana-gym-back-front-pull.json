@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-back-front-pull",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Тяги в зале: верх и середина спины",
+  "description": "Верхняя тяга, широкая горизонтальная тяга и отведение руки на блоке.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Средние дельты"
+  ],
+  "safety": [
+    "Не тяни рукоять за голову. На отведениях не выкручивай кисть.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-back-front-pull.webp",
+    "alt": "Диана выполняет верхнюю тягу прямой рукоятью",
+    "exerciseId": "lat_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "cable_lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

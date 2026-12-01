@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-upper-press-row",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Верх тела: жим и тяга со скамьёй",
+  "description": "Горизонтальный жим гантелей, тяга с опорой грудью и подъёмы рук в стороны.",
+  "difficulty": "intermediate",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "flat_bench",
+    "incline_bench"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Широчайшие",
+    "Дельты"
+  ],
+  "safety": [
+    "Опирайся стопами на пол. В жиме не разводи локти перпендикулярно корпусу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-upper-press-row.webp",
+    "alt": "Иван выполняет жим гантелей на горизонтальной скамье",
+    "exerciseId": "dumbbell_bench_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_bench_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

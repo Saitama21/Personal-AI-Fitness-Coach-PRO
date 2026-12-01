@@ -1,0 +1,56 @@
+{
+  "id": "ivan-home-trunk-dynamic",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Кор: динамика без рывков",
+  "description": "Планка с касаниями плеч, альпинист и обратные скручивания.",
+  "difficulty": "intermediate",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Не гонись за скоростью. Остановись, если поясница теряет положение или таз подпрыгивает.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-trunk-dynamic.webp",
+    "alt": "Иван подтягивает одно колено в высокой планке",
+    "exerciseId": "mountain_climber",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "plank_shoulder_tap",
+      "sets": 3,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "mountain_climber",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "reverse_crunch",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

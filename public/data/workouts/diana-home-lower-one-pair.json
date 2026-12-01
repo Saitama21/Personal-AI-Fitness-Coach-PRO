@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-lower-one-pair",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги: одна пара гантелей",
+  "description": "Обратные выпады, румынская тяга и подъёмы на носки.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра",
+    "Икроножные"
+  ],
+  "safety": [
+    "Выполняй шаг назад спокойно; передняя стопа остаётся полностью на полу, а колено сохраняет направление носка.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-lower-one-pair.webp",
+    "alt": "Диана в нижней фазе обратного выпада с гантелями",
+    "exerciseId": "reverse_lunge",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 16,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

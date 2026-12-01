@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-single-leg-strength",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Сила ног по сторонам",
+  "description": "Сплит-присед с гантелями, жим ногами и подъёмы на носки.",
+  "difficulty": "advanced",
+  "durationMinutes": 38,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "leg_press_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Освой устойчивую стойку без веса; при работе с гантелями не доводи подход до потери равновесия.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-single-leg-strength.webp",
+    "alt": "Диана выполняет сплит-присед с гантелями",
+    "exerciseId": "split_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "split_squat",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "leg_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 16,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

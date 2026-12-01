@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-shoulder-one-side",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Дельты: по одной руке",
+  "description": "Жим одной рукой, отведение на блоке и обратные разведения.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "cable",
+    "reverse_pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Средние дельты",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Не наклоняйся под весом. Уменьши нагрузку, если корпус теряет вертикаль.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-shoulder-one-side.webp",
+    "alt": "Иван поднимает одну гантель над плечом",
+    "exerciseId": "single_arm_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "single_arm_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "cable_lateral_raise",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-back-midrange",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Домашняя тяга: пауза у рёбер",
+  "description": "Тяга одной гантели, разведения на задние дельты и молотковые сгибания.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "flat_bench"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты",
+    "Бицепс"
+  ],
+  "safety": [
+    "Сохраняй паузу без поворота грудной клетки; уменьшай вес при потере опоры.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-back-midrange.webp",
+    "alt": "Иван тянет гантель к боку с опорой на скамью",
+    "exerciseId": "dumbbell_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

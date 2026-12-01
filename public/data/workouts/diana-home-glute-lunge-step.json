@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-glute-lunge-step",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ягодицы и баланс: выпады с платформой",
+  "description": "Обратные выпады, шаги на платформу и переноска одной гантели.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "step_platform"
+  ],
+  "muscleGroups": [
+    "Ягодичные",
+    "Квадрицепсы",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Добивайся тихого касания задней стопой и сохраняй полный контакт передней стопы.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-glute-lunge-step.webp",
+    "alt": "Диана в нижней фазе обратного выпада с гантелями",
+    "exerciseId": "reverse_lunge",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 85
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

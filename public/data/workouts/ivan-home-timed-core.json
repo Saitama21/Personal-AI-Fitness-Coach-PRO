@@ -1,0 +1,56 @@
+{
+  "id": "ivan-home-timed-core",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Кор: дыхание и диагональ",
+  "description": "Фронтальная планка, dead bug и диагональное вытяжение.",
+  "difficulty": "beginner",
+  "durationMinutes": 22,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Разгибатели спины",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Заканчивай удержание до прогиба и дыши спокойно, не задерживая воздух.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-timed-core.webp",
+    "alt": "Иван удерживает планку на предплечьях с ровным корпусом",
+    "exerciseId": "plank",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "plank",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "dead_bug",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "bird_dog",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

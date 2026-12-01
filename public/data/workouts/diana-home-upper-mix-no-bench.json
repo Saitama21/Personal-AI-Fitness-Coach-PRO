@@ -1,0 +1,66 @@
+{
+  "id": "diana-home-upper-mix-no-bench",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Верх тела с гантелями без скамьи",
+  "description": "Жим гантелей стоя, тяга одной рукой с опорой, разведения и молотковые сгибания.",
+  "difficulty": "intermediate",
+  "durationMinutes": 33,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Дельты",
+    "Широчайшие",
+    "Задние дельты",
+    "Бицепс"
+  ],
+  "safety": [
+    "Не прогибай поясницу и не дожимай гантель боковым наклоном.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-upper-mix-no-bench.webp",
+    "alt": "Диана выполняет жим двух гантелей стоя",
+    "exerciseId": "standing_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "standing_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

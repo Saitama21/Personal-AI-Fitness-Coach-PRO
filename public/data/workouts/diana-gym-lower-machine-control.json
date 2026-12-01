@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-lower-machine-control",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги в тренажёрах: медленное опускание",
+  "description": "Жим ногами, отведение ноги и подъёмы на носки.",
+  "difficulty": "beginner",
+  "durationMinutes": 29,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "hip_abduction_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Опускай платформу плавно, не отрывая таз от спинки. Для подъёмов на носки при необходимости держись за устойчивую опору.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-lower-machine-control.webp",
+    "alt": "Диана поднимается на носки без дополнительного веса",
+    "exerciseId": "calf_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "leg_abduction",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

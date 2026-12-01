@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-lats-triceps-mix",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Широчайшие и трицепс на блоках",
+  "description": "Две тяги разным хватом и разгибание рук с канатом.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Бицепс",
+    "Трицепс"
+  ],
+  "safety": [
+    "Локти остаются у корпуса. Если вес тянет плечи вверх, снизь его.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-lats-triceps-mix.webp",
+    "alt": "Иван разгибает руки с канатом на верхнем блоке",
+    "exerciseId": "triceps_pushdown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "underhand_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "seated_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

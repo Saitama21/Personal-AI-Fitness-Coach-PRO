@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-upper-skills-row",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Тяга и плечи: опора и контроль",
+  "description": "Тяга гантелей с опорой, верхний блок и подъём рук Y.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "lat_pulldown_machine"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Нижняя трапеция"
+  ],
+  "safety": [
+    "Сохраняй контакт груди со скамьёй, для подъёмов Y бери заметно меньший вес.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-upper-skills-row.webp",
+    "alt": "Иван тянет две гантели с опорой грудью",
+    "exerciseId": "chest_supported_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_y_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-chest-cables",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Грудь: тренажёр и сведение на блоках",
+  "description": "Жим в тренажёре, сведение рук на двух блоках и разгибание на трицепс.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "chest_press_machine",
+    "dual_cable_station",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Держи локти мягкими, не уводи плечи слишком далеко назад и возвращай рукояти под контролем.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-chest-cables.webp",
+    "alt": "Диана в исходной фазе жима от груди в тренажёре",
+    "exerciseId": "machine_chest_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "cable_fly",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

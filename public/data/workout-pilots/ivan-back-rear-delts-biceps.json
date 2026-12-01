@@ -1,0 +1,62 @@
+{
+  "id": "ivan-back-rear-delts-biceps",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина, задние дельты и бицепс",
+  "description": "Две тяги на спину, разведение в наклоне и сгибания рук.",
+  "difficulty": "intermediate",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "bench",
+    "lat_pulldown_machine"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты",
+    "Бицепс"
+  ],
+  "cover": {
+    "src": "/assets/workout-pilots/ivan-back-row.webp",
+    "alt": "Иван выполняет тягу гантели одной рукой с опорой на скамью",
+    "exerciseId": "dumbbell_row",
+    "width": 1200,
+    "height": 800
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

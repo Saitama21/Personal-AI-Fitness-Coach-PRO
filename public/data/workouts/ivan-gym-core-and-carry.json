@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-core-and-carry",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Кор в зале: вис и переноска",
+  "description": "Подъём коленей в висе, жим Палофа и переноска гантели.",
+  "difficulty": "advanced",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "pullup_bar",
+    "cable",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Предплечья"
+  ],
+  "safety": [
+    "В висе прекрати подход, когда начинается раскачка. В переноске держи плечи на одном уровне.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-core-and-carry.webp",
+    "alt": "Иван переносит одну гантель, не наклоняя туловище",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hanging_knee_raise",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

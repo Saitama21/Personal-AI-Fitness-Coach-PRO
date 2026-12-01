@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-hamstring-intro",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Задняя поверхность бедра: техника наклона",
+  "description": "Румынская тяга с гантелями, ягодичный мост и подъёмы на носки.",
+  "difficulty": "beginner",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Отводи таз назад в тяге без резкого сгибания коленей. В мосте не переразгибай поясницу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-hamstring-intro.webp",
+    "alt": "Диана удерживает ягодичный мост на коврике",
+    "exerciseId": "glute_bridge",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

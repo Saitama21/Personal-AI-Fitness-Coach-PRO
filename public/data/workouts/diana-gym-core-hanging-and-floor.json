@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-core-hanging-and-floor",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Продвинутый кор: вис и пол",
+  "description": "Подъём коленей в висе, боковая планка и dead bug.",
+  "difficulty": "advanced",
+  "durationMinutes": 27,
+  "warmupMinutes": 5,
+  "equipment": [
+    "pullup_bar",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Предплечья"
+  ],
+  "safety": [
+    "В висе не раскачивайся. В боковой планке опирайся локтем прямо под плечом и сократи удержание при потере линии.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-core-hanging-and-floor.webp",
+    "alt": "Диана выполняет боковую планку на предплечье",
+    "exerciseId": "side_plank",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hanging_knee_raise",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "dead_bug",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

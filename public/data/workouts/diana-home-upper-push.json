@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-upper-push",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Домашний жим от устойчивой опоры",
+  "description": "Наклонные отжимания, разведение рук с гантелями и разгибание на трицепс.",
+  "difficulty": "beginner",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Дельты"
+  ],
+  "safety": [
+    "Подбери высоту опоры так, чтобы удерживать прямую линию корпуса, не проваливая плечи и поясницу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-upper-push.webp",
+    "alt": "Диана выполняет отжимание от устойчивой опоры",
+    "exerciseId": "incline_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

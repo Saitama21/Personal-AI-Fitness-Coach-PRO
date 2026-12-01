@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-unilateral-lower",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги в зале: работа по сторонам",
+  "description": "Шаг на платформу, выпады назад и сгибания ног сидя.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "step_platform",
+    "dumbbells",
+    "seated_leg_curl_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Сделай шаг достаточно длинным, чтобы передняя стопа оставалась полностью на полу. Не отталкивайся рывком.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-unilateral-lower.webp",
+    "alt": "Иван выполняет обратный выпад с гантелями",
+    "exerciseId": "reverse_lunge",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

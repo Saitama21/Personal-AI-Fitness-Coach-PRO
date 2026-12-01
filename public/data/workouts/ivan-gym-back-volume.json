@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-back-volume",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина: щадящая опора в тягах",
+  "description": "Тяга с опорой грудью, тяга верхнего блока и тяга прямыми руками.",
+  "difficulty": "beginner",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "chest_supported_row_machine",
+    "lat_pulldown_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Плечи не тянутся к ушам. Останови тягу, если приходится отрывать грудь от опоры.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-back-volume.webp",
+    "alt": "Иван выполняет тягу в тренажёре с опорой грудью",
+    "exerciseId": "machine_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "underhand_pulldown",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "straight_arm_pulldown",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

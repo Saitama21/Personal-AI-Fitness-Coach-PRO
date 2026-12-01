@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-chest-floor-and-support",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Домашняя грудь: пол и высокая опора",
+  "description": "Жим гантелей на полу, отжимания от опоры и разгибание на трицепс.",
+  "difficulty": "intermediate",
+  "durationMinutes": 29,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Выбирай высоту опоры по контролю корпуса. Останови подход, если поясница начинает провисать.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-chest-floor-and-support.webp",
+    "alt": "Диана отжимается от высокой устойчивой опоры",
+    "exerciseId": "incline_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "floor_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

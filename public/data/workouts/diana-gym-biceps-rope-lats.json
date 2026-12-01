@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-biceps-rope-lats",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Спина и руки на блоках",
+  "description": "Горизонтальная тяга одной рукой, сгибание на нижнем блоке и разгибание на верхнем.",
+  "difficulty": "intermediate",
+  "durationMinutes": 29,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Бицепс",
+    "Трицепс"
+  ],
+  "safety": [
+    "Локти остаются у корпуса. Не раскачивайся и не используй вес тела, чтобы сдвинуть трос.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-biceps-rope-lats.webp",
+    "alt": "Диана разгибает руки на верхнем блоке",
+    "exerciseId": "triceps_pushdown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "single_arm_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "cable_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

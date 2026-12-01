@@ -1,0 +1,52 @@
+{
+  "id": "ivan-chest-triceps",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Грудь и трицепс",
+  "description": "Наклонный жим, отжимания от устойчивой опоры и разгибания рук с гантелью.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс"
+  ],
+  "cover": {
+    "src": "/assets/workout-pilots/ivan-chest-incline.webp",
+    "alt": "Иван выполняет жим гантелей на наклонной скамье",
+    "exerciseId": "incline_dumbbell_press",
+    "width": 1200,
+    "height": 800
+  },
+  "exercises": [
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_pushup",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

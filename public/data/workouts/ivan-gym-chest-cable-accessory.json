@@ -1,0 +1,61 @@
+{
+  "id": "ivan-gym-chest-cable-accessory",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Грудь: силовой жим и нагрузка без отказа",
+  "description": "Горизонтальный жим штанги, пек-дек и разгибание на блоке.",
+  "difficulty": "advanced",
+  "durationMinutes": 39,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "flat_bench",
+    "pec_deck_machine",
+    "cable",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Установи страховочные упоры для жима, не доводи подход до отказа. Локти на блоке остаются на месте.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-chest-cable-accessory.webp",
+    "alt": "Иван разгибает руки у корпуса с канатом",
+    "exerciseId": "triceps_pushdown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 4,
+      "repsMin": 5,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 150
+    },
+    {
+      "exerciseId": "pec_deck",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

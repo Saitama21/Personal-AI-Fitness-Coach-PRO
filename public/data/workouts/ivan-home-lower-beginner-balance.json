@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-lower-beginner-balance",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги дома: устойчивый старт",
+  "description": "Присед без веса, сплит-присед и короткая боковая планка.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Начинай с небольшой глубины. Если не держишь равновесие, используй устойчивую опору.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-lower-beginner-balance.webp",
+    "alt": "Иван выполняет присед без отягощения",
+    "exerciseId": "bodyweight_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bodyweight_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "split_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 25,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

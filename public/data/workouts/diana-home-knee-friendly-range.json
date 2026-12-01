@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-knee-friendly-range",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги дома: управляемая амплитуда",
+  "description": "Присед до комфортной глубины, невысокие шаги и ягодичный мост.",
+  "difficulty": "beginner",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "step_platform",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Не углубляй движение ценой потери опоры. Если появится боль, прекрати упражнение.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-knee-friendly-range.webp",
+    "alt": "Диана выполняет присед без веса до комфортной глубины",
+    "exerciseId": "bodyweight_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bodyweight_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

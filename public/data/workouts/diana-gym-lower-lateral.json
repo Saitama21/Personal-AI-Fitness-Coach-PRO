@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-lower-lateral",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ягодицы и ноги: разгибание и отведение",
+  "description": "Хип-траст, отведение ноги в тренажёре и обратные выпады.",
+  "difficulty": "intermediate",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "bench",
+    "dumbbells",
+    "hip_abduction_machine"
+  ],
+  "muscleGroups": [
+    "Ягодичные",
+    "Квадрицепсы"
+  ],
+  "safety": [
+    "Закрепи скамью и опускай таз под контролем. В выпадах сохраняй опору на передней стопе.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-lower-lateral.webp",
+    "alt": "Диана удерживает гантель в верхней фазе хип-траста",
+    "exerciseId": "hip_thrust",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hip_thrust",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "leg_abduction",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    }
+  ]
+}

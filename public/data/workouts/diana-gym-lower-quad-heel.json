@@ -1,0 +1,57 @@
+{
+  "id": "diana-gym-lower-quad-heel",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Квадрицепсы и икры: жим и присед",
+  "description": "Жим ногами, гоблет-присед и подъёмы на носки.",
+  "difficulty": "intermediate",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Сохраняй контакт таза со спинкой жима. В приседе уменьши глубину, если отрываются пятки.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-lower-quad-heel.webp",
+    "alt": "Диана приседает с одной гантелью у груди",
+    "exerciseId": "goblet_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

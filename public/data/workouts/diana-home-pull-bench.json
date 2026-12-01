@@ -1,0 +1,59 @@
+{
+  "id": "diana-home-pull-bench",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Домашняя тяга: спина с опорой",
+  "description": "Тяга с упором грудью, молотковые сгибания и разведение ленты.",
+  "difficulty": "beginner",
+  "durationMinutes": 27,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench",
+    "band"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты",
+    "Бицепс"
+  ],
+  "safety": [
+    "Не отрывай грудь от скамьи, не поднимай плечи к ушам; начни с небольшого веса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-pull-bench.webp",
+    "alt": "Диана выполняет тягу гантелей с опорой грудью на наклонную скамью",
+    "exerciseId": "chest_supported_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

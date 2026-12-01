@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-advanced-core-press",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Продвинутый кор: планки и удержание",
+  "description": "Боковые планки, удержание полого корпуса и переноска гантели.",
+  "difficulty": "advanced",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Предплечья"
+  ],
+  "safety": [
+    "Держи корпус ровным, дыши спокойно; сокращай подход, если рёбра поднимаются или таз разворачивается.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-advanced-core-press.webp",
+    "alt": "Диана выполняет переноску одной гантели сбоку",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "side_plank",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "hollow_hold",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 40,
+      "perSide": true,
+      "restSeconds": 75
+    }
+  ]
+}

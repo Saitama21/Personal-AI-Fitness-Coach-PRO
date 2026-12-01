@@ -1,0 +1,67 @@
+{
+  "id": "diana-gym-lower-squat-step-power",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги в зале: тяжёлый жим и шаги",
+  "description": "Жим ногами, гоблет-присед, шаги и сгибания ног.",
+  "difficulty": "advanced",
+  "durationMinutes": 46,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "dumbbells",
+    "step_platform",
+    "seated_leg_curl_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "На жиме следи, чтобы таз не отрывался. Используй небольшие гантели на платформе и контролируй спуск.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-lower-squat-step-power.webp",
+    "alt": "Диана поднимается на низкую платформу с двумя гантелями",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 100
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 85
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

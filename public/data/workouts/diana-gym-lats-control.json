@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-lats-control",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Широчайшие: тяга сверху и одной рукой",
+  "description": "Верхний блок, горизонтальная тяга одной рукой и обратные разведения.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "cable",
+    "reverse_pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Тяни локти вниз, а не за спину. Не уводи рукоять за голову.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-lats-control.webp",
+    "alt": "Диана тянет рукоять верхнего блока к груди",
+    "exerciseId": "lat_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "single_arm_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

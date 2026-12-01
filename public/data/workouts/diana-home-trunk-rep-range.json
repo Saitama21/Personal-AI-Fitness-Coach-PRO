@@ -1,0 +1,55 @@
+{
+  "id": "diana-home-trunk-rep-range",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Кор без инвентаря: скручивания и планка",
+  "description": "Обратные скручивания, обычные скручивания и боковая планка на предплечье.",
+  "difficulty": "beginner",
+  "durationMinutes": 20,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "Оставляй шею свободной в скручиваниях. Не уводи локоть далеко от плеча.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-trunk-rep-range.webp",
+    "alt": "Диана удерживает боковую планку на предплечье",
+    "exerciseId": "side_plank",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "reverse_crunch",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "crunch",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 25,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

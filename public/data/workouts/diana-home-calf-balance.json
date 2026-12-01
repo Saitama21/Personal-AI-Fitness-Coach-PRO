@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-calf-balance",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Стопы и икры: контроль на полной опоре",
+  "description": "Подъёмы на носки, шаги на низкую платформу и диагональное вытяжение.",
+  "difficulty": "beginner",
+  "durationMinutes": 21,
+  "warmupMinutes": 5,
+  "equipment": [
+    "step_platform",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Икроножные",
+    "Квадрицепсы",
+    "Ягодичные",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Не поднимай высоту платформы, пока не контролируешь спуск. Подъёмы на носки выполняй без рывков.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-calf-balance.webp",
+    "alt": "Диана полностью ставит переднюю стопу на низкую платформу",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "bird_dog",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-midback-grip",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Средняя часть спины и хват",
+  "description": "Тяга с опорой грудью, широкая тяга блока и переноска.",
+  "difficulty": "advanced",
+  "durationMinutes": 41,
+  "warmupMinutes": 5,
+  "equipment": [
+    "chest_supported_row_machine",
+    "cable",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Ромбовидные",
+    "Широчайшие",
+    "Предплечья"
+  ],
+  "safety": [
+    "Сохраняй упор грудью в тяге и не дёргай гантель в переноске.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-midback-grip.webp",
+    "alt": "Иван переносит гантель одной рукой",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_row",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

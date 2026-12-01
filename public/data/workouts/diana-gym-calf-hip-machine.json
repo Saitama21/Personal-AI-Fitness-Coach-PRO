@@ -1,0 +1,67 @@
+{
+  "id": "diana-gym-calf-hip-machine",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Икры, бёдра и боковая стабильность",
+  "description": "Сгибание ног, отведение бедра, подъёмы на носки и жим Палофа.",
+  "difficulty": "beginner",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "seated_leg_curl_machine",
+    "hip_abduction_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Икроножные",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "На икры поднимайся плавно и держись за опору при необходимости. Не разворачивай таз на блоке.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-calf-hip-machine.webp",
+    "alt": "Диана поднимает обе пятки над полом без веса",
+    "exerciseId": "calf_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "leg_abduction",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

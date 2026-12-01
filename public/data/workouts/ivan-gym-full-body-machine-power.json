@@ -1,0 +1,69 @@
+{
+  "id": "ivan-gym-full-body-machine-power",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Всё тело: силовой день в тренажёрах",
+  "description": "Жим ногами, жим от груди, тяга с упором и жим Палофа.",
+  "difficulty": "advanced",
+  "durationMinutes": 47,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "chest_press_machine",
+    "chest_supported_row_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Для жимов начни с разминочного подхода. В жиме Палофа не разворачивайся к блоку.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-full-body-machine-power.webp",
+    "alt": "Иван выполняет жим Палофа, удерживая плечи ровно",
+    "exerciseId": "pallof_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "machine_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

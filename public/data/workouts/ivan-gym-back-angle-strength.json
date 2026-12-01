@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-back-angle-strength",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Силовая спина: тяга штанги и обратный хват",
+  "description": "Тяга штанги, вертикальная тяга обратным хватом и широкая горизонтальная тяга.",
+  "difficulty": "advanced",
+  "durationMinutes": 43,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "lat_pulldown_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Разгибатели спины",
+    "Бицепс"
+  ],
+  "safety": [
+    "Не дёргай штангу и не меняй угол туловища. Сначала выполни разминочные подходы.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-back-angle-strength.webp",
+    "alt": "Иван тянет штангу в наклоне к корпусу",
+    "exerciseId": "barbell_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_row",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 135
+    },
+    {
+      "exerciseId": "underhand_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 95
+    },
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 95
+    }
+  ]
+}

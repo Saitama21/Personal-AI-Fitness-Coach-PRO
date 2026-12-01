@@ -1,0 +1,55 @@
+{
+  "id": "diana-home-rotational-core-compact",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Кор дома: сгибание и поворот без веса",
+  "description": "Велосипед, поворот корпуса сидя без веса и короткая планка.",
+  "difficulty": "intermediate",
+  "durationMinutes": 22,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Косые мышцы живота",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Поворачивайся в небольшой подконтрольной амплитуде. Не тяни шею руками; в планке дыши спокойно.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-rotational-core-compact.webp",
+    "alt": "Диана удерживает планку на предплечьях",
+    "exerciseId": "plank",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bicycle_crunch",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "russian_twist",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "diana-gym-lower-knee-hip-short",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги в зале: колено и таз",
+  "description": "Жим ногами, сгибание ног и хип-траст.",
+  "difficulty": "intermediate",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "seated_leg_curl_machine",
+    "dumbbells",
+    "bench"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Задняя поверхность бедра",
+    "Ягодичные"
+  ],
+  "safety": [
+    "Держи лопатки на закреплённой скамье, а гантель придерживай обеими руками.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-lower-knee-hip-short.webp",
+    "alt": "Диана выполняет хип-траст с опорой на скамью",
+    "exerciseId": "hip_thrust",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "hip_thrust",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 95
+    }
+  ]
+}

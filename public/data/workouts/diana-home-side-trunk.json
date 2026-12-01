@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-side-trunk",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Кор дома: боковой контроль и ходьба",
+  "description": "Боковая планка, касания пяток и переноска гантели.",
+  "difficulty": "intermediate",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Косые мышцы живота",
+    "Мышцы кора",
+    "Предплечья"
+  ],
+  "safety": [
+    "Шагай спокойно, не поворачивая таз. Не увеличивай вес ценой наклона.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-side-trunk.webp",
+    "alt": "Диана несёт одну гантель без наклона корпуса",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "side_plank",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "heel_taps",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

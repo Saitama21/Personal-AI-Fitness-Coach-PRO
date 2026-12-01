@@ -1,0 +1,59 @@
+{
+  "id": "diana-home-scapula-triceps",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Верх дома: лопатки и трицепс",
+  "description": "W-подъёмы, разведение ленты и разгибание руки в наклоне.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "band",
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Задние дельты",
+    "Ромбовидные",
+    "Трицепс"
+  ],
+  "safety": [
+    "Проверь целостность ленты. Не давай плечам подниматься к ушам.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-scapula-triceps.webp",
+    "alt": "Диана разводит эластичную ленту на уровне груди",
+    "exerciseId": "band_pull_apart",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "prone_w_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}
