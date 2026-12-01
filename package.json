@@ -1,6 +1,6 @@
 {
   "name": "forma-ai-mobile",
-  "version": "0.4.4",
+  "version": "2.0.0-preview.1",
   "private": true,
   "description": "Constraint-based adaptive fitness coach PWA with periodization and double progression",
   "type": "module",
@@ -8,6 +8,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "node scripts/catalog-index.mjs",
+    "check": "node scripts/catalog-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js"
   }
 }

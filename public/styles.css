@@ -156,7 +156,7 @@ h3 { font-size: 16px; line-height: 1.2; }
 
 /* Apple-like sport dock */
 .bottom-nav {
-  position: fixed; z-index: 30; bottom: max(7px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%);
+  position: fixed; z-index: 30; bottom: var(--dock-bottom); left: 50%; transform: translateX(-50%);
   width: min(calc(100% - 24px), 456px); height: 76px; border-radius: 30px;
   display: grid; grid-template-columns: repeat(5, 1fr); padding: 7px 8px 6px;
   background: rgba(250,249,246,.9); border: 1px solid rgba(255,255,255,.92); box-shadow: var(--shadow-float);

@@ -13,8 +13,8 @@ test("progresses load after an easy complete workout", () => {
   const analysis = analyzeWorkout({
     readiness: { sleep: 8, energy: 8, mood: 8 },
     entries: [
-      { exerciseId: "goblet_squat", name: "Гоблет-присед", weight: 20, unit: "кг", pattern: "squat", completed: true, rpe: 7, pain: 0 },
-      { exerciseId: "dumbbell_row", name: "Тяга", weight: 12, unit: "кг", pattern: "pull", completed: true, rpe: 7, pain: 0 }
+      { exerciseId: "goblet_squat", name: "Гоблет-присед", weight: 20, unit: "кг", movementPattern: "squat", repRange: { min: 8, max: 12 }, sets: Array.from({ length: 3 }, () => ({ weight: 20, reps: 12, done: true })), completed: true, rpe: 7, pain: 0 },
+      { exerciseId: "dumbbell_row", name: "Тяга", weight: 12, unit: "кг", movementPattern: "horizontal_pull", repRange: { min: 8, max: 12 }, sets: Array.from({ length: 3 }, () => ({ weight: 12, reps: 12, done: true })), completed: true, rpe: 7, pain: 0 }
     ]
   });
   assert.equal(analysis.state, "progress");
@@ -25,4 +25,15 @@ test("reduces load when pain is reported", () => {
   const analysis = analyzeWorkout({ entries: [{ exerciseId: "x", name: "Тест", weight: 20, unit: "кг", completed: true, rpe: 8, pain: 7 }] });
   assert.equal(analysis.state, "reduce");
   assert.match(analysis.safety, /прекратить/i);
+});
+
+test("does not increase load without evidence of top-range reps", () => {
+  const readiness = { sleep: 8, energy: 8, mood: 8 };
+  const entry = { exerciseId: "goblet_squat", unit: "кг", completed: true, weight: 20, rpe: 7, pain: 0, repRange: { min: 8, max: 12 } };
+  const legacy = analyzeWorkout({ readiness, entries: [entry] });
+  assert.equal(legacy.state, "maintain");
+  assert.equal(legacy.recommendations[0].nextWeight, 20);
+  const partial = analyzeWorkout({ readiness, entries: [{...entry, sets: [{weight:20,reps:12,done:true},{weight:20,reps:8,done:true}]}] });
+  assert.notEqual(partial.state, "progress");
+  assert.equal(partial.recommendations[0].nextWeight, 20);
 });

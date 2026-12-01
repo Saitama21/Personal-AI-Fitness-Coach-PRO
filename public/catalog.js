@@ -1,0 +1,63 @@
+export const trainers = { diana: 'Диана', ivan: 'Иван' };
+export const levels = { beginner: 'Начальный', intermediate: 'Средний', advanced: 'Продвинутый' };
+export const equipmentLabels = {
+  mat: 'Коврик', band: 'Резинка', dumbbells: 'Гантели', barbell: 'Штанга', bench: 'Скамья',
+  incline_bench: 'Наклонная скамья', flat_bench: 'Горизонтальная скамья', adjustable_bench: 'Регулируемая скамья',
+  stable_support: 'Устойчивая опора', cable: 'Блок', rope_attachment: 'Канатная рукоять',
+  rack: 'Силовая рама', lat_pulldown_machine: 'Верхний блок', pec_deck_machine: 'Пек-дек',
+  seated_leg_curl_machine: 'Сгибание ног сидя', hip_abduction_machine: 'Разведение бёдер',
+  chest_press_machine: 'Тренажёр для жима', dual_cable_station: 'Кроссовер', pullup_bar: 'Турник',
+  leg_press_machine: 'Тренажёр для жима ногами', step_platform: 'Степ-платформа',
+  back_extension_bench: 'Скамья для гиперэкстензии', reverse_pec_deck_machine: 'Обратный пек-дек',
+  shoulder_press_machine: 'Тренажёр для жима плечами', chest_supported_row_machine: 'Тяга с упором',
+  secure_low_bar: 'Закреплённая низкая перекладина'
+};
+export const muscles = {
+  chest: ['Грудь', /груд/iu], back: ['Спина', /спин|широчай|ромбовид|трапец/iu],
+  legs: ['Ноги', /бедр|квадриц|икронож/iu], shoulders: ['Плечи', /дельт/iu],
+  arms: ['Руки', /бицепс(?! бедра)|трицепс|предплеч/iu], core: ['Кор', /кор\b|кора|живота|^Кор$/iu], glutes: ['Ягодицы', /ягод/iu]
+};
+export const equipFilters = {
+  dumbbells: ['Гантели', key => key === 'dumbbells'], barbell: ['Штанга', key => key === 'barbell'],
+  machine: ['Тренажёры', key => key.includes('machine') || key === 'dual_cable_station'],
+  cable: ['Блок', key => /cable|pulldown/u.test(key)], band: ['Резинка', key => key === 'band'],
+  bodyweight: ['Свой вес', key => /^(mat|stable_support|bench|flat_bench|step_platform|pullup_bar|secure_low_bar)$/.test(key)]
+};
+export const defaultFilters = () => ({ trainer: '', muscle: '', difficulty: '', equipment: '', query: '', mode: '' });
+const normalize = value => String(value ?? '').toLocaleLowerCase('ru-RU').replaceAll('ё', 'е').trim();
+export function filterCatalog(cards, filters, library) {
+  const query = normalize(filters.query).split(/\s+/u).filter(Boolean);
+  return cards.filter(card => {
+    if (filters.trainer && card.trainerId !== filters.trainer) return false;
+    if (filters.difficulty && card.difficulty !== filters.difficulty) return false;
+    if (filters.muscle && !card.muscleGroups.some(name => muscles[filters.muscle]?.[1].test(name))) return false;
+    if (filters.equipment === 'bodyweight' && !card.equipment.every(equipFilters.bodyweight[1])) return false;
+    if (filters.equipment && filters.equipment !== 'bodyweight' && !card.equipment.some(equipFilters[filters.equipment][1])) return false;
+    if (filters.mode === 'strength' && !card.exercises.some(e => library.get(e.exerciseId)?.unit === 'кг')) return false;
+    if (filters.mode === 'bodyweight' && !card.equipment.every(equipFilters.bodyweight[1])) return false;
+    if (filters.mode === 'saved' && !filters.saved?.includes(card.id)) return false;
+    const text = normalize([card.title, card.description, card.trainerName, levels[card.difficulty], ...card.muscleGroups,
+      ...card.equipment.map(key => equipmentLabels[key] || key), ...card.exercises.map(e => library.get(e.exerciseId)?.name)].join(' '));
+    return query.every(word => text.includes(word));
+  });
+}
+export function catalogWorkout(card, library) {
+  return {
+    id: card.id, catalogId: card.id, title: card.title, dayName: 'Каталог', duration: card.durationMinutes, focus: card.muscleGroups.join(', '),
+    cover: card.cover, trainerId: card.trainerId, muscleGroups: card.muscleGroups,
+    exercises: card.exercises.map(item => {
+      const meta = library.get(item.exerciseId);
+      if (!meta) throw new Error('Не найдено упражнение: ' + item.exerciseId);
+      const timed = item.holdSecondsMin != null;
+      const min = item.holdSecondsMin ?? item.repsMin;
+      const max = item.holdSecondsMax ?? item.repsMax ?? min;
+      const external = meta.unit === 'кг' && card.equipment.some(key => /dumbbells|barbell|cable|machine/.test(key))
+        && (meta.requiredEquipmentOptions || []).some(option => option.some(key => /dumbbell|barbell|cable|machine/.test(key)));
+      return {
+        ...meta, sets: item.sets, rest: item.restSeconds, perSide: item.perSide, unit: timed ? 'сек.' : external ? 'кг' : 'повт.',
+        target: (min === max ? String(min) : min + '–' + max) + (timed ? ' сек.' : ' повт.') + (item.perSide ? ' на сторону' : ''),
+        repRange: { min, max }, loadMode: external ? 'external' : 'bodyweight', rpeTarget: 7
+      };
+    })
+  };
+}

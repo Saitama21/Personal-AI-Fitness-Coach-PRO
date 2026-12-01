@@ -2,26 +2,22 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f3f0eb" />
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111411" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0D11" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="FORMA AI" />
   <meta name="format-detection" content="telephone=no" />
-  <title>FORMA AI</title>
+  <title>FORMA AI 2.0</title>
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="apple-touch-icon" href="/icons/icon-192.png" />
   <link rel="icon" type="image/png" href="/icons/icon-192.png" />
   <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/forma-v2.css" />
 </head>
 <body>
-  <div class="ambient ambient-a"></div>
-  <div class="ambient ambient-b"></div>
-  <div class="ambient ambient-c"></div>
-
-  <div id="app" class="app-shell" aria-live="polite">
-    <header class="topbar">
+  <div id="app" class="app-shell">
+    <header class="topbar" hidden>
       <button class="brand glass-button" data-action="home" aria-label="На главную">
         <span class="brand-mark">F</span>
         <span><b>FORMA</b><small>AI COACH</small></span>
@@ -34,33 +30,16 @@
       </div>
     </header>
 
+    <div id="networkStatus"></div>
     <main id="screenRoot" class="screen-root"></main>
 
-    <nav class="bottom-nav" aria-label="Основная навигация">
-      <button class="nav-item active" data-screen="home" aria-label="Сегодня">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 11.3 8.5-7 8.5 7"/><path d="M5.8 10.4v9.1h12.4v-9.1M9.2 19.5v-5.4h5.6v5.4"/></svg>
-        <span>Сегодня</span>
-      </button>
-      <button class="nav-item" data-screen="plan" aria-label="План">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.2" y="5.4" width="15.6" height="14.4" rx="2.6"/><path d="M7.2 3.7v3.4M16.8 3.7v3.4M4.4 9h15.2"/><path d="m8.2 14 2 2 5-5"/></svg>
-        <span>План</span>
-      </button>
-      <button class="nav-item nav-primary" data-screen="workout" aria-label="Старт тренировки">
-        <span class="primary-orb">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10v4M6.5 8.2v7.6M17.5 8.2v7.6M20.5 10v4M6.5 12h11"/></svg>
-        </span>
-        <span>Старт</span>
-      </button>
-      <button class="nav-item" data-screen="progress" aria-label="Прогресс">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-6M10 19V8M15 19v-9M20 19V5"/><path d="M3.8 19.5h17"/></svg>
-        <span>Прогресс</span>
-      </button>
-      <button class="nav-item" data-screen="coach" aria-label="Тренер">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.2"/><path d="M6.3 20c.5-4 2.5-6 5.7-6s5.2 2 5.7 6"/><path d="M4.5 9.7v3.8M19.5 9.7v3.8"/></svg>
-        <span>Тренер</span>
-      </button>
-    </nav>
   </div>
+  <nav class="bottom-nav" aria-label="Основная навигация" hidden>
+    <button class="nav-item" data-screen="home" aria-label="Главная"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 11.3 8.5-7 8.5 7M5.8 10.4v9.1h12.4v-9.1M9.2 19.5v-5.4h5.6v5.4"/></svg><span>Главная</span></button>
+    <button class="nav-item" data-screen="catalog" aria-label="Тренировки"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6m4-9v12m10-12v12m4-9v6M7 12h10"/></svg><span>Тренировки</span></button>
+    <button class="nav-item" data-screen="progress" aria-label="Прогресс"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-6M10 19V8M15 19v-9M20 19V5"/></svg><span>Прогресс</span></button>
+    <button class="nav-item" data-screen="profile" aria-label="Профиль"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Профиль</span></button>
+  </nav>
 
   <div id="modalRoot"></div>
   <div id="toastRoot" class="toast-root" aria-live="assertive"></div>

@@ -1,3 +1,5 @@
+import { defaultFilters, catalogWorkout } from "./catalog.js";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js";
 import { addSetLog, removeLastSetLog } from "./workout-state.js";
 import {
   installRuntimeDiagnostics,
@@ -16,6 +18,18 @@ installRuntimeDiagnostics();
 const state = {
   screen: "home",
   onboardingStep: 1,
+  catalog: [],
+  trainer: "diana",
+  theme: "dark",
+  saved: [],
+  filters: defaultFilters(),
+  filterDraft: defaultFilters(),
+  selectedCard: null,
+  detailTab: "overview",
+  period: "30",
+  pending: [],
+  synchronizing: false,
+  online: navigator.onLine,
   profile: null,
   plan: null,
   exercises: [],
@@ -29,7 +43,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я буду менять план по фактическим весам, повторениям и самочувствию. Что нужно скорректировать?" }
   ],
-  config: { aiEnabled: false, mode: "local", version: "0.4.4" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-preview.1" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -75,7 +89,11 @@ function saveState() {
     restTimer: state.restTimer
   } : null;
   localStorage.setItem("forma-ai-state", JSON.stringify({
-    schemaVersion: 4,
+    schemaVersion: 5,
+    trainer: state.trainer,
+    theme: state.theme,
+    saved: state.saved,
+    pending: state.pending,
     profile: state.profile,
     plan: state.plan,
     activeSession,
@@ -107,10 +125,14 @@ function loadState() {
   try {
     const saved = JSON.parse(localStorage.getItem("forma-ai-state") || "null");
     if (!saved) return;
+    state.trainer = saved.trainer === "ivan" ? "ivan" : "diana";
+    state.theme = ["dark","light","system"].includes(saved.theme) ? saved.theme : "dark";
+    state.saved = Array.isArray(saved.saved) ? saved.saved.filter(id => typeof id === "string") : [];
+    state.pending = Array.isArray(saved.pending) ? saved.pending : [];
     state.profile = migrateProfile(saved.profile);
     state.plan = saved.plan || null;
     const session = saved.activeSession;
-    if (session?.workout && session.planId && session.planId === state.plan?.id) {
+    if (session?.workout?.exercises?.length && (session.workout.catalogId || (session.planId && session.planId === state.plan?.id))) {
       state.activeWorkout = session.workout;
       state.workoutIndex = Math.max(0, Math.min(Number(session.workoutIndex) || 0, Math.max(0, session.workout.exercises?.length - 1)));
       state.workoutStartedAt = Number(session.workoutStartedAt) || Date.now();
@@ -125,12 +147,14 @@ function loadState() {
 }
 
 async function api(path, options = {}) {
-  const response = await fetch(path, {
+  if (!navigator.onLine) throw Object.assign(new Error("Без интернета: функция недоступна."), { offline: true });
+  let response;
+  try { response = await fetch(path, {
     ...options,
     headers: { "Content-Type": "application/json", ...(options.headers || {}) }
-  });
+  }); } catch { throw Object.assign(new Error("Нет связи с сервером."), { offline: true }); }
   const data = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error(data.details?.join(" ") || data.error || "Ошибка запроса");
+  if (!response.ok) throw Object.assign(new Error(data.details?.join(" ") || data.error || "Ошибка запроса"), { status: response.status });
   return data;
 }
 
@@ -175,6 +199,7 @@ function formatCountdown(seconds) {
 }
 
 function restRemainingSeconds() {
+  if (state.restTimer?.pausedMs != null) return Math.ceil(state.restTimer.pausedMs / 1000);
   if (!state.restTimer?.until) return 0;
   return Math.max(0, Math.ceil((Number(state.restTimer.until) - Date.now()) / 1000));
 }
@@ -198,36 +223,27 @@ function startRestTimer(exercise, setIndex) {
 
 function restTimerMarkup(exercise) {
   if (!state.restTimer || state.restTimer.exerciseId !== exercise.id) return "";
-  const remaining = restRemainingSeconds();
-  const complete = remaining <= 0;
-  return `<div class="rest-timer ${complete ? "complete" : ""}" id="restTimerPanel" role="status">
-    <div><span>${complete ? "Можно начинать" : "Отдых после подхода"}</span><b id="restTimerValue">${complete ? "Готово" : formatCountdown(remaining)}</b><small>${complete ? "Дыхание восстановилось — следующий подход по технике." : `План: ${exercise.rest} сек.`}</small></div>
-    <div class="rest-timer-actions"><button data-action="rest-add" aria-label="Добавить 15 секунд">+15</button><button data-action="rest-skip">${complete ? "Скрыть" : "Пропустить"}</button></div>
-  </div>`;
+  const left = restRemainingSeconds();
+  const elapsed = Math.max(0, 1 - left / (state.restTimer.duration || 1));
+  return `<section class="v2-rest" id="restTimerPanel"><div class="v2-rest-ring" style="--elapsed:${elapsed * 100}%">
+    <div><output id="restTimerValue">${left ? formatCountdown(left) : "Готово"}</output><small id="restTimerLabel">${left ? "Отдых" : "Можно начинать"}</small>
+    <button class="v2-ico" data-action="rest-pause" aria-label="${state.restTimer.pausedMs != null ? "Продолжить таймер" : "Приостановить таймер"}" ${left ? "" : "disabled"}>${icon(state.restTimer.pausedMs != null ? "play" : "pause")}</button></div>
+    </div><div class="v2-rest-controls"><button class="secondary-button" data-action="rest-add">+15 сек.</button><button class="secondary-button" data-action="rest-skip">${left ? "Пропустить" : "Скрыть"}</button></div></section>`;
 }
 
 function updateRestTimerUi() {
   const panel = $("#restTimerPanel");
   if (!panel || !state.restTimer) return;
-  const value = $("#restTimerValue");
-  const remaining = restRemainingSeconds();
-  if (remaining > 0) {
-    if (value) value.textContent = formatCountdown(remaining);
-    return;
-  }
-  panel.classList.add("complete");
-  if (value) value.textContent = "Готово";
-  const label = panel.querySelector("span");
-  const detail = panel.querySelector("small");
-  const skip = panel.querySelector('[data-action="rest-skip"]');
-  if (label) label.textContent = "Можно начинать";
-  if (detail) detail.textContent = "Дыхание восстановилось — следующий подход по технике.";
-  if (skip) skip.textContent = "Скрыть";
-  if (!state.restTimer.notified) {
-    state.restTimer.notified = true;
-    if (navigator.vibrate) navigator.vibrate([120, 80, 120]);
-    saveState();
-  }
+  const left = restRemainingSeconds();
+  $("#restTimerValue").textContent = left ? formatCountdown(left) : "Готово";
+  $(".v2-rest-ring", panel).style.setProperty("--elapsed", (100 * Math.max(0, 1 - left / (state.restTimer.duration || 1))) + "%");
+  if (left || state.restTimer.notified) return;
+  $("#restTimerLabel").textContent = "Можно начинать";
+  $("[data-action=rest-pause]", panel).disabled = true;
+  $("[data-action=rest-skip]", panel).textContent = "Скрыть";
+  state.restTimer.notified = true;
+  navigator.vibrate?.([120, 80, 120]);
+  saveState();
 }
 
 function lastExercisePerformance(exerciseId) {
@@ -455,23 +471,39 @@ function copySuggestedWeights(fromPlan, toPlan) {
 }
 
 function getTodayWorkout() {
-  return state.plan?.workouts?.find((workout) => workout.status === "today") || state.plan?.workouts?.[0] || null;
+  return state.plan?.workouts?.find(workout => workout.status === "today") || null;
 }
+
+const exerciseMap = () => new Map(state.exercises.map(e => [e.id, e]));
+const currentCard = () => state.catalog.find(c => c.id === state.selectedCard);
+const banner = () => !state.online ? '<p class="v2-network" role="status">Офлайн · каталог, сохранённый план и журнал доступны; помощник и расчёт прогрессии требуют сети.</p>' :
+  state.pending.length ? '<p class="v2-network" role="status">Ожидают анализа: ' + state.pending.length + ' <button class="text-button" data-action="sync-pending">Повторить</button></p>' : '';
 
 function render() {
   clearInterval(state.timerId);
-  root.style.animation = "none";
-  requestAnimationFrame(() => { root.style.animation = ""; });
-  if (!state.profile) return renderOnboarding();
-  $(".topbar").hidden = state.screen !== "home";
-  const workoutMode = state.screen === "workout";
-  $(".bottom-nav").hidden = workoutMode;
-  $("#app").classList.toggle("workout-mode", workoutMode);
-  $$(".nav-item").forEach((button) => button.classList.toggle("active", button.dataset.screen === state.screen));
-  if (state.screen === "home") renderHome();
+  $("#networkStatus").innerHTML = banner();
+  if (!state.profile || state.editingProfile) return renderOnboarding();
+  $(".topbar").hidden = true;
+  const focused = ["workout","filters","detail","trainers"].includes(state.screen);
+  $(".bottom-nav").hidden = focused;
+  $("#app").classList.toggle("workout-mode", focused);
+  const main = ({plan:"home",coach:"profile"})[state.screen] || state.screen;
+  $$(".nav-item").forEach(button => {
+    const pressed = button.dataset.screen === main;
+    button.classList.toggle("active", pressed);
+    if (pressed) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+  });
+  const library = exerciseMap();
+  if (state.screen === "home") root.innerHTML = homeView(state, getTodayWorkout(), library);
+  if (state.screen === "catalog") root.innerHTML = catalogView(state, library);
+  if (state.screen === "filters") root.innerHTML = filtersView(state, library);
+  if (state.screen === "detail") root.innerHTML = detailView(state, currentCard(), library);
+  if (state.screen === "trainers") root.innerHTML = trainersView(state);
+  if (state.screen === "profile") root.innerHTML = profileView(state);
   if (state.screen === "plan") renderPlan();
   if (state.screen === "workout") renderWorkout();
-  if (state.screen === "progress") renderProgress();
+  if (state.screen === "progress") root.innerHTML = progressView(state, library, exactTrainingVolume);
   if (state.screen === "coach") renderCoach();
 }
 
@@ -497,7 +529,7 @@ function renderOnboarding() {
   state.profileDraft = draft;
 
   if (step === 1) {
-    root.innerHTML = `<section class="onboarding">
+    root.innerHTML = `<section class="onboarding">${state.editingProfile ? '<button class="text-button" data-onboarding="cancel">Отмена</button>' : ""}
       <div class="onboarding-top"><div class="brand"><span class="brand-mark">F</span><span><b>FORMA</b><small>AI COACH</small></span></div><span class="step-counter">1 из 3</span></div>
       <div class="onboarding-card glass-panel">
         <p class="eyebrow">Начнём с основы</p>
@@ -524,7 +556,7 @@ function renderOnboarding() {
       ["return", "↺", "Вернуться после перерыва", "Меньше объёма, умеренный RPE, техника прежде нагрузки"],
       ["wellness", "✦", "Тонус и самочувствие", "Сбалансированная нагрузка без перегруза"]
     ];
-    root.innerHTML = `<section class="onboarding">
+    root.innerHTML = `<section class="onboarding">${state.editingProfile ? '<button class="text-button" data-onboarding="cancel">Отмена</button>' : ""}
       <div class="onboarding-top"><button class="text-button" data-onboarding="back">← Назад</button><span class="step-counter">2 из 3</span></div>
       <div class="onboarding-card glass-panel">
         <p class="eyebrow">Главный ориентир</p>
@@ -539,7 +571,7 @@ function renderOnboarding() {
     const equipment = [["bodyweight", "Собственный вес"], ["dumbbells", "Гантели"], ["barbell", "Штанга"], ["cable", "Блочный тренажёр"], ["machine", "Тренажёры"]];
     const focuses = [["balanced", "Баланс"], ["glutes", "Ягодицы / ноги"], ["upper", "Верх тела"], ["posture", "Спина / осанка"]];
     const dayNames = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
-    root.innerHTML = `<section class="onboarding">
+    root.innerHTML = `<section class="onboarding">${state.editingProfile ? '<button class="text-button" data-onboarding="cancel">Отмена</button>' : ""}
       <div class="onboarding-top"><button class="text-button" data-onboarding="back">← Назад</button><span class="step-counter">3 из 3</span></div>
       <div class="onboarding-card glass-panel">
         <p class="eyebrow">Режим тренировок</p>
@@ -562,51 +594,9 @@ function renderOnboarding() {
   }
 }
 
-function renderHome() {
-  $(".topbar").hidden = false;
-  $(".bottom-nav").hidden = false;
-  const workout = getTodayWorkout();
-  const sessionActive = Boolean(state.activeWorkout);
-  const completed = state.logs.length;
-  const latestAnalysis = state.analyses.at(-1) || null;
-  const readiness = latestAnalysis?.metrics?.readiness ?? null;
-  const latestSleep = state.logs.at(-1)?.readiness?.sleep ?? null;
-  const completedThisWeek = (state.plan?.workouts || []).filter((item) => item.status === "done").length;
-  const avgTargetRpe = workout?.exercises?.length
-    ? (workout.exercises.reduce((sum, item) => sum + Number(item.rpeTarget || 7), 0) / workout.exercises.length).toFixed(1).replace(".0", "")
-    : "—";
-  const hour = new Date().getHours();
-  const greeting = hour < 12 ? "Доброе утро" : hour < 18 ? "Добрый день" : "Добрый вечер";
-  const readinessValue = readiness ?? 0;
-  root.innerHTML = `<section>
-    <p class="eyebrow">${greeting}, ${escapeHtml(state.profile.name || "спортсмен")}</p>
-    <h1>${workout ? "Сегодня работаем<br>по плану" : "Сегодня<br>восстановление"}</h1>
-    <p class="subtle">${workout ? `${escapeHtml(workout.phaseLabel || "Рабочая неделя")} · выполняй заданный диапазон, а не гоняйся за весом.` : "Следующая нагрузка появится по расписанию цикла."}</p>
-    ${constraintBanner()}
-
-    <article class="hero-card glass-panel">
-      <div class="hero-top"><span class="goal-pill"><i></i>${escapeHtml(state.plan.goalLabel)}</span>
-        <div class="readiness"><svg viewBox="0 0 64 64"><circle class="track" cx="32" cy="32" r="28"/><circle class="value" cx="32" cy="32" r="28" style="stroke-dashoffset:${176 - 1.76 * readinessValue}"/></svg><div class="readiness-text">${readiness ?? "—"}<small>готовность</small></div></div>
-      </div>
-      <h2>${escapeHtml(workout?.title || "Восстановление")}</h2>
-      <div class="hero-meta"><span>${workout?.duration || 0} мин</span><span>•</span><span>${workout?.exercises?.length || 0} упражнений</span><span>•</span><span>RPE ${avgTargetRpe}</span></div>
-      <div class="hero-action">${workout ? `<button class="primary-button" data-action="start-workout">${icons.play} ${sessionActive ? "Продолжить тренировку" : "Начать тренировку"}</button>` : ""}<span class="subtle">${workout?.dayName || "Отдых"}</span></div>
-    </article>
-
-    <div class="section-head"><h2>Факты</h2><button class="text-button" data-action="plan">Открыть план</button></div>
-    <div class="stat-grid">
-      <div class="stat-card glass-panel"><span class="stat-icon">${icons.dumbbell}</span><b>${completed}</b><small>завершено всего</small></div>
-      <div class="stat-card glass-panel"><span class="stat-icon">${icons.flame}</span><b>${completedThisWeek}/${state.plan?.daysPerWeek || 0}</b><small>сессий недели</small></div>
-      <div class="stat-card glass-panel"><span class="stat-icon">${icons.moon}</span><b>${latestSleep ?? "—"}</b><small>${latestSleep ? "сон, оценка" : "сон ещё не записан"}</small></div>
-    </div>
-
-    <div class="section-head"><h2>Сегодня</h2>${workout ? `<button class="text-button" data-action="start-workout">Все упражнения</button>` : ""}</div>
-    <div>${(workout?.exercises || []).slice(0, 3).map((exercise) => `<article class="workout-card glass-panel" data-exercise="${exercise.id}"><div class="exercise-thumb">${exerciseArt(exercise.id)}</div><div class="workout-info"><h3>${escapeHtml(exercise.name)}</h3><p>${exercise.sets} подхода · ${escapeHtml(exercise.target)} · ${exercise.rest} сек.</p></div><button class="chevron">${icons.arrow}</button></article>`).join("") || `<article class="empty-state glass-panel"><div class="emoji">🌿</div><h3>День восстановления</h3><p class="subtle">Без фальшивой активности: сегодня в цикле нет тренировки.</p></article>`}</div>
-  </section>`;
-}
-
 function renderPlan() {
   const plan = state.plan;
+  if (!plan) { root.innerHTML = '<section class="v2-page"><h1>Моя программа</h1><p>Сохранённый план недоступен. Подключись к сети, чтобы восстановить программу.</p><button class="primary-button" data-action="retry-plan">Восстановить план</button></section>'; return; }
   const sessionActive = Boolean(state.activeWorkout);
   const currentPhase = phaseForWeek(plan);
   const weekDays = ["Пн","Вт","Ср","Чт","Пт","Сб","Вс"];
@@ -639,14 +629,14 @@ function renderPlan() {
       return `<div class="schedule-day ${workout ? "training" : "rest"}"><b>${dayName}</b><span>${workout ? escapeHtml(workout.title) : "Отдых"}</span></div>`;
     }).join("")}</div>
 
-    <article class="analysis-card premium-card"><span class="analysis-state">Constraint engine</span><h3>UI больше не хранит готовую программу</h3><p class="subtle">Упражнения подбираются по паттернам, целевым мышцам, уровню и фактически доступному оборудованию. Если подходящей безопасной вариации нет, движок не проталкивает несовместимое упражнение fallback-ом.</p></article>
+    <article class="analysis-card premium-card"><span class="analysis-state">Персональный подбор</span><h3>Как устроена программа</h3><p class="subtle">Упражнения подбираются по целям, уровню и доступному оборудованию. Если подходящего варианта нет, программа укажет ограничение.</p></article>
   </section>`;
 }
 
-function initActiveWorkout() {
+function initActiveWorkout(selectedWorkout) {
   if (state.activeWorkout) return;
-  const source = structuredClone(getTodayWorkout());
-  if (!source) return;
+  const source = structuredClone(selectedWorkout || getTodayWorkout());
+  if (!source?.exercises?.length) return;
   source.exercises.forEach((exercise) => {
     exercise.setLogs = Array.from({ length: exercise.sets }, (_, index) => ({
       set: index + 1,
@@ -676,19 +666,23 @@ function renderWorkout() {
   const workout = state.activeWorkout;
   const exercise = workout.exercises[state.workoutIndex];
   if (state.restTimer && state.restTimer.exerciseId !== exercise.id) clearRestTimer({ persist: false });
-  const setCount = Math.max(1, exercise.setLogs.length);
-  const progress = ((state.workoutIndex + exercise.setLogs.filter((item) => item.done).length / setCount) / workout.exercises.length) * 100;
+  const allSets = workout.exercises.flatMap(e => e.setLogs);
+  const progress = (allSets.filter(item => item.done).length / Math.max(1, allSets.length)) * 100;
+  const next = workout.exercises[state.workoutIndex + 1];
+  const nextMarkup = next ? `<div class="v2-panel v2-up-next">${icon("next")} <span><small>Следующее упражнение</small><b>${escapeHtml(next.name)}</b></span></div>` : "";
+  const art = workout.cover?.exerciseId === exercise.id ? photo(workout.cover, true) : exerciseArt(exercise.id, true);
   root.innerHTML = `<section class="workout-screen">
-    <div class="workout-header"><div class="workout-heading"><button class="workout-exit-button" data-action="exit-workout" aria-label="Вернуться к плану">←</button><div><p class="eyebrow">${escapeHtml(workout.dayName)} · ${escapeHtml(workout.title)}</p><h1>${escapeHtml(exercise.name)}</h1><p class="subtle">Упражнение ${state.workoutIndex + 1} из ${workout.exercises.length}</p></div></div><div class="timer-badge premium-card" id="workoutTimer">${formatTimer()}</div></div>
-    <div class="progress-track" aria-label="Прогресс тренировки"><span style="width:${progress}%"></span></div>
+    <header class="v2-session-head"><button class="v2-ico" data-action="exit-workout" aria-label="Выйти из тренировки">${icon("arrow")}</button><div><b>Тренировка</b><small>${state.workoutIndex + 1} из ${workout.exercises.length}</small></div><time id="workoutTimer" aria-label="Время тренировки">${formatTimer()}</time></header>
+    <progress class="v2-session-progress" max="100" value="${progress}" aria-label="Прогресс тренировки"></progress>
     <article class="current-exercise premium-card">
-      <button class="current-art exercise-art-frame" data-art-contract="exercise-3x2" data-exercise="${exercise.id}" aria-label="Открыть технику ${escapeHtml(exercise.name)}">${exerciseArt(exercise.id, true)}<span class="art-hint">Техника</span></button>
+      <button class="current-art exercise-art-frame" data-art-contract="exercise-3x2" data-exercise="${exercise.id}" aria-label="Открыть технику ${escapeHtml(exercise.name)}">${art}<span class="art-hint">Техника</span></button>
+      ${restTimerMarkup(exercise)}${nextMarkup}
+      <h1>${escapeHtml(exercise.name)}</h1><p class="subtle v2-target">${escapeHtml(exercise.target)}</p>
       <div class="exercise-title-row"><div><div class="exercise-meta-row"><span class="muscle-pill">${escapeHtml(exercise.muscle)}</span><button class="rest-setting-button" data-action="edit-rest">Отдых ${exercise.rest} сек. · изменить</button></div></div><div class="exercise-title-actions"><button class="replace-button" data-action="open-replacement" aria-label="Заменить упражнение">${icons.rotate}<span>Заменить</span></button><button class="info-button" data-exercise="${exercise.id}" aria-label="Техника упражнения">i</button></div></div>
       ${workoutInsightMarkup(exercise)}
       <div class="sets-grid"><span class="label">Сет</span><span class="label">${exercise.loadMode === "external" ? "Вес" : "Нагрузка"}</span><span class="label">${exercise.unit === "сек." ? "Время" : "Повт."}</span><span class="label">Готово</span>
-        ${exercise.setLogs.map((set, index) => `<span class="set-index">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${set.weight}" placeholder="—" ${exercise.loadMode === "external" ? "" : "disabled"} aria-label="${exercise.loadMode === "external" ? `Вес подхода ${index+1}` : `Внешний вес не используется в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${set.reps}" aria-label="${exercise.unit === "сек." ? "Время" : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-label="Отметить подход">${icons.check}</button>`).join("")}
+        ${exercise.setLogs.map((set, index) => `<span class="set-index">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${set.weight}" placeholder="—" ${exercise.loadMode === "external" ? "" : "disabled"} aria-label="${exercise.loadMode === "external" ? `Вес подхода ${index+1}` : `Внешний вес не используется в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${set.reps}" aria-label="${exercise.unit === "сек." ? "Время" : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
       </div>
-      ${restTimerMarkup(exercise)}
       <div class="set-management"><button class="add-set-button" data-action="add-set">${icons.plus}<span>Добавить сет</span></button><button class="remove-set-button" data-action="remove-set" ${exercise.setLogs.length <= 1 ? "disabled" : ""}><span>−</span> Удалить последний</button></div>
       <div class="effort-grid"><div class="field"><label>Тяжесть, RPE</label><select id="rpe">${[5,6,7,8,9,10].map((value) => `<option value="${value}" ${exercise.rpe == value ? "selected" : ""}>${value} — ${rpeLabel(value)}</option>`).join("")}</select></div><div class="field"><label>Боль, 0–10</label><select id="pain">${[0,1,2,3,4,5,6,7,8,9,10].map((value) => `<option value="${value}" ${exercise.pain == value ? "selected" : ""}>${value} — ${painLabel(value)}</option>`).join("")}</select></div></div>
       <div id="painGuidance">${painGuidanceMarkup(exercise.pain, exercise.id)}</div>
@@ -708,7 +702,7 @@ function exactTrainingVolume(log) {
   let hasSetData = false;
   let volume = 0;
   for (const entry of log.entries) {
-    if (!Array.isArray(entry.sets)) continue;
+    if (!Array.isArray(entry.sets) || entry.unit !== "кг") continue;
     hasSetData = true;
     for (const set of entry.sets) {
       if (set.done === false) continue;
@@ -718,40 +712,9 @@ function exactTrainingVolume(log) {
   return hasSetData ? Math.round(volume) : null;
 }
 
-function renderProgress() {
-  const latest = state.analyses.at(-1) || null;
-  const volumeSeries = state.logs
-    .map((log) => ({ log, volume: exactTrainingVolume(log) }))
-    .filter((item) => item.volume !== null && item.volume > 0)
-    .slice(-8);
-  const volumes = volumeSeries.map((item) => item.volume);
-  const min = volumes.length ? Math.min(...volumes) : 0;
-  const max = volumes.length ? Math.max(...volumes) : 0;
-  const range = Math.max(1, max - min);
-  const points = volumes.map((value, index) => {
-    const x = volumes.length === 1 ? 170 : 20 + index * (300 / (volumes.length - 1));
-    const y = 145 - ((value - min) / range) * 105;
-    return `${x.toFixed(1)},${y.toFixed(1)}`;
-  });
-  const trend = volumes.length >= 2 && volumes[0] > 0 ? Math.round(((volumes.at(-1) - volumes[0]) / volumes[0]) * 100) : null;
-  const trendText = trend === null ? "нужно минимум 2 тренировки с весами" : `${trend > 0 ? "+" : ""}${trend}% за доступный период`;
-  const stateLabels = { progress: "+ нагрузка", reps: "+ повторения", deload: "облегчить", reduce: "замена", maintain: "закрепить" };
-
-  root.innerHTML = `<section>
-    <p class="eyebrow">Аналитика цикла</p><h1>Твой прогресс</h1><p class="subtle">Здесь нет декоративных процентов: показываем только то, что реально записано в журнале.</p>
-    <article class="progress-hero glass-panel"><div class="plan-card-head"><div><p class="eyebrow">Рабочий объём</p><h2>${volumes.length ? `${volumes.at(-1).toLocaleString("ru-RU")} кг·повт.` : "Нет данных"}</h2><p class="subtle">${trendText}</p></div><span class="status-pill"><i></i>${volumes.length >= 2 ? "по журналу" : "собираем данные"}</span></div>
-      ${volumes.length >= 2 ? `<div class="chart-wrap"><svg viewBox="0 0 340 170" preserveAspectRatio="none"><defs><linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(118,138,121,.28)"/><stop offset="1" stop-color="rgba(118,138,121,0)"/></linearGradient></defs><path class="chart-grid" d="M20 35H320M20 85H320M20 135H320"/><path class="chart-area" d="M${points.join(" L")} L320 155 L20 155 Z"/><polyline class="chart-line" points="${points.join(" ")}"/>${points.map((point) => { const [cx, cy] = point.split(","); return `<circle class="chart-dot" cx="${cx}" cy="${cy}" r="5"/>`; }).join("")}</svg></div>` : `<div class="analytics-empty">После двух тренировок с записанными весами появится реальный график объёма.</div>`}
-    </article>
-    <div class="section-head"><h2>Ключевые показатели</h2></div>
-    <div class="stat-grid"><div class="stat-card glass-panel"><b>${state.logs.length}</b><small>завершено</small></div><div class="stat-card glass-panel"><b>${latest?.metrics?.avgRpe ?? "—"}</b><small>средний RPE</small></div><div class="stat-card glass-panel"><b>${latest?.metrics?.readiness != null ? `${latest.metrics.readiness}%` : "—"}</b><small>готовность</small></div></div>
-    <div class="section-head"><h2>История</h2></div>
-    <article class="profile-card glass-panel">${state.logs.length ? state.logs.slice().reverse().map((log) => `<div class="history-row"><div class="history-date">${new Date(log.createdAt).toLocaleDateString("ru-RU", {day:"2-digit", month:"short"})}</div><div><b>${escapeHtml(log.title)}</b><small>${log.entries.length} упражнений · ${Math.round(log.duration/60)} мин${exactTrainingVolume(log) != null ? ` · ${exactTrainingVolume(log).toLocaleString("ru-RU")} кг·повт.` : ""}</small></div><span class="trend-up">${escapeHtml(stateLabels[log.analysisState] || "готово")}</span></div>`).join("") : `<div class="empty-state"><div class="emoji">📈</div><h3>Первая точка появится после тренировки</h3><p class="subtle">Журнал фиксирует реальные подходы, веса, повторения и RPE.</p></div>`}</article>
-  </section>`;
-}
-
 function renderCoach() {
   root.innerHTML = `<section class="chat"><p class="eyebrow">Персональный помощник</p><h1>ИИ-тренер</h1>
-    <div class="coach-intro glass-panel"><div class="coach-orb"><svg viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 8 0v2a4 4 0 1 1-8 0Z"/><path d="M5 12H3m18 0h-2M12 3V1M7 19l-2 2m12-2 2 2"/></svg></div><div><h3>${state.config.aiEnabled ? "AI подключён" : "Локальный умный режим"}</h3><p>${state.config.aiEnabled ? `Модель ${escapeHtml(state.config.aiModel || "")}` : "Работает без ключа; в Railway можно включить полный ИИ"}</p></div></div>
+    <div class="coach-intro glass-panel"><div class="coach-orb"><svg viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 8 0v2a4 4 0 1 1-8 0Z"/><path d="M5 12H3m18 0h-2M12 3V1M7 19l-2 2m12-2 2 2"/></svg></div><div><h3>${state.config.aiEnabled ? "AI подключён" : "Локальный умный режим"}</h3><p>${state.config.aiEnabled ? `Модель ${escapeHtml(state.config.aiModel || "")}` : "Ответы по правилам, без подключения к языковой модели"}</p></div></div>
     <div class="quick-prompts"><button class="prompt-chip">Когда увеличить вес?</button><button class="prompt-chip">Чем заменить упражнение?</button><button class="prompt-chip">Сегодня мало энергии</button></div>
     <div class="messages" id="messages">${state.messages.map((message) => `<div class="message ${message.role}">${escapeHtml(message.text)}</div>`).join("")}</div>
     <form class="chat-composer glass-panel" id="coachForm"><textarea id="coachInput" rows="1" placeholder="Напиши, что чувствуешь…"></textarea><button class="send-button" aria-label="Отправить"><svg viewBox="0 0 24 24"><path d="m5 12 14-8-4 16-3-6-7-2Z"/><path d="m12 14 7-10"/></svg></button></form>
@@ -1036,6 +999,7 @@ async function runFullAppAudit() {
     state.workoutStartedAt = original.workoutStartedAt;
     state.restTimer = original.restTimer;
     state.auditRunning = false;
+    saveState();
     modalRoot.innerHTML = "";
     render();
     window.scrollTo({ top: original.scrollY, behavior: "instant" });
@@ -1065,7 +1029,11 @@ async function finishOnboarding() {
   }
   try {
     const { plan } = await api("/api/plan/generate", { method: "POST", body: JSON.stringify({ profile: draft }) });
+    if (state.editingProfile && state.plan) copySuggestedWeights(state.plan, plan);
     state.profile = structuredClone(draft);
+    state.screen = state.editingProfile ? "profile" : "trainers";
+    state.trainerBack = "home";
+    state.editingProfile = false;
     state.plan = plan;
     state.onboardingStep = 1;
     $("#avatarText").textContent = (draft.name || "И").trim().charAt(0).toUpperCase();
@@ -1076,6 +1044,7 @@ async function finishOnboarding() {
     } else {
       toast("Персональный цикл готов");
     }
+    state.profileDraft = null;
     render();
   } catch (error) {
     toast(error.message);
@@ -1090,8 +1059,8 @@ function collectCurrentExercise() {
     exercise.setLogs[Number(input.dataset.setWeight)].weight = raw === "" ? "" : (Number(raw) || 0);
   });
   $$('[data-set-reps]').forEach((input) => exercise.setLogs[Number(input.dataset.setReps)].reps = Number(input.value) || 0);
-  exercise.rpe = Number($("#rpe")?.value || 7);
-  exercise.pain = Number($("#pain")?.value || 0);
+  if ($("#rpe")) exercise.rpe = Number($("#rpe").value) || 7;
+  if ($("#pain")) exercise.pain = Number($("#pain").value) || 0;
 }
 
 function openReadinessCheck() {
@@ -1099,8 +1068,8 @@ function openReadinessCheck() {
   modalRoot.innerHTML = `<div class="modal-backdrop"><section class="bottom-sheet"><div class="sheet-handle"></div><p class="eyebrow">Последний шаг</p><h2>Как ты себя чувствуешь?</h2><p class="subtle">Эти оценки влияют на следующую нагрузку сильнее, чем желание любой ценой добавить вес.</p><div class="form-grid"><div class="field"><label>Сон, 1–10</label><select id="sleepScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===7 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field"><label>Энергия, 1–10</label><select id="energyScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===7 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field full"><label>Настроение, 1–10</label><select id="moodScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===8 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field full"><label>Комментарий</label><input id="workoutNote" placeholder="Например: тяжело дались выпады" /></div></div><button class="primary-button wide" style="margin-top:15px" data-action="submit-readiness">Проанализировать тренировку</button></section></div>`;
 }
 
-function applyProgressionToPlan(analysis) {
-  const collections = [state.plan?.workouts || [], ...(state.plan?.weeks || []).map((week) => week.workouts || [])];
+function applyProgressionToPlan(analysis, plan) {
+  const collections = [plan?.workouts || [], ...(plan?.weeks || []).map((week) => week.workouts || [])];
   for (const recommendation of analysis.recommendations || []) {
     if (!recommendation.nextWeight || recommendation.unit !== "кг") continue;
     for (const workouts of collections) {
@@ -1115,8 +1084,7 @@ function applyProgressionToPlan(analysis) {
   }
 }
 
-function activatePlanWeek(week) {
-  const plan = state.plan;
+function activatePlanWeek(week, plan = state.plan) {
   const weekData = phaseForWeek(plan, week);
   if (!weekData) return;
   plan.week = weekData.week;
@@ -1124,18 +1092,17 @@ function activatePlanWeek(week) {
   plan.workouts.forEach((workout, index) => { workout.status = index === 0 ? "today" : "planned"; });
 }
 
-async function advancePlanSchedule() {
-  const plan = state.plan;
+async function advancePlanSchedule(plan) {
   const currentIndex = plan?.workouts?.findIndex((workout) => workout.status === "today") ?? -1;
-  if (currentIndex < 0) return { cycleRefreshed: false };
+  if (currentIndex < 0) return plan;
   plan.workouts[currentIndex].status = "done";
   if (currentIndex < plan.workouts.length - 1) {
     plan.workouts[currentIndex + 1].status = "today";
-    return { cycleRefreshed: false };
+    return plan;
   }
   if (plan.week < (plan.cycleWeeks || 8)) {
-    activatePlanWeek(plan.week + 1);
-    return { cycleRefreshed: false };
+    activatePlanWeek(plan.week + 1, plan);
+    return plan;
   }
   const previousPlan = structuredClone(plan);
   const { plan: nextPlan } = await api("/api/plan/generate", {
@@ -1143,8 +1110,7 @@ async function advancePlanSchedule() {
     body: JSON.stringify({ profile: state.profile, cycleNumber: (plan.cycleNumber || 1) + 1 })
   });
   copySuggestedWeights(previousPlan, nextPlan);
-  state.plan = nextPlan;
-  return { cycleRefreshed: true };
+  return nextPlan;
 }
 
 async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note = "") {
@@ -1166,26 +1132,65 @@ async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note 
     pain: exercise.pain,
     painFlag: exercise.pain >= 5
   }));
+  const id = globalThis.crypto?.randomUUID?.() || Date.now() + "-" + Math.random();
+  const log = { id, createdAt: new Date().toISOString(), title: workout.title, phase: workout.phase, catalogId: workout.catalogId,
+    duration: Math.max(1, (Date.now() - state.workoutStartedAt) / 1000), entries, readiness, note, pending: true };
+  state.pending.push({id, planId: workout.catalogId ? null : state.plan?.id});
+  state.logs.push(log);
+  state.activeWorkout = null;
+  state.workoutStartedAt = null;
+  state.restTimer = null;
+  saveState();
+  modalRoot.innerHTML = "";
+  setScreen("progress");
+  if (!state.online) { toast("Записано на устройстве. Анализ после подключения."); return; }
+  await synchronizePending(false, id);
+}
+
+async function synchronizePending(interactive = false, showId = null) {
+  if (state.synchronizing || !state.pending.length || !state.online) return;
+  state.synchronizing = true;
   try {
-    const { analysis } = await api("/api/workout/analyze", { method: "POST", body: JSON.stringify({ entries, readiness, history: state.logs.slice(-12) }) });
-    applyProgressionToPlan(analysis);
-    const scheduleUpdate = await advancePlanSchedule();
-    state.analyses.push(analysis);
-    state.logs.push({ createdAt: new Date().toISOString(), title: workout.title, phase: workout.phase, duration: Math.max(60, (Date.now() - state.workoutStartedAt) / 1000), entries, readiness, note, analysisState: analysis.state, metrics: analysis.metrics });
-    state.activeWorkout = null;
-    state.workoutStartedAt = null;
-    state.restTimer = null;
-    saveState();
-    modalRoot.innerHTML = `<div class="modal-backdrop"><section class="bottom-sheet"><div class="sheet-handle"></div><p class="eyebrow">Анализ завершён</p><h2>${escapeHtml(analysis.headline)}</h2><p class="subtle">${escapeHtml(analysis.summary)}</p><span class="analysis-state">${scheduleUpdate.cycleRefreshed ? "Создан новый 8-недельный цикл" : "Double progression применена к плану"}</span><div class="analysis-metrics"><div><b>${analysis.metrics.completion}%</b><small>выполнено</small></div><div><b>${analysis.metrics.avgRpe}</b><small>средний RPE</small></div><div><b>${analysis.metrics.readiness}%</b><small>готовность</small></div></div><div class="instruction-box"><h3>Что меняем дальше</h3>${analysis.recommendations.slice(0,4).map((rec) => `<div class="history-row"><div><b>${escapeHtml(rec.name)}</b><small>${escapeHtml(rec.note)}</small></div><span class="trend-up">${escapeHtml(rec.action)}${rec.nextWeight ? ` · ${rec.nextWeight} ${escapeHtml(rec.unit)}` : ""}</span></div>`).join("")}</div><div class="safety-note">${escapeHtml(analysis.safety)}</div><button class="primary-button wide" style="margin-top:13px" data-action="analysis-done">Готово</button></section></div>`;
-  } catch (error) {
-    toast(error.message);
+    while (state.pending.length && state.online) {
+      const {id, planId} = state.pending[0];
+      const log = state.logs.find(row => row.id === id);
+      if (!log) { state.pending.shift(); saveState(); continue; }
+      const history = state.logs.slice(0, state.logs.indexOf(log)).filter(row => !row.pending).slice(-12);
+      const {analysis} = await api("/api/workout/analyze", {method:"POST",body:JSON.stringify({entries:log.entries,readiness:log.readiness,history})});
+      const beforeCycle = state.plan?.cycleNumber;
+      if (planId && planId === state.plan?.id) {
+        const workingPlan = structuredClone(state.plan);
+        applyProgressionToPlan(analysis, workingPlan);
+        state.plan = await advancePlanSchedule(workingPlan);
+      }
+      Object.assign(log, {pending:false, analysisState:analysis.state, metrics:analysis.metrics});
+      state.analyses.push(analysis);
+      state.pending.shift();
+      saveState();
+      $("#networkStatus").innerHTML = banner();
+      if (state.screen === "progress") render();
+      if (id === showId && state.screen === "progress") {
+        profileSheet("Анализ завершён", '<h3>'+escapeHtml(analysis.headline)+'</h3><p>'+escapeHtml(analysis.summary)+'</p>'
+          + (beforeCycle!==state.plan?.cycleNumber ? '<p>Создан новый 8-недельный цикл.</p>' : '')
+          + '<div class="analysis-metrics"><div><b>'+analysis.metrics.completion+'%</b><small>выполнено</small></div><div><b>'+analysis.metrics.avgRpe+'</b><small>средний RPE</small></div><div><b>'+analysis.metrics.readiness+'%</b><small>готовность</small></div></div>'
+          + '<h3>Что делать дальше</h3><ul class="v2-muscles">'+analysis.recommendations.map(rec=>'<li><b>'+escapeHtml(rec.name)+'</b> · '+escapeHtml(rec.action)+(rec.nextWeight ? ' · '+rec.nextWeight+' '+escapeHtml(rec.unit) : '')+'<p>'+escapeHtml(rec.note)+'</p></li>').join('')+'</ul><p class="safety-note">'+escapeHtml(analysis.safety)+'</p>');
+      }
+    }
+    if (interactive) toast("Анализ журнала обновлён");
+  } catch(error) {
+    if (interactive || showId) toast("Запись сохранена. Анализ не выполнен: "+error.message);
+  } finally {
+    state.synchronizing = false;
+    $("#networkStatus").innerHTML = banner();
   }
 }
 
 async function sendCoachMessage(text) {
   const message = text.trim();
   if (!message) return;
+  if (!state.online) return toast("Помощник доступен после подключения к сети");
   state.messages.push({ role: "user", text: message });
+  saveState();
   renderCoach();
   const messages = $("#messages");
   const typing = document.createElement("div");
@@ -1197,7 +1202,7 @@ async function sendCoachMessage(text) {
     const { reply } = await api("/api/coach", { method: "POST", body: JSON.stringify({ message, context: { profile: state.profile, plan: state.plan, latestAnalysis: state.analyses.at(-1) || null } }) });
     state.messages.push({ role: "ai", text: reply.text });
     saveState();
-    renderCoach();
+    if (state.screen === "coach") renderCoach();
   } catch (error) {
     typing.remove();
     toast(error.message);
@@ -1206,9 +1211,14 @@ async function sendCoachMessage(text) {
 
 function setScreen(screen) {
   state.screen = screen;
-  if (screen === "workout") initActiveWorkout();
+  if (screen === "workout") {
+    if (!state.activeWorkout && state.pending.some(x => x.planId)) {
+      state.screen = "plan"; render(); return toast("Анализ предыдущей тренировки ожидает подключения");
+    }
+    initActiveWorkout();
+  }
   render();
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({ top: 0, behavior: "instant" });
 }
 
 document.addEventListener("click", async (event) => {
@@ -1216,6 +1226,11 @@ document.addEventListener("click", async (event) => {
   if (!target) return;
 
   if (target.dataset.screen) return setScreen(target.dataset.screen);
+  if (target.dataset.v2TrainerFilter !== undefined) { state.filters.trainer = target.dataset.v2TrainerFilter; render(); return; }
+  if (target.dataset.v2ModeFilter !== undefined) { state.filters.mode = target.dataset.v2ModeFilter; render(); return; }
+  if (target.dataset.v2DetailTab) { state.detailTab = target.dataset.v2DetailTab; render(); $("[aria-pressed=true][data-v2-detail-tab]")?.focus(); return; }
+  if (target.dataset.v2Period) { state.period = target.dataset.v2Period; render(); $("[aria-pressed=true][data-v2-period]")?.focus(); return; }
+  if (target.dataset.v2Filter) { const [key,value] = target.dataset.v2Filter.split(":"); state.filterDraft[key] = value; render(); $("[aria-pressed=true][data-v2-filter='" + target.dataset.v2Filter + "']")?.focus(); return; }
   if (target.dataset.restPreset) {
     const input = $("#restSeconds");
     if (input) input.value = target.dataset.restPreset;
@@ -1274,8 +1289,9 @@ document.addEventListener("click", async (event) => {
     if (state.onboardingStep === 2 && !state.profileDraft.goal) return toast("Выбери основную цель");
     state.onboardingStep += 1; renderOnboarding(); return;
   }
+  if (target.dataset.onboarding === "cancel") { state.editingProfile = false; state.onboardingStep = 1; state.profileDraft = null; return setScreen("profile"); }
   if (target.dataset.onboarding === "back") { state.onboardingStep = Math.max(1, state.onboardingStep - 1); renderOnboarding(); return; }
-  if (target.dataset.onboarding === "finish") return finishOnboarding();
+  if (target.dataset.onboarding === "finish") { target.disabled = true; try { await finishOnboarding(); } finally { target.disabled = false; } return; }
 
   if (target.dataset.setDone !== undefined) {
     collectCurrentExercise();
@@ -1290,12 +1306,58 @@ document.addEventListener("click", async (event) => {
   }
 
   const action = target.dataset.action;
+  if (action === "go-profile") return setScreen("profile");
+  if (action === "go-catalog") return setScreen("catalog");
+  if (action === "go-progress") return setScreen("progress");
+  if (action === "go-coach") return setScreen("coach");
+  if (action === "go-trainers") { state.trainerBack = state.screen; return setScreen("trainers"); }
+  if (action === "trainer-select") { state.trainer = target.dataset.id; saveState(); render(); $('[data-action="trainer-select"][aria-pressed="true"]')?.focus(); return; }
+  if (action === "trainer-done" || action === "trainer-back") return setScreen(state.trainerBack || "home");
+  if (action === "go-filters") { state.filterDraft = {...state.filters}; return setScreen("filters"); }
+  if (action === "filters-reset") { state.filterDraft = {...state.filterDraft, muscle:"", difficulty:"", equipment:""}; render(); return; }
+  if (action === "filters-apply") { state.filters = {...state.filterDraft}; return setScreen("catalog"); }
+  if (action === "catalog-search") { state.showSearch = true; $("#catalogSearch").hidden = false; $("#catalogQuery").focus(); return; }
+  if (action === "search-clear") { state.filters.query = ""; $("#catalogQuery").value = ""; $("#catalogQuery").focus(); $("#catalogResults").innerHTML = catalogResults(state, exerciseMap()); return; }
+  if (action === "catalog-open") { state.selectedCard = target.dataset.id; state.detailTab = "overview"; return setScreen("detail"); }
+  if (action === "catalog-save") {
+    const id = target.dataset.id;
+    state.saved = state.saved.includes(id) ? state.saved.filter(x => x !== id) : [...state.saved,id];
+    saveState(); render(); $(`[data-action="catalog-save"][data-id="${id}"]`)?.focus(); return;
+  }
+  if (action === "catalog-start") {
+    const card = currentCard();
+    if (!card || (state.activeWorkout && state.activeWorkout.catalogId !== card.id)) return;
+    try { initActiveWorkout(catalogWorkout(card, exerciseMap())); return setScreen("workout"); }
+    catch(error) { return toast(error.message); }
+  }
+  if (action === "profile-info") return profileSheet("Мои данные", '<p>Рост: '+escapeHtml(state.profile.height)+' см · Вес: '+escapeHtml(state.profile.weight)+' кг</p><p>Тренировок: '+escapeHtml(state.profile.daysPerWeek)+' в неделю · '+escapeHtml(state.profile.duration)+' мин</p><button class="secondary-button" data-action="profile-edit">Редактировать</button>');
+  if (action === "profile-goals") return profileSheet("Цели", '<p>'+escapeHtml(state.plan?.goalLabel || "Цель в профиле")+'</p><button class="secondary-button" data-action="profile-edit">Изменить цель и расписание</button>');
+  if (action === "profile-edit") {
+    if (state.activeWorkout || state.pending.length) return toast("Сначала заверши активную тренировку и анализ журнала");
+    state.editingProfile = true; state.profileDraft = structuredClone(state.profile);
+    state.onboardingStep = 1; modalRoot.innerHTML=""; renderOnboarding(); return;
+  }
+  if (action === "profile-about") return openProfile();
+  if (action === "profile-settings") return profileSettings();
+  if (action === "cache-catalog") return cacheCatalog(target);
+  if (action === "sync-pending") return synchronizePending(true);
+  if (action === "retry-plan") { try { await ensureCurrentPlanSchema(); render(); } catch(error) { toast(error.message); } return; }
+  if (action === "rest-pause") {
+    if (!state.restTimer || !restRemainingSeconds()) return;
+    if (state.restTimer.pausedMs != null) {
+      state.restTimer.until = Date.now() + state.restTimer.pausedMs;
+      delete state.restTimer.pausedMs;
+    } else state.restTimer.pausedMs = Math.max(0, state.restTimer.until - Date.now());
+    saveState(); renderWorkout(); return;
+  }
   if (action === "open-replacement") return openReplacement();
   if (action === "edit-rest") return openRestEditor();
   if (action === "save-rest") return saveRestEditor();
   if (action === "rest-add") {
     if (!state.restTimer) return;
-    state.restTimer.until = Math.max(Date.now(), Number(state.restTimer.until) || Date.now()) + 15_000;
+    state.restTimer.duration = Math.max(restRemainingSeconds(), state.restTimer.duration) + 15;
+    if (state.restTimer.pausedMs != null) state.restTimer.pausedMs += 15_000;
+    else state.restTimer.until = Math.max(Date.now(), Number(state.restTimer.until) || Date.now()) + 15_000;
     state.restTimer.notified = false;
     saveState();
     renderWorkout();
@@ -1327,7 +1389,7 @@ document.addEventListener("click", async (event) => {
     renderWorkout();
     return;
   }
-  if (action === "exit-workout") { collectCurrentExercise(); saveState(); return setScreen("plan"); }
+  if (action === "exit-workout") { collectCurrentExercise(); saveState(); if (state.activeWorkout?.catalogId) { state.selectedCard = state.activeWorkout.catalogId; return setScreen("detail"); } return setScreen("plan"); }
   if (action === "home") return setScreen("home");
   if (action === "profile") return openProfile();
   if (action === "run-app-audit") {
@@ -1352,7 +1414,8 @@ document.addEventListener("click", async (event) => {
   if (action === "next-exercise") { collectCurrentExercise(); clearRestTimer({ persist: false }); if (state.workoutIndex < state.activeWorkout.exercises.length - 1) { state.workoutIndex += 1; saveState(); renderWorkout(); } else { saveState(); openReadinessCheck(); } return; }
   if (action === "submit-readiness") { const readiness = { sleep: Number($("#sleepScore")?.value || 7), energy: Number($("#energyScore")?.value || 7), mood: Number($("#moodScore")?.value || 8) }; const note = $("#workoutNote")?.value.trim() || ""; target.disabled = true; target.textContent = "Анализирую…"; await finishWorkout(readiness, note); return; }
   if (action === "analysis-done") { modalRoot.innerHTML = ""; setScreen("progress"); return; }
-  if (action === "reset-app") { localStorage.removeItem("forma-ai-state"); location.reload(); return; }
+  if (action === "reset-app") return profileSheet("Сбросить данные?", '<p>Локальный профиль, план и журнал будут удалены.</p><button class="secondary-button" data-action="confirm-reset">Удалить локальные данные</button>');
+  if (action === "confirm-reset") { state.resetting = true; clearTimeout(saveStateTimer); localStorage.removeItem("forma-ai-state"); window.location.replace("/?reset"); return; }
   if (action === "install") {
     if (state.deferredInstall) { state.deferredInstall.prompt(); await state.deferredInstall.userChoice; state.deferredInstall = null; }
     else toast("На iPhone: Поделиться → На экран «Домой»");
@@ -1362,6 +1425,11 @@ document.addEventListener("click", async (event) => {
 });
 
 document.addEventListener("input", (event) => {
+  if (event.target.id === "catalogQuery") {
+    state.filters.query = event.target.value;
+    $("#catalogResults").innerHTML = catalogResults(state, exerciseMap());
+    return;
+  }
   if (state.screen !== "workout" || !state.activeWorkout) return;
   const exercise = state.activeWorkout.exercises[state.workoutIndex];
   if (event.target.dataset?.setWeight !== undefined) {
@@ -1376,6 +1444,7 @@ document.addEventListener("input", (event) => {
 });
 
 document.addEventListener("change", (event) => {
+  if (event.target.id === "formaTheme") { state.theme = event.target.value; applyTheme(); saveState(); return; }
   if (state.screen !== "workout" || !state.activeWorkout) return;
   const exercise = state.activeWorkout.exercises[state.workoutIndex];
   if (event.target.id === "rpe") {
@@ -1390,6 +1459,7 @@ document.addEventListener("change", (event) => {
 });
 
 document.addEventListener("submit", (event) => {
+  if (event.target.id === "catalogSearch") { event.preventDefault(); return; }
   if (event.target.id !== "coachForm") return;
   event.preventDefault();
   const input = $("#coachInput");
@@ -1399,12 +1469,13 @@ document.addEventListener("submit", (event) => {
 });
 
 window.addEventListener("pagehide", () => {
+  if (state.resetting) return;
   if (state.screen === "workout" && state.activeWorkout) collectCurrentExercise();
   saveState();
 });
 
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState !== "hidden") return;
+  if (document.visibilityState !== "hidden" || state.resetting) return;
   if (state.screen === "workout" && state.activeWorkout) collectCurrentExercise();
   saveState();
 });
@@ -1423,25 +1494,72 @@ async function ensureCurrentPlanSchema() {
   const { plan } = await api("/api/plan/generate", { method: "POST", body: JSON.stringify({ profile: state.profile, cycleNumber: previous?.cycleNumber || 1 }) });
   if (previous) copySuggestedWeights(previous, plan);
   state.plan = plan;
-  state.activeWorkout = null;
-  state.workoutStartedAt = null;
-  state.restTimer = null;
+  if (!state.activeWorkout?.catalogId) { state.activeWorkout = null; state.workoutStartedAt = null; state.restTimer = null; }
   saveState();
 }
 
+function applyTheme() {
+  document.documentElement.dataset.theme = state.theme;
+  const light = state.theme === "light" || (state.theme === "system" && matchMedia("(prefers-color-scheme: light)").matches);
+  $('meta[name="theme-color"]').content = light ? "#F5F3F0" : "#0B0D11";
+}
+matchMedia("(prefers-color-scheme: light)").addEventListener("change", applyTheme);
+
+function profileSheet(title, content) {
+  modalRoot.innerHTML = '<div class="modal-backdrop" data-close-modal><section class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="profileDialogTitle"><div class="sheet-handle"></div><div class="sheet-head"><h2 id="profileDialogTitle">'+escapeHtml(title)+'</h2><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>'+content+'</section></div>';
+  $(".close-button", modalRoot)?.focus();
+}
+
+function profileSettings() {
+  const names = {dark:"Тёмная",light:"Светлая",system:"Системная"};
+  profileSheet("Настройки", '<label class="field">Тема<select id="formaTheme">'+Object.entries(names).map(([id,label])=>'<option value="'+id+'" '+(state.theme===id?'selected':'')+'>'+label+'</option>').join('')+'</select></label>'
+    +'<button class="secondary-button wide" data-action="install">Установить приложение</button>'
+    +'<button class="secondary-button wide" data-action="cache-catalog" '+(!state.online?'disabled':'')+'>Скачать все 200 обложек для офлайна</button><p class="subtle" id="cacheStatus" role="status">Сохранённые данные и каталог доступны после загрузки. Все обложки: около 9 МБ.</p>');
+}
+
+async function cacheCatalog(button) {
+  const status = $("#cacheStatus");
+  if (!navigator.serviceWorker?.controller) { status.textContent = "Сначала обнови страницу, чтобы включить кеш."; return; }
+  button.disabled = true;
+  status.textContent = "Кеш подготавливается…";
+  const port = new MessageChannel();
+  let timer;
+  function stop(message) { clearTimeout(timer); port.port1.close(); status.textContent = message; button.disabled = false; }
+  port.port1.onmessage = ({data}) => {
+    if (data.error) return stop("Не удалось: "+data.error);
+    if (data.done) return stop("Офлайн готов: 200 из 200 обложек.");
+    status.textContent = "Сохранено "+data.count+" / 200";
+  };
+  timer = setTimeout(()=>stop("Не удалось завершить загрузку вовремя. Повтори, уже сохранённые обложки не скачаются снова."), 120000);
+  navigator.serviceWorker.controller.postMessage({type:"WARM_CATALOG"}, [port.port2]);
+}
+
+window.addEventListener("offline", () => { state.online = false; $("#networkStatus").innerHTML = banner(); });
+window.addEventListener("online", () => {
+  state.online = true; $("#networkStatus").innerHTML = banner();
+  void synchronizePending();
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && modalRoot.querySelector(".modal-backdrop")) modalRoot.innerHTML = "";
+});
+
 async function boot() {
   loadState();
-  try {
-    const [config, library] = await Promise.all([api("/api/config"), api("/api/exercises")]);
-    state.config = config;
-    state.exercises = library.exercises;
-    await ensureCurrentPlanSchema();
-  } catch (error) {
-    console.warn(error);
-  }
+  applyTheme();
+  const staticJson = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
+  const [catalog, library, config] = await Promise.allSettled([
+    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json"), api("/api/config")
+  ]);
+  if (catalog.status === "fulfilled") state.catalog = catalog.value.cards;
+  if (library.status === "fulfilled") state.exercises = library.value.exercises;
+  else if (state.online) state.exercises = (await api("/api/exercises").catch(()=>({}))).exercises || [];
+  if (config.status === "fulfilled") state.config = config.value;
+  if (state.online && !state.pending.length) await ensureCurrentPlanSchema().catch(console.warn);
   if (state.profile) $("#avatarText").textContent = (state.profile.name || "И").trim().charAt(0).toUpperCase();
   render();
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(console.warn);
+  void synchronizePending();
 }
 
 boot();
