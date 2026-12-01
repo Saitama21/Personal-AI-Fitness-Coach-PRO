@@ -61,6 +61,8 @@ export function trainersView(s) {
 
 export function catalogView(s, library) {
   return '<section class="v2-page">'+header('Тренировки','',ico('Поиск','catalog-search','search')+ico('Фильтры','go-filters','filter'))
+   +'<button class="secondary-button" data-action="go-exercise-library">Каталог упражнений</button>'
+   +(s.filters.exerciseId ? '<button class="text-button" data-action="clear-workout-exercise">Сбросить: '+esc(library.get(s.filters.exerciseId)?.name || 'упражнение')+' ×</button>' : '')
    +'<form id="catalogSearch" class="v2-search" '+(s.showSearch||s.filters.query?'':'hidden')+'><label for="catalogQuery" class="v2-sr">Поиск тренировок</label><input type="search" id="catalogQuery" placeholder="Тренировка или упражнение" value="'+esc(s.filters.query)+'"><button class="v2-ico" data-action="search-clear" type="button" aria-label="Очистить поиск">×</button></form>'
    +'<div class="v2-chips" aria-label="Тренеры">'+chip('Все','v2-trainer-filter','',s.filters.trainer)+Object.entries(trainers).map(([id,name])=>chip(name,'v2-trainer-filter',id,s.filters.trainer)).join('')+'</div>'
    +'<div class="v2-chips" aria-label="Вид тренировок">'+[['','Любые'],['strength','Силовые'],['bodyweight','Свой вес'],['saved','Избранное']].map(([id,name])=>chip(name,'v2-mode-filter',id,s.filters.mode)).join('')+'</div>'

@@ -9,7 +9,7 @@
   },
   "scripts": {
     "start": "node server.js",
-    "build": "node scripts/catalog-index.mjs",
-    "check": "node scripts/catalog-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js"
+    "build": "node scripts/catalog-index.mjs && node scripts/exercise-card-index.mjs",
+    "check": "node scripts/catalog-index.mjs --check && node scripts/exercise-card-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js"
   }
 }

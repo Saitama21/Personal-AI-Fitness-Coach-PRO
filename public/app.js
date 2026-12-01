@@ -1,3 +1,5 @@
+import { exerciseFilters } from "./exercise-cards.js";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js";
 import { defaultFilters, catalogWorkout } from "./catalog.js";
 import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js";
 import { addSetLog, removeLastSetLog } from "./workout-state.js";
@@ -33,6 +35,8 @@ const state = {
   profile: null,
   plan: null,
   exercises: [],
+  exerciseCards: [],
+  exerciseCardFilters: exerciseFilters(),
   activeWorkout: null,
   workoutIndex: 0,
   workoutStartedAt: null,
@@ -487,7 +491,7 @@ function render() {
   const focused = ["workout","filters","detail","trainers"].includes(state.screen);
   $(".bottom-nav").hidden = focused;
   $("#app").classList.toggle("workout-mode", focused);
-  const main = ({plan:"home",coach:"profile"})[state.screen] || state.screen;
+  const main = ({plan:"home",coach:"profile",exerciseLibrary:"catalog"})[state.screen] || state.screen;
   $$(".nav-item").forEach(button => {
     const pressed = button.dataset.screen === main;
     button.classList.toggle("active", pressed);
@@ -497,6 +501,7 @@ function render() {
   const library = exerciseMap();
   if (state.screen === "home") root.innerHTML = homeView(state, getTodayWorkout(), library);
   if (state.screen === "catalog") root.innerHTML = catalogView(state, library);
+  if (state.screen === "exerciseLibrary") root.innerHTML = exerciseLibraryView(state.exerciseCards,state.exerciseCardFilters);
   if (state.screen === "filters") root.innerHTML = filtersView(state, library);
   if (state.screen === "detail") root.innerHTML = detailView(state, currentCard(), library);
   if (state.screen === "trainers") root.innerHTML = trainersView(state);
@@ -725,6 +730,15 @@ function renderCoach() {
 }
 
 function openExercise(id) {
+  const card = state.exerciseCards.find(c=>c.id===id);
+  if (card) {
+    const active = document.activeElement;
+    modalRoot.innerHTML = exerciseCardView(card,state.screen==="workout",state.catalog.filter(c=>c.exercises.some(e=>e.exerciseId===id)).length,state.exercises.find(e=>e.id===id));
+    modalRoot.dataset.exerciseDialog = id;
+    modalRoot.querySelector(".close-button")?.focus();
+    modalRoot.restoreFocus = active;
+    return;
+  }
   const exercise = state.exercises.find((item) => item.id === id);
   if (!exercise) return;
   const muscleGroups = exercise.muscleGroups?.length ? exercise.muscleGroups : [exercise.muscle];
@@ -955,7 +969,7 @@ async function runFullAppAudit() {
           modal: "technique",
           exerciseId: exercise.id
         }, modalRoot));
-        modalRoot.innerHTML = "";
+        closeAppModal();
       }
     }
 
@@ -1241,7 +1255,7 @@ document.addEventListener("click", async (event) => {
   if (target.dataset.replacementId) return applySessionReplacement(target.dataset.replacementId);
   if (target.dataset.exercise) return openExercise(target.dataset.exercise);
   if (target.hasAttribute("data-close-modal")) {
-    if (event.target === target || target.matches("button")) modalRoot.innerHTML = "";
+    if (event.target === target || target.matches("button")) closeAppModal();
     return;
   }
   if (target.dataset.goal) {
@@ -1310,6 +1324,10 @@ document.addEventListener("click", async (event) => {
   const action = target.dataset.action;
   if (action === "go-profile") return setScreen("profile");
   if (action === "go-catalog") return setScreen("catalog");
+  if (action === "go-exercise-library") return setScreen("exerciseLibrary");
+  if (action === "exercise-filters-reset") { state.exerciseCardFilters = exerciseFilters(); render(); $("#exerciseCardSearch")?.focus(); return; }
+  if (action === "workouts-by-exercise") { state.filters = {...defaultFilters(),exerciseId:target.dataset.id}; closeAppModal(); return setScreen("catalog"); }
+  if (action === "clear-workout-exercise") { state.filters.exerciseId=""; render(); return; }
   if (action === "go-progress") return setScreen("progress");
   if (action === "go-coach") return setScreen("coach");
   if (action === "go-trainers") { state.trainerBack = state.screen; return setScreen("trainers"); }
@@ -1427,6 +1445,11 @@ document.addEventListener("click", async (event) => {
 });
 
 document.addEventListener("input", (event) => {
+  if (event.target.id === "exerciseCardSearch") {
+    state.exerciseCardFilters.query=event.target.value;
+    $("#exerciseCardResults").innerHTML=exerciseResults(state.exerciseCards,state.exerciseCardFilters);
+    return;
+  }
   if (event.target.id === "catalogQuery") {
     state.filters.query = event.target.value;
     $("#catalogResults").innerHTML = catalogResults(state, exerciseMap());
@@ -1446,6 +1469,11 @@ document.addEventListener("input", (event) => {
 });
 
 document.addEventListener("change", (event) => {
+  if (event.target.dataset.exerciseFacet) {
+    state.exerciseCardFilters[event.target.dataset.exerciseFacet]=event.target.value;
+    $("#exerciseCardResults").innerHTML=exerciseResults(state.exerciseCards,state.exerciseCardFilters);
+    return;
+  }
   if (event.target.id === "formaTheme") { state.theme = event.target.value; applyTheme(); saveState(); return; }
   if (state.screen !== "workout" || !state.activeWorkout) return;
   const exercise = state.activeWorkout.exercises[state.workoutIndex];
@@ -1542,17 +1570,32 @@ window.addEventListener("online", () => {
   void synchronizePending();
 });
 
+function closeAppModal(){
+  const focus=modalRoot.restoreFocus;
+  modalRoot.innerHTML="";
+  delete modalRoot.dataset.exerciseDialog;
+  modalRoot.restoreFocus=null;
+  if(focus?.isConnected)focus.focus();
+}
+
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape" && modalRoot.querySelector(".modal-backdrop")) modalRoot.innerHTML = "";
+  if (event.key === "Escape" && modalRoot.querySelector(".modal-backdrop")) closeAppModal();
+  if (event.key !== "Tab" || !modalRoot.dataset.exerciseDialog) return;
+  const buttons=$$("button:not([disabled])",modalRoot);
+  if(!buttons.length)return;
+  const first=buttons[0],last=buttons.at(-1);
+  if(event.shiftKey && document.activeElement===first){event.preventDefault();last.focus();}
+  else if(!event.shiftKey && document.activeElement===last){event.preventDefault();first.focus();}
 });
 
 async function boot() {
   loadState();
   applyTheme();
   const staticJson = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
-  const [catalog, library, config] = await Promise.allSettled([
-    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json"), api("/api/config")
+  const [catalog, library, config, cards] = await Promise.allSettled([
+    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json"), api("/api/config"), staticJson("/data/exercise-cards.json")
   ]);
+  if (cards.status === "fulfilled") state.exerciseCards = cards.value.cards;
   if (catalog.status === "fulfilled") state.catalog = catalog.value.cards;
   if (library.status === "fulfilled") state.exercises = library.value.exercises;
   else if (state.online) state.exercises = (await api("/api/exercises").catch(()=>({}))).exercises || [];

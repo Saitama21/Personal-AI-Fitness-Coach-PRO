@@ -1,0 +1,40 @@
+
+> forma-ai-mobile@2.0.0-preview.1 check
+> node scripts/catalog-index.mjs --check && node scripts/exercise-card-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js
+
+PASS 200 IDs, 200 unique original WebP hashes, record hashes, exercise links; #119 flagged
+PASS exercise cards: 80 text records, 48 matching reviewed WebPs, 32 image review entries.
+✔ 200 catalog records and approved review marker (7.514611ms)
+✔ applies facets independently and combines with normalized search (14.754186ms)
+✔ converts all workout prescriptions without losing repetitions, time, rest or side (6.096534ms)
+✔ keeps existing exercise IDs and leaves prescriptions and older fields outside the editorial schema (2.394615ms)
+✔ combines equipment, muscle, level, trainer and Russian search without false positives (6.82133ms)
+✔ links exact exercise IDs to real workouts, not their title or cover (0.717546ms)
+✔ generates a mobile-ready weekly plan (15.525632ms)
+✔ progresses load after an easy complete workout (0.749713ms)
+✔ reduces load when pain is reported (0.609477ms)
+✔ does not increase load without evidence of top-range reps (0.401481ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 146.877224
+PASS Safari-independent dock contract protected
+
+Exercise cards browser test:
+PASS 320 dark search, combined facets, long card scrolling, text-only state, photo, exact workout link
+PASS 393 light search, combined facets, long card scrolling, text-only state, photo, exact workout link
+PASS 402 dark search, combined facets, long card scrolling, text-only state, photo, exact workout link + offline photo
+PASS 430 dark search, combined facets, long card scrolling, text-only state, photo, exact workout link
+
+Full FORMA-003 browser regression:
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 320 740 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 430 932 dark
+PASS all 200 cached offline and #119 loads; offline log queues and syncs once; online plan progresses; fresh onboarding, no JS page errors

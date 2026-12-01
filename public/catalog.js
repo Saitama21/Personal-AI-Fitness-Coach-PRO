@@ -28,6 +28,7 @@ const normalize = value => String(value ?? '').toLocaleLowerCase('ru-RU').replac
 export function filterCatalog(cards, filters, library) {
   const query = normalize(filters.query).split(/\s+/u).filter(Boolean);
   return cards.filter(card => {
+    if (filters.exerciseId && !card.exercises.some(e=>e.exerciseId===filters.exerciseId)) return false;
     if (filters.trainer && card.trainerId !== filters.trainer) return false;
     if (filters.difficulty && card.difficulty !== filters.difficulty) return false;
     if (filters.muscle && !card.muscleGroups.some(name => muscles[filters.muscle]?.[1].test(name))) return false;

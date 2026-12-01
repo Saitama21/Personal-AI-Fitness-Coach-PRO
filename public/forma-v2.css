@@ -197,3 +197,17 @@ progress::-moz-progress-bar {background:var(--orange);border-radius:99px}
 .bottom-nav .nav-item {min-width:0;min-height:44px;background:none;border:0;color:var(--muted);font-size:11px;padding:3px;gap:3px;border-radius:11px}
 .bottom-nav .nav-item.active {color:var(--accent-text);background:var(--green-soft)}
 .bottom-nav .nav-item svg {stroke:currentColor;width:21px;height:21px}
+
+/* Details are a real sheet, not part of the photo. Keep long names readable at 320px. */
+.exercise-data-card { overflow-wrap:anywhere; }
+.exercise-data-card figure { margin:12px 0; }
+.exercise-data-card figure img { height:auto; aspect-ratio:3/2; border-radius:12px; }
+.exercise-data-card figcaption { color:var(--muted); font-size:13px; padding-top:5px; }
+.exercise-data-card .sheet-head>div { min-width:0; }
+.exercise-data-card h2 { font-size:clamp(20px,6vw,29px); margin:0; }
+.exercise-data-card p,.exercise-data-steps { line-height:1.45; }
+.exercise-data-facts { background:var(--surface-strong); border:1px solid var(--line); border-radius:12px; padding:10px; display:grid; gap:8px; }
+.exercise-data-facts dt { font-size:12px; color:var(--muted); }
+.exercise-data-facts dd { margin:2px 0 0; }
+.exercise-data-steps { padding-left:22px; }
+.exercise-data-steps li { padding:3px 0; }
