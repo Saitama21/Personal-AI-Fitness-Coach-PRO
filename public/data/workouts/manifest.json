@@ -611,8 +611,8 @@
       "record": "/data/workouts/diana-gym-posture-core-advanced.json",
       "recordSha256": "13dd457436a7d57eee043bfb54b42dd69510de1772f038d762c0329c1b601b49",
       "cover": "/assets/workouts/diana-gym-posture-core-advanced.webp",
-      "coverSha256": "9cd137d0dab159808970c5761f8fe82d05d092cc5a32644d904c75f14df65f41",
-      "coverBytes": 42076,
+      "coverSha256": "28f50fcb135e3ca6cee9a479041902f5abf6735d8fb5e4f5f29577f12c6a7ab6",
+      "coverBytes": 37070,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -749,7 +749,7 @@
         "Верх спины"
       ],
       "record": "/data/workouts/diana-gym-shoulder-press-rear.json",
-      "recordSha256": "0648acba531e70b96beda793f7e2fea036d11089b802b6ae46af1fe7fe8fd9c6",
+      "recordSha256": "49d853605c696f0c1dff1f3a23a7dbe3e159f40e01779dc86674cbd1865e0c2e",
       "cover": "/assets/workouts/diana-gym-shoulder-press-rear.webp",
       "coverSha256": "82a87e62d4553bb950685a717fea5edc358a6c9200c38b68b36f24ae0cc09725",
       "coverBytes": 51772,
@@ -1200,8 +1200,8 @@
       "record": "/data/workouts/diana-home-glute-mat-stability.json",
       "recordSha256": "4f9ae8b25bf1596485425e658648ff7148b5f7eb199660ee25585ab4ed7a1c42",
       "cover": "/assets/workouts/diana-home-glute-mat-stability.webp",
-      "coverSha256": "448b4c8d3f348ea09fa1ef2ec7a3a370b372284cfdcd6b29268ba7f59a5fcddc",
-      "coverBytes": 39706,
+      "coverSha256": "8284e30df51439e3209c16f9d7c2843397413841b9f9b5c1e29f8f1b8b803e11",
+      "coverBytes": 36412,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1339,8 +1339,8 @@
       "record": "/data/workouts/diana-home-lowload-triceps-core.json",
       "recordSha256": "3ee358be33ece6e8058d43a8b9ea158aa8800a69bfb4874dd340fff7a757af18",
       "cover": "/assets/workouts/diana-home-lowload-triceps-core.webp",
-      "coverSha256": "5a67d0202e1caf7bd6bcd7430a5e6048a2ea8e28f5e1df6d905989a4d75a2846",
-      "coverBytes": 26616,
+      "coverSha256": "56da29b8984dfb0b76efee8524eeb6f14ae8dd53fcaee9dd37e69548b8f63859",
+      "coverBytes": 26968,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1476,8 +1476,8 @@
       "record": "/data/workouts/diana-home-scapula-hip-mat.json",
       "recordSha256": "6fb6b8d23805fba063982fa8da67eb2c0da6a04bb7a28c054084fba4375077c6",
       "cover": "/assets/workouts/diana-home-scapula-hip-mat.webp",
-      "coverSha256": "ea1aa2155428c7df5e4d01f1d6fab6cf20eed75e61e72ec01bff73373f8dbf7b",
-      "coverBytes": 27692,
+      "coverSha256": "c73bceea966b9b8eb9db1cf32a6ffd78e6a5d2d3ad87cbe6b6451e84d9464698",
+      "coverBytes": 29556,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1493,8 +1493,8 @@
       "record": "/data/workouts/diana-home-scapula-stability.json",
       "recordSha256": "0f580c1a78c72808c4c93177992538ef0013497f40b35e6d4fb9d41c97292830",
       "cover": "/assets/workouts/diana-home-scapula-stability.webp",
-      "coverSha256": "d1fd948e605459e31409efee47ed7488c633667c5d09c38d5e9e0973ec1e6d5b",
-      "coverBytes": 28794,
+      "coverSha256": "308c59b38648d9c1f53e3d9ac2d3a2238b590d541ea97b7e376ce37d0b689ffa",
+      "coverBytes": 30118,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -1784,8 +1784,8 @@
       "record": "/data/workouts/ivan-gym-arms-strength.json",
       "recordSha256": "8fc67d2159bd326f924e4c104a56e849c287c90a3fff419a2b687460365029cd",
       "cover": "/assets/workouts/ivan-gym-arms-strength.webp",
-      "coverSha256": "e3f911659390b8851ab8745502860c783809b25ce1aa8865677e03539a60feb3",
-      "coverBytes": 34412,
+      "coverSha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
+      "coverBytes": 35458,
       "coverWidth": 1200,
       "coverHeight": 800
     },
@@ -2354,7 +2354,7 @@
         "Трицепс"
       ],
       "record": "/data/workouts/ivan-gym-press-and-posture.json",
-      "recordSha256": "8b7c1f6be0a58724bbe0e5f30bf128ce6218708101d866601aa4286d36d59d94",
+      "recordSha256": "5c0e353b77f9230157ff6af5ef052bff73df58b180d85ba3d498009e65502586",
       "cover": "/assets/workouts/ivan-gym-press-and-posture.webp",
       "coverSha256": "2d28c3f5dc6fd387f7ab50c98274c749727ca114e2a69bf5ec7d0c1a65767f75",
       "coverBytes": 41652,
