@@ -1,0 +1,69 @@
+{
+  "id": "diana-gym-full-body-machine",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Всё тело: знакомство с тренажёрами",
+  "description": "Жим ногами, жим от груди, верхняя тяга и dead bug.",
+  "difficulty": "beginner",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "chest_press_machine",
+    "lat_pulldown_machine",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Сначала настрой сиденье и упоры без нагрузки. В жиме ногами не отрывай таз от спинки.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-full-body-machine.webp",
+    "alt": "Диана выполняет верхнюю тягу в тренажёре",
+    "exerciseId": "lat_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "dead_bug",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-push-shoulder-triceps",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Домашний жим: плечи и трицепс",
+  "description": "Жим стоя, узкие отжимания и разгибание гантели над головой.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Дельты",
+    "Трицепс",
+    "Грудные"
+  ],
+  "safety": [
+    "В жиме сохраняй рёбра над тазом. Не дожимай вес за счёт прогиба в спине.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-push-shoulder-triceps.webp",
+    "alt": "Иван выполняет двусторонний жим гантелей стоя",
+    "exerciseId": "standing_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "standing_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 3,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}
