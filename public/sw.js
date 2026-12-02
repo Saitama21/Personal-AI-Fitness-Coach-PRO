@@ -1,6 +1,6 @@
-const CACHE = "forma-ai-v2-liquid-glass-2";
+const CACHE = "forma-ai-v2-liquid-glass-3";
 const SHELL = [
- "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-2", "/catalog.js", "/coach-safety.js", "/coach-local.js", "/coach-adaptation.js", "/profile-edit.js", "/engine/plan-engine.js", "/engine/program-rules.js", "/forma-v2.js?v=glass-2",
+ "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-3", "/catalog.js", "/coach-safety.js?v=glass-3", "/coach-local.js", "/coach-adaptation.js", "/profile-edit.js", "/engine/plan-engine.js", "/engine/program-rules.js", "/forma-v2.js?v=glass-2",
  "/exercise-cards.js?v=glass-1", "/exercise-cards-view.js?v=glass-2", "/data/exercise-cards.json?v=glass-1", "/diagnostics.js?v=glass-1", "/workout-state.js?v=glass-2", "/liquid-glass.css?v=glass-2", "/glass-metrics.js?v=glass-2", "/glass-views.js?v=glass-2", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png",
  "/data/catalog-v2.json", "/data/exercises-v2.json?v=glass-1", "/assets/trainers/diana.webp", "/assets/trainers/ivan.webp",
  "/assets/workout-pilots/diana-core-bridge.webp", "/assets/workout-pilots/ivan-chest-incline.webp"

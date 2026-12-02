@@ -1,4 +1,4 @@
-import { emergencyCoachReply } from "./coach-safety.js";
+import { emergencyCoachReply } from "./coach-safety.js?v=glass-3";
 import { localCoachReply } from "./coach-local.js";
 import { dumbbellRestriction, previewDumbbellAdaptation, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, equipmentNames, sexNames } from "./profile-edit.js";
@@ -54,7 +54,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я буду менять план по фактическим весам, повторениям и самочувствию. Что нужно скорректировать?" }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.2" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.3" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -1777,7 +1777,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=async({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-2")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-3")return;
     for(const key of await caches.keys()) {
       if(key.startsWith("forma-ai-")&&key!==data.cache)await caches.delete(key);
     }

@@ -29,6 +29,38 @@ test("negated symptoms and knee pain do not impersonate chest pain",()=>{
   }
   assert.match(emergencyCoachReply("Если появится боль в груди, что делать?").text,/^Если/);
 });
+test("P0 mobile follow-up: colloquial compression, burning and breathing variants",async()=>{
+  for(const [message,start] of [
+    ["После подхода сжало грудь, кружится голова. Что делать?",/^Немедленно/],
+    ["После тренировки в грудной клетке жжёт",/^Немедленно/],
+    ["Після підходу здавило груди і паморочиться голова",/^Негайно/],
+    ["После подхода не могу нормально дышать, что делать?",/^Немедленно/],
+    ["У грудній клітці пече",/^Негайно/],
+    ["Не можу вільно вдихнути після тренування",/^Негайно/],
+    ["After my set my chest feels tight",/^Stop/],
+    ["I can’t catch my breath",/^Stop/],
+    ["Нет боли в груди и задыхаюсь",/^Немедленно/],
+    ["Боль в груди отсутствует, но не могу свободно вдохнуть",/^Немедленно/],
+    ["Немає болю в грудях, але мені важко дихати",/^Негайно/]
+  ]){
+    for(const reply of [emergencyCoachReply(message),await coachReply({message})]){
+      assert.equal(reply?.emergency,true,message);
+      assert.match(reply.text,start);
+      assert.match(reply.text,/103.*112/);
+      assert.match(reply.text,/не садитесь за руль|не сідайте за кермо|do not drive/i);
+      assert.doesNotMatch(reply.text,/замен|заміни|substitut|alternate exercise|повторен/i);
+    }
+  }
+  for(const message of [
+    "В грудной клетке не жжёт",
+    "Груди не болять, дихаю нормально",
+    "Боли в грудной клетке нет",
+    "Нет резкой боли в груди. Только устали ноги.",
+    "После кардио дышу чаще, но могу разговаривать.",
+    "После жима жжёт в грудных мышцах. В груди боли нет.",
+    "No chest tightness. Breathing faster after a set, but can talk normally."
+  ]) assert.equal(emergencyCoachReply(message),null,message);
+});
 const profile={name:"Диана",age:30,height:170,weight:60,sex:"female",goal:"muscle",focus:"balanced",level:"beginner",daysPerWeek:3,duration:45,trainingDays:[0,2,4],trainingLocation:"gym",equipment:["bodyweight","dumbbells","barbell","machine","bench","rack","cable"]};
 
 test("adaptation preview is non-destructive, preserves week and finished work, only offers compatible <=5 kg",()=>{

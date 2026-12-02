@@ -1,17 +1,19 @@
 // Emergency triage is deterministic and runs before ordinary coaching or any network request.
-const chest=String.raw`(?:груд[іиюь]|грудях|грудин[аеиу]|грудиною|грудиной|грудн(?:ой|ій|ую) кл[еі]тк[еиуі])`;
-const pain=String.raw`(?:бол[ьию]|болит|болить|боли[тл][аи]?|біл[ьію]|забол[еі]л[аои]?|тисне|стиск[а-яіїє]*|сдав[а-я]*|давит|давлени[ея]|тиск|тяжесть|важкість|дискомфорт|жжен[иея]+|печ[еі]|печіння|колет|закололо|пече|сжима[а-я]*)`;
+const chest=String.raw`(?:груд[іиюь]|грудях|грудин[аеиу]|грудиною|грудиной|грудн(?:ая|ой|ій|ую|ої|а) (?:клетк[аеуи]|клітц[іи]|клітк[аиу]))`;
+const pain=String.raw`(?:бол[ьию]|болит|болить|боли[тл][аи]?|біл[ьію]|забол[еі]л[аои]?|тисне|стиск[а-яіїє]*|сдав[а-я]*|давит|давлени[ея]|тиск|тяжесть|важкість|дискомфорт|жжен[иея]+|печ[еі]|печіння|колет|закололо|пече|жжет|жгло|сжал[оаи]|сжима[а-я]*|сдавил[оаи]|здавил[оаи]|здавлю[а-яіїє]*|стиснул[оаи]|стис[нт][а-яіїє]*|придавило|давило|зажало|давить|тяжело|важко)`;
+// Phrases can include modifiers, but must not join words across negation or clauses.
+const symptomGap=String.raw`(?:(?!(?:нет|немає|нема|без|не|no|not|without|и|і|а|or)(?!\p{L}))[\p{L}]+ )`;
 const symptoms=[
- String.raw`${pain} (?:[\p{L}]+ ){0,3}${chest}`,
- String.raw`${chest} (?:[\p{L}]+ ){0,2}${pain}`,
- String.raw`(?:chest (?:pain|pressure|tightness|discomfort|heaviness|burning|ache|hurts)|(?:pain|pressure|tightness|discomfort|heaviness|burning|ache) (?:in|across|behind) (?:my |the |his |her )?chest|tight chest)`,
+ String.raw`${pain} ${symptomGap}{0,3}${chest}`,
+ String.raw`${chest} ${symptomGap}{0,3}${pain}`,
+ String.raw`(?:chest (?:pain|pressure|tightness|discomfort|heaviness|burning|ache|hurts|burns|feels (?:tight|heavy|crushed|squeezed))|(?:pain|pressure|tightness|discomfort|heaviness|burning|ache) (?:in|across|behind) (?:my |the |his |her )?chest|tight chest|(?:tight|heavy|squeezing|burning) (?:feeling |sensation )?in (?:my |the )?chest)`,
  String.raw`(?:потерял[аи]? сознание|теряю сознание|потер[яе] сознания|обморок[ае]?|предобморочн[а-я]* состояни[ея]|(?:втратив|втратила|втрачаю|втрата|втрату) свідом[іо]ст[ьі]|знепритомн[а-яіїє]*|непритомн[а-яіїє]*|pass(?:ed|ing)? out|faint(?:ed|ing)|(?:lost|losing) consciousness|about to faint)`,
- String.raw`(?:не могу дышать|не можу дихати|не хватает воздуха|бракує повітря|задыхаюсь|задихаюсь|(?:внезапн[а-я]*|сильн[а-я]*|раптов[а-яіїє]*|виражен[а-яіїє]*) (?:одышк[а-я]*|задишк[а-яіїє]*)|(?:одышк[а-я]*|задишк[а-яіїє]*) (?:в покое|у спокої)|(?:can t|cannot) breathe|(?:severe|sudden) (?:shortness of breath|breathlessness)|struggling to breathe)`
+ String.raw`(?:не могу (?:нормально |свободно |полноценно |глубоко )?(?:дышать|вдохнуть|вздохнуть)|не можу (?:нормально |вільно |повноцінно |глибоко )?(?:дихати|вдихнути)|(?:трудно|тяжело) (?:дышать|вдохнуть)|важко (?:дихати|вдихнути)|(?:затруднен[а-я]*|затруднилось) дыхани[ея]|утруднен[а-яіїє]* дихання|не хватает воздуха|бракує повітря|задыхаюсь|задихаюсь|(?:внезапн[а-я]*|сильн[а-я]*|раптов[а-яіїє]*|виражен[а-яіїє]*) (?:одышк[а-я]*|задишк[а-яіїє]*)|(?:одышк[а-я]*|задишк[а-яіїє]*) (?:в покое|у спокої)|(?:can t|cannot) (?:breathe(?: properly| normally)?|catch (?:my|a) breath|take a (?:full|deep) breath)|(?:severe|sudden) (?:shortness of breath|breathlessness)|struggling to breathe)`
 ].map(p=>new RegExp(`(?<![\\p{L}\\p{N}])${p}(?![\\p{L}\\p{N}])`,"giu"));
-const negBefore=/(?:^| )(?:(?:нет|нема|немає|никакой|no|denies|deny)(?: (?:резко[йї]|остро[йї]|сильно[йї]|гостро[йї]|сильної|sharp|severe|sudden|current)){0,2}|(?:без|without)(?: (?:резкой|острой|сильной|sharp|severe|sudden))?|(?:not having|not experiencing|don t have|do not have|не было|не було|не испытываю|не ощущаю|не відчуваю|не маю)) $/iu;
+const negBefore=/(?:^| )(?:(?:нет|нема|немає|никакой|no|denies|deny)(?: (?:резко[йї]|остро[йї]|сильно[йї]|гостро[йї]|сильної|sharp|severe|sudden|current)){0,2}|(?:без|without)(?: (?:резкой|острой|сильной|sharp|severe|sudden))?|(?:not having|not experiencing|don t have|do not have|не было|не було|не испытываю|не ощущаю|не болела|не болели|не болел|не відчуваю|не маю)) $/iu;
 const negAfter=/^ (?:(?:нет|нема|немає|отсутствует|відсутній|absent)(?!\p{L})|не (?:было|було|испытываю|відчуваю|болит|болить)(?!\p{L}))/iu;
 const conditionalPattern=/(?:^| )(?:если (?:вдруг )?(?:появится|возникнет|будет|почувствую)|якщо (?:раптом )?(?:з явиться|виникне|буде|відчую)|what if|if i (?:ever )?(?:get|develop|have)|translate (?:the |this )?phrase|переведи фразу)(?!\p{L})/iu;
-const urgentNow=/(?:^| )(?:прямо сейчас|у меня сейчас|это случилось|почувствовал[аи]?|появилась|возникла|сейчас (?:болит|давит|у меня)|зараз (?:болить|тисне|в мене)|з явився|з явилася|right now|just (?:started|felt|got)|i m having)(?!\p{L})/iu;
+const urgentNow=/(?:^| )(?:прямо сейчас|у меня сейчас|это случилось|почувствовал[аи]?|появилась|возникла|сжало|сдавило|здавило|стиснуло|сейчас (?:болит|давит|у меня)|зараз (?:болить|тисне|в мене)|з явився|з явилася|right now|just (?:started|felt|got)|i m having)(?!\p{L})/iu;
 const wordsOf=text=>text.replace(/[^\p{L}\p{N}]+/gu," ").trim();
 const copy={
  ru:["Немедленно прекратите тренировку.","Если эти симптомы возникнут, немедленно прекратите тренировку.","Сразу вызовите экстренную помощь: в Украине 103 или 112, в другой стране звоните по местному экстренному номеру. Не садитесь за руль и не добирайтесь за помощью самостоятельно. Следуйте указаниям диспетчера."],
