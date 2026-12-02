@@ -158,7 +158,7 @@ assert.equal(media.size+newMedia.size,readyImages.size);
 const importedImageHashes=new Set([...readyImages].map(path=>createHash("sha256").update(read("public"+path)).digest("hex")));
 for(const sha of visualVariantHashes){ assert.ok(!importedImageHashes.has(sha),"duplicate bodyweight image SHA"); importedImageHashes.add(sha); }
 for(const row of artSources)importedImageHashes.add(createHash("sha256").update(read("public"+row.cover.src)).digest("hex"));
-const newMuscleLabels=new Map([["Тонкая мышца","legs"],["Малая круглая мышца","shoulders"],["Разгибатели пальцев","arms"],["Сгибатели пальцев","arms"],["Мышцы хвата","arms"],["Мышца, поднимающая лопатку","back"]]);
+const newMuscleLabels=new Map([["Тонкая мышца","legs"],["Малая круглая мышца","shoulders"],["Разгибатели пальцев","arms"],["Сгибатели пальцев","arms"],["Мышцы хвата","arms"],["Мышца, поднимающая лопатку","back"],["Грудино-ключично-сосцевидная мышца","back"],["Квадратная мышца поясницы","core"]]);
 const releaseMuscle=name=>{
   if(newMuscleLabels.has(name))return {name,group:newMuscleLabels.get(name)};
   const match=[

@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "standing_overhead_triceps_stretch",
+      "status": "ready",
+      "movementSignature": "standing_unilateral_overhead_flexed_elbow_triceps_hold",
+      "nameRu": "Растяжка трицепса над головой стоя",
+      "nameEn": "Standing Overhead Triceps Stretch",
+      "category": "stretching",
+      "subcategory": "elbow_flexion_shoulder_elevation_hold",
+      "muscles": {
+        "primary": [
+          "Длинная головка трицепса"
+        ],
+        "secondary": [
+          "Мышцы плечевого пояса"
+        ]
+      },
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань устойчиво, подними руку над головой и согни локоть. Кисть опусти к верхней части спины.",
+      "technique": [
+        "Свободной рукой легко коснись плеча над согнутым локтем.",
+        "Удерживай лёгкое натяжение по задней поверхности плеча без качания.",
+        "Медленно отпусти локоть и повтори с другой стороны."
+      ],
+      "breathing": "Дыши спокойно, не задерживая дыхание.",
+      "mistakes": [
+        {
+          "error": "Сильно тянешь локоть вниз",
+          "fix": "Ослабь давление и найди положение с лёгким натяжением."
+        },
+        {
+          "error": "Рёбра уходят вперёд",
+          "fix": "Сократи амплитуду и держи рёбра над тазом."
+        }
+      ],
+      "precautions": [
+        "Не доводи до боли в плече или локте. Не пружинь и не тяни голову рукой."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Подними локоть только до комфортной высоты без давления второй рукой."
+      ],
+      "progressions": [
+        "Немного продли удержание без усиления давления."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "hold",
+        "alt": "Иван поднял правый локоть, опустил кисть к верхней части спины и поддерживает локоть левой рукой.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Обе кисти отдельны; поддерживающая рука касается плеча у локтя; корпус вертикален, весь силуэт виден.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 46340,
+          "sha256": "19e343ce443df7485d64c7e5527fd29b677432575079142b059b355edf65e8dd"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 2550,
+          "sha256": "dc6f11ed5654b0e45f7130c697b37a22e3d847219abdf2db610422e50bfbe778"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/174/overhead-triceps-stretch/",
+          "use": "Сверка техники и исходного положения; формулировки FORMA."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "bodyweight"
+        ],
+        "kind": "hold",
+        "perSide": true
+      }
+    },
+    {
+      "id": "quadruped_rockback",
+      "status": "ready",
+      "movementSignature": "quadruped_bilateral_hip_flexion_rockback_neutral_spine",
+      "nameRu": "Отведение таза назад на четвереньках",
+      "nameEn": "Quadruped Neutral-Spine Rock Back",
+      "category": "mobility",
+      "subcategory": "quadruped_hip_flexion",
+      "muscles": {
+        "primary": [
+          "Мышцы вокруг тазобедренного сустава"
+        ],
+        "secondary": [
+          "Мышцы живота",
+          "Плечевой пояс"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань на ладони и колени: ладони под плечами, колени под тазом. Спина и шея в нейтральном положении.",
+      "technique": [
+        "Сохрани ладони и колени на месте.",
+        "Медленно смести таз назад, сгибаясь в тазобедренных суставах, пока спина остаётся в исходной форме.",
+        "Плавно верни плечи над ладонями, не раскачиваясь."
+      ],
+      "breathing": "Выдох при движении назад, вдох на возврате.",
+      "mistakes": [
+        {
+          "error": "Поясница округляется, когда таз пытается дойти до пяток",
+          "fix": "Остановись раньше, сохраняя форму спины."
+        }
+      ],
+      "precautions": [
+        "Подложи мягкий коврик под колени. При боли в коленях или запястьях уменьши амплитуду или пропусти движение."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          5,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          25,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Смещай таз назад лишь на несколько сантиметров."
+      ],
+      "progressions": [
+        "Добавь короткую остановку в крайней контролируемой точке."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана отвела таз ближе к пяткам, сохраняя ладони и колени на тех же опорах.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Начальный и промежуточный кадры сверены вместе: нейтральное положение головы, неподвижные точки опоры, читаемое небольшое сгибание в тазобедренных суставах. Первый основной кадр с поднятым подбородком отклонён.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "В начале Диана ставит плечи над ладонями и таз над коленями.",
+            "full": {
+              "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 29918,
+              "sha256": "75fabe274c0f23391ab0da735c4bee9103a5f692ccd1625d6bf7c918bd137d2c"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 3670,
+              "sha256": "d77241f88be1a3e54c790fc01255660be169723c7e3c136fbe09a09f1a979794"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/014/quadruped_rockback-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 28694,
+          "sha256": "1eaaf4da1da067acb0392dca27d35b04f0b762aacbfa22e25801134443640b5e"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/014/quadruped_rockback-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3716,
+          "sha256": "9f5d89bd0f9b43e1e5cf4c1c1254fcef8cb92672e2408114df4213f5b8c513e4"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.urmc.rochester.edu/getmedia/14674e3b-279d-40f6-ba40-71ddca285990/Pregnancy-Exercise-Program-Booklet.pdf#page=24",
+          "use": "Сверка техники и оборудования; оригинальные формулировки FORMA."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "bodyweight"
+        ],
+        "kind": "reps",
+        "perSide": false
+      }
+    },
+    {
+      "id": "standing_adductor_stretch",
+      "status": "ready",
+      "movementSignature": "static_wide_stance_lateral_load_opposite_adductor_lengthening",
+      "nameRu": "Растяжка приводящих мышц в широкой стойке",
+      "nameEn": "Standing Wide-Stance Adductor Stretch",
+      "category": "stretching",
+      "subcategory": "standing_hip_adductor_hold",
+      "muscles": {
+        "primary": [
+          "Длинная и короткая приводящие мышцы",
+          "Тонкая мышца"
+        ],
+        "secondary": [
+          "Ягодичные и мышцы опорной ноги"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Расставь стопы шире плеч, сохрани обе подошвы на полу и направь носки вперёд или немного наружу.",
+      "technique": [
+        "Перенеси таз к одной ноге и мягко согни её колено, оставив вторую ногу прямой.",
+        "Остановись при мягком натяжении на внутренней стороне прямой ноги. Не опускайся в глубокий выпад.",
+        "Спокойно удерживай положение, затем вернись к центру и поменяй сторону."
+      ],
+      "breathing": "Дыши свободно, не задерживай дыхание.",
+      "mistakes": [
+        {
+          "error": "У прямой ноги поднимается пятка или появляется боль в паху",
+          "fix": "Сузь стойку и уменьши смещение до комфортной амплитуды."
+        }
+      ],
+      "precautions": [
+        "Пол должен быть нескользким. При острой боли не углубляй растяжку."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Выбери более узкую стойку и опирайся рукой на устойчивую поверхность."
+      ],
+      "progressions": [
+        "Постепенно увеличь время в той же удобной позиции."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана в широкой стойке мягко согнула правое колено и оставила левую ногу прямой.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Полностью видны обе стопы и руки; пятки на полу, растяжение задано положением противоположной ноги, а не глубоким выпадом.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/016/standing_adductor_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 26942,
+          "sha256": "46694ccc81cab12e588f7055aace77f245dff0d0109b2e6093b6a73db8e46b56"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/016/standing_adductor_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3370,
+          "sha256": "489d6125e9247675f74f102463d27b7c1a1c552aed5cfea47080daf3e43d5a56"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/exercise-library/static-standing-adductor-stretch",
+          "use": "Сверка движения и типичных компенсаций; оригинальная редакция FORMA."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "bodyweight"
+        ],
+        "kind": "hold",
+        "perSide": true
+      }
+    },
+    {
+      "id": "seated_neck_rotation",
+      "status": "ready",
+      "movementSignature": "sitting_cervical_axial_rotation_shoulders_stationary",
+      "nameRu": "Повороты головы сидя",
+      "nameEn": "Seated Neck Rotation",
+      "category": "mobility",
+      "subcategory": "cervical_axial_rotation",
+      "muscles": {
+        "primary": [
+          "Грудино-ключично-сосцевидная мышца",
+          "Ременные мышцы головы и шеи"
+        ],
+        "secondary": [
+          "Глубокие мышцы шеи"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь прямо на устойчивый стул без колёс. Поставь обе стопы на пол и положи ладони на бёдра.",
+      "technique": [
+        "Медленно поверни голову в одну сторону, не двигая плечами и не поднимая подбородок.",
+        "В удобной точке ненадолго задержись, не дожимая движение рукой.",
+        "Вернись к центру: это одно повторение. Выполни такое же число поворотов в другую сторону."
+      ],
+      "breathing": "Дыши спокойно; не задерживай дыхание в паузе.",
+      "mistakes": [
+        {
+          "error": "Вместе с головой разворачивается грудная клетка или подбородок уходит вверх.",
+          "fix": "Уменьши угол поворота, сохрани плечи ровными и взгляд на одном уровне."
+        }
+      ],
+      "precautions": [
+        "Не форсируй поворот; прекрати упражнение при боли или головокружении."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          2,
+          3
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Поворачивай голову на меньший угол без паузы."
+      ],
+      "progressions": [
+        "Когда движение остаётся плавным, задерживайся до пяти секунд без давления рукой."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван сидит ровно на стуле и повернул голову влево, не разворачивая плечи.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Обе стопы стоят на полу, плечи ровные, руки лежат на бёдрах, поворот виден отдельно от корпуса.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/017/seated_neck_rotation-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 27186,
+          "sha256": "4a4b5328951d0ab6ad6fca89d8cd35d561d0359f0401623278b25070eb82b7cf"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/017/seated_neck_rotation-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3166,
+          "sha256": "a34af5d48dfacd6d7d00b0b7a8bd27f8c98af2a20dcebcc28da2603eb75eec12"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+          "use": "Сверка исходного положения и движения; текст и кадры FORMA."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "chair"
+        ],
+        "kind": "reps",
+        "perSide": true
+      }
+    },
+    {
+      "status": "ready",
+      "difficulty": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана невысоко приподняла грудь, опираясь на ладони; локти согнуты, таз и ноги остаются на коврике.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Ладони, согнутые локти и обе стопы не обрезаны. Таз и бёдра на коврике; нет выпрямленных рук или отрыва бёдер, характерных для другой позы.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/018/yoga_low_cobra-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 28750,
+          "sha256": "aed61f554a4df01a40db965445c627f5ff304ab2e12f44d14aa7e81bafed3d19"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/018/yoga_low_cobra-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3456,
+          "sha256": "39894854d991fb1a5234134460544946aa642cb768dc22e27a081ae30de7d181"
+        }
+      },
+      "id": "yoga_low_cobra",
+      "movementSignature": "prone_supported_spinal_extension_pelvis_thighs_grounded_elbows_bent",
+      "nameRu": "Низкая кобра",
+      "nameEn": "Low Cobra Pose",
+      "category": "yoga",
+      "subcategory": "prone_supported_spinal_extension",
+      "muscles": {
+        "primary": [
+          "Большая грудная мышца (растяжение)",
+          "Передняя стенка живота (растяжение)"
+        ],
+        "secondary": [
+          "Разгибатели позвоночника",
+          "Мышцы плечевого пояса"
+        ]
+      },
+      "startingPosition": "Ляг на живот. Выпрями ноги, положи тыльные стороны стоп на коврик. Ладони у плеч, локти рядом с корпусом.",
+      "technique": [
+        "Слегка надави ладонями и невысоко приподними грудь; локти остаются согнутыми и направлены назад.",
+        "Сохрани таз и переднюю поверхность бёдер на коврике. Направь взгляд немного вперёд по полу, не запрокидывая голову.",
+        "Ненадолго задержись в комфортной позиции и плавно опусти грудь."
+      ],
+      "breathing": "Вдох при лёгком подъёме, затем дыши свободно и на выдохе опустись.",
+      "mistakes": [
+        {
+          "error": "Выпрямляешь руки и отрываешь таз, чтобы подняться выше.",
+          "fix": "Согни локти, снова положи таз на коврик и подними грудь ниже."
+        }
+      ],
+      "precautions": [
+        "Не форсируй прогиб. Если чувствуешь острую боль или неприятное сдавливание в пояснице, прекрати упражнение."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          5,
+          15
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Начни с небольшого подъёма груди без длительной задержки."
+      ],
+      "progressions": [
+        "Добавь несколько секунд в том же комфортном положении, не увеличивая глубину прогиба."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.yogajournal.com/practice/beginners/bhujangasana/",
+          "use": "Раздел Low Cobra: положение таза, рук и небольшая высота подъёма; текст и изображения FORMA."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "bodyweight"
+        ],
+        "kind": "hold",
+        "perSide": false
+      }
+    },
+    {
+      "status": "ready",
+      "category": "mobility",
+      "difficulty": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван сидит на скамье: обе пятки приподняты, передние части стоп остаются на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны обе приподнятые пятки и контакт носков с полом. Колени согнуты, внешнего отягощения нет.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 27678,
+          "sha256": "36e2b45078ea8eaeb986da67b2ac9fe35a4c425776e65df1fe7c663d70894c47"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3324,
+          "sha256": "9880f8971e28e5f349253856f21ca32161c7f1c7d3c917cb78396f7352aca40b"
+        }
+      },
+      "id": "seated_unloaded_heel_raise",
+      "movementSignature": "sitting_unloaded_bilateral_ankle_plantarflexion_forefeet_grounded",
+      "nameRu": "Подъём пяток сидя без отягощения",
+      "nameEn": "Unloaded Seated Heel Raise",
+      "subcategory": "seated_ankle_plantarflexion",
+      "muscles": {
+        "primary": [
+          "Камбаловидная мышца"
+        ],
+        "secondary": [
+          "Икроножная мышца",
+          "Мышцы стопы"
+        ]
+      },
+      "startingPosition": "Сядь на устойчивый стул или скамью. Поставь стопы параллельно, колени согни примерно под прямым углом. Руки лежат свободно на бёдрах.",
+      "technique": [
+        "Оставь передние части обеих стоп на полу и плавно подними пятки.",
+        "Не надавливай руками на колени и не выпрямляй ноги. Сохрани опору на подушечках под пальцами.",
+        "Медленно опусти обе пятки, пока они не коснутся пола."
+      ],
+      "breathing": "Выдыхай при подъёме, вдыхай при опускании.",
+      "mistakes": [
+        {
+          "error": "Колени раскачиваются, а стопы заваливаются наружу.",
+          "fix": "Подними пятки ниже и держи передние части стоп устойчиво на полу."
+        }
+      ],
+      "precautions": [
+        "Стул не должен катиться или скользить. Прекрати подход при резкой боли в стопе или голеностопе."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Уменьши высоту подъёма и работай в медленном темпе."
+      ],
+      "progressions": [
+        "Задержись на секунду в верхней точке, не добавляя отягощение."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Clinical%20Support%20Services/Therapies/Physiotherapy/Chair%20Exercises%20.pdf#page=4",
+          "use": "Опора передней частью стопы и подъём пятки сидя без внешнего отягощения."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "bench"
+        ],
+        "kind": "reps",
+        "perSide": false
+      }
+    },
+    {
+      "status": "ready",
+      "category": "mobility",
+      "difficulty": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана слегка наклонила корпус вправо и опустила правую ладонь ниже по бедру.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Кадр фронтальный, обе стопы полностью видны на полу. Корпус наклонён в сторону без поворота, колени не сгибаются в выпад.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 23724,
+          "sha256": "53f49f61329d694ab68514acfc97474f8c8eb2f9b3b22e7f118bd9da8de060f7"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3092,
+          "sha256": "a36e01ba0034e133f802d76157dbad23eb9f6e185c7d6293d9e3ad41b11631dc"
+        }
+      },
+      "id": "standing_unloaded_trunk_side_bend",
+      "movementSignature": "standing_active_trunk_lateral_flexion_ipsilateral_hand_slide_without_load",
+      "nameRu": "Боковые наклоны корпуса стоя",
+      "nameEn": "Standing Unloaded Trunk Side Bend",
+      "subcategory": "trunk_lateral_flexion_mobility",
+      "muscles": {
+        "primary": [
+          "Косые мышцы живота",
+          "Квадратная мышца поясницы"
+        ],
+        "secondary": [
+          "Мышцы, стабилизирующие таз"
+        ]
+      },
+      "startingPosition": "Встань прямо, стопы примерно на ширине таза. Руки опусти по бокам, колени не блокируй.",
+      "technique": [
+        "Мягко наклони корпус вправо, скользя правой ладонью по наружной стороне бедра.",
+        "Обе стопы оставь на полу. Грудь смотрит вперёд, таз не уходит в противоположную сторону.",
+        "Вернись в вертикаль: это одно повторение. Сделай такое же число наклонов в другую сторону."
+      ],
+      "breathing": "На наклоне медленно выдохни, на возврате вдохни.",
+      "mistakes": [
+        {
+          "error": "Наклон уходит одновременно вперёд и вбок или плечи поворачиваются.",
+          "fix": "Уменьши боковой наклон и сохраняй грудь обращённой вперёд."
+        }
+      ],
+      "precautions": [
+        "Не тянись рукой к полу и не пружинь. Остановись при боли или головокружении."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          3,
+          6
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Сделай небольшой наклон, опуская ладонь всего на несколько сантиметров."
+      ],
+      "progressions": [
+        "Если движение плавное, задержись в удобной точке на одну-две секунды."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+          "use": "Техника раздела Sideways bend: направление движения, опора и скольжение руки."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "bodyweight"
+        ],
+        "kind": "reps",
+        "perSide": true
+      }
+    }
+  ]
+}

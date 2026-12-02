@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exercises": 159,
+  "exercises": 166,
   "workouts": 200,
   "images": [
     {
@@ -772,6 +772,18 @@
       "core": true
     },
     {
+      "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-full.webp",
+      "bytes": 46340,
+      "sha256": "19e343ce443df7485d64c7e5527fd29b677432575079142b059b355edf65e8dd",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-thumb.webp",
+      "bytes": 2550,
+      "sha256": "dc6f11ed5654b0e45f7130c697b37a22e3d847219abdf2db610422e50bfbe778",
+      "core": false
+    },
+    {
       "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-full.webp",
       "bytes": 47488,
       "sha256": "b30c59b118d2f51e83042fda75c46dd0ecfcfe0446b793e0e8e58a0c706d50d7",
@@ -865,6 +877,30 @@
       "path": "/assets/exercise-expansion/013/wrist_extensor_stretch-thumb.webp",
       "bytes": 4066,
       "sha256": "363abe24d62b670d2246f038c00e56d75a8638ad37afc8cf06cec1344700b890",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-full.webp",
+      "bytes": 28694,
+      "sha256": "1eaaf4da1da067acb0392dca27d35b04f0b762aacbfa22e25801134443640b5e",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-full.webp",
+      "bytes": 29918,
+      "sha256": "75fabe274c0f23391ab0da735c4bee9103a5f692ccd1625d6bf7c918bd137d2c",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-thumb.webp",
+      "bytes": 3670,
+      "sha256": "d77241f88be1a3e54c790fc01255660be169723c7e3c136fbe09a09f1a979794",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-thumb.webp",
+      "bytes": 3716,
+      "sha256": "9f5d89bd0f9b43e1e5cf4c1c1254fcef8cb92672e2408114df4213f5b8c513e4",
       "core": false
     },
     {
@@ -976,6 +1012,30 @@
       "core": false
     },
     {
+      "path": "/assets/exercise-expansion/016/standing_adductor_stretch-full.webp",
+      "bytes": 26942,
+      "sha256": "46694ccc81cab12e588f7055aace77f245dff0d0109b2e6093b6a73db8e46b56",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/standing_adductor_stretch-thumb.webp",
+      "bytes": 3370,
+      "sha256": "489d6125e9247675f74f102463d27b7c1a1c552aed5cfea47080daf3e43d5a56",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/seated_neck_rotation-full.webp",
+      "bytes": 27186,
+      "sha256": "4a4b5328951d0ab6ad6fca89d8cd35d561d0359f0401623278b25070eb82b7cf",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/seated_neck_rotation-thumb.webp",
+      "bytes": 3166,
+      "sha256": "a34af5d48dfacd6d7d00b0b7a8bd27f8c98af2a20dcebcc28da2603eb75eec12",
+      "core": false
+    },
+    {
       "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-full.webp",
       "bytes": 47124,
       "sha256": "8568bee4540d4303d7ef5a5e53bee5010e521cf958f3144e0e3ae9550ce780a4",
@@ -1012,6 +1072,18 @@
       "core": false
     },
     {
+      "path": "/assets/exercise-expansion/018/yoga_low_cobra-full.webp",
+      "bytes": 28750,
+      "sha256": "aed61f554a4df01a40db965445c627f5ff304ab2e12f44d14aa7e81bafed3d19",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/018/yoga_low_cobra-thumb.webp",
+      "bytes": 3456,
+      "sha256": "39894854d991fb1a5234134460544946aa642cb768dc22e27a081ae30de7d181",
+      "core": true
+    },
+    {
       "path": "/assets/exercise-expansion/019/supine_figure_four_glute_stretch-full.webp",
       "bytes": 33546,
       "sha256": "33a7c4ff436d04c52937ac11cc49610c51042ef235ef25a76036ebc4490ed3df",
@@ -1021,6 +1093,30 @@
       "path": "/assets/exercise-expansion/019/supine_figure_four_glute_stretch-thumb.webp",
       "bytes": 3772,
       "sha256": "bb0e09ba62714789c985ee083359076c91894f2b13f4e193ffa9763c7558bc5d",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-full.webp",
+      "bytes": 27678,
+      "sha256": "36e2b45078ea8eaeb986da67b2ac9fe35a4c425776e65df1fe7c663d70894c47",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-thumb.webp",
+      "bytes": 3324,
+      "sha256": "9880f8971e28e5f349253856f21ca32161c7f1c7d3c917cb78396f7352aca40b",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-full.webp",
+      "bytes": 23724,
+      "sha256": "53f49f61329d694ab68514acfc97474f8c8eb2f9b3b22e7f118bd9da8de060f7",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-thumb.webp",
+      "bytes": 3092,
+      "sha256": "a36e01ba0034e133f802d76157dbad23eb9f6e185c7d6293d9e3ad41b11631dc",
       "core": false
     },
     {
@@ -1069,7 +1165,7 @@
       "path": "/assets/exercise-expansion/022/seated_upright_thoracic_rotation-thumb.webp",
       "bytes": 3496,
       "sha256": "8b89ef14dcd248bcdcfdc25cee13e518f41b355edb8b14ff455beb5b63ef0af0",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/023/seated_unloaded_ankle_pump-full.webp",
