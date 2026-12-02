@@ -1,3 +1,25 @@
+import { exerciseLoadFields } from "./engine/recommendation-copy.js";
+
+function catalogExerciseEquipment(card, meta) {
+  const keyMap = {
+    flat_bench:"bench", incline_bench:"bench", adjustable_bench:"bench", back_extension_bench:"bench",
+    lat_pulldown_machine:"cable", dual_cable_station:"cable",
+    chest_press_machine:"machine", chest_supported_row_machine:"machine", hip_abduction_machine:"machine",
+    leg_press_machine:"machine", pec_deck_machine:"machine", reverse_pec_deck_machine:"machine",
+    seated_leg_curl_machine:"machine", shoulder_press_machine:"machine",
+    secure_low_bar:"fixed_bar", step_platform:"step"
+  };
+  const available = new Set(["bodyweight", ...card.equipment.map(k=>keyMap[k] || k)]);
+  if (available.has("bench")) available.add("stable_support");
+  if (available.has("band") && available.has("cable")) available.add("band_anchor");
+  if (meta.id === "back_extension" && card.equipment.includes("back_extension_bench")) return ["bench"];
+  if (meta.id === "underhand_pulldown" && available.has("cable")) return ["cable"];
+  if (meta.id === "inverted_row" && available.has("fixed_bar")) return ["fixed_bar"];
+  const options = meta.requiredEquipmentOptions || [];
+  const intended = options.filter(option=>option.every(key=>available.has(key)));
+  // Prefer the exercise's declared loaded variant when the card supplies that equipment.
+  return intended.find(option=>exerciseLoadFields(option).loadMode==="external") || intended[0] || [];
+}
 export const trainers = { diana: 'Диана', ivan: 'Иван' };
 export const levels = { beginner: 'Начальный', intermediate: 'Средний', advanced: 'Продвинутый' };
 export const equipmentLabels = {
@@ -52,12 +74,11 @@ export function catalogWorkout(card, library) {
       const timed = item.holdSecondsMin != null;
       const min = item.holdSecondsMin ?? item.repsMin;
       const max = item.holdSecondsMax ?? item.repsMax ?? min;
-      const external = meta.unit === 'кг' && card.equipment.some(key => /dumbbells|barbell|cable|machine/.test(key))
-        && (meta.requiredEquipmentOptions || []).some(option => option.some(key => /dumbbell|barbell|cable|machine/.test(key)));
+      const load = exerciseLoadFields(catalogExerciseEquipment(card, meta), timed);
       return {
-        ...meta, sets: item.sets, rest: item.restSeconds, perSide: item.perSide, unit: timed ? 'сек.' : external ? 'кг' : 'повт.',
+        ...meta, ...load, sets: item.sets, rest: item.restSeconds, perSide: item.perSide,
         target: (min === max ? String(min) : min + '–' + max) + (timed ? ' сек.' : ' повт.') + (item.perSide ? ' на сторону' : ''),
-        repRange: { min, max }, loadMode: external ? 'external' : 'bodyweight', rpeTarget: 7
+        repRange: { min, max }, rpeTarget: 7
       };
     })
   };

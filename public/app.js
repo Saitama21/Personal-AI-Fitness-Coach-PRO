@@ -1,6 +1,6 @@
-import { formatWorkoutAdvice, sameRecordedLoad } from "./engine/recommendation-copy.js";
+import { exerciseLoadFields, formatWorkoutAdvice, recordedLoadKind, sameRecordedLoad } from "./engine/recommendation-copy.js";
 import { emergencyCoachReply } from "./coach-safety.js?v=glass-5";
-import { localCoachReply } from "./coach-local.js?v=glass-6";
+import { localCoachReply } from "./coach-local.js?v=glass-7";
 import { dumbbellRestriction, previewDumbbellAdaptation, previewPlanUpdate, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, dumbbellModes, equipmentNames, inventoryDumbbells, sexNames } from "./profile-edit.js";
 import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, isCompatibleReplacementUnit, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
@@ -55,7 +55,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я работаю по локальным правилам, без языковой модели. Могу показать адаптацию к инвентарю, объяснить текущую программу и сверить записанную нагрузку." }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.6" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.7" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -340,7 +340,7 @@ function performanceSummary(entry) {
   const weights = sets.map((set) => Number(set.weight) || 0);
   const positiveWeights = weights.filter((value) => value > 0);
   if (positiveWeights.length && new Set(positiveWeights).size === 1) {
-    return `${positiveWeights[0]} кг × ${reps.join(" / ")}`;
+    return `${new Intl.NumberFormat("ru-RU").format(positiveWeights[0])} кг × ${reps.join(" / ")}`;
   }
   if (positiveWeights.length) return sets.map((set) => `${Number(set.weight) || 0}×${Number(set.reps) || 0}`).join(" · ");
   return `${reps.join(" / ")} повт.`;
@@ -433,9 +433,7 @@ function applySquatPause() {
 
 function exerciseInventory(meta) {
   const equipmentUsed=resolveExerciseEquipment(meta,state.profile);
-  const loadBearing=new Set(["dumbbells","kettlebell","double_kettlebell","barbell","cable","machine","leg_extension_machine","seated_calf_machine","hip_adductor_machine","band","slam_ball"]);
-  const loadMode=meta.unit==="кг"?(equipmentUsed.some(e=>loadBearing.has(e))?"external":"bodyweight"):"none";
-  return {equipmentUsed,loadMode,dumbbellMode:equipmentUsed.includes("dumbbells")?state.profile?.dumbbellMode:null,maxDumbbellKg:equipmentUsed.includes("dumbbells")?state.profile?.maxDumbbellKg:null};
+  return {...exerciseLoadFields(equipmentUsed,meta.unit==="сек."),dumbbellMode:equipmentUsed.includes("dumbbells")?state.profile?.dumbbellMode:null,maxDumbbellKg:equipmentUsed.includes("dumbbells")?state.profile?.maxDumbbellKg:null};
 }
 
 function makeReplacementExercise(previous, replacementMeta, setCount) {
@@ -453,7 +451,7 @@ function makeReplacementExercise(previous, replacementMeta, setCount) {
     muscle: replacementMeta.muscle,
     movementPattern: replacementMeta.movementPattern,
     exerciseType: replacementMeta.exerciseType,
-    unit: replacementMeta.unit,
+    unit: inventory.unit,
     repRange,target,perSide:replacementMeta.laterality==="unilateral",formVariant:null,
     ...inventory,
     rest: Number(replacementMeta.rest) || previous.rest,
@@ -765,10 +763,31 @@ function renderPlan() {
   </section>`;
 }
 
+function refreshSessionLoadFields(workout) {
+  if (!workout?.exercises?.length) return;
+  const card = state.catalog.find(item => item.id === workout.catalogId);
+  const original = card ? catalogWorkout(card, exerciseMap()).exercises : [];
+  for (const exercise of workout.exercises) {
+    let equipment = exercise.equipmentUsed;
+    if (!equipment?.length && card && !exercise.replacedFrom) equipment = original.find(item=>item.id===exercise.id)?.equipmentUsed;
+    if (equipment?.length) Object.assign(exercise, exerciseLoadFields(equipment,exercise.unit === "сек."));
+  }
+}
+
+function unfinishedWorkoutCopy(entries) {
+  const total = entries.reduce((n,e)=>n+(e.sets || []).length,0);
+  const done = entries.reduce((n,e)=>n+(e.sets || []).filter(s=>s.done === true).length,0);
+  const missing = entries.filter(e=>!e.sets?.length || e.sets.some(s=>s.done !== true));
+  return '<p>Отмечено '+done+' из '+total+' подходов. Нагрузку по незавершённой тренировке не пересчитываю.</p>'
+    + '<ul class="v2-muscles">'+missing.map(e=>'<li><b>'+escapeHtml(e.name)+'</b>: '
+      +(e.sets || []).filter(s=>s.done === true).length+' из '+(e.sets || []).length+' подходов.</li>').join('')+'</ul>';
+}
+
 function initActiveWorkout(selectedWorkout) {
   if (state.activeWorkout) return;
   const source = structuredClone(selectedWorkout || getTodayWorkout());
   if (!source?.exercises?.length) return;
+  refreshSessionLoadFields(source);
   source.exercises.forEach((exercise) => {
     exercise.setLogs = Array.from({ length: exercise.sets }, (_, index) => ({
       set: index + 1,
@@ -801,6 +820,10 @@ function renderWorkout() {
   const exercise = workout.exercises[state.workoutIndex];
   if (state.holdTimer&&state.holdTimer.exerciseId!==exercise.id)state.holdTimer=null;
   if (state.restTimer && state.restTimer.exerciseId !== exercise.id) clearRestTimer({ persist: false });
+  const loadKind = recordedLoadKind(exercise);
+  const loadEditable = exercise.loadMode === "external";
+  const loadLabel = loadKind === "resistance" ? "Сопротивление" : "Вес";
+  const loadHeading = loadEditable ? `${loadLabel}, кг` : "Нагрузка";
   const allSets = workout.exercises.flatMap(e => e.setLogs);
   const progress = (allSets.filter(item => item.done).length / Math.max(1, allSets.length)) * 100;
   const next = workout.exercises[state.workoutIndex + 1];
@@ -819,8 +842,8 @@ function renderWorkout() {
       <div class="exercise-title-row"><div><div class="exercise-meta-row"><span class="muscle-pill">${escapeHtml(exercise.muscle)}</span><button class="rest-setting-button" data-action="edit-rest">Отдых ${exercise.rest} сек. · изменить</button></div></div><div class="exercise-title-actions"><button class="replace-button" data-action="open-replacement" aria-label="Заменить упражнение">${icons.rotate}<span>Заменить</span></button><button class="info-button" data-exercise="${exercise.id}" aria-label="Техника упражнения">i</button></div></div>
       ${holdTimerMarkup(exercise)}
       ${workoutInsightMarkup(exercise)}
-      <div class="sets-grid"><span class="label">Сет</span><span class="label">${exercise.loadMode === "external" ? "Вес" : "Нагрузка"}</span><span class="label">${exercise.unit === "сек." ? "Время" : "Повт."}</span><span class="label">Готово</span>
-        ${exercise.setLogs.map((set, index) => `<span class="set-index">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${set.weight}" placeholder="—" ${exercise.loadMode === "external" ? "" : "disabled"} aria-label="${exercise.loadMode === "external" ? `Вес подхода ${index+1}` : `Внешний вес не используется в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${set.reps}" aria-label="${exercise.unit === "сек." ? "Время" : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
+      <div class="sets-grid"><span class="label">Сет</span><span class="label">${loadHeading}</span><span class="label">${exercise.unit === "сек." ? "Время" : "Повт."}</span><span class="label">Готово</span>
+        ${exercise.setLogs.map((set, index) => `<span class="set-index">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${set.weight}" placeholder="—" ${loadEditable ? "" : "disabled"} aria-label="${loadEditable ? `${loadLabel} подхода ${index+1}, кг` : `Внешний вес не записывается в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${set.reps}" aria-label="${exercise.unit === "сек." ? "Время" : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
       </div>
       <div class="set-management"><button class="add-set-button" data-action="add-set">${icons.plus}<span>Добавить сет</span></button><button class="remove-set-button" data-action="remove-set" ${exercise.setLogs.length <= 1 ? "disabled" : ""}><span>−</span> Удалить последний</button></div>
       <div class="effort-grid"><div class="field"><label>Тяжесть, RPE</label><select id="rpe"><option value="" ${recordedRpe(exercise) === null ? "selected" : ""}>Не указано</option>${[1,2,3,4,5,6,7,8,9,10].map((value) => `<option value="${value}" ${recordedRpe(exercise) === value ? "selected" : ""}>${value} — ${rpeLabel(value)}</option>`).join("")}</select></div><div class="field"><label>Боль, 0–10</label><select id="pain">${[0,1,2,3,4,5,6,7,8,9,10].map((value) => `<option value="${value}" ${exercise.pain == value ? "selected" : ""}>${value} — ${painLabel(value)}</option>`).join("")}</select></div></div>
@@ -1223,7 +1246,7 @@ function collectCurrentExercise() {
   $$('[data-set-weight]').forEach((input) => {
     const raw = input.value.trim().replace(",",".");
     const index=Number(input.dataset.setWeight);
-    if(!exercise.setLogs[index]?.done) exercise.setLogs[index].weight = raw === "" ? "" : (Number(raw) || 0);
+    if (!input.disabled && !exercise.setLogs[index]?.done) exercise.setLogs[index].weight = Number.isFinite(Number(raw)) && Number(raw) >= 0 && raw !== "" ? Number(raw) : "";
   });
   $$('[data-set-reps]').forEach((input) => exercise.setLogs[Number(input.dataset.setReps)].reps = Number(input.value) || 0);
   if ($("#pain")) exercise.pain = Number($("#pain").value) || 0;
@@ -1314,7 +1337,7 @@ async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note 
   saveState();
   modalRoot.innerHTML = "";
   setScreen("progress");
-  if (!log.pending) { toast("Сохранено как незавершённая тренировка."); return; }
+  if (!log.pending) { profileSheet("Тренировка сохранена не полностью", unfinishedWorkoutCopy(entries)); return; }
   await synchronizePending(false, id);
 }
 
@@ -1331,7 +1354,7 @@ async function synchronizePending(interactive = false, showId = null) {
         state.pending.shift(); saveState(); continue;
       }
       const history = state.logs.slice(0, state.logs.indexOf(log)).filter(row => !row.pending && workoutStatus(row) === "completed").slice(-12).map(row => ({ ...row, entries: (row.entries || []).map(entry => ({ ...entry, rpe: recordedRpe(entry) })) }));
-      const analysis = analyzeWorkout({entries:log.entries,readiness:log.readiness,history,phase:log.phase,status:log.status});
+      const analysis = analyzeWorkout({entries:log.entries,readiness:log.readiness,history,phase:log.phase,status:log.status,catalogId:log.catalogId});
       const beforeCycle = state.plan?.cycleNumber;
       if (planId && planId === state.plan?.id) {
         const workingPlan = structuredClone(state.plan);
@@ -1882,7 +1905,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-6")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-7")return;
     document.documentElement.dataset.formaPhotoWorker=data.cache;
   };
   active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);
@@ -1902,6 +1925,7 @@ async function boot() {
   if (config.status === "fulfilled") state.config = config.value;
   else if (config.reason?.offline) state.online = false;
   setExerciseCatalog(state.exercises);
+  if (state.exercises.length) refreshSessionLoadFields(state.activeWorkout);
   if (!state.plan && !state.pending.length && state.exercises.length) await ensureCurrentPlanSchema().catch(console.warn);
   if (state.profile) saveState();
   if (state.profile) $("#avatarText").textContent = (state.profile.name || "И").trim().charAt(0).toUpperCase();

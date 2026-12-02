@@ -87,3 +87,21 @@ test("time-based dynamic exercise uses work time, not hold instructions", () => 
   assert.match(result.note,/темпе и технике/);
   assert.doesNotMatch(result.note,/удержан|вес/i);
 });
+
+test("catalogue uses measured resistance, not a planned estimate or a guessed missing load", () => {
+  const e = entry(variants[3], {exerciseId:"pallof_press",equipmentUsed:["cable"],baseWeight:0,
+    repRange:{min:8,max:10},sets:Array.from({length:3},()=>({reps:10,weight:15,done:true}))});
+  const cat = {catalogId:"diana-gym-abdominal-control"};
+  const [raise] = scenario([e],cat).recommendations;
+  assert.deepEqual([raise.action,raise.nextWeight,raise.displayLoad], ["Увеличить сопротивление",16,"16 кг"]);
+  const [keep] = scenario([e],{...cat,readiness:{sleep:5,energy:5,mood:5}}).recommendations;
+  assert.deepEqual([keep.action,keep.displayLoad],["Сохранить сопротивление","15 кг"]);
+  const [reduce] = scenario([{...e,rpe:10}],cat).recommendations;
+  assert.deepEqual([reduce.action,reduce.displayLoad],["Снизить сопротивление","14 кг"]);
+  const missing = scenario([{...e,sets:e.sets.map(s=>({...s,weight:0}))}],cat);
+  assert.match(missing.recommendations[0].note,/подтверждённая нагрузка в кг/);
+  assert.equal(missing.recommendations[0].suggestsProgress,false);
+  assert.equal(missing.recommendations[0].displayLoad,null);
+  const mixed = scenario([{...e,sets:e.sets.map((s,i)=>({...s,weight:i===2?12:15}))}],cat);
+  assert.equal(mixed.recommendations[0].suggestsProgress,false);
+});

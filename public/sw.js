@@ -1,10 +1,10 @@
-const CACHE = "forma-ai-v2-liquid-glass-6";
+const CACHE = "forma-ai-v2-liquid-glass-7";
 const STAGING = "forma-staging-" + CACHE;
 const IMAGE_CACHE = "forma-offline-images-v1";
 const MANIFEST = "/data/offline-pack.json";
 const SHELL = [
-  "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-6",
-  "/catalog.js", "/coach-safety.js?v=glass-5", "/coach-local.js?v=glass-6", "/coach-adaptation.js", "/profile-edit.js",
+  "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-7",
+  "/catalog.js", "/coach-safety.js?v=glass-5", "/coach-local.js?v=glass-7", "/coach-adaptation.js", "/profile-edit.js",
   "/engine/plan-engine.js", "/engine/program-rules.js", "/engine/recommendation-copy.js", "/forma-v2.js?v=glass-5",
   "/exercise-cards.js?v=glass-5", "/exercise-cards-view.js?v=glass-5", "/data/exercise-cards.json?v=glass-5",
   "/diagnostics.js?v=glass-5", "/workout-state.js?v=glass-2", "/liquid-glass.css?v=glass-5",

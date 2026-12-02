@@ -2,6 +2,21 @@ const freeWeights = new Set(["dumbbells", "barbell", "kettlebell", "double_kettl
 const resistance = new Set(["band", "mini_band", "cable", "machine", "leg_extension_machine", "seated_calf_machine", "hip_adductor_machine"]);
 const supports = new Set(["bodyweight", "bench", "rack", "pullup_bar", "parallel_bars", "fixed_bar", "stable_support", "chair", "wall", "mat", "step", "suspension_trainer"]);
 
+const measuredResistance = new Set(["cable", "machine", "leg_extension_machine", "seated_calf_machine", "hip_adductor_machine"]);
+
+export function exerciseLoadFields(equipmentUsed, timed = false) {
+  const gear = Array.isArray(equipmentUsed) ? equipmentUsed : [];
+  const measured = !timed && gear.some(key => freeWeights.has(key) || measuredResistance.has(key));
+  return { equipmentUsed:gear, unit:timed ? "сек." : measured ? "кг" : "повт.", loadMode:timed ? "none" : measured ? "external" : "bodyweight" };
+}
+
+export function loggedWorkingLoad(entry) {
+  const sets = entry?.sets;
+  if (!Array.isArray(sets) || !sets.length || !sets.every(s => s.done === true && Number.isFinite(Number(s.weight)) && Number(s.weight) > 0)) return null;
+  const first = Number(sets[0].weight);
+  return sets.every(s => Number(s.weight) === first) ? first : null;
+}
+
 const timedMovement = new Set(["suitcase_carry", "stationary_bike", "farmer_walk", "treadmill_walk", "indoor_rowerg", "supported_march", "jump_rope_basic_bounce", "jumping_jack", "battle_rope_waves", "alternating_butt_kicks"]);
 
 export function recordedLoadKind(entry) {
@@ -30,15 +45,22 @@ export function formatRecommendation(rec, entry) {
   let action = rec.action, note = rec.note;
   const increasing = rec.strategy === "increase_load" || rec.strategy === "increase_difficulty";
   const progress = increasing || rec.strategy === "add_reps";
-  const hasMeasure = entry?.rpeRecorded === true && entry.rpe != null && entry.rpe !== ""
-    && Number(entry.rpe) >= 1 && Number(entry.rpe) <= 10
-    && Array.isArray(entry.sets) && entry.sets.length > 0
-    && entry.sets.every(s => s.done === true && Number.isFinite(Number(s.reps)) && Number(s.reps) > 0)
-    && (kind !== "weight" || (Number(rec.nextWeight) > 0 && entry.sets.every(s => Number(s.weight) > 0)));
-  const neutral = { ...rec, action:"Недостаточно данных", note:"По этой записи нельзя уверенно советовать повышение нагрузки.", displayLoad:null, suggestsProgress:false };
+  const measuredRpe = entry?.rpeRecorded === true && entry.rpe != null && entry.rpe !== ""
+    && Number(entry.rpe) >= 1 && Number(entry.rpe) <= 10;
+  const measuredSets = Array.isArray(entry?.sets) && entry.sets.length > 0
+    && entry.sets.every(s => s.done === true && Number.isFinite(Number(s.reps)) && Number(s.reps) > 0);
+  const requiresKg = kind === "weight" || (kind === "resistance" && entry.unit === "кг");
+  const workingLoad = requiresKg ? loggedWorkingLoad(entry) : null;
+  const hasMeasure = measuredRpe && measuredSets && (!requiresKg || workingLoad !== null);
+  const missing = kind === "unknown" ? "В записи не указан фактический инвентарь упражнения."
+    : !measuredSets ? (kind === "time" || kind === "duration" ? "Запиши фактическое время во всех подходах." : "Запиши фактические повторения во всех подходах.")
+    : !measuredRpe ? "Укажи фактический RPE упражнения."
+    : requiresKg && workingLoad === null ? "Для рекомендации нужна одна подтверждённая нагрузка в кг во всех рабочих подходах."
+    : "По этой записи нельзя уверенно советовать повышение нагрузки.";
+  const neutral = { ...rec, action:"Недостаточно данных", note:missing, displayLoad:null, suggestsProgress:false };
   // Preserve the pain warning regardless of how exercise equipment was recorded.
   if (rec.strategy === "replace") return { ...rec, displayLoad:null, suggestsProgress:false };
-  if (kind === "unknown" || (progress && !hasMeasure)) return neutral;
+  if (kind === "unknown" || (progress && !hasMeasure) || (requiresKg && !workingLoad && rec.strategy !== "reduce")) return neutral;
 
   const target = Number(rec.targetRange?.max);
   const min = Number(rec.targetRange?.min);
@@ -107,7 +129,10 @@ export function formatRecommendation(rec, entry) {
   } else if (rec.strategy === "reduce" && Number(rec.nextWeight) > 0) {
     action = "Снизить рабочий вес";
   }
-  return { ...rec, action, note, displayLoad: (kind === "weight" || kind === "resistance") && rec.unit === "кг" && Number(rec.nextWeight) > 0 ? `${rec.nextWeight} кг` : null, suggestsProgress:progress };
+  const displayLoad = requiresKg && workingLoad && rec.unit === "кг" && Number(rec.nextWeight) > 0
+    && (rec.strategy !== "reduce" || Number(rec.nextWeight) < workingLoad)
+    ? `${new Intl.NumberFormat("ru-RU", {maximumFractionDigits:2}).format(rec.nextWeight)} кг` : null;
+  return { ...rec, action, note, displayLoad, suggestsProgress:progress };
 }
 
 export function formatWorkoutAdvice(analysis, log) {
@@ -128,7 +153,7 @@ export function formatWorkoutAdvice(analysis, log) {
       summary = "Что изменить, зависит от выполненного упражнения. Смотри рекомендации к отдельным упражнениям.";
     } else {
       headline = "Недостаточно данных";
-      summary = "По этой тренировке нельзя уверенно советовать повышение нагрузки.";
+      summary = "По этой тренировке нельзя уверенно советовать повышение нагрузки. Ниже указано, каких данных не хватает.";
     }
   }
   return {headline, summary, recommendations};

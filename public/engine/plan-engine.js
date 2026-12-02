@@ -1,3 +1,4 @@
+import { exerciseLoadFields, loggedWorkingLoad } from "./recommendation-copy.js";
 let exercises = Object.create(null);
 // Both server and browser use the checked-in catalogue; browser seeds it from the cached JSON.
 export function setExerciseCatalog(items) {
@@ -448,11 +449,8 @@ function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, g
     const reps = repRangeFor(goal, exercise, weekRule.phase);
     const sets = setBudget[exerciseIndex] ?? baseSets(level, goal, slot.role);
     const equipmentUsed = resolveExerciseEquipment(exercise,profile);
-    const externalLoadAvailable = equipmentUsed.some((item)=>LOAD_EQUIPMENT.has(item));
     const loadProfile = {
-      unit: exercise.unit,
-      loadMode: exercise.unit === "кг" ? (externalLoadAvailable ? "external" : "bodyweight") : "none",
-      equipmentUsed,
+      ...exerciseLoadFields(equipmentUsed, exercise.unit === "сек."),
       dumbbellMode: equipmentUsed.includes("dumbbells") ? profile.dumbbellMode : null,
       maxDumbbellKg: equipmentUsed.includes("dumbbells") ? profile.maxDumbbellKg : null
     };
@@ -737,7 +735,8 @@ function analyzeEntry(entry, globalContext) {
   const range = parseTargetRange(entry);
   const rpe = explicitRpe(entry);
   const pain = Number(entry.pain || 0);
-  const currentBaseWeight = Number(entry.baseWeight ?? entry.weight) || 0;
+  const recordedLoad = entry.unit === "кг" ? loggedWorkingLoad(entry) : null;
+  const currentBaseWeight = entry.unit === "кг" && globalContext.catalogId ? (recordedLoad ?? 0) : Number(entry.baseWeight ?? entry.weight) || 0;
   const currentWorkingWeight = completedSets.length
     ? Math.max(...completedSets.map((set) => Number(set.weight) || 0))
     : Number(entry.weight) || 0;
@@ -842,7 +841,7 @@ export function analyzeWorkout(payload = {}) {
   const recommendations = incomplete
     ? entries.filter((entry) => Number(entry.pain || 0) >= 5 || entry.painFlag)
       .map((entry) => analyzeEntry(entry, { readiness, phase, history: [] }))
-    : entries.map((entry) => analyzeEntry(entry, { readiness, phase, history: payload.history || [] }));
+    : entries.map((entry) => analyzeEntry(entry, { readiness, phase, history: payload.history || [], catalogId:payload.catalogId }));
 
   const counts = recommendations.reduce((acc, item) => {
     acc[item.strategy] = (acc[item.strategy] || 0) + 1;

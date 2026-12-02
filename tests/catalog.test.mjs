@@ -41,3 +41,15 @@ test("converts all workout prescriptions without losing repetitions, time, rest 
  }
  assert.ok(times>0&&unilateral>0);
 });
+
+test("the two reviewed cards record actual load mode and never infer it from unrelated kit",()=>{
+  const gym = catalogWorkout(cards.find(c=>c.id==="diana-gym-abdominal-control"),library).exercises;
+  const floor = catalogWorkout(cards.find(c=>c.id==="diana-core-posterior-chain"),library).exercises;
+  assert.deepEqual(gym.map(({id,equipmentUsed,unit,loadMode})=>[id,equipmentUsed,unit,loadMode]), [
+    ["pallof_press",["cable"],"кг","external"],["reverse_crunch",["bodyweight"],"повт.","bodyweight"],["hollow_hold",["bodyweight"],"сек.","none"]
+  ]);
+  assert.deepEqual(floor.map(({id,equipmentUsed,unit,loadMode})=>[id,equipmentUsed,unit,loadMode]), [
+    ["glute_bridge",["bodyweight"],"повт.","bodyweight"],["dead_bug",["bodyweight"],"повт.","bodyweight"],["side_plank",["bodyweight"],"сек.","none"]
+  ]);
+  for (const c of cards) for (const e of catalogWorkout(c,library).exercises) assert.ok(e.equipmentUsed.length,`${c.id}: ${e.id}`);
+});
