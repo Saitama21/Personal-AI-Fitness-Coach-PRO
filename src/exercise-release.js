@@ -1,7 +1,7 @@
 import {existsSync,readFileSync} from "node:fs";
 const read=file=>JSON.parse(readFileSync(new URL("./exercise-release-data/"+file,import.meta.url)));
 const priorityFile=new URL("./exercise-release-data/priority-pulls.json",import.meta.url);
-const originalCards=[...read("verified-52.json").cards,...(existsSync(priorityFile)?read("priority-pulls.json").cards:[]),...read("preview-batch-002.json").cards,...read("preview-batch-003.json").cards];
+const originalCards=[...read("verified-52.json").cards,...(existsSync(priorityFile)?read("priority-pulls.json").cards:[]),...read("preview-batch-002.json").cards,...read("preview-batch-003.json").cards,...read("preview-batch-004.json").cards];
 const photoOverrides=read("photo-overrides.json");
 for(const [id,photo] of Object.entries(photoOverrides)){
  const original=originalCards.find(c=>c.id===id);

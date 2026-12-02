@@ -179,7 +179,7 @@ function releaseFacet(id){
    band_anchor:"band", band_high_anchor:"band", pullup_bar:"bar", double_kettlebell:"kettlebell",
    upright_cycle:"cardio", treadmill:"cardio", rowing_ergometer:"cardio", jump_rope:"cardio",
    parallel_bars:"bars", overhead_anchor:"suspension", suspension_trainer:"suspension", safety_collars:"barbell",
-   stability_ball:"functional", mat:"bench", step:"bench", battle_rope:"functional", low_anchor:"functional", slam_ball:"functional", impact_safe_floor:"functional"
+   stability_ball:"functional", foam_roller:"functional", mat:"bench", step:"bench", battle_rope:"functional", low_anchor:"functional", slam_ball:"functional", impact_safe_floor:"functional"
  };
  return id.endsWith("_machine")?"machine":gearGroups[id]||id;
 }

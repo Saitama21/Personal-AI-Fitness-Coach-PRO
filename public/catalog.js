@@ -54,6 +54,7 @@ export const equipFilters = {
   cardio: ['Кардио', key => /^(upright_cycle|treadmill|rowing_ergometer|jump_rope)$/.test(key)],
   kettlebell: ['Гири', key => /kettlebell/.test(key)],
   suspension: ['Петли', key => key === 'suspension_trainer'],
+  foam_roller: ['Массажный ролик', key => key === 'foam_roller'],
   bodyweight: ['Свой вес', key => /^(mat|stable_support|bench|flat_bench|step_platform|pullup_bar|secure_low_bar|chair|wall|doorframe)$/.test(key)]
 };
 export const defaultFilters = () => ({ trainer: '', muscle: '', difficulty: '', equipment: '', query: '', mode: '' });

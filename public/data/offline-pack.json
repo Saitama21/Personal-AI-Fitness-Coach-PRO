@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exercises": 166,
+  "exercises": 168,
   "workouts": 200,
   "images": [
     {
@@ -950,6 +950,42 @@
       "bytes": 3374,
       "sha256": "2bed92983e3b30c37cf22a079f350a9c134c5c60e86ac5da235ca7883c00be1e",
       "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_adductors-full.webp",
+      "bytes": 51852,
+      "sha256": "9a8ab767ed33ee08a63cd4c56504ea80f2c24c120a26520afa86a1018f8e032c",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_adductors-thumb.webp",
+      "bytes": 5116,
+      "sha256": "bb62c5784b6c4de548c891c62ca6c0eb9381a44aab36f9ef0a00332fe2993315",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-full.webp",
+      "bytes": 46532,
+      "sha256": "bac46b6fc15976479ce80aff238df590ee2cb8872ff89b115132b1b6d3ff0e60",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-intermediate-full.webp",
+      "bytes": 45048,
+      "sha256": "c9944ea8df61b65717f43bd34f727c9f4397c35cbe5cfb6e52af9fe7c68233d9",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-intermediate-thumb.webp",
+      "bytes": 4792,
+      "sha256": "149673c62335ec79beb95105b16c51ecd9e7fb3772b14e375db6e74502491591",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-thumb.webp",
+      "bytes": 4710,
+      "sha256": "6491bb42941c46d324a0d932c27ecccf06e4b30b2892af366f00210b20b54051",
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/015/single_leg_stance_lateral_toe_reach-full.webp",

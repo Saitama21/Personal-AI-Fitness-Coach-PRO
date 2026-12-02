@@ -17,7 +17,7 @@ export function loggedWorkingLoad(entry) {
   return sets.every(s => Number(s.weight) === first) ? first : null;
 }
 
-const timedMovement = new Set(["suitcase_carry", "stationary_bike", "farmer_walk", "treadmill_walk", "indoor_rowerg", "supported_march", "jump_rope_basic_bounce", "jumping_jack", "battle_rope_waves", "alternating_butt_kicks", "low_impact_step_jack", "standing_knee_raise_cross_tap", "low_impact_aerobic_v_step"]);
+const timedMovement = new Set(["suitcase_carry", "stationary_bike", "farmer_walk", "treadmill_walk", "indoor_rowerg", "supported_march", "jump_rope_basic_bounce", "jumping_jack", "battle_rope_waves", "alternating_butt_kicks", "low_impact_step_jack", "standing_knee_raise_cross_tap", "low_impact_aerobic_v_step", "foam_roll_single_calf", "foam_roll_adductors"]);
 
 export function recordedLoadKind(entry) {
   if (entry?.unit === "сек.") return timedMovement.has(entry.exerciseId || entry.id) ? "duration" : "time";

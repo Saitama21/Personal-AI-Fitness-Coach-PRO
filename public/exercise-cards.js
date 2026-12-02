@@ -16,7 +16,7 @@ export const exerciseEquipment = Object.freeze({
   leg_extension_machine:"Тренажёр разгибания ног", seated_calf_machine:"Тренажёр подъёма на носки сидя",
   hip_adductor_machine:"Тренажёр сведения бёдер", jump_rope:"Скакалка", battle_rope:"Тренировочный канат",
   low_anchor:"Подходящее нижнее крепление", suspension_trainer:"Подвесные петли", overhead_anchor:"Верхнее крепление петель",
-  parallel_bars:"Брусья", stability_ball:"Фитбол", mat:"Коврик", slam_ball:"Слэмбол", impact_safe_floor:"Пол, рассчитанный на броски",
+  parallel_bars:"Брусья", stability_ball:"Фитбол", foam_roller:"Массажный ролик", mat:"Коврик", slam_ball:"Слэмбол", impact_safe_floor:"Пол, рассчитанный на броски",
   band_anchor:"Надёжный фиксатор ленты на уровне корпуса", band_high_anchor:"Надёжный верхний фиксатор ленты"
 });
 export const equipmentFacets = Object.freeze({

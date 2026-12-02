@@ -31,5 +31,4 @@ test("seven mobility additions retain original illustrations, units, sides and e
  assert.deepEqual(library.find(e=>e.id==="seated_neck_rotation").requiredEquipmentOptions,[["chair"]]);
  assert.deepEqual(library.find(e=>e.id==="seated_unloaded_heel_raise").requiredEquipmentOptions,[["bench"]]);
  assert.equal(library.find(e=>e.id==="yoga_low_cobra").timeMeaning,"hold");
- for(const id of ["foam_roll_single_calf","foam_roll_adductors"])assert.ok(!library.some(e=>e.id===id));
 });

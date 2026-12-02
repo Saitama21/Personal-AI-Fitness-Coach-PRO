@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "batch": 7,
+  "plannedWorkouts": 1,
+  "plannedNewExercises": 2,
+  "cards": [
+    {
+      "id": "exp007-foam-calf-and-inner-thigh",
+      "title": "Массажный ролик: икры и внутренняя сторона бедра",
+      "goal": "Низкоинтенсивная подвижность нижней части тела",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Подготовка таза → прокатывание икры → прокатывание бедра → мягкая заминка",
+      "hero": "foam_roll_single_calf",
+      "description": "Используй устойчивый ролик на нескользкой поверхности. Работай короткими движениями по мягким тканям, не прокатывай колено или ахиллово сухожилие и не повышай давление через дискомфорт. Отсчитывай время отдельно для каждой стороны, в движении, а не в неподвижном удержании.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "foam_roll_single_calf",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "foam_roll_adductors",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
