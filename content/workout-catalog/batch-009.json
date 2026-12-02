@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "batch": 9,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp009-chair-and-gym-knee-control",
+      "title": "Стул и два тренажёра: вставание и контроль колена",
+      "goal": "Перенос контроля колена из упражнения со стулом в изолированную работу",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Подготовка стоп сидя → вставания со стула → разгибание колена → сгибание колена → заминка",
+      "hero": "machine_leg_extension",
+      "description": "Возьми устойчивый стул без колёс. Во вставаниях опускайся к стулу плавно, обе стопы остаются на полу. Затем отдельно подстрой ось двух тренажёров под колено и возвращай валик под контролем. Жим ногами и отдельный тренажёр для икр не требуются.",
+      "steps": [
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 1,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_leg_curl",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp009-dumbbells-rear-shoulder-and-scapula",
+      "title": "Гантели и скамья: задняя дельта, вращение плеча и подъём лопаток",
+      "goal": "Локальная работа плеча и лопаток без жима над головой",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Грудной поворот → разведение грудью на скамье → наружная ротация → подъёмы плеч",
+      "hero": "side_lying_db_external_rotation",
+      "description": "В разведении с опорой не отрывай грудь от скамьи. Для вращения плеча лёжа на боку возьми лёгкую гантель: локоть остаётся согнутым у корпуса, разворачивается плечо, не туловище. Подъёмы плеч выполняй отдельно, не вращая ими. Если фиксированная гантель слишком тяжёлая для наружной ротации, не подставляй её автоматически.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "incline_rear_delt_raise",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_db_external_rotation",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "db_shrug",
+          "sets": 3,
+          "min": 10,
+          "max": 13,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp009-bars-and-supported-balance",
+      "title": "Брусья и опора: устойчивый упор и баланс на одной ноге",
+      "goal": "Статическая устойчивость плечевого пояса и точный контроль опорной ноги",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Разогрев плеч → короткие упоры на брусьях → одноногий баланс у опоры → грудная заминка",
+      "hero": "parallel_bar_support_hold",
+      "description": "Используй устойчивые брусья, с которых можно безопасно сойти. В упоре не проваливай плечи и не переходи к отжиманиям. Затем встань на одну ногу рядом с устойчивой опорой и используй её для страховки. Повтори на второй ноге, не меняя длительность удержания.",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 1,
+          "min": 7,
+          "max": 9,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 4,
+          "min": 12,
+          "max": 18,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_balance",
+          "sets": 3,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp009-row-steady-and-floor-trunk",
+      "title": "Гребля: ровный непрерывный отрезок и планка на полу",
+      "goal": "Умеренная аэробная выносливость в равномерном темпе",
+      "difficulty": "beginner",
+      "location": "gym",
+      "structure": "Грудные повороты → один непрерывный отрезок гребли → короткие планки → заминка",
+      "hero": "indoor_rowerg",
+      "description": "Начни с нижней границы длительности и удерживай темп, при котором можно говорить короткими предложениями. Работай ногами и возвращайся к началу гребка плавно. После окончания гребли остановись и перейди на пол; в планке не задерживай дыхание.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 1,
+          "min": 840,
+          "max": 960,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "plank",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

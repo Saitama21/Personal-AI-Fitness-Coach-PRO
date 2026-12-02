@@ -4,10 +4,13 @@ const supports = new Set(["bodyweight", "bench", "rack", "pullup_bar", "parallel
 
 const measuredResistance = new Set(["cable", "machine", "leg_extension_machine", "seated_calf_machine", "hip_adductor_machine"]);
 
-export function exerciseLoadFields(equipmentUsed, timed = false) {
+const loadedCarries = new Set(["suitcase_carry", "farmer_walk"]);
+const weightedCarry = (id, gear) => loadedCarries.has(id) && Array.isArray(gear) && gear.includes("dumbbells");
+
+export function exerciseLoadFields(equipmentUsed, timed = false, exerciseId = null) {
   const gear = Array.isArray(equipmentUsed) ? equipmentUsed : [];
   const measured = !timed && gear.some(key => freeWeights.has(key) || measuredResistance.has(key));
-  return { equipmentUsed:gear, unit:timed ? "сек." : measured ? "кг" : "повт.", loadMode:timed ? "none" : measured ? "external" : "bodyweight" };
+  return { equipmentUsed:gear, unit:timed ? "сек." : measured ? "кг" : "повт.", loadMode:timed ? (weightedCarry(exerciseId, gear) ? "external" : "none") : measured ? "external" : "bodyweight" };
 }
 
 export function loggedWorkingLoad(entry) {
@@ -49,7 +52,8 @@ export function formatRecommendation(rec, entry) {
     && Number(entry.rpe) >= 1 && Number(entry.rpe) <= 10;
   const measuredSets = Array.isArray(entry?.sets) && entry.sets.length > 0
     && entry.sets.every(s => s.done === true && Number.isFinite(Number(s.reps)) && Number(s.reps) > 0);
-  const requiresKg = kind === "weight" || (kind === "resistance" && entry.unit === "кг");
+  const carry = kind === "duration" && weightedCarry(entry.exerciseId || entry.id, entry.equipmentUsed);
+  const requiresKg = carry || kind === "weight" || (kind === "resistance" && entry.unit === "кг");
   const workingLoad = requiresKg ? loggedWorkingLoad(entry) : null;
   const hasMeasure = measuredRpe && measuredSets && (!requiresKg || workingLoad !== null);
   const missing = kind === "unknown" ? "В записи не указан фактический инвентарь упражнения."
@@ -108,6 +112,7 @@ export function formatRecommendation(rec, entry) {
       if (rec.action !== "Сохранить разгрузку") action = "Закрепить время работы";
       note = "Сохрани текущее время работы и контролируемый темп.";
     }
+    if (carry && progress) note += " Оставь прежний вес гантели или гантелей; не увеличивай вес одновременно со временем.";
   } else if (kind === "resistance") {
     if (rec.strategy === "reduce") {
       action = "Снизить сопротивление";
@@ -162,6 +167,8 @@ export function formatWorkoutAdvice(analysis, log) {
 export function sameRecordedLoad(a, b) {
   const kind = recordedLoadKind(a);
   if (kind === "unknown" || kind !== recordedLoadKind(b)) return false;
+  const carryA=weightedCarry(a.exerciseId || a.id,a.equipmentUsed),carryB=weightedCarry(b.exerciseId || b.id,b.equipmentUsed);
+  if (kind === "duration" && (carryA || carryB)) return carryA && carryB;
   if (kind === "time" || kind === "duration" || kind === "bodyweight") return true;
   return JSON.stringify([...(a.equipmentUsed || [])].sort()) === JSON.stringify([...(b.equipmentUsed || [])].sort());
 }

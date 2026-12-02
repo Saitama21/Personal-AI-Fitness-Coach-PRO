@@ -3,8 +3,8 @@ import { prescriptionLabel } from "./prescription-label.js";
 import { progressSeries } from "./glass-metrics.js?v=glass-9";
 import { workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import { todayGlass,glassProgress } from "./glass-views.js?v=glass-9";
-import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=catalog-preview-2-dev-1";
-import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout, workoutFocusLabel } from './catalog.js?v=catalog-preview-2-dev-1';
+import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=catalog-preview-2-dev-2";
+import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout, workoutFocusLabel } from './catalog.js?v=catalog-preview-2-dev-2';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).
 const strokes = {

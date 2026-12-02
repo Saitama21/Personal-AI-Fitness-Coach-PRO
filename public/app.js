@@ -5,10 +5,10 @@ import { localCoachReply } from "./coach-local.js?v=glass-7";
 import { dumbbellRestriction, previewDumbbellAdaptation, previewPlanUpdate, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, dumbbellModes, equipmentNames, inventoryDumbbells, sexNames } from "./profile-edit.js";
 import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, isCompatibleReplacementUnit, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
-import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=catalog-preview-2-dev-1";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=catalog-preview-2-dev-1";
-import { defaultFilters, catalogWorkout } from "./catalog.js?v=catalog-preview-2-dev-1";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=catalog-preview-2-dev-1";
+import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=catalog-preview-2-dev-2";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=catalog-preview-2-dev-2";
+import { defaultFilters, catalogWorkout } from "./catalog.js?v=catalog-preview-2-dev-2";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=catalog-preview-2-dev-2";
 import { addSetLog, removeLastSetLog, workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import {
   installRuntimeDiagnostics,
@@ -392,7 +392,17 @@ function performanceSummary(entry) {
   const sets = (entry?.sets || []).filter((set) => set.done !== false);
   if (!sets.length) return "нет завершённых подходов";
   const reps = sets.map((set) => Number(set.reps) || 0);
-  if (entry?.unit === "сек.") return `${reps.join(" / ")} сек.${entry.perSide || entry.target?.includes("на сторону") ? " на сторону" : ""}`;
+  if (entry?.unit === "сек.") {
+    const side = entry.perSide || entry.target?.includes("на сторону") ? " на сторону" : "";
+    const durations = `${reps.join(" / ")} сек.${side}`;
+    const known = sets.filter(set => Number(set.weight) > 0);
+    if (!known.length) return durations;
+    const fmt = value => new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(value);
+    if (known.length===sets.length && sets.every(set=>Number(set.weight)===Number(sets[0].weight))) {
+      return `${fmt(sets[0].weight)} кг · ${durations}`;
+    }
+    return sets.map((set,i)=>`${reps[i]} сек.${side}${Number(set.weight)>0?` · ${fmt(set.weight)} кг`:""}`).join(" / ");
+  }
   const weights = sets.map((set) => Number(set.weight) || 0);
   const positiveWeights = weights.filter((value) => value > 0);
   if (positiveWeights.length && new Set(positiveWeights).size === 1) {
@@ -490,7 +500,7 @@ function applySquatPause() {
 
 function exerciseInventory(meta) {
   const equipmentUsed=resolveExerciseEquipment(meta,state.profile);
-  return {...exerciseLoadFields(equipmentUsed,meta.unit==="сек."),dumbbellMode:equipmentUsed.includes("dumbbells")?state.profile?.dumbbellMode:null,maxDumbbellKg:equipmentUsed.includes("dumbbells")?state.profile?.maxDumbbellKg:null};
+  return {...exerciseLoadFields(equipmentUsed,meta.unit==="сек.",meta.id),dumbbellMode:equipmentUsed.includes("dumbbells")?state.profile?.dumbbellMode:null,maxDumbbellKg:equipmentUsed.includes("dumbbells")?state.profile?.maxDumbbellKg:null};
 }
 
 function makeReplacementExercise(previous, replacementMeta, setCount) {
@@ -827,7 +837,7 @@ function refreshSessionLoadFields(workout) {
   for (const exercise of workout.exercises) {
     let equipment = exercise.equipmentUsed;
     if (!equipment?.length && card && !exercise.replacedFrom) equipment = original.find(item=>item.id===exercise.id)?.equipmentUsed;
-    if (equipment?.length) Object.assign(exercise, exerciseLoadFields(equipment,exercise.unit === "сек."));
+    if (equipment?.length) Object.assign(exercise, exerciseLoadFields(equipment,exercise.unit === "сек.",exercise.id));
   }
 }
 
@@ -880,6 +890,7 @@ function renderWorkout() {
   const loadKind = recordedLoadKind(exercise);
   const loadEditable = exercise.loadMode === "external";
   const loadLabel = loadKind === "resistance" ? "Сопротивление" : "Вес";
+  const kgPerDumbbell = loadEditable && exercise.unit === "сек." && exercise.equipmentUsed?.includes("dumbbells");
   const loadHeading = loadEditable ? `${loadLabel}, кг` : "Нагрузка";
   const allSets = workout.exercises.flatMap(e => e.setLogs);
   const progress = (allSets.filter(item => item.done).length / Math.max(1, allSets.length)) * 100;
@@ -903,7 +914,7 @@ function renderWorkout() {
       <p class="compact-set-caption">${pendingIndex >= 0 ? `Текущий подход: ${pendingIndex + 1} из ${exercise.setLogs.length}` : "Все подходы отмечены"}</p>
       ${exercise.formVariant === "pause" ? '<p class="subtle v2-target">В оставшихся подходах: пауза 1–2 сек. в комфортной глубине.</p>' : ""}
       <div class="sets-grid"><span class="label">Сет</span><span class="label">${loadHeading}</span><span class="label">${exercise.unit === "сек." ? "Время" : "Повт."}</span><span class="label">Готово</span>
-        ${exercise.setLogs.map((set, index) => `<span class="set-index${index === pendingIndex ? " is-current" : ""}">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${escapeHtml(set.weight)}" placeholder="—" ${loadEditable ? "" : "disabled"} aria-label="${loadEditable ? `${loadLabel} подхода ${index+1}, кг` : `Внешний вес не записывается в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${escapeHtml(set.reps)}" ${exercise.unit==="сек."&&exercise.perSide&&state.holdTimer?.exerciseId===exercise.id&&state.holdTimer.setIndex===index?"readonly":""} aria-label="${exercise.unit === "сек." ? (exercise.perSide ? "Время на сторону" : "Время") : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
+        ${exercise.setLogs.map((set, index) => `<span class="set-index${index === pendingIndex ? " is-current" : ""}">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${escapeHtml(set.weight)}" placeholder="—" ${loadEditable ? "" : "disabled"} aria-label="${loadEditable ? `${loadLabel} подхода ${index+1}, кг${kgPerDumbbell ? " на одну гантель" : ""}` : `Внешний вес не записывается в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${escapeHtml(set.reps)}" ${exercise.unit==="сек."&&exercise.perSide&&state.holdTimer?.exerciseId===exercise.id&&state.holdTimer.setIndex===index?"readonly":""} aria-label="${exercise.unit === "сек." ? (exercise.perSide ? "Время на сторону" : "Время") : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
       </div>
       ${restTimerMarkup(exercise)}${holdTimerMarkup(exercise)}
       <div class="compact-workout-tools">
@@ -2057,7 +2068,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-10-catalog-2-dev-1")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-10-catalog-2-dev-2")return;
     document.documentElement.dataset.formaPhotoWorker=data.cache;
   };
   active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);

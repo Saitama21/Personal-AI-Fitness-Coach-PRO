@@ -1,4 +1,4 @@
-import { exerciseEquipment } from "./exercise-cards.js?v=catalog-preview-2-dev-1";
+import { exerciseEquipment } from "./exercise-cards.js?v=catalog-preview-2-dev-2";
 import { exerciseLoadFields } from "./engine/recommendation-copy.js";
 
 function catalogExerciseEquipment(card, meta) {
@@ -101,7 +101,7 @@ export function catalogWorkout(card, library) {
       const timed = item.holdSecondsMin != null;
       const min = item.holdSecondsMin ?? item.repsMin;
       const max = item.holdSecondsMax ?? item.repsMax ?? min;
-      const load = exerciseLoadFields(catalogExerciseEquipment(item.equipmentUsed?{...card,explicitEquipment:item.equipmentUsed}:card, meta), timed);
+      const load = exerciseLoadFields(catalogExerciseEquipment(item.equipmentUsed?{...card,explicitEquipment:item.equipmentUsed}:card, meta), timed, item.exerciseId);
       return {
         ...meta, ...load, sets: item.sets, rest: item.restSeconds, perSide: item.perSide,
         target: (min === max ? String(min) : min + '–' + max) + (timed ? ' сек.' : ' повт.') + (item.perSide ? ' на сторону' : ''),

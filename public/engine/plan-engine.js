@@ -450,7 +450,7 @@ function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, g
     const sets = setBudget[exerciseIndex] ?? baseSets(level, goal, slot.role);
     const equipmentUsed = resolveExerciseEquipment(exercise,profile);
     const loadProfile = {
-      ...exerciseLoadFields(equipmentUsed, exercise.unit === "сек."),
+      ...exerciseLoadFields(equipmentUsed, exercise.unit === "сек.", exercise.id),
       dumbbellMode: equipmentUsed.includes("dumbbells") ? profile.dumbbellMode : null,
       maxDumbbellKg: equipmentUsed.includes("dumbbells") ? profile.maxDumbbellKg : null
     };
@@ -875,6 +875,7 @@ export function analyzeWorkout(payload = {}) {
   }
 
   const volume = entries.reduce((total, entry) => {
+    if (entry.unit === "сек.") return total; // Kilogram-seconds are not repetition volume.
     const sets = Array.isArray(entry.sets) ? entry.sets : [];
     return total + sets.filter((set) => set.done === true).reduce((sum, set) => sum + (Number(set.weight) || 0) * (Number(set.reps) || 0), 0);
   }, 0);

@@ -1045,7 +1045,7 @@
       "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-thumb.webp",
       "bytes": 4554,
       "sha256": "840cc798fdb5f0f7cf52f9e2641bf74e5b2916d85d11a8afb780a6fbdd6ee183",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/016/standing_adductor_stretch-full.webp",
