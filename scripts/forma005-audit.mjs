@@ -43,6 +43,19 @@ assert.equal(new Set(usage.cards.map(c=>c.id)).size,oldIds.size);
 assert.ok(usage.cards.every(c=>oldIds.has(c.id)));
 const linkedPrescriptions=usage.cards.reduce((n,c)=>n+c.occurrences,0);
 assert.equal(linkedPrescriptions,workouts.reduce((n,c)=>n+c.exercises.length,0));
+const baselineTechnique=readdirSync(new URL("content/expansion/",root)).filter(f=>/^baseline-technique-\d+\.json$/.test(f)).flatMap(f=>{
+ const batch=j("content/expansion/"+f);
+ assert.equal(batch.schemaVersion,1);assert.equal(batch.status,"partial");return batch.cards;
+});
+const baselineTechniqueIds=new Set();
+for(const c of baselineTechnique){
+ assert.ok(oldIds.has(c.id)&&!baselineTechniqueIds.has(c.id),c.id);
+ baselineTechniqueIds.add(c.id);
+ assert.ok(c.startingPosition?.trim()&&c.breathing?.trim(),c.id);
+ for(const k of ["precautions","regressions","progressions"]){assert.ok(c[k]?.length&&c[k].every(v=>v.trim()),c.id+":"+k);}
+ assert.ok(c.alternatives?.every(id=>oldIds.has(id)&&id!==c.id),c.id);
+ assert.ok(c.sources?.length&&c.sources.every(v=>v.url.startsWith("https://")&&v.use?.trim()),c.id);
+}
 const cohorts=Object.entries(cards.reduce((a,c)=>(a[c.trainerId]=(a[c.trainerId]||0)+1,a),{})).sort();
 const provisional=Object.fromEntries(Object.keys(j("content/expansion/contract.json").categoryTargets).map(k=>[k,0]));
 const drafts=readdirSync(new URL("content/expansion/",root)).filter(f=>/^batch-\d+\.json$/.test(f)).flatMap(f=>j("content/expansion/"+f).cards);
@@ -102,5 +115,5 @@ for(const c of drafts){
    }
  }
 }
-const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length,missingAsStructuredFields:gaps},authoring:{baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},baselineWorkoutUsage:{records:usage.cards.length,linkedPrescriptions},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional}};
+const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length,missingAsStructuredFields:gaps},authoring:{baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},baselineWorkoutUsage:{records:usage.cards.length,linkedPrescriptions},baselineTechnique:{partiallyReviewed:baselineTechniqueIds.size},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional}};
 console.log(JSON.stringify(report,null,2));

@@ -42,22 +42,25 @@
       "records": 80,
       "linkedPrescriptions": 644
     },
-    "candidates": 16,
-    "ready": 16,
-    "originalPhotos": 18,
-    "thumbnails": 18,
+    "baselineTechnique": {
+      "partiallyReviewed": 9
+    },
+    "candidates": 22,
+    "ready": 22,
+    "originalPhotos": 26,
+    "thumbnails": 26,
     "byCategory": {
-      "free_weights": 1,
+      "free_weights": 2,
       "machines": 0,
       "bodyweight": 4,
       "functional": 1,
-      "stretching": 4,
-      "mobility": 0,
-      "cardio": 2,
+      "stretching": 5,
+      "mobility": 2,
+      "cardio": 3,
       "yoga": 0,
       "pilates": 0,
       "balance": 4,
-      "warmup_cooldown": 0
+      "warmup_cooldown": 1
     }
   }
 }
