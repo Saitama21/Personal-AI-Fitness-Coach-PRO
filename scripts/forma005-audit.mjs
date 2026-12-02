@@ -59,6 +59,7 @@ for(const c of baselineTechnique){
 const cohorts=Object.entries(cards.reduce((a,c)=>(a[c.trainerId]=(a[c.trainerId]||0)+1,a),{})).sort();
 const provisional=Object.fromEntries(Object.keys(j("content/expansion/contract.json").categoryTargets).map(k=>[k,0]));
 const drafts=readdirSync(new URL("content/expansion/",root)).filter(f=>/^batch-\d+\.json$/.test(f)).flatMap(f=>j("content/expansion/"+f).cards);
+const readyByCategory=Object.fromEntries(Object.keys(provisional).map(k=>[k,0]));
 const seen=new Set(), signatures=new Set(), candidatePhotoHashes=new Set(images.map(i=>i.hash));
 const candidateIds=new Set(drafts.map(c=>c.id));
 const contract=j("content/expansion/contract.json");
@@ -77,10 +78,16 @@ function webpDimensions(b){
  }
  throw Error("WebP image chunk not found");
 }
+const titleKey=s=>s.normalize("NFKC").toLowerCase().replace(/ё/g,"е").replace(/[^\p{L}\p{N}]/gu,"");
+const candidateEn=new Set(classification.cards.map(c=>titleKey(c.nameEn)));
+const candidateRu=new Set(cards.map(c=>titleKey(c.name)));
 for(const c of drafts){
  assert.match(c.id,/^[a-z][a-z0-9_]+$/);
  assert.ok(!oldIds.has(c.id)&&!seen.has(c.id),c.id);
  assert.ok(c.nameRu && c.nameEn && c.category in provisional,c.id);
+ for(const [title,keys] of [[c.nameEn,candidateEn],[c.nameRu,candidateRu]]){
+   const key=titleKey(title);assert.ok(key&&!keys.has(key),c.id+": duplicate title: "+title);keys.add(key);
+ }
  for(const key of fields.filter(k=>k!=="nameEn")) assert.ok(c[key]!==undefined&&c[key]!==null,c.id+":"+key);
  assert.ok(c.technique.length>=3&&c.technique.length<=6&&c.mistakes.length>0&&c.mistakes.every(m=>m.error&&m.fix),c.id);
  assert.ok(c.muscles.primary?.length&&Array.isArray(c.muscles.secondary)&&c.equipment.length && c.sources.length&&c.sources.every(x=>x.url.startsWith("https://")),c.id);
@@ -94,7 +101,9 @@ for(const c of drafts){
  }
  seen.add(c.id);assert.ok(!signatures.has(c.movementSignature),c.id);
  signatures.add(c.movementSignature);provisional[c.category]++;
+ if(c.status==="draft") assert.equal(c.photo,null,c.id+": draft photo must not enter the release count");
  if(c.status==="ready"){
+   readyByCategory[c.category]++;
    assert.ok(c.photo?.visualCheck==="pass"&&["ivan","diana"].includes(c.photo.trainer)&&c.photo.alt,c.id);
    assert.ok(c.photo.reviewDate&&c.photo.reviewNote&&Array.isArray(c.photo.additional),c.id);
    const phases=[c.photo,...c.photo.additional];
@@ -115,5 +124,5 @@ for(const c of drafts){
    }
  }
 }
-const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length,missingAsStructuredFields:gaps},authoring:{baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},baselineWorkoutUsage:{records:usage.cards.length,linkedPrescriptions},baselineTechnique:{partiallyReviewed:baselineTechniqueIds.size},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional}};
+const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length,missingAsStructuredFields:gaps},authoring:{baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},baselineWorkoutUsage:{records:usage.cards.length,linkedPrescriptions},baselineTechnique:{partiallyReviewed:baselineTechniqueIds.size},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional,readyByCategory}};
 console.log(JSON.stringify(report,null,2));
