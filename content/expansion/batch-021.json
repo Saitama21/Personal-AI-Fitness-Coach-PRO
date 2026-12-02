@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "batch": 21,
+  "cards": [
+    {
+      "status": "ready",
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "setup",
+        "alt": "Иван наклонился с опорой на столешницу, вторая рука свободно висит вниз.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Полностью видны стопы, опорная кисть и свободная кисть без груза. Одна рука опирается на устойчивую панель; другая висит, не упираясь в неё. Направления качания указаны в тексте.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/021/supported_shoulder_pendulum-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 27680,
+          "sha256": "bf11a8328a260390316a2a1f61392c743442fa9f92265c64743be7d6ad021c3d"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/021/supported_shoulder_pendulum-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3098,
+          "sha256": "668954fde3f42a390683f4e08374c0154cbaebf81b0d04d509ead8e76a7ce262"
+        }
+      },
+      "id": "supported_shoulder_pendulum",
+      "movementSignature": "supported_hip_hinge_passive_hanging_arm_small_pendulum",
+      "nameRu": "Маятник расслабленной рукой с опорой",
+      "nameEn": "Supported Shoulder Pendulum",
+      "category": "mobility",
+      "subcategory": "unloaded_supported_shoulder_pendulum",
+      "equipment": [
+        "bodyweight"
+      ],
+      "muscles": {
+        "primary": [
+          "Дельтовидная мышца и вращательная манжета (область движения без силовой нагрузки)"
+        ],
+        "secondary": [
+          "Мышцы корпуса и опорной руки"
+        ]
+      },
+      "startingPosition": "Встань рядом с устойчивой столешницей. Слегка согни колени, наклонись от таза и положи одну ладонь на столешницу. Вторая рука свободно висит.",
+      "technique": [
+        "Начни с крошечного переноса веса тела, чтобы расслабленная рука качнулась вперёд и назад.",
+        "Выполни такие же небольшие движения в стороны, затем по кругу. Не поднимай руку активным движением плеча.",
+        "Останови качание и поменяй руку."
+      ],
+      "breathing": "Дыши спокойно, не задерживая дыхание.",
+      "mistakes": [
+        {
+          "error": "Плечо тянется к уху или рука поднимается рывком.",
+          "fix": "Ослабь хват пальцев и уменьши движение корпуса."
+        }
+      ],
+      "precautions": [
+        "Не используй отягощение и не продолжай при боли. После операции или свежей травмы выполняй только в пределах рекомендаций специалиста."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          5,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни только с коротких качаний вперёд и назад."
+      ],
+      "progressions": [
+        "Когда качание остаётся лёгким, добавь небольшие круги в обе стороны без груза."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/",
+          "use": "Раздел Pendulum: опора, свободная рука и направления движения."
+        }
+      ]
+    },
+    {
+      "status": "ready",
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана в нижней фазе приседа, фитбол между спиной и стеной, обе стопы на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Фитбол касается стены и спины, не лежит на полу. Видны обе стопы, колени направлены вдоль носков. Фаза подъёма описана в карточке; это повторения, не статический стульчик.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/021/stability_ball_wall_squat-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 30934,
+          "sha256": "4b9dea217a8b9cc7ba57d5fcaa10f6cc250db770d517464b371121f08e799a45"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/021/stability_ball_wall_squat-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3484,
+          "sha256": "847635caab937e2492e9df109dc40a4b62dc5ff3279e1b25969fed35031553d5"
+        }
+      },
+      "id": "stability_ball_wall_squat",
+      "movementSignature": "standing_dynamic_squat_wall_ball_roll_supported_trunk",
+      "nameRu": "Приседания с фитболом у стены",
+      "nameEn": "Stability Ball Wall Squat",
+      "category": "functional",
+      "subcategory": "wall_supported_dynamic_squat",
+      "equipment": [
+        "stability_ball"
+      ],
+      "muscles": {
+        "primary": [
+          "Квадрицепсы",
+          "Большая ягодичная мышца"
+        ],
+        "secondary": [
+          "Задняя поверхность бедра",
+          "Мышцы корпуса"
+        ]
+      },
+      "startingPosition": "Прижми фитбол спиной к ровной стене на высоте поясницы. Стопы на ширине таза и немного впереди корпуса. Ладони свободно лежат на бёдрах.",
+      "technique": [
+        "Согни колени и тазобедренные суставы. Дай мячу перекатываться вдоль стены, не теряя с ним контакта спиной.",
+        "Остановись в комфортной глубине. Стопы остаются полностью на полу, колени направлены вдоль носков.",
+        "Выпрямись за счёт ног, сохраняя спокойный темп и контакт с мячом."
+      ],
+      "breathing": "Вдох при опускании, выдох при подъёме.",
+      "mistakes": [
+        {
+          "error": "Мяч выскальзывает вбок или пятки приподнимаются.",
+          "fix": "Сократи глубину и проверь положение мяча и стоп."
+        }
+      ],
+      "precautions": [
+        "Проверь состояние и давление фитбола по инструкции. Стена должна быть ровной, пол нескользким."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          75
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни с неглубоких приседаний и медленного возврата."
+      ],
+      "progressions": [
+        "Постепенно добавь повторения, не теряя контакта спины с мячом."
+      ],
+      "alternatives": [
+        "bodyweight_squat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/69/stability-ball-wall-squats/",
+          "use": "Положение фитбола и стоп, работа в опускании и подъёме."
+        }
+      ]
+    }
+  ]
+}
