@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "cards": [
+    {
+      "id": "dumbbell_bench_press",
+      "original": "/assets/workouts/diana-gym-triceps-and-chest.webp",
+      "originalSha256": "8144c34a1752a0de8d336c9115907e0998c9a14876458b00b72d061a3f769e82",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_bench_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4516,
+      "sha256": "00589c47cb07c56fc922b2a89eaea5714cbb5c28bfc0b8f52cbd8c69a5071270",
+      "reviewNote": "Полностью видны скамья, обе гантели и обе опорные стопы."
+    },
+    {
+      "id": "dumbbell_fly",
+      "original": "/assets/exercise-photos/dumbbell_fly.webp",
+      "originalSha256": "410bd0072b6e473abd46423be8c5260655110318ec0e277a7b1cfc07f9d8aeec",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_fly-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4340,
+      "sha256": "72897b65123b3034325403b6304bc1782b870b1a91465ec4235d08461d40e5fc",
+      "reviewNote": "В кадре скамья, руки, гантели и стопы; локти мягкие."
+    },
+    {
+      "id": "goblet_squat",
+      "original": "/assets/workout-pilots/diana-legs-goblet.webp",
+      "originalSha256": "d76ffd1dba759d3c572c6b1b7a9d42d6eb45f1058e31681abc688f418b349adb",
+      "path": "/assets/exercise-expansion/baseline-thumbs/goblet_squat-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3706,
+      "sha256": "a789d083c3f035b1a09beff67e59fde43dab68c9b0fd0ea9cf95380a1689e688",
+      "reviewNote": "В кадре одна гантель у груди, обе опорные стопы и колени."
+    }
+  ]
+}

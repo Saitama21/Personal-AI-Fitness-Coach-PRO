@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "cards": [
+    {
+      "id": "dumbbell_fly",
+      "startingPosition": "Ляг на горизонтальную скамью, стопы на полу, гантели над грудью, локти слегка согнуты.",
+      "breathing": "Вдыхай при раскрытии рук, выдыхай при сведении.",
+      "precautions": [
+        "Не опускай локти ниже комфортного уровня плеч и не выпрямляй их рывком."
+      ],
+      "regressions": [
+        "Уменьши вес и амплитуду раскрытия."
+      ],
+      "progressions": [
+        "Прибавляй вес небольшими шагами, только если локти сохраняют угол."
+      ],
+      "alternatives": [
+        "pec_deck"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/",
+          "use": "Исходное положение и механика движения; формулировки FORMA."
+        }
+      ]
+    },
+    {
+      "id": "dumbbell_bench_press",
+      "startingPosition": "Ляг так, чтобы затылок, верх спины и таз оставались на скамье, а стопы упирались в пол. Держи гантели над грудью.",
+      "breathing": "Выдыхай при жиме, вдыхай на опускании.",
+      "precautions": [
+        "Не отбивай гантели о корпус и не сгибай кисти назад под нагрузкой."
+      ],
+      "regressions": [
+        "Используй лёгкие гантели или жим лёжа на полу."
+      ],
+      "progressions": [
+        "Увеличь вес, когда обе руки движутся синхронно и без рывков."
+      ],
+      "alternatives": [
+        "floor_press"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/",
+          "use": "Исходное положение и механика движения; формулировки FORMA."
+        }
+      ]
+    }
+  ]
+}

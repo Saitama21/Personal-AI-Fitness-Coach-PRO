@@ -78,6 +78,25 @@ function webpDimensions(b){
  }
  throw Error("WebP image chunk not found");
 }
+const baselineThumbs=j("content/expansion/baseline-thumbnails.json");
+assert.equal(baselineThumbs.schemaVersion,1);
+assert.equal(baselineThumbs.status,"partial");
+const thumbIds=new Set();
+for(const t of baselineThumbs.cards){
+ assert.ok(oldIds.has(t.id)&&!thumbIds.has(t.id),t.id);
+ thumbIds.add(t.id);
+ assert.equal(t.original,cards.find(c=>c.id===t.id).illustration.src);
+ assert.equal(t.originalSha256,sha(r("public"+t.original)));
+ assert.equal(t.path,`/assets/exercise-expansion/baseline-thumbs/${t.id}-thumb.webp`);
+ const b=r("public"+t.path);
+ assert.equal(t.bytes,b.length);
+ assert.equal(t.sha256,sha(b));
+ assert.deepEqual(webpDimensions(b),[360,240]);
+ assert.deepEqual([t.width,t.height],[360,240]);
+ assert.ok(t.reviewNote?.trim(),t.id);
+ assert.ok(!candidatePhotoHashes.has(t.sha256),t.id+" duplicate thumbnail");
+ candidatePhotoHashes.add(t.sha256);
+}
 const titleKey=s=>s.normalize("NFKC").toLowerCase().replace(/ё/g,"е").replace(/[^\p{L}\p{N}]/gu,"");
 const candidateEn=new Set(classification.cards.map(c=>titleKey(c.nameEn)));
 const candidateRu=new Set(cards.map(c=>titleKey(c.name)));
@@ -124,5 +143,5 @@ for(const c of drafts){
    }
  }
 }
-const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length,missingAsStructuredFields:gaps},authoring:{baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},baselineWorkoutUsage:{records:usage.cards.length,linkedPrescriptions},baselineTechnique:{partiallyReviewed:baselineTechniqueIds.size},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional,readyByCategory}};
+const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length-thumbIds.size,missingAsStructuredFields:gaps},authoring:{baselineThumbnails:{verified:thumbIds.size},baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},baselineWorkoutUsage:{records:usage.cards.length,linkedPrescriptions},baselineTechnique:{partiallyReviewed:baselineTechniqueIds.size},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional,readyByCategory}};
 console.log(JSON.stringify(report,null,2));
