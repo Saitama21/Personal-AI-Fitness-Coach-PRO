@@ -1,0 +1,1226 @@
+{
+  "basis": "Catalog eligibility only. No planner claims about workout balance. Legacy runtime rows mirror existing equipment aliases; those rows do not establish safe equipment for a new plan.",
+  "counts": {
+    "before": 80,
+    "after": 135,
+    "added": 55,
+    "plannerEligibleAdded": 18,
+    "browseOnlyAdded": 37,
+    "photos": 67
+  },
+  "coverage": {
+    "floor": {
+      "tokens": [
+        "bodyweight"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "floorWallChair": {
+      "tokens": [
+        "bodyweight",
+        "wall",
+        "chair"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat",
+          "chair_sit_to_stand"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "dumbbells": {
+      "tokens": [
+        "bodyweight",
+        "dumbbells"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "floor_press",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup",
+          "dumbbell_squeeze_press"
+        ],
+        "verticalPush": [
+          "shoulder_press",
+          "standing_dumbbell_press",
+          "arnold_press",
+          "single_arm_dumbbell_press"
+        ],
+        "horizontalPull": [
+          "dumbbell_row"
+        ],
+        "verticalPull": [],
+        "squat": [
+          "goblet_squat",
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "romanian_deadlift",
+          "glute_bridge",
+          "hip_thrust"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap",
+          "suitcase_carry"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": [
+          "suitcase_carry"
+        ]
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "floor_press",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup",
+          "dumbbell_squeeze_press"
+        ],
+        "verticalPush": [
+          "shoulder_press",
+          "standing_dumbbell_press",
+          "arnold_press",
+          "single_arm_dumbbell_press",
+          "pike_pushup"
+        ],
+        "horizontalPull": [
+          "dumbbell_row",
+          "dumbbell_bent_over_row"
+        ],
+        "verticalPull": [],
+        "squat": [
+          "goblet_squat",
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "romanian_deadlift",
+          "glute_bridge",
+          "hip_thrust"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up",
+          "dumbbell_lateral_lunge"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap",
+          "suitcase_carry"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": [
+          "suitcase_carry",
+          "farmer_walk"
+        ]
+      }
+    },
+    "barbells": {
+      "tokens": [
+        "bodyweight",
+        "barbell"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [
+          "barbell_row"
+        ],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "romanian_deadlift",
+          "glute_bridge",
+          "hip_thrust"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [
+          "barbell_row"
+        ],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "romanian_deadlift",
+          "glute_bridge",
+          "hip_thrust"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "kettlebell": {
+      "tokens": [
+        "bodyweight",
+        "kettlebell"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge",
+          "kettlebell_deadlift"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "doubleKettlebell": {
+      "tokens": [
+        "bodyweight",
+        "kettlebell",
+        "double_kettlebell"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat",
+          "double_kettlebell_front_squat"
+        ],
+        "hinge": [
+          "glute_bridge",
+          "kettlebell_deadlift"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "looseBand": {
+      "tokens": [
+        "bodyweight",
+        "band"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "anchoredBand": {
+      "tokens": [
+        "bodyweight",
+        "band",
+        "band_anchor",
+        "band_high_anchor"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [
+          "band_anchored_row"
+        ],
+        "verticalPull": [
+          "band_anchored_pulldown"
+        ],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "pullupBar": {
+      "tokens": [
+        "bodyweight",
+        "pullup_bar"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [],
+        "verticalPull": [
+          "strict_pullup"
+        ],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "parallelBars": {
+      "tokens": [
+        "bodyweight",
+        "parallel_bars"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [],
+        "verticalPull": [],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "benchDumbbells": {
+      "tokens": [
+        "bodyweight",
+        "bench",
+        "dumbbells"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "floor_press",
+          "close_grip_pushup",
+          "dumbbell_bench_press",
+          "incline_dumbbell_press",
+          "knee_pushup",
+          "decline_pushup",
+          "dumbbell_squeeze_press"
+        ],
+        "verticalPush": [
+          "shoulder_press",
+          "standing_dumbbell_press",
+          "arnold_press",
+          "single_arm_dumbbell_press"
+        ],
+        "horizontalPull": [
+          "dumbbell_row",
+          "chest_supported_row"
+        ],
+        "verticalPull": [],
+        "squat": [
+          "goblet_squat",
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "romanian_deadlift",
+          "glute_bridge",
+          "hip_thrust"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap",
+          "suitcase_carry"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": [
+          "suitcase_carry"
+        ]
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "floor_press",
+          "close_grip_pushup",
+          "dumbbell_bench_press",
+          "incline_dumbbell_press",
+          "knee_pushup",
+          "decline_pushup",
+          "dumbbell_squeeze_press"
+        ],
+        "verticalPush": [
+          "shoulder_press",
+          "standing_dumbbell_press",
+          "arnold_press",
+          "single_arm_dumbbell_press",
+          "pike_pushup"
+        ],
+        "horizontalPull": [
+          "dumbbell_row",
+          "chest_supported_row",
+          "dumbbell_bent_over_row"
+        ],
+        "verticalPull": [],
+        "squat": [
+          "goblet_squat",
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "romanian_deadlift",
+          "glute_bridge",
+          "hip_thrust"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up",
+          "dumbbell_lateral_lunge"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap",
+          "suitcase_carry"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": [
+          "suitcase_carry",
+          "farmer_walk"
+        ]
+      }
+    },
+    "cable": {
+      "tokens": [
+        "bodyweight",
+        "cable"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "cable_chest_press",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [],
+        "horizontalPull": [
+          "seated_cable_row",
+          "single_arm_cable_row",
+          "wide_grip_seated_row"
+        ],
+        "verticalPull": [
+          "lat_pulldown",
+          "neutral_pulldown"
+        ],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "pallof_press",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "pallof_press",
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "cable_chest_press",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "pike_pushup"
+        ],
+        "horizontalPull": [
+          "seated_cable_row",
+          "single_arm_cable_row",
+          "wide_grip_seated_row"
+        ],
+        "verticalPull": [
+          "lat_pulldown",
+          "neutral_pulldown"
+        ],
+        "squat": [
+          "bodyweight_squat"
+        ],
+        "hinge": [
+          "glute_bridge"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "pallof_press",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "pallof_press",
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    },
+    "machines": {
+      "tokens": [
+        "bodyweight",
+        "machine",
+        "leg_extension_machine",
+        "seated_calf_machine",
+        "hip_adductor_machine"
+      ],
+      "before": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "machine_chest_press",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "machine_shoulder_press"
+        ],
+        "horizontalPull": [
+          "machine_row",
+          "inverted_row"
+        ],
+        "verticalPull": [
+          "lat_pulldown",
+          "underhand_pulldown"
+        ],
+        "squat": [
+          "bodyweight_squat",
+          "leg_press"
+        ],
+        "hinge": [
+          "glute_bridge",
+          "back_extension"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      },
+      "after": {
+        "horizontalPush": [
+          "incline_pushup",
+          "pushup",
+          "machine_chest_press",
+          "close_grip_pushup",
+          "knee_pushup",
+          "decline_pushup"
+        ],
+        "verticalPush": [
+          "machine_shoulder_press",
+          "pike_pushup"
+        ],
+        "horizontalPull": [
+          "machine_row",
+          "inverted_row"
+        ],
+        "verticalPull": [
+          "lat_pulldown",
+          "underhand_pulldown"
+        ],
+        "squat": [
+          "bodyweight_squat",
+          "leg_press"
+        ],
+        "hinge": [
+          "glute_bridge",
+          "back_extension"
+        ],
+        "lunge": [
+          "reverse_lunge",
+          "split_squat",
+          "step_up"
+        ],
+        "stabilization": [
+          "dead_bug",
+          "plank",
+          "side_plank",
+          "bird_dog",
+          "mountain_climber",
+          "hollow_hold",
+          "plank_shoulder_tap"
+        ],
+        "antiRotation": [
+          "plank_shoulder_tap"
+        ],
+        "carry": []
+      }
+    }
+  },
+  "modules": {
+    "cardio": [
+      "stationary_bike",
+      "treadmill_walk",
+      "indoor_rowerg",
+      "jump_rope_basic_bounce",
+      "jumping_jack"
+    ],
+    "mobility": [
+      "cat_cow",
+      "open_book",
+      "quadruped_thoracic_rotation",
+      "knee_to_wall_mobility",
+      "seated_forearm_rotation",
+      "band_wall_slide"
+    ],
+    "stretching": [
+      "standing_chest_stretch",
+      "wall_calf_stretch",
+      "side_lying_quad_stretch",
+      "seated_neck_side_stretch",
+      "wrist_flexor_stretch",
+      "half_kneel_hip_flexor_stretch",
+      "butterfly_stretch",
+      "doorway_pec_stretch"
+    ],
+    "warmup": [
+      "supported_march",
+      "alternating_butt_kicks"
+    ],
+    "balance": [
+      "single_leg_balance",
+      "tandem_stance",
+      "heel_to_toe_walk",
+      "supported_side_steps"
+    ]
+  }
+}

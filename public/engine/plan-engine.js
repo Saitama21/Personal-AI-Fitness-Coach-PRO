@@ -14,7 +14,17 @@ import {
 
 const DAY_NAMES = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
 const LEVEL_RANK = { beginner: 1, intermediate: 2, advanced: 3 };
-const GYM_EQUIPMENT = ["bodyweight", "dumbbells", "barbell", "cable", "machine", "bench", "rack", "pullup_bar"];
+export const GYM_EQUIPMENT = ["bodyweight", "dumbbells", "barbell", "cable", "machine", "bench", "rack", "pullup_bar", "stable_support", "step", "fixed_bar"];
+export const PLAN_EQUIPMENT = Object.freeze([...GYM_EQUIPMENT,"band","band_anchor","band_high_anchor","mini_band","kettlebell","double_kettlebell","parallel_bars","chair","wall","leg_extension_machine","seated_calf_machine","hip_adductor_machine","suspension_trainer","slam_ball","mat"]);
+const EQUIPMENT_SET = new Set(PLAN_EQUIPMENT);
+const LOAD_EQUIPMENT = new Set(["dumbbells","barbell","cable","machine","leg_extension_machine","seated_calf_machine","hip_adductor_machine","kettlebell","double_kettlebell","slam_ball"]);
+const LOAD_MODES = new Set(["fixed", "adjustable"]);
+const EQUIPMENT_EXTRAS = {
+  incline_pushup:"stable_support", step_up:"step", decline_pushup:"stable_support",
+  dumbbell_row:"bench", hip_thrust:"bench", triceps_kickback:"stable_support"
+};
+const PULL_PATTERNS = new Set(["horizontal_pull", "vertical_pull"]);
+const PROFILE_DURATIONS = [30,45,60];
 
 function clamp(value, min, max) {
   return Math.min(max, Math.max(min, value));
@@ -34,20 +44,82 @@ function hashUnit(value) {
 }
 
 function normalizeEquipment(profile = {}) {
-  const selected = new Set(Array.isArray(profile.equipment) ? profile.equipment : []);
-  selected.delete("gym");
-  selected.delete("home");
-  if (profile.equipment?.includes("gym")) {
+  const selected = new Set(Array.isArray(profile.equipment) ? profile.equipment.filter((item)=>EQUIPMENT_SET.has(item)) : []);
+  if (Array.isArray(profile.equipment) && profile.equipment.includes("gym")) {
     for (const item of GYM_EQUIPMENT) selected.add(item);
   }
   selected.add("bodyweight");
+  if (selected.has("bench")) selected.add("stable_support");
+  if (!selected.has("band")) { selected.delete("band_anchor"); selected.delete("band_high_anchor"); }
+  if (selected.has("double_kettlebell")) selected.add("kettlebell");
   return selected;
+}
+
+function parsedKg(value) {
+  if (value == null || value === "") return null;
+  const kg = Number(String(value).trim().replace(",","."));
+  return Number.isFinite(kg) && kg > 0 && kg <= 80 ? kg : null;
+}
+
+export function normalizePlanProfile(profile = {}) {
+  profile = profile && typeof profile === "object" && !Array.isArray(profile) ? profile : {};
+  const equipment = Array.from(normalizeEquipment(profile));
+  const duration = Number(profile.duration);
+  const daysPerWeek = clamp(Math.trunc(Number(profile.daysPerWeek) || 3),2,5);
+  const next = {
+    ...profile,
+    goal: Object.hasOwn(GOALS,profile.goal) ? profile.goal : "wellness",
+    level: Object.hasOwn(LEVEL_RANK,profile.level) ? profile.level : "beginner",
+    focus: ["balanced","glutes","upper","posture"].includes(profile.focus) ? profile.focus : "balanced",
+    trainingLocation: ["home","gym","mixed"].includes(profile.trainingLocation) ? profile.trainingLocation :
+      (Array.isArray(profile.equipment) && profile.equipment.includes("gym") ? "gym" : "home"),
+    equipment,
+    duration: PROFILE_DURATIONS.includes(duration) ? duration : 45,
+    daysPerWeek,
+    trainingDays: normalizeTrainingDays(profile,daysPerWeek),
+    dumbbellMode: equipment.includes("dumbbells") && LOAD_MODES.has(profile.dumbbellMode) ? profile.dumbbellMode : null,
+    maxDumbbellKg: equipment.includes("dumbbells") ? parsedKg(profile.maxDumbbellKg) : null
+  };
+  return next;
+}
+
+export function validatePlanProfile(profile) {
+  if (!profile || typeof profile !== "object" || Array.isArray(profile)) return ["Заполни профиль тренировки."];
+  const errors = [];
+  if (!Number.isInteger(Number(profile.age)) || profile.age < 14 || profile.age > 90) errors.push("Возраст должен быть от 14 до 90 лет.");
+  if (!Number.isFinite(Number(profile.height)) || profile.height < 120 || profile.height > 230) errors.push("Рост должен быть от 120 до 230 см.");
+  if (!Number.isFinite(Number(profile.weight)) || profile.weight < 30 || profile.weight > 300) errors.push("Вес должен быть от 30 до 300 кг.");
+  if (!Object.hasOwn(GOALS,profile.goal)) errors.push("Выбери цель.");
+  if (profile.level != null && !Object.hasOwn(LEVEL_RANK,profile.level)) errors.push("Выбери уровень подготовки.");
+  if (profile.daysPerWeek != null && ![2,3,4,5].includes(Number(profile.daysPerWeek))) errors.push("Выбери от 2 до 5 занятий в неделю.");
+  if (profile.duration != null && !PROFILE_DURATIONS.includes(Number(profile.duration))) errors.push("Выбери длительность: 30, 45 или 60 минут.");
+  if (profile.trainingDays != null) {
+    const days = Array.isArray(profile.trainingDays) ? profile.trainingDays.map((day)=>day === "" || day == null ? NaN : Number(day)) : [];
+    if (days.length !== normalizePlanProfile(profile).daysPerWeek || new Set(days).size !== days.length ||
+      days.some((day)=>!Number.isInteger(day)||day<0||day>6)) errors.push("Выбери точное число разных дней недели.");
+  }
+  if (normalizeEquipment(profile).has("dumbbells") && profile.dumbbellMode && (!LOAD_MODES.has(profile.dumbbellMode) || parsedKg(profile.maxDumbbellKg) === null)) {
+    errors.push("Укажи вес фиксированной гантели или верхний предел разборной: больше 0 и до 80 кг на одну гантель.");
+  }
+  return errors;
+}
+
+function actualEquipmentOptions(exercise) {
+  if (exercise?.id==="inverted_row") return [["fixed_bar"]];
+  const options = Array.isArray(exercise?.requiredEquipmentOptions) ? exercise.requiredEquipmentOptions : [];
+  const extra = EQUIPMENT_EXTRAS[exercise?.id];
+  return options.filter(option=>Array.isArray(option) && option.length)
+    .map(option=>extra && !option.includes(extra) ? [...option,extra] : option);
 }
 
 function compatibleEquipmentOptions(exercise, profile = {}) {
   const available = normalizeEquipment(profile);
-  const options = Array.isArray(exercise?.requiredEquipmentOptions) ? exercise.requiredEquipmentOptions : [["bodyweight"]];
-  return options.filter((option) => option.every((required) => available.has(required)));
+  const fixedKg=profile.dumbbellMode==="fixed" ? parsedKg(profile.maxDumbbellKg) : null;
+  return actualEquipmentOptions(exercise).filter((option) => option.every((required) => available.has(required)) &&
+    // A single heavy fixed load cannot stand in for a lighter starting weight.
+    // Extra bound avoids treating rough starter estimates as an exact limit.
+    (!option.includes("dumbbells") || fixedKg===null || exercise.unit!=="кг" ||
+      fixedKg<=Math.max(5,estimateStartingLoad(profile,exercise,option)*2)));
 }
 
 export function canPerformExercise(exercise, profile = {}) {
@@ -55,9 +127,22 @@ export function canPerformExercise(exercise, profile = {}) {
   return compatibleEquipmentOptions(exercise, profile).length > 0;
 }
 
-function canUseExternalLoad(exercise, profile = {}) {
-  const loadBearing = new Set(["dumbbells", "barbell", "cable", "machine"]);
-  return compatibleEquipmentOptions(exercise, profile).some((option) => option.some((item) => loadBearing.has(item)));
+export function resolveExerciseEquipment(exercise, profile = {}) {
+  const options = compatibleEquipmentOptions(exercise,profile);
+  // Prefer a real non-dumbbell load when dumbbells are not the only available load.
+  // Fixed dumbbells should not silently substitute a selected machine or adjustable bar.
+  return options.find((items)=>items.some((item)=>LOAD_EQUIPMENT.has(item)) && !items.includes("dumbbells"))
+    || options.find((items)=>items.some((item)=>LOAD_EQUIPMENT.has(item)))
+    || options[0] || [];
+}
+
+export function constrainPrescriptionLoad(exercise, value) {
+  const candidate = Number(value);
+  if (exercise?.unit !== "кг" || exercise?.loadMode === "bodyweight") return 0;
+  const kg = parsedKg(exercise?.maxDumbbellKg);
+  if (exercise?.dumbbellMode === "fixed" && kg !== null) return kg;
+  if (!Number.isFinite(candidate)||candidate<=0) return 0;
+  return kg===null ? candidate : Math.max(0,Math.min(kg,candidate));
 }
 
 function levelAllows(exercise, level) {
@@ -99,19 +184,15 @@ function scoreCandidate(exercise, slot, context) {
 }
 
 function chooseExercise(slot, context, selectedIds) {
-  // Pattern is a hard constraint. Muscle targets only rank candidates inside the
-  // requested pattern; they never justify substituting a different movement.
-  const pool = Object.values(exercises).filter((exercise) => (
-    !selectedIds.has(exercise.id)
-    && slot.patterns.includes(exercise.movementPattern)
-    && canPerformExercise(exercise, context.profile)
-    && levelAllows(exercise, context.level)
-  ));
-  if (!pool.length) return null;
-
-  return pool
-    .map((exercise) => ({ exercise, score: scoreCandidate(exercise, slot, context) }))
-    .sort((a, b) => b.score - a.score || a.exercise.id.localeCompare(b.exercise.id))[0].exercise;
+  // Pattern and actual equipment are hard constraints, never inferred from the
+  // muscle or training location name.
+  let best=null,bestScore=-Infinity;
+  for (const pattern of slot.patterns) for (const exercise of context.poolByPattern.get(pattern) || []) {
+    if(selectedIds.has(exercise.id)) continue;
+    const score=scoreCandidate(exercise,slot,context);
+    if(score>bestScore || score===bestScore && exercise.id.localeCompare(best.id)<0) {best=exercise;bestScore=score;}
+  }
+  return best;
 }
 
 export function findExerciseAlternatives({ exerciseId, profile = {}, excludeIds = [], limit = 6 } = {}) {
@@ -181,7 +262,7 @@ function allocateSetBudget(chosen, level, goal, weekRule) {
   // This avoids the large jumps caused by adding/removing a set on every exercise.
   const targetTotal = clamp(Math.round(totalBase * weekRule.volume), chosen.length, chosen.length * 5);
   const result = [...base];
-  const floorFor = (role) => (weekRule.phase === "deload" ? 1 : role === "primary" ? 2 : 1);
+  const floorFor = (role) => (weekRule.phase === "deload" || weekRule.spacingRecovery ? 1 : role === "primary" ? 2 : 1);
   const addPriority = { primary: 0, secondary: 1, accessory: 2, core: 3 };
   const removePriority = { accessory: 0, core: 1, secondary: 2, primary: 3 };
 
@@ -271,8 +352,8 @@ function roundLoad(value, increment = 0.5) {
   return Math.max(increment, Math.round(value / increment) * increment);
 }
 
-function estimateStartingLoad(profile, exercise) {
-  if (exercise.unit !== "кг" || !canUseExternalLoad(exercise, profile)) return 0;
+function estimateStartingLoad(profile, exercise, equipmentUsed) {
+  if (exercise.unit !== "кг" || !equipmentUsed.some((item)=>LOAD_EQUIPMENT.has(item))) return 0;
   const weight = Number(profile.weight) || 65;
   const levelFactor = profile.level === "advanced" ? 0.24 : profile.level === "intermediate" ? 0.17 : 0.1;
   const patternFactor = {
@@ -295,16 +376,40 @@ function estimateStartingLoad(profile, exercise) {
   return roundLoad(weight * levelFactor * patternFactor * ageFactor, exercise.exerciseType === "isolation" ? 0.5 : 1);
 }
 
-function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, goal, level, cycleNumber, usedInWeek }) {
+function estimatePrescriptionSeconds(entries) {
+  // Warm-up and cooldown; transitions between exercises; controlled working reps
+  // or actual target seconds. Unilateral sets include both sides.
+  return 420 + entries.reduce((seconds,entry)=> {
+    const sides = ["unilateral","contralateral"].includes(entry.laterality) ? 2 : 1;
+    const effort = entry.repRange.max * (entry.unit === "сек." ? 1 : 3) * sides;
+    return seconds + entry.sets * effort + Math.max(0,entry.sets-1)*entry.rest + 60;
+  },0);
+}
+
+function fitWorkoutDuration(entries,duration) {
+  const seconds = duration * 60;
+  const removalOrder = ["accessory","core","secondary","primary"];
+  while(estimatePrescriptionSeconds(entries)>seconds){
+    const adjustable=removalOrder.map(role=>entries.findLast(item=>item.role===role && item.sets>1)).find(Boolean);
+    if(!adjustable) break;
+    adjustable.sets--;
+  }
+  return Math.ceil(estimatePrescriptionSeconds(entries)/60);
+}
+
+function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, goal, level, cycleNumber, usedInWeek, poolByPattern }) {
   const blueprint = SESSION_LIBRARY[sessionKey] || SESSION_LIBRARY.full_a;
   const duration = Number(profile.duration) || 45;
-  const maxExercises = duration <= 35 ? 4 : 5;
+  const maxExercises = duration <= 35 ? 4 : duration <= 45 ? 5 : 6;
   const selectedIds = new Set();
   const chosen = [];
   const missingRequiredSlots = [];
+  const sourceSlots=duration>=60 && blueprint.slots.length<6 ? [...blueprint.slots, {
+    role:"accessory",patterns:["hip_abduction","plantar_flexion","anti_lateral_flexion","scapular_pull"],targets:[],required:false
+  }] : blueprint.slots;
   const orderedSlots = [
-    ...blueprint.slots.map((slot, slotIndex) => ({ slot, slotIndex })).filter(({ slot }) => slot.required),
-    ...blueprint.slots.map((slot, slotIndex) => ({ slot, slotIndex })).filter(({ slot }) => !slot.required)
+    ...sourceSlots.map((slot, slotIndex) => ({ slot, slotIndex })).filter(({ slot }) => slot.required),
+    ...sourceSlots.map((slot, slotIndex) => ({ slot, slotIndex })).filter(({ slot }) => !slot.required)
   ];
 
   for (const { slot, slotIndex } of orderedSlots) {
@@ -320,7 +425,8 @@ function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, g
       variationBlock: weekRule.variationBlock,
       sessionIndex,
       slotIndex,
-      usedInWeek
+      usedInWeek,
+      poolByPattern
     }, selectedIds);
     if (!exercise) {
       if (slot.required) missingRequiredSlots.push({ slotIndex, role: slot.role, patterns: slot.patterns, targets: slot.targets, reason: "no_compatible_exercise" });
@@ -335,11 +441,21 @@ function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, g
   const exercisesForWorkout = chosen.map(({ exercise, slot, slotIndex }, exerciseIndex) => {
     const reps = repRangeFor(goal, exercise, weekRule.phase);
     const sets = setBudget[exerciseIndex] ?? baseSets(level, goal, slot.role);
-    const suggestedWeight = estimateStartingLoad({ ...profile, level }, exercise);
-    const externalLoadAvailable = canUseExternalLoad(exercise, profile);
-    const plannedWeight = exercise.unit === "кг" && externalLoadAvailable ? roundLoad(suggestedWeight * weekRule.intensity, exercise.exerciseType === "isolation" ? 0.5 : 1) : 0;
+    const equipmentUsed = resolveExerciseEquipment(exercise,profile);
+    const externalLoadAvailable = equipmentUsed.some((item)=>LOAD_EQUIPMENT.has(item));
+    const loadProfile = {
+      unit: exercise.unit,
+      loadMode: exercise.unit === "кг" ? (externalLoadAvailable ? "external" : "bodyweight") : "none",
+      equipmentUsed,
+      dumbbellMode: equipmentUsed.includes("dumbbells") ? profile.dumbbellMode : null,
+      maxDumbbellKg: equipmentUsed.includes("dumbbells") ? profile.maxDumbbellKg : null
+    };
+    const estimated = estimateStartingLoad(profile,exercise,equipmentUsed);
+    const suggestedWeight = constrainPrescriptionLoad(loadProfile,estimated);
+    const plannedWeight = constrainPrescriptionLoad(loadProfile,roundLoad(estimated * weekRule.intensity,exercise.exerciseType==="isolation" ? 0.5 : 1));
 
     return {
+      ...loadProfile,
       id: exercise.id,
       order: exerciseIndex + 1,
       slotIndex,
@@ -347,26 +463,28 @@ function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, g
       muscle: exercise.muscle,
       movementPattern: exercise.movementPattern,
       exerciseType: exercise.exerciseType,
+      laterality: exercise.laterality,
       sets,
       target: reps.label,
       repRange: { min: reps.min, max: reps.max },
       rest: chooseRest(goal, exercise, slot.role, weekRule.phase),
       suggestedWeight,
       plannedWeight,
-      loadMode: exercise.unit === "кг" ? (externalLoadAvailable ? "external" : "bodyweight") : "none",
       loadMultiplier: weekRule.intensity,
-      unit: exercise.unit,
       rpeTarget: weekRule.rpe,
       role: slot.role
     };
   });
 
+  const estimatedDuration = fitWorkoutDuration(exercisesForWorkout,duration);
   return {
     id: `c${cycleNumber}-w${weekRule.week}-d${sessionIndex + 1}`,
     dayIndex,
     dayName: DAY_NAMES[dayIndex],
     title: blueprint.title,
     duration,
+    estimatedDuration,
+    recovery: Boolean(weekRule.spacingRecovery),
     focus: blueprint.focus,
     focusKey: sessionKey,
     accent: blueprint.accent,
@@ -385,7 +503,7 @@ function buildWorkout({ sessionKey, sessionIndex, dayIndex, weekRule, profile, g
 
 function normalizeTrainingDays(profile, daysPerWeek) {
   const requested = Array.isArray(profile.trainingDays)
-    ? [...new Set(profile.trainingDays.map(Number).filter((day) => day >= 0 && day <= 6))]
+    ? [...new Set(profile.trainingDays.filter((day)=>day != null && day !== "").map(Number).filter((day) => Number.isInteger(day) && day >= 0 && day <= 6))]
     : [];
   const defaults = {
     2: [0, 3],
@@ -411,7 +529,7 @@ const COVERAGE_GROUPS = Object.freeze({
 });
 
 function requiredCoverageGroups(profile = {}) {
-  if (profile.focus === "glutes") return ["knee_dominant", "hip_dominant"];
+  if (profile.focus === "glutes") return ["knee_dominant", "hip_dominant", "pull"];
   if (profile.focus === "upper") return ["push", "pull"];
   if (profile.focus === "posture" || profile.goal === "posture") return ["pull", "posterior_shoulder", "core"];
   return ["knee_dominant", "hip_dominant", "push", "pull"];
@@ -423,9 +541,9 @@ function equipmentSuggestionsForPatterns(patterns, profile, level) {
   for (const exercise of Object.values(exercises)) {
     if (!exercise.productionReady || !levelAllows(exercise, level)) continue;
     if (!patterns.includes(exercise.movementPattern)) continue;
-    for (const option of exercise.requiredEquipmentOptions || []) {
+    for (const option of actualEquipmentOptions(exercise)) {
       const missing = option.filter((item) => !available.has(item));
-      if (missing.length === 1) suggestions.add(missing[0]);
+      if (missing.length === 1 && canPerformExercise(exercise,{...profile,equipment:[...available,...missing]})) suggestions.add(missing[0]);
     }
   }
   return [...suggestions].sort();
@@ -447,7 +565,7 @@ function summarizeWeekPrescription(workouts = []) {
   };
 }
 
-function evaluatePlanCoverage(weeks, profile, level) {
+function evaluatePlanCoverage(weeks, profile, level, variant) {
   const requirements = requiredCoverageGroups(profile);
   const weekly = weeks.map((week) => {
     const patterns = new Set((week.workouts || []).flatMap((workout) => (workout.exercises || []).map((exercise) => exercise.movementPattern)));
@@ -461,6 +579,12 @@ function evaluatePlanCoverage(weeks, profile, level) {
   const status = missingGroups.length || missingRequiredSlots.length ? "limited" : "complete";
   return {
     status,
+    variant,
+    note: variant === "floor_only"
+      ? "Выбран план без инвентаря: ноги, жим, задняя цепь, лопатки и корпус. Работа лопаток не заменяет тягу с сопротивлением."
+      : variant === "limited_pull"
+        ? "План использует доступный инвентарь. Работа лопаток не считается тягой; добавив подходящее сопротивление, можно включить настоящую тягу."
+        : "",
     requiredGroups: requirements.map((id) => ({ id, ...COVERAGE_GROUPS[id] })),
     missingGroups: missingGroups.map((id) => ({ id, ...COVERAGE_GROUPS[id], equipmentSuggestions: suggestions[id] })),
     missingRequiredSlotCount: missingRequiredSlots.length,
@@ -468,27 +592,58 @@ function evaluatePlanCoverage(weeks, profile, level) {
   };
 }
 
+function sessionTrainingRegions(key) {
+  if (["upper_pull","upper_push","posture_upper","floor_upper"].includes(key)) return ["upper"];
+  if (["lower_strength","lower_volume","floor_lower"].includes(key)) return ["lower"];
+  return ["upper","lower"];
+}
+
+function ruleForSession({weekRule, sessionKey, previousKey, adjacent, goal, level}) {
+  let rule={...weekRule};
+  if (goal==="return") {
+    rule={...rule,volume:rule.volume*.9,intensity:Math.min(rule.intensity,1),rpe:Math.min(rule.rpe,7)};
+  } else if(level==="beginner"){
+    rule.rpe=Math.min(rule.rpe,8);
+  }
+  if(adjacent && sessionTrainingRegions(sessionKey).some((region)=>sessionTrainingRegions(previousKey).includes(region))){
+    rule={...rule,spacingRecovery:true, volume:rule.volume*.82,intensity:rule.intensity*.92,rpe:Math.min(rule.rpe,7)};
+  }
+  return rule;
+}
+
 export function generatePlan(profile = {}, options = {}) {
-  const goal = GOALS[profile.goal] ? profile.goal : "wellness";
-  const daysPerWeek = clamp(Number(profile.daysPerWeek) || 3, 2, 5);
-  const level = LEVEL_RANK[profile.level] ? profile.level : "beginner";
-  const cycleNumber = clamp(Number(options.cycleNumber) || 1, 1, 999);
-  const preferredDays = normalizeTrainingDays(profile, daysPerWeek);
-  const scheme = selectProgramScheme({ ...profile, goal, daysPerWeek });
+  profile = normalizePlanProfile(profile);
+  const {goal,daysPerWeek,level,trainingDays:preferredDays} = profile;
+  const cycleNumber = clamp(Math.trunc(Number(options.cycleNumber) || 1), 1, 999);
+  if (!Object.keys(exercises).length) throw new Error("Библиотека упражнений не загружена. Сохранённый план не изменён.");
+  const floorOnly = !profile.equipment.some((item)=>item!=="bodyweight");
+  const poolByPattern = new Map();
+  for (const item of Object.values(exercises)) {
+    if (!levelAllows(item,level) || !canPerformExercise(item,profile)) continue;
+    const pool=poolByPattern.get(item.movementPattern) || [];
+    pool.push(item);
+    poolByPattern.set(item.movementPattern,pool);
+  }
+  const hasPull = [...PULL_PATTERNS].some((pattern)=>poolByPattern.has(pattern));
+  const variant = floorOnly ? "floor_only" : hasPull ? "standard" : "limited_pull";
+  const scheme = variant==="standard" ? selectProgramScheme(profile) : {
+    id: variant, label: floorOnly ? "Дом · без инвентаря" : "Дом / зал · доступное оборудование",
+    sessions: profile.focus==="glutes" ? ["floor_full_a","floor_full_b","floor_lower","floor_upper","floor_full_c"]
+      : profile.focus==="posture" || goal==="posture" ? ["floor_full_b","floor_full_c","floor_full_a","floor_upper","floor_lower"]
+      : profile.focus==="upper" ? ["floor_full_a","floor_full_c","floor_upper","floor_lower","floor_full_b"]
+      : ["floor_full_a","floor_full_b","floor_full_c","floor_upper","floor_lower"]
+  };
 
   const weeks = WEEK_RULES.map((weekRule) => {
     const usedInWeek = new Map();
-    const workouts = preferredDays.map((dayIndex, sessionIndex) => buildWorkout({
-      sessionKey: scheme.sessions[sessionIndex % scheme.sessions.length],
-      sessionIndex,
-      dayIndex,
-      weekRule,
-      profile,
-      goal,
-      level,
-      cycleNumber,
-      usedInWeek
-    }));
+    const workouts = preferredDays.map((dayIndex,sessionIndex)=>{
+      const sessionKey = scheme.sessions[sessionIndex % scheme.sessions.length];
+      const previousIndex=(sessionIndex + preferredDays.length-1) % preferredDays.length;
+      const previousKey=scheme.sessions[previousIndex % scheme.sessions.length];
+      const adjacent = (dayIndex - preferredDays[previousIndex] + 7) % 7 === 1;
+      return buildWorkout({sessionKey,sessionIndex,dayIndex,weekRule:ruleForSession({weekRule,sessionKey,previousKey,adjacent,goal,level}),
+        profile,goal,level,cycleNumber,usedInWeek,poolByPattern});
+    });
     return {
       week: weekRule.week,
       phase: weekRule.phase,
@@ -502,7 +657,7 @@ export function generatePlan(profile = {}, options = {}) {
     };
   });
 
-  const coverage = evaluatePlanCoverage(weeks, profile, level);
+  const coverage = evaluatePlanCoverage(weeks, profile, level, variant);
   const workouts = clone(weeks[0].workouts);
   if (workouts[0]) workouts[0].status = "today";
 
@@ -526,6 +681,7 @@ export function generatePlan(profile = {}, options = {}) {
       "Вариации меняются блоками каждые 2–3 недели; основные паттерны сохраняются для отслеживания прогресса.",
       "Объём и RPE меняются по фазам: адаптация → объём → интенсивность → тяжёлый блок → разгрузка.",
       "Double progression: сначала повторения в заданном диапазоне, затем небольшой шаг нагрузки.",
+      "Соседние дни с повторной нагрузкой на тот же отдел тела получают более лёгкую сессию.",
       "Боль имеет приоритет над прогрессией: болезненное движение не продавливается через силу."
     ],
     weeks,
@@ -549,10 +705,15 @@ function loadIncrement(entry) {
   return 1;
 }
 
-function historyForExercise(history, exerciseId) {
+function historyForExercise(history, entry) {
+  const gear = Array.isArray(entry.equipmentUsed) ? entry.equipmentUsed.join("|") : "";
   return (Array.isArray(history) ? history : [])
-    .flatMap((log) => Array.isArray(log.entries) ? log.entries : [])
-    .filter((entry) => entry.exerciseId === exerciseId)
+    .filter(log=>log?.status !== "incomplete")
+    .flatMap(log=>Array.isArray(log?.entries) ? log.entries : [])
+    .filter(previous=>previous.exerciseId===entry.exerciseId &&
+      Array.isArray(previous.sets) && previous.sets.length>0 && previous.sets.every(set=>set.done===true) &&
+      (!gear || gear===(previous.equipmentUsed || []).join("|")) &&
+      (entry.dumbbellMode!=="fixed" || parsedKg(entry.maxDumbbellKg)===parsedKg(previous.maxDumbbellKg)))
     .slice(-3);
 }
 
@@ -578,31 +739,48 @@ function analyzeEntry(entry, globalContext) {
   const allAtTop = hasLoggedSets && completedSets.length > 0 && completedSets.length === sets.length && reps.every((value) => value >= range.max);
   const allAtLeastMin = hasLoggedSets && completedSets.length > 0 && completedSets.length === sets.length && reps.every((value) => value >= range.min);
   const belowMin = reps.some((value) => value > 0 && value < range.min) || completedSets.length < sets.length;
-  const recent = historyForExercise(globalContext.history, entry.exerciseId);
-  const repeatedHard = recent.slice(-2).length === 2 && recent.slice(-2).every((item) => Number(item.rpe) >= 9);
+  const recent = historyForExercise(globalContext.history, entry);
+  const repeatedHard = recent.slice(-2).length === 2 && recent.slice(-2).every((item) => explicitRpe(item) >= 9);
+  const fixed = entry.dumbbellMode==="fixed" && parsedKg(entry.maxDumbbellKg)!==null;
+  const heavyDeload = globalContext.phase==="deload";
+  const capLoad = (weight)=>constrainPrescriptionLoad({...entry,unit:entry.unit||"кг"},weight);
 
   let strategy = "maintain";
   let action = "Оставить вес";
-  let nextWeight = currentBaseWeight || currentWorkingWeight;
+  let nextWeight = capLoad(currentBaseWeight || currentWorkingWeight);
   let note = "Сохрани вес и улучши стабильность повторений.";
 
   if (pain >= 5 || entry.painFlag) {
     strategy = "replace";
     action = "Снизить / заменить";
-    nextWeight = currentBaseWeight > 0 ? roundLoad(currentBaseWeight * 0.85, 0.5) : 0;
+    nextWeight = fixed ? null : capLoad(currentBaseWeight > 0 ? roundLoad(currentBaseWeight * 0.85, 0.5) : 0);
     note = "Боль имеет приоритет: останови болезненное движение и используй безболезненную альтернативу.";
   } else if (globalContext.readiness < 45 || rpe >= 9.5 || repeatedHard) {
     strategy = "reduce";
     action = "Снизить нагрузку";
-    nextWeight = currentBaseWeight > 0 ? roundLoad(currentBaseWeight * 0.92, 0.5) : 0;
-    note = "Усталость или усилие слишком высокие. Снизь нагрузку и верни запас повторений.";
+    nextWeight = fixed ? null : capLoad(currentBaseWeight > 0 ? roundLoad(currentBaseWeight * 0.92, 0.5) : 0);
+    note = fixed
+      ? "При неизменяемом весе снизь число подходов или выбери более лёгкий вариант. Не используй гантель, если с ней не остаётся запаса."
+      : "Усталость или усилие слишком высокие. Снизь нагрузку и верни запас повторений.";
+  } else if (heavyDeload) {
+    action = "Сохранить разгрузку";
+    note = "На разгрузочной неделе не добавляй вес и не компенсируй меньший объём работой до отказа.";
   } else if (allAtTop && rpe !== null && rpe <= 8 && globalContext.readiness >= 60) {
     if (entry.unit === "кг" && currentBaseWeight > 0) {
-      strategy = "increase_load";
-      action = "Добавить вес";
       const increment = loadIncrement(entry);
-      nextWeight = roundLoad(currentBaseWeight + increment, increment);
-      note = `Верхняя граница выполнена во всех подходах при RPE ${rpe}. Следующий шаг — небольшой рост нагрузки.`;
+      const proposed = roundLoad(currentBaseWeight + increment, increment);
+      const limit = parsedKg(entry.maxDumbbellKg);
+      if (fixed || (limit!==null && proposed>limit)) {
+        action = "Закрепить повторы";
+        note = "Вес ограничен инвентарём. Сохрани чистую технику и контролируемый темп; добавляй вес только при наличии подходящего следующего шага.";
+      } else {
+        strategy = "increase_load";
+        action = "Добавить вес";
+        nextWeight = capLoad(proposed);
+        note = entry.dumbbellMode==="adjustable"
+          ? "Добавь небольшой доступный шаг гантели, не превышая указанный предел. Если такого шага нет, оставь вес."
+          : `Верхняя граница выполнена во всех подходах при RPE ${rpe}. Следующий шаг — небольшой рост нагрузки.`;
+      }
     } else {
       strategy = "increase_difficulty";
       action = "Усложнить";
@@ -632,9 +810,10 @@ function analyzeEntry(entry, globalContext) {
 
 export function analyzeWorkout(payload = {}) {
   const entries = Array.isArray(payload.entries) ? payload.entries : [];
-  const sleep = clamp(Number(payload.readiness?.sleep ?? 7), 1, 10);
-  const energy = clamp(Number(payload.readiness?.energy ?? 7), 1, 10);
-  const mood = clamp(Number(payload.readiness?.mood ?? 7), 1, 10);
+  const safeReadiness=(input)=>Number.isFinite(Number(input??7)) ? clamp(Number(input??7),1,10) : 7;
+  const sleep = safeReadiness(payload.readiness?.sleep);
+  const energy = safeReadiness(payload.readiness?.energy);
+  const mood = safeReadiness(payload.readiness?.mood);
   const readiness = Math.round(((sleep + energy + mood) / 30) * 100);
   const pain = entries.some((entry) => Number(entry.pain || 0) >= 5 || entry.painFlag);
   const measuredRpe = entries
@@ -652,11 +831,12 @@ export function analyzeWorkout(payload = {}) {
     ? completionFractions.reduce((sum, value) => sum + value, 0) / completionFractions.length
     : 0;
 
-  const incomplete = completion < 1;
+  const incomplete = completion < 1 || payload.status === "incomplete";
+  const phase=payload.phase || "";
   const recommendations = incomplete
     ? entries.filter((entry) => Number(entry.pain || 0) >= 5 || entry.painFlag)
-      .map((entry) => analyzeEntry(entry, { readiness, history: [] }))
-    : entries.map((entry) => analyzeEntry(entry, { readiness, history: payload.history || [] }));
+      .map((entry) => analyzeEntry(entry, { readiness, phase, history: [] }))
+    : entries.map((entry) => analyzeEntry(entry, { readiness, phase, history: payload.history || [] }));
 
   const counts = recommendations.reduce((acc, item) => {
     acc[item.strategy] = (acc[item.strategy] || 0) + 1;
@@ -691,7 +871,7 @@ export function analyzeWorkout(payload = {}) {
 
   const volume = entries.reduce((total, entry) => {
     const sets = Array.isArray(entry.sets) ? entry.sets : [];
-    return total + sets.filter((set) => set.done !== false).reduce((sum, set) => sum + (Number(set.weight) || 0) * (Number(set.reps) || 0), 0);
+    return total + sets.filter((set) => set.done === true).reduce((sum, set) => sum + (Number(set.weight) || 0) * (Number(set.reps) || 0), 0);
   }, 0);
 
   return {

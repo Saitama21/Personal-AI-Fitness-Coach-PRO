@@ -1,67 +1,81 @@
-export function dumbbellRestriction(message) {
-  const s=String(message||"").toLowerCase().replace(/ё/g,"е");
-  if (!/только|лише|лишь|єдин|only|nothing but/u.test(s) || !/гантел|dumbbell/u.test(s)) return null;
-  const match=s.match(/(\d{1,2}(?:[.,]\d{1,2})?)\s*(?:кг|кіло|kg|килограмм)/u);
-  const kg=match?Number(match[1].replace(",",".")):null;
-  return {equipment:["bodyweight","dumbbells"],maxDumbbellKg:kg>0&&kg<=80?kg:null};
-}
+import { constrainPrescriptionLoad } from "./engine/plan-engine.js";
 
-function capExercise(exercise,kg) {
-  if (kg===null||exercise.loadMode!=="external"||exercise.unit!=="кг") return exercise;
-  return {...exercise,suggestedWeight:Math.min(kg,Number(exercise.suggestedWeight)||0),plannedWeight:Math.min(kg,Number(exercise.plannedWeight)||0)};
+export function dumbbellRestriction(message) {
+  const s=String(message||"").normalize("NFKC").toLowerCase().replace(/ё/g,"е");
+  const kb=/(?<![\p{L}\p{N}])(\d{1,2}(?:[.,]\d{1,2})?)\s*(?:кг|кiло|кіло|kg|килограмм\p{L}*)(?!\p{L})/u.exec(s);
+  const kg=kb?Number(kb[1].replace(",",".")):/пять к(?:г|ило)|п[’']ять к(?:г|іло)|five (?:kg|kilos?)/u.test(s)?5:null;
+  const rows=/гант[еэ]л|гентел|dumbbell/u.test(s);
+  const sole=/только|тільки|тока|ток\b|лише|лишь|єдин|only|nothing but|больше (?:ничего|инвентаря нет)|іншого обладнання немає/u.test(s);
+  const planContext=/дом[аеу]|план|тренир|тренув|програм|workout|routine|home/u.test(s);
+  if (!rows || (!sole && !(planContext && kb && /адаптир|подстро|перенастро|пересоб|підлаш|adapt|adjust/u.test(s)))) return null;
+  // Never silently reinterpret a combined inventory as dumbbells only.
+  if (/\b(?:barbell|kettlebell|band|bench|pull.up bar|cable)\b|штанг|гир[яеию]|резинк|експандер|эспандер|турник|турнік|брусь|брусах|скам[еь]|лавк|тренажер/u.test(s) && (!sole||/(?:и|і|та|and|плюс) (?:есть |маю |a |один )?(?:турн|скам|штанг|гир|резин|брус|тренаж|band|bench|pull.up|cable)/u.test(s))) return null;
+  const cap=kg>=0.25&&kg<=80?kg:null;
+  const adjustable=/регулиру|разборн|регульов|розбірн|adjustable|до \d|не больше|up to/u.test(s);
+  return {equipment:["bodyweight","dumbbells"],maxDumbbellKg:cap,dumbbellMode:cap?(adjustable?"adjustable":"fixed"):null};
 }
 
 export function capAdaptedPlan(plan,kg) {
   if (!plan || !Number.isFinite(kg) || kg<=0) return plan;
   for (const workouts of [plan.workouts||[],...(plan.weeks||[]).map(w=>w.workouts||[])]) {
-    for (const workout of workouts) if (workout.status!=="done") workout.exercises=workout.exercises.map(e=>capExercise(e,kg));
+    for (const workout of workouts) if (workout.status!=="done") {
+      workout.exercises=workout.exercises.map(e=>{
+        if(e.unit!=="кг"||e.loadMode!=="external"||(e.equipmentUsed?.length&&!e.equipmentUsed.includes("dumbbells")))return e;
+        const restricted={...e,maxDumbbellKg:kg};
+        return {...restricted,suggestedWeight:constrainPrescriptionLoad(restricted,e.suggestedWeight),plannedWeight:constrainPrescriptionLoad(restricted,e.plannedWeight)};
+      });
+    }
   }
   return plan;
 }
 
-export function previewDumbbellAdaptation({profile,plan,restriction,generate,compatible,alternatives,exerciseById}) {
+export function previewDumbbellAdaptation({profile,plan,restriction,generate}) {
   if (!plan?.id||!Array.isArray(plan.weeks)) return null;
-  const nextProfile={...profile,trainingLocation:"home",equipment:[...restriction.equipment],maxDumbbellKg:restriction.maxDumbbellKg};
-  const proposed=generate(nextProfile,{cycleNumber:plan.cycleNumber});
-  const nextPlan=structuredClone(plan);
-  const changes=new Map(), omitted=new Set();
+  const nextProfile={...profile,trainingLocation:"home",equipment:[...restriction.equipment],
+    maxDumbbellKg:restriction.maxDumbbellKg,dumbbellMode:restriction.dumbbellMode??(restriction.maxDumbbellKg?"fixed":null)};
+  return previewPlanUpdate({profile:nextProfile,plan,generate});
+}
+
+export function previewPlanUpdate({profile,plan,generate}) {
+  if (!plan?.id||!Array.isArray(plan.weeks)) return null;
+  const proposed=generate(profile,{cycleNumber:plan.cycleNumber});
+  const nextPlan={...structuredClone(proposed),id:plan.id,createdAt:plan.createdAt,week:plan.week};
+  const changes=new Map(), omitted=new Set(), added=new Set();
   const week=plan.week||1;
-  const mapping=(current,newWorkouts)=>{
-    return current.map((workout,index)=>{
-      if (workout.status==="done") return workout;
-      const replacement=newWorkouts.find(w=>w.dayIndex===workout.dayIndex)||newWorkouts[index];
-      if (!replacement) return workout;
-      let used=new Set();
-      const output=[];
-      for (const old of workout.exercises||[]) {
-        const meta=exerciseById[old.id];
-        if (meta&&compatible(meta,nextProfile)&&!used.has(old.id)) {
-          used.add(old.id);output.push(capExercise(old,restriction.maxDumbbellKg));continue;
-        }
-        let same=replacement.exercises.find(e=>e.movementPattern===old.movementPattern&&e.unit===old.unit&&!used.has(e.id)&&compatible(exerciseById[e.id],nextProfile));
-        if (!same) {
-          const alt=alternatives({exerciseId:old.id,profile:nextProfile,excludeIds:[...used],limit:8}).find(e=>exerciseById[e.id]?.unit===old.unit);
-          if (alt) {
-            const meta=exerciseById[alt.id];
-            const external=meta.unit==="кг"&&meta.requiredEquipmentOptions.some(opt=>opt.includes("dumbbells")&&opt.every(i=>nextProfile.equipment.includes(i)));
-            same={...old,id:meta.id,name:meta.name,muscle:meta.muscle,movementPattern:meta.movementPattern,exerciseType:meta.exerciseType,unit:meta.unit,loadMode:meta.unit==="кг"?(external?"external":"bodyweight"):"none",suggestedWeight:0,plannedWeight:0};
-          }
-        }
-        if (!same) {omitted.add(old.name);continue;}
-        used.add(same.id);changes.set(old.name+"→"+same.name,{from:old.name,to:same.name});
-        output.push(capExercise({...same,sets:old.sets,target:old.target,repRange:old.repRange,rest:old.rest,rpeTarget:old.rpeTarget},restriction.maxDumbbellKg));
-      }
-      return {...workout,exercises:output};
-    });
+  const hasDone=item=>item?.status==="done";
+  const plannedFromOld=(workout,old)=>{
+    if(hasDone(old))return structuredClone(old);
+    if(!old){workout.exercises.forEach(e=>added.add(e.name));return workout;}
+    const consumed=new Set();
+    const allOldNames=new Set((old.exercises||[]).map(e=>e.id));
+    for(const e of old.exercises||[]){
+      const same=workout.exercises.find(n=>n.id===e.id&&!consumed.has(n.id))
+        || workout.exercises.find(n=>n.movementPattern===e.movementPattern&&n.unit===e.unit&&!allOldNames.has(n.id)&&!consumed.has(n.id));
+      if(!same){omitted.add(e.name);continue;}
+      consumed.add(same.id);
+      if(same.id!==e.id)changes.set(e.name+"→"+same.name,{from:e.name,to:same.name});
+    }
+    for(const e of workout.exercises)if(!consumed.has(e.id))added.add(e.name);
+    return {...workout,id:old.id,status:old.status==="today"?"today":"planned"};
   };
-  for (const item of nextPlan.weeks) {
-    if (item.week<week) continue;
-    const proposal=proposed.weeks.find(w=>w.week===item.week);
-    if (!proposal) continue;
-    item.workouts=mapping(item.week===week?structuredClone(plan.workouts):item.workouts,proposal.workouts);
-  }
+  const pastArray=structuredClone(plan.weeks).filter(w=>w.week<week);
+  nextPlan.weeks=nextPlan.weeks.filter(w=>w.week>=week).map(current=>{
+    const original=current.week===week?plan.workouts:plan.weeks.find(w=>w.week===current.week)?.workouts;
+    const oldByDay=new Map((original||[]).map(w=>[Number(w.dayIndex),w]));
+    const workouts=current.workouts.map(w=>plannedFromOld(w,oldByDay.get(Number(w.dayIndex))));
+    // Completed sessions on a day removed from the new schedule stay in the current week.
+    const usedDays=new Set(workouts.map(w=>Number(w.dayIndex)));
+    for(const [day,w] of oldByDay)if(!usedDays.has(day)&&hasDone(w))workouts.push(structuredClone(w));
+    workouts.sort((a,b)=>a.dayIndex-b.dayIndex);
+    if(current.week===week&&!workouts.some(w=>w.status==="today")) {
+      const next=workouts.find(w=>w.status!=="done");
+      if(next)next.status="today";
+    }
+    return {...current,workouts};
+  });
+  nextPlan.weeks=[...pastArray,...nextPlan.weeks];
   nextPlan.workouts=structuredClone(nextPlan.weeks.find(w=>w.week===week)?.workouts||plan.workouts);
-  nextPlan.coverage={...proposed.coverage,...(omitted.size?{status:"limited"}:{})};
-  nextPlan.equipmentAdaptation={maxDumbbellKg:restriction.maxDumbbellKg,omitted:[...omitted]};
-  return {profile:nextProfile,plan:nextPlan,changes:[...changes.values()],omitted:[...omitted],hasEmptyWorkout:nextPlan.weeks.some(w=>w.week>=week&&w.workouts?.some(item=>item.status!=="done"&&!item.exercises?.length))};
+  nextPlan.equipmentAdaptation={maxDumbbellKg:profile.maxDumbbellKg,omitted:[...omitted]};
+  return {profile,plan:nextPlan,changes:[...changes.values()],omitted:[...omitted],added:[...added],
+    hasEmptyWorkout:nextPlan.weeks.some(w=>w.week>=week&&w.workouts?.some(item=>item.status!=="done"&&!item.exercises?.length))};
 }

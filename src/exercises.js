@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { releaseCards, releaseEngineExercise } from "./exercise-release.js";
 // The checked-in projection is also the browser catalog and the sole media source.
 const reviewedMedia = new Map(JSON.parse(readFileSync(new URL("../public/data/exercise-cards.json",import.meta.url),"utf8")).cards.map(card=>[card.id,card.illustration]));
 
@@ -3191,4 +3192,8 @@ for (const exercise of Object.values(exercises)) {
   });
 }
 
+for (const card of releaseCards) {
+  if (Object.hasOwn(exercises,card.id)) throw new Error("Duplicate release exercise " + card.id);
+  exercises[card.id] = releaseEngineExercise(card);
+}
 export const exerciseList = Object.values(exercises);

@@ -4,6 +4,8 @@ import { createHash } from "node:crypto";
 import { exerciseList } from "../src/exercises.js";
 import { exerciseMuscles as muscleLabels, exerciseEquipment as equipmentLabels, equipmentFacets, exerciseLevels, phases, coaches } from "../public/exercise-cards.js";
 
+import { releaseCards, releaseEngineExercise, trainingEquip } from "../src/exercise-release.js";
+
 const read = path=>readFileSync(new URL("../"+path,import.meta.url));
 const json = path=>JSON.parse(read(path));
 function tab(name, size){
@@ -63,7 +65,8 @@ const notes={dead_bug:"Старая схема показывает движен
  arnold_press:"Единственный кандидат №119 ожидает отдельной визуальной приёмки."};
 const readyImages=new Set();
 const normalized=new Set();
-const out=exerciseList.map(e=>{
+const releaseIds=new Set(releaseCards.map(c=>c.id));
+const out=exerciseList.filter(e=>!releaseIds.has(e.id)).map(e=>{
  const [name,description,rawErrors]=copy.get(e.id) || [];
  assert.ok(name && description && description.length>=50 && rawErrors,e.id);
  const pair=name.replaceAll("ё","е").toLowerCase();
@@ -116,11 +119,81 @@ const out=exerciseList.map(e=>{
    equipmentFacets:facets,difficulty:e.difficulty,trainerId,illustration,status:illustration?"ready":"needs-image",
    review:illustration?null:notes[e.id]||"Нет подтверждённой обложки именно этого движения и тренера."};
 });
-assert.equal(copy.size,exerciseList.length);
+assert.equal(copy.size,out.length);
 assert.equal(media.size+newMedia.size,readyImages.size);
+const importedImageHashes=new Set([...readyImages].map(path=>createHash("sha256").update(read("public"+path)).digest("hex")));
+for(const row of artSources)importedImageHashes.add(createHash("sha256").update(read("public"+row.cover.src)).digest("hex"));
+const releaseMuscle=name=>{
+  const match=[
+    ["core",/корпус|живот|диафрагм|\bcore\b/i],
+    ["shoulders",/плечев.*пояс|часть плеча|мышцы плеч|дельт|ротатор.*плеч|надостн|подостн/i],
+    ["back",/грудного отдела/i],["chest",/грудн/i],["glutes",/ягодич/i],
+    ["legs",/квадриц|бицепс бедра|задн.*бедра|икр|камбал|приводящ|сгибател.*бедра|малоберц|бедр|голен|стоп|большеберц|пояснич/i],
+    ["back",/позвоноч|лопат|ше[ияй]|широчай|ромбовид|трапец|спин|зубчат/i],
+    ["arms",/бицепс|трицепс|предплеч|запяст|кист|локт|пронатор/i],
+    ["core",/таз|кор/i]
+  ].find(([,pattern])=>pattern.test(name));
+  assert.ok(match,name);
+  return {name,group:match[0]};
+};
+function releaseFacet(id){
+ const gearGroups={
+   bodyweight:"none", wall:"bench", rack:"bench", chair:"bench", stable_support:"bench", doorframe:"bench", mini_band:"band",
+   band_anchor:"band", band_high_anchor:"band", pullup_bar:"bar", double_kettlebell:"kettlebell",
+   upright_cycle:"cardio", treadmill:"cardio", rowing_ergometer:"cardio", jump_rope:"cardio",
+   parallel_bars:"bars", overhead_anchor:"suspension", suspension_trainer:"suspension", safety_collars:"barbell",
+   battle_rope:"functional", low_anchor:"functional", slam_ball:"functional", impact_safe_floor:"functional"
+ };
+ return id.endsWith("_machine")?"machine":gearGroups[id]||id;
+}
+const importedIds=new Set(exerciseList.map(e=>e.id));
+const movementSignatures=new Set();
+const phasesByName={setup:"start",end:"end",hold:"hold",intermediate:"mid"};
+for(const card of releaseCards){
+ const photo=card.photo;
+ assert.equal(card.status,"ready",card.id);
+ assert.ok(photo?.visualCheck==="pass"&&coaches[photo.trainer],card.id);
+ assert.ok(card.movementSignature&&!movementSignatures.has(card.movementSignature),card.id);
+ movementSignatures.add(card.movementSignature);
+ assert.ok(card.technique.length>=3&&card.mistakes.length&&card.precautions.length&&card.sources.length&&card.sources.every(s=>s.url.startsWith("https://")),card.id);
+ const key=card.nameRu.toLowerCase().replaceAll("ё","е");
+ assert.ok(!normalized.has(key),card.id);normalized.add(key);
+ assert.ok(card.alternatives.every(x=>importedIds.has(x)&&x!==card.id),card.id);
+ const photoRecord=phase=>{
+   assert.ok(phase.alt&&phasesByName[phase.phase],card.id);
+   for(const [size,w,h] of [["full",1200,800],["thumb",360,240]]){
+     const v=phase[size];
+     assert.match(v.path,/^\/assets\/exercise-expansion\/(?:\d{3}|release-pulls)\/[a-z0-9_-]+\.webp$/);
+     const bytes=read("public"+v.path);
+     assert.equal(bytes.subarray(8,12).toString(),"WEBP",card.id);
+     assert.equal(bytes.length,v.bytes,card.id);
+     assert.deepEqual([v.width,v.height],[w,h],card.id);
+     assert.equal(createHash("sha256").update(bytes).digest("hex"),v.sha256,card.id);
+     assert.ok(!importedImageHashes.has(v.sha256),card.id);
+     importedImageHashes.add(v.sha256);
+   }
+   return {src:phase.full.path,thumb:phase.thumb.path,alt:phase.alt,phase:phasesByName[phase.phase],width:phase.full.width,height:phase.full.height};
+ };
+ const primaryMuscle=releaseMuscle(card.muscles.primary[0]);
+ const secondaryMuscles=[...new Set([...card.muscles.primary.slice(1),...card.muscles.secondary])].filter(m=>m!==primaryMuscle.name).map(releaseMuscle);
+ const gear=trainingEquip(card);
+ const equipmentOptions=[gear.map(g=>g==="bodyweight"?"none":g)];
+ const equipmentFacets=[...new Set(gear.map(releaseFacet))];
+ assert.ok(equipmentOptions[0].every(id=>equipmentLabels[id])&&equipmentFacets.every(id=>facetsKnown(id)),card.id+" unknown equipment "+gear);
+ out.push({id:card.id,name:card.nameRu,legacyName:card.nameRu,nameEn:card.nameEn,
+  description:card.startingPosition,technique:card.technique,mistakes:card.mistakes.map(m=>({mistake:m.error,fix:m.fix})),
+  primaryMuscle,secondaryMuscles,equipmentOptions,equipmentFacets,difficulty:card.difficulty,trainerId:photo.trainer,
+  illustration:{...photoRecord(photo),origin:"verified-catalog-expansion"},additionalPhotos:photo.additional.map(photoRecord),
+  status:"ready",review:null,category:card.category,movementPattern:releaseEngineExercise(card).movementPattern,
+  precautions:card.precautions,prescription:card.prescription,measurement:card.measurement,alternatives:card.alternatives,
+  alternativeLabels:card.alternatives.map(id=>exerciseList.find(e=>e.id===id).name),
+  breathing:card.breathing,progressions:card.progressions,regressions:card.regressions,sources:card.sources,
+  primaryMuscles:card.muscles.primary.map(releaseMuscle),supportingMuscles:card.muscles.secondary.map(releaseMuscle)});
+}
+function facetsKnown(id){return equipmentFacets[id];}
 assert.equal(new Set(out.map(c=>c.id)).size,out.length);
 const output=new URL("../public/data/exercise-cards.json",import.meta.url);
 const encoded=JSON.stringify({schemaVersion:1,cards:out})+"\n";
 if(process.argv.includes("--check"))assert.equal(readFileSync(output,"utf8"),encoded,"Regenerate with npm run build");
 else writeFileSync(output,encoded);
-console.log(`PASS exercise cards: ${out.length} text records, ${readyImages.size} matching reviewed WebPs, ${out.length-readyImages.size} image review entries.`);
+console.log(`PASS exercise cards: ${out.length} text records, ${out.filter(c=>c.illustration).length} matching reviewed WebPs, ${out.filter(c=>!c.illustration).length} image review entries.`);

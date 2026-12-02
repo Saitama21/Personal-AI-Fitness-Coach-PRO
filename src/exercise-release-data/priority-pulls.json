@@ -1,0 +1,329 @@
+{
+  "cards": [
+    {
+      "id": "dumbbell_bent_over_row",
+      "status": "ready",
+      "movementSignature": "hinged_bilateral_dumbbell_elbow_flexion_and_shoulder_extension",
+      "nameRu": "Тяга двух гантелей в наклоне без скамьи",
+      "nameEn": "Two-Arm Dumbbell Bent-Over Row",
+      "category": "free_weights",
+      "subcategory": "horizontal_pull_dumbbell_unbraced",
+      "muscles": {
+        "primary": [
+          "Широчайшие мышцы спины",
+          "Ромбовидные мышцы"
+        ],
+        "secondary": [
+          "Задняя часть дельтовидной мышцы",
+          "Бицепс",
+          "Разгибатели спины"
+        ]
+      },
+      "equipment": [
+        "dumbbells"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань устойчиво с гантелью в каждой руке. Слегка согни колени, отведи таз назад и наклонись с нейтральной спиной, руки свободно вниз.",
+      "technique": [
+        "Зафиксируй наклон и направь локти назад вдоль корпуса.",
+        "Подведи гантели к нижним рёбрам без рывка и не поднимай плечи.",
+        "Медленно опусти гантели, сохраняя положение таза и спины."
+      ],
+      "breathing": "Выдох при тяге; вдох при плавном опускании.",
+      "mistakes": [
+        {
+          "error": "Раскачиваешься и поднимаешь корпус",
+          "fix": "Снизь вес и амплитуду; удерживай колени и таз неподвижно."
+        }
+      ],
+      "precautions": [
+        "При боли в пояснице или потере устойчивого наклона прервись; при наличии скамьи выбери вариант с опорой. Доступный вес не надо превышать ради плана."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          60,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни с лёгких гантелей и короткой контролируемой амплитуды."
+      ],
+      "progressions": [
+        "Сначала добавь повторения и медленнее опускай гантели; вес добавляй только при наличии подходящих гантелей."
+      ],
+      "alternatives": [
+        "dumbbell_row",
+        "chest_supported_row",
+        "band_anchored_row"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван держит две гантели у нижних рёбер в наклоне, локти отведены назад, стопы на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Без внешней опоры; обе гантели у корпуса, наклон от таза, обе стопы видны.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/release-pulls/dumbbell_bent_over_row-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 112602,
+          "sha256": "a77dea3475740d04880e65ceb37c606a38dd2e31feb26ab808fbf514e20a6726"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/release-pulls/dumbbell_bent_over_row-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 8626,
+          "sha256": "287d577c23cb3098a272adcbdaf12e0b5e29fe278d907cfa4b1be57dcfc4e35e"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/blog/5241/4-upper-body-movements-for-beginners/",
+          "use": "Сверка траектории, техники и оборудования."
+        }
+      ]
+    },
+    {
+      "id": "band_anchored_row",
+      "status": "ready",
+      "movementSignature": "standing_horizontal_anchored_resistance_band_elbow_flexion_and_shoulder_extension",
+      "nameRu": "Горизонтальная тяга резинки к корпусу",
+      "nameEn": "Standing Anchored Resistance Tube Row",
+      "category": "functional",
+      "subcategory": "horizontal_pull_band_anchored",
+      "muscles": {
+        "primary": [
+          "Широчайшие мышцы спины",
+          "Ромбовидные мышцы"
+        ],
+        "secondary": [
+          "Задняя часть дельтовидной мышцы",
+          "Бицепс"
+        ]
+      },
+      "equipment": [
+        "band",
+        "band_anchor"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Проверь целостность длинной трубчатой резинки с рукоятями и её совместимое крепление к неподвижному анкеру примерно на высоте нижних рёбер. Встань лицом к анкеру, устойчиво, руки вперёд с лёгким натяжением.",
+      "technique": [
+        "Тяни локти назад, приводя рукояти к нижним рёбрам.",
+        "Не отклоняйся от крепления и не поднимай плечи.",
+        "Медленно выпрями руки, не позволяя ленте резко стянуть их вперёд."
+      ],
+      "breathing": "Выдох на тяге и вдох на плавном возврате.",
+      "mistakes": [
+        {
+          "error": "Дёргаешь ленту наклоном корпуса",
+          "fix": "Подойди ближе к анкеру или используй более лёгкую ленту."
+        }
+      ],
+      "precautions": [
+        "Используй только неподвижное рассчитанное крепление и совместимый анкер производителя. Не привязывай ленту к мебели или дверной ручке; не выполняй со следами износа."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          60,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Подойди ближе к креплению и сохрани натяжение до комфортной амплитуды."
+      ],
+      "progressions": [
+        "При устойчивой технике увеличь сопротивление в пределах инструкции производителя."
+      ],
+      "alternatives": [
+        "dumbbell_bent_over_row",
+        "seated_cable_row"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана тянет две рукояти резинки к нижним рёбрам, лента идёт горизонтально к надёжному анкеру на стене.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Обе ветви натянуты по горизонту от рукоятей к единой видимой точке; без опоры на мебель.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/release-pulls/band_anchored_row-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 117628,
+          "sha256": "fa5a82690b23cf7a499fa3d0381922fad5f76b078bc4d301a4138acaa5eaa448"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/release-pulls/band_anchored_row-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 7100,
+          "sha256": "accc26316246b483bf076cb5dbb94fef325daba95aba48aa9b3a9bbd05afadba"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/335/standing-row/",
+          "use": "Сверка траектории, техники и оборудования."
+        }
+      ]
+    },
+    {
+      "id": "band_anchored_pulldown",
+      "status": "ready",
+      "movementSignature": "tall_kneeling_high_anchored_band_elbow_flexion_and_shoulder_adduction",
+      "nameRu": "Вертикальная тяга резинки с верхним креплением",
+      "nameEn": "Kneeling Overhead-Anchored Resistance Tube Pulldown",
+      "category": "functional",
+      "subcategory": "vertical_pull_band_anchored",
+      "muscles": {
+        "primary": [
+          "Широчайшие мышцы спины"
+        ],
+        "secondary": [
+          "Бицепс",
+          "Ромбовидные мышцы"
+        ]
+      },
+      "equipment": [
+        "band",
+        "band_high_anchor"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Проверь длинную трубчатую резинку с рукоятями и совместимое верхнее крепление. Стань на оба колена под анкером; руки направлены вверх немного впереди лица, корпус устойчив.",
+      "technique": [
+        "Плавно потяни локти вниз по направлению к бокам.",
+        "Подведи рукояти к плечам спереди, не за голову.",
+        "Плавно выпрями руки вверх, не прогибаясь и не давая ленте отскочить."
+      ],
+      "breathing": "Выдох при тяге вниз, вдох при возврате.",
+      "mistakes": [
+        {
+          "error": "Отклоняешься далеко назад и тянешь рукояти по горизонтали",
+          "fix": "Сместись ближе под верхнее крепление и снизь сопротивление."
+        }
+      ],
+      "precautions": [
+        "Не выполняй без надёжного верхнего анкера по инструкции производителя. Проверь целостность и допустимое удлинение, не тяни ленту через лицо и не продолжай через боль."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          60,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Возьми лёгкую ленту и уменьшай амплитуду, сохраняя вертикальное направление."
+      ],
+      "progressions": [
+        "Добавь плавные повторения и только затем сопротивление."
+      ],
+      "alternatives": [
+        "lat_pulldown",
+        "strict_pullup"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван стоит на коленях под верхним креплением, тянет рукояти к плечам, две ветви ленты направлены вверх.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны общий верхний анкер, обе рукояти, обе коленные опоры и вертикальное направление натяжения.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "Иван стоит на коленях под тем же анкером, обе рукояти удерживаются над головой.",
+            "full": {
+              "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 55186,
+              "sha256": "76afe2d90f57511f9635525a29623d08d8435c147d3f185fc9e1d6884725fa8a"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 5632,
+              "sha256": "d15e29069352c3d4cac6dc4cd69f500df8db10b0c43b2452681c51e230564411"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 68198,
+          "sha256": "aabcfbc0880b06b217a558680a26007188d97541591570ceb844762bd36f7264"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5952,
+          "sha256": "220c741192a342a6f5d6ffb2a2474e068c2b7592f5a1adf7f65dacfe1279ea3c"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/35/kneeling-lat-pulldown/",
+          "use": "Сверка траектории, техники и оборудования."
+        }
+      ]
+    }
+  ]
+}

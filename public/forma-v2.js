@@ -1,7 +1,7 @@
 import { progressSeries } from "./glass-metrics.js?v=glass-2";
 import { workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import { todayGlass,glassProgress } from "./glass-views.js?v=glass-2";
-import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=glass-1";
+import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=glass-4";
 import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog } from './catalog.js';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).

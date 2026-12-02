@@ -1,5 +1,5 @@
 export const CYCLE_WEEKS = 8;
-export const PLAN_REVISION = 6;
+export const PLAN_REVISION = 7;
 
 export const GOALS = Object.freeze({
   strength: { label: "Рост силы", baseRest: 150 },
@@ -25,7 +25,22 @@ export const WEEK_RULES = Object.freeze([
 
 const slot = (role, patterns, targets = [], options = {}) => ({ role, patterns, targets, required: false, ...options });
 
+const floorSlot = (role, patterns, targets = []) => slot(role,patterns,targets,{required:true});
+const floorKnee = floorSlot("primary",["squat","unilateral_knee_dominant"],["Квадрицепсы","Ягодичные"]);
+const floorLunge = floorSlot("secondary",["unilateral_knee_dominant","squat"],["Квадрицепсы","Ягодичные"]);
+const floorHip = floorSlot("secondary",["hip_extension","hip_hinge"],["Ягодичные","Бицепс бедра"]);
+const floorPush = floorSlot("primary",["horizontal_push","vertical_push"],["Грудные","Передняя дельта"]);
+const floorShoulder = floorSlot("accessory",["scapular_pull","horizontal_abduction"],["Задняя дельта","Трапеции"]);
+const floorCore = floorSlot("core",["anti_extension","anti_lateral_flexion","anti_rotation","trunk_flexion"],["Кор"]);
+const floorCalf = slot("accessory",["plantar_flexion","hip_abduction"],["Икроножные","Средняя ягодичная"]);
+const floorCoreOptional = slot("core",["anti_lateral_flexion","anti_extension","trunk_flexion"],["Кор"]);
+
 export const SESSION_LIBRARY = Object.freeze({
+  floor_full_a:{title:"База · ноги и жим",focus:"Ноги · ягодицы · жим · корпус",accent:"full",slots:[floorKnee,floorHip,floorPush,floorCore,floorShoulder,floorCalf].map((v,i)=>i===4?{...v,required:false}:v)},
+  floor_full_b:{title:"База · лопатки и корпус",focus:"Лопатки · односторонняя работа · ягодицы · корпус",accent:"core",slots:[floorShoulder,floorLunge,floorHip,floorCore,{...floorPush,required:false},floorCalf]},
+  floor_full_c:{title:"База · контроль",focus:"Ноги · жим · лопатки · корпус",accent:"full",slots:[floorLunge,floorPush,floorShoulder,floorCore,{...floorHip,required:false},floorCalf]},
+  floor_upper:{title:"Верх · жим и лопатки",focus:"Жим · контроль лопаток · корпус",accent:"push",slots:[floorPush,floorShoulder,floorCore,floorCoreOptional,{...floorLunge,required:false},floorCalf]},
+  floor_lower:{title:"Низ · ягодицы и устойчивость",focus:"Ноги · задняя цепь · корпус",accent:"legs",slots:[floorKnee,floorHip,floorCore,{...floorLunge,required:false},floorCalf,floorCoreOptional]},
   full_a: {
     title: "Всё тело · база",
     focus: "Присед · жим · тяга · задняя цепь",
@@ -86,6 +101,18 @@ export const SESSION_LIBRARY = Object.freeze({
       slot("accessory", ["plantar_flexion", "anti_extension"], ["Икроножные", "Кор"])
     ]
   },
+  posture_upper: {
+    title: "Верх · тяга и контроль лопаток",
+    focus: "Тяга · лопатки · жим · корпус",
+    accent: "back",
+    slots: [
+      floorSlot("primary",["horizontal_pull","vertical_pull"],["Широчайшие","Ромбовидные"]),
+      floorShoulder,
+      floorPush,
+      floorCore,
+      slot("accessory",["shoulder_abduction","anti_lateral_flexion"],["Средняя дельта","Кор"])
+    ]
+  },
   upper_pull: {
     title: "Верх · спина",
     focus: "Широчайшие · лопатки · задняя дельта · кор",
@@ -127,8 +154,10 @@ export const SESSION_LIBRARY = Object.freeze({
 export const PROGRAM_SCHEMES = Object.freeze({
   full_body_2: { id: "full_body_2", label: "Full Body ×2", sessions: ["full_a", "full_b"] },
   full_body_3: { id: "full_body_3", label: "Full Body ×3", sessions: ["full_a", "full_b", "full_c"] },
-  posture_2: { id: "posture_2", label: "Full Body / Posture", sessions: ["full_a", "upper_pull"] },
-  posture_3: { id: "posture_3", label: "Full Body / Posture ×3", sessions: ["full_a", "upper_pull", "full_c"] },
+  posture_2: { id: "posture_2", label: "Full Body / Posture", sessions: ["full_a", "posture_upper"] },
+  posture_3: { id: "posture_3", label: "Full Body / Posture ×3", sessions: ["full_a", "posture_upper", "full_c"] },
+  posture_4: { id: "posture_4", label: "Осанка · верх / низ ×4", sessions: ["upper_push", "lower_strength", "posture_upper", "lower_volume"] },
+  posture_5: { id: "posture_5", label: "Осанка · верх / низ ×5", sessions: ["lower_strength", "posture_upper", "lower_volume", "upper_push", "conditioning"] },
   lower_upper_lower: { id: "lower_upper_lower", label: "Lower / Upper / Lower", sessions: ["lower_strength", "upper_pull", "lower_volume"] },
   upper_lower: { id: "upper_lower", label: "Upper / Lower", sessions: ["upper_push", "lower_strength", "upper_pull", "lower_volume"] },
   five_day: { id: "five_day", label: "Lower / Upper / Lower / Upper / Functional", sessions: ["lower_strength", "upper_pull", "lower_volume", "upper_push", "conditioning"] }
@@ -148,6 +177,6 @@ export function selectProgramScheme(profile = {}) {
     if (focus === "glutes") return PROGRAM_SCHEMES.lower_upper_lower;
     return PROGRAM_SCHEMES.full_body_3;
   }
-  if (days === 4) return PROGRAM_SCHEMES.upper_lower;
-  return PROGRAM_SCHEMES.five_day;
+  if (days === 4) return focus === "posture" || goal === "posture" ? PROGRAM_SCHEMES.posture_4 : PROGRAM_SCHEMES.upper_lower;
+  return focus === "posture" || goal === "posture" ? PROGRAM_SCHEMES.posture_5 : PROGRAM_SCHEMES.five_day;
 }
