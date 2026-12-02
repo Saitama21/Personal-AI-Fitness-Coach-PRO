@@ -192,3 +192,51 @@ html:has(.lg-session-banner){scroll-padding-top:calc(83px + var(--safe-top))}
 
 /* Keep all seven schedule days and full touch targets on very narrow phones. */
 .schedule-grid{grid-template-columns:repeat(7,minmax(44px,1fr));overflow-x:auto;scrollbar-width:thin}
+
+/* Workout-only: editing a set comes before artwork and secondary context. */
+.compact-session {gap:10px}
+.compact-session .v2-session-head {
+ display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:5px;
+}
+.compact-session-heading {flex:1;min-width:min-content;text-align:start;overflow-wrap:anywhere}
+.compact-session-heading b {font-size:.9375rem}
+.compact-session .v2-session-head > .v2-ico {flex:0 0 44px}
+.compact-session .v2-session-head .lg-session-end {align-items:stretch}
+.compact-session .lg-session-end .text-button {min-width:44px;padding-inline:5px;font-size:.8125rem;white-space:normal}
+.compact-session .workout-clock {display:flex;align-items:center;gap:4px;min-width:0;text-align:start}
+.compact-session .workout-clock-time {display:grid;justify-items:start}
+.compact-session .workout-clock time {font-size:.9375rem;color:var(--text);white-space:nowrap}
+.compact-session .workout-clock small {font-size:.75rem;margin-top:2px}
+.compact-session .workout-clock-toggle {width:44px;height:44px;flex:none}
+.compact-session .workout-clock-notice {margin:0;font-size:.875rem;overflow-wrap:anywhere}
+.compact-session .v2-session-progress {margin:0}
+.compact-exercise-intro {display:grid;align-items:start;gap:10px;min-width:0}
+.compact-exercise-intro.has-thumbnail {grid-template-columns:minmax(0,1fr) clamp(72px,24vw,108px)}
+.compact-session .compact-exercise-intro h1 {font-size:1.5rem;line-height:1.16;letter-spacing:-.025em;margin:0;word-break:normal;overflow-wrap:break-word}
+.compact-session .v2-target {font-size:.9375rem;margin:5px 0 0;overflow-wrap:anywhere}
+.compact-session .current-art.exercise-art-frame {min-height:44px;margin:1px 0 0;border-radius:12px}
+.compact-session .current-art img {width:100%;height:100%;object-fit:contain}
+.compact-set-caption {font-size:.9375rem;font-weight:730;margin:10px 0 4px}
+.compact-session .sets-grid {margin-top:0;grid-template-columns:32px minmax(44px,1fr) minmax(44px,1fr) minmax(44px,max-content);gap:6px}
+.compact-session .sets-grid .label {font-size:.75rem;overflow-wrap:anywhere}
+.compact-session .set-index {width:32px;background:var(--surface-strong);color:var(--text)}
+.compact-session .set-index.is-current {color:var(--accent-text);background:var(--green-soft);outline:1px solid var(--line-strong)}
+.compact-session .set-input {height:auto;min-height:44px;min-width:0;font-size:max(16px,1rem);padding:6px 3px;scroll-margin-block:12px}
+.compact-session .set-check {justify-self:center;min-width:44px;min-height:44px}
+.compact-session .v2-rest {margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.compact-session .v2-rest-ring {width:114px;height:114px;margin:0}
+.compact-session .v2-rest-ring > div {gap:2px}
+.compact-session .v2-rest-ring output {font-size:1.125rem}
+.compact-session .v2-rest-ring .v2-ico {width:44px;height:44px;margin-top:0}
+.compact-session .v2-rest-controls {flex:1;display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap;margin:0}
+.compact-session .v2-rest-controls button {flex:0 1 auto;min-width:44px;padding-inline:8px}
+.compact-workout-tools {display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.compact-workout-tools button {min-width:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:1 1 118px;font-size:.875rem}
+.compact-session .compact-workout-tools .replace-button span {display:inline}
+.compact-workout-details {margin-top:10px;border-top:1px solid var(--lg-glass-border)}
+.compact-workout-details summary {min-height:44px;padding:12px 2px;cursor:pointer;overflow-wrap:anywhere}
+.compact-session .effort-grid .field {min-width:0}
+.compact-session .effort-grid select {min-width:0;font-size:max(16px,1rem)}
+.compact-session .workout-actions > button {min-width:0;white-space:normal}
+.compact-session .set-management button {min-height:44px;white-space:normal;font-size:.8125rem}
+.compact-session .effort-grid label {font-size:.75rem}

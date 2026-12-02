@@ -5,9 +5,11 @@ from urllib.request import Request, urlopen
 
 class Bridge(BaseHTTPRequestHandler):
     upgraded = False
+    network_drop = False
     def do_POST(self):
-        if self.path == "/test-switch":
-            Bridge.upgraded = True
+        if self.path in {"/test-switch", "/test-network-drop"}:
+            if self.path == "/test-switch": Bridge.upgraded = True
+            else: Bridge.network_drop = True
             self.send_response(200)
             self.send_header("Content-Length", "0")
             self.end_headers()
@@ -16,6 +18,9 @@ class Bridge(BaseHTTPRequestHandler):
     def do_GET(self):
         self.forward("GET")
     def forward(self, method):
+        if Bridge.network_drop:
+            self.close_connection = True
+            return
         port = 48781 if self.upgraded else 48780
         payload = self.rfile.read(int(self.headers.get("Content-Length", "0"))) if method == "POST" else None
         headers = {"Content-Type": self.headers.get("Content-Type", "application/json")} if payload else {}

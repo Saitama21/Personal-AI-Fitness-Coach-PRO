@@ -844,12 +844,16 @@ export function sanitizeAppState(state) {
       workoutId: state.activeWorkout.id || null,
       exerciseIndex: Number(state.workoutIndex) || 0,
       exerciseCount: state.activeWorkout.exercises?.length || 0,
-      startedAt: state.workoutStartedAt || null,
+      workoutClock: state.workoutClock ? {
+        elapsedSeconds: Math.floor(state.workoutClock.elapsedMs / 1000),
+        paused: state.workoutClock.runningSince == null,
+        partial: state.workoutClock.partial === true
+      } : null,
       rest: state.restTimer ? {
         exerciseId: state.restTimer.exerciseId || null,
         setIndex: Number(state.restTimer.setIndex) || 0,
         duration: Number(state.restTimer.duration) || 0,
-        remainingSeconds: Math.max(0, Math.ceil((Number(state.restTimer.until) - Date.now()) / 1000))
+        remainingSeconds: Math.max(0, Math.ceil((state.restTimer.pausedMs ?? (Number(state.restTimer.until) - Date.now())) / 1000))
       } : null
     } : null,
     history: {

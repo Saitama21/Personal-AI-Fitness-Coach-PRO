@@ -1,6 +1,8 @@
-import { progressSeries } from "./glass-metrics.js?v=glass-2";
+import {formatWorkoutDuration, historicDuration} from "./workout-timer.js";
+import { prescriptionLabel } from "./prescription-label.js";
+import { progressSeries } from "./glass-metrics.js?v=glass-9";
 import { workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
-import { todayGlass,glassProgress } from "./glass-views.js?v=glass-2";
+import { todayGlass,glassProgress } from "./glass-views.js?v=glass-9";
 import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=glass-5";
 import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout } from './catalog.js';
 
@@ -42,7 +44,6 @@ export const coverSamples = { diana:'diana-core-posterior-chain', ivan:'ivan-che
 const trainerPhoto = id => '<img class="v2-photo" src="/assets/trainers/'+id+'.webp" alt="'+trainers[id]+'" width="650" height="711" decoding="async">';
 const saved = (id, state) => ico(state.saved.includes(id) ? 'Убрать из избранного' : 'В избранное', 'catalog-save', 'mark', 'data-id="'+esc(id)+'" aria-pressed="'+state.saved.includes(id)+'"');
 const empty = (label, text) => '<article class="v2-panel v2-empty"><h2>'+label+'</h2><p>'+text+'</p></article>';
-const minute = value => Math.round(value/60).toLocaleString('ru-RU')+' мин';
 
 export function homeView(s, today, library) {
   const relevant = s.catalog.find(c=>c.id===coverSamples[s.trainer]) || s.catalog[0];
@@ -99,7 +100,7 @@ export function detailView(s, card, library) {
  const coverExercise=library.get(card.cover.exerciseId);
  let panel='';
  if(s.detailTab==='overview') panel='<p>'+esc(card.description)+'</p><h2>Рабочие мышцы</h2><ul class="v2-muscles">'+card.muscleGroups.map(name=>'<li>'+esc(name)+'</li>').join('')+'</ul><p class="subtle">Разминка: '+card.warmupMinutes+' мин</p>';
- if(s.detailTab==='sets') { const prescriptions=new Map(catalogWorkout(card,library).exercises.map(e=>[e.id,e]));panel=card.exercises.map(e=>{const c=s.exerciseCards.find(t=>t.id===e.exerciseId);const variant=c?.illustrationVariants?.bodyweight&&prescriptions.get(e.exerciseId)?.loadMode==='bodyweight'?'bodyweight':null;const picture=resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId,card.trainerId,card,variant)||resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId,null,null,variant);return '<button class="v2-menu-row lg-workout-step" data-exercise="'+e.exerciseId+'">'+(picture?'<i>'+photo(picture)+'</i>':'')+'<span><b>'+esc(c?.name || library.get(e.exerciseId)?.name || e.exerciseId)+'</b><small>'+e.sets+' × '+(e.holdSecondsMin != null ? e.holdSecondsMin+'–'+e.holdSecondsMax+' сек.' : e.repsMin+'–'+e.repsMax+' повт.')+(e.perSide?' на сторону':'')+' · отдых '+e.restSeconds+' сек.</small>'+(c?'<small>'+esc(c.primaryMuscle.name)+'</small>':'')+'</span>'+icon('next')+'</button>';}).join(''); }
+ if(s.detailTab==='sets') { const prescriptions=new Map(catalogWorkout(card,library).exercises.map(e=>[e.id,e]));panel=card.exercises.map(e=>{const c=s.exerciseCards.find(t=>t.id===e.exerciseId);const variant=c?.illustrationVariants?.bodyweight&&prescriptions.get(e.exerciseId)?.loadMode==='bodyweight'?'bodyweight':null;const picture=resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId,card.trainerId,card,variant)||resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId,null,null,variant);return '<button class="v2-menu-row lg-workout-step" data-exercise="'+e.exerciseId+'">'+(picture?'<i>'+photo(picture)+'</i>':'')+'<span><b>'+esc(c?.name || library.get(e.exerciseId)?.name || e.exerciseId)+'</b><small>'+e.sets+' × '+esc(prescriptionLabel({unit:e.holdSecondsMin != null?'сек.':null,repRange:{min:e.holdSecondsMin??e.repsMin,max:e.holdSecondsMax??e.repsMax},perSide:e.perSide}))+' · отдых '+e.restSeconds+' сек.</small>'+(c?'<small>'+esc(c.primaryMuscle.name)+'</small>':'')+'</span>'+icon('next')+'</button>';}).join(''); }
  if(s.detailTab==='tips') panel='<ul class="v2-muscles">'+[...(card.safety||[]),...(coverExercise?.cues||[])].map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
  return '<section class="v2-page v2-detail"><div class="v2-cover">'+cardPhoto(card,true,s)+ico('К каталогу','go-catalog','arrow')+'</div>'
   +'<header class="v2-detail-head"><h1>'+esc(card.title)+'</h1>'+saved(card.id,s)+'</header><p class="subtle">'+esc(card.trainerName)+' · '+esc(card.muscleGroups.join(', '))+'</p>'
@@ -114,7 +115,15 @@ export function progressView(s, library, trainingVolume, now=new Date()) {
  const periods=[['7','Неделя'],['30','Месяц'],['90','3 месяца'],['365','Год']];
  const {logs,history}=progressSeries(s,now);
  const sets=new Map(), palette=['#9159e6','#5a7ce2','#ff8a3d','#ffb86b','#b485de','#6ca6ff','#df639a'];
- const durations=logs.reduce((n,l)=>n+Number(l.duration||0),0), volume=logs.reduce((n,l)=>n+(trainingVolume(l)||0),0);
+ const durations=logs.reduce((n,l)=>n+historicDuration(l).countedSeconds,0), volume=logs.reduce((n,l)=>n+(trainingVolume(l)||0),0);
+ const excluded=logs.filter(l=>historicDuration(l).source==='legacy').length;
+ const hasMeasured=logs.length>excluded;
+ const durationMarkup=l=>{
+   const info=historicDuration(l), original=info.seconds===null?'':formatWorkoutDuration(info.seconds);
+   if(info.source==='legacy')return original ? 'Старое время: '+original+' (не подтверждено)' : 'Время неизвестно';
+   return original+(info.source==='partial'?' (только измеренное время)':info.source==='manual'?' (уточнено)':'');
+ };
+ const editable=l=>['legacy','partial'].includes(historicDuration(l).source) && Number.isSafeInteger(l.logIndex);
  for(const log of logs){
    for(const e of log.entries||[]){
      const muscle=library.get(e.exerciseId)?.primaryMuscle || library.get(e.exerciseId)?.muscle;
@@ -129,12 +138,12 @@ export function progressView(s, library, trainingVolume, now=new Date()) {
  const stops=shown.map((x,i)=>{const end=angle+x[1]*100/sum;const stop=palette[i]+' '+angle+'% '+end+'%';angle=end;return stop;});
  const measured=(logs.at(-1)?.entries || []).map(recordedRpe).filter(x=>x!==null);
  const last=measured.length ? (measured.reduce((sum,value)=>sum+value,0)/measured.length).toLocaleString("ru-RU",{maximumFractionDigits:1}) : null;
- const stats=[['calendar','Завершено',logs.length],['time','Общее время',minute(durations)],['dumbbell','Объём нагрузки',volume.toLocaleString('ru-RU')+' кг·повт.'],['pulse','Средний RPE (посл.)',last??'—']];
+ const stats=[['calendar','Завершено',logs.length],['time','Общее время',(hasMeasured?formatWorkoutDuration(durations):excluded?'—':'0 мин')],['dumbbell','Объём нагрузки',volume.toLocaleString('ru-RU')+' кг·повт.'],['pulse','Средний RPE (посл.)',last??'—']];
  return '<section class="v2-page">'+header('Прогресс')+'<div class="v2-chips v2-period">'+periods.map(([id,l])=>chip(l,'v2-period',id,s.period)).join('')+'</div>'+glassProgress(s,now)+'<div class="v2-stat-grid">'
    +stats.map(([i,k,v])=>'<div class="v2-panel v2-stat">'+icon(i)+'<small>'+k+'</small><strong>'+v+'</strong></div>').join('')
-   +'</div>'
+   +'</div>'+(excluded?'<p class="subtle">Записи без подтверждённого времени не включены в общую длительность.</p>':'')
    +'<article class="v2-panel v2-chart"><h2>Группы мышц</h2>'+(!sum?'<p class="subtle">Распределение появится после записи подходов.</p>':'<div class="v2-donut-row"><div class="v2-donut" style="--slices:'+stops.join(',')+'" aria-hidden="true"></div><ul>'+shown.map(([l,n],i)=>'<li><i style="--slice:'+palette[i]+'"></i><span>'+esc(l)+'</span><b>'+Math.round(100*n/sum)+'%</b></li>').join('')+'</ul></div>')+'</article>'
-   +'<h2 class="v2-section-label">История</h2>'+(!history.length?'<p class="subtle">Нет записей за этот период.</p>':history.slice().reverse().map(l=>'<article class="v2-menu-row"><span><b>'+esc(l.title)+'</b><small>'+new Date(l.createdAt).toLocaleDateString('ru-RU')+' · '+minute(l.duration)+' · '+(workoutStatus(l)==='completed'?'Завершена'+(l.pending?' · анализ ожидается':''):'Не завершена')+'</small></span><span>'+((l.entries||[]).filter(e=>e.sets?.some(set=>set.done===true)).length)+' упр.</span></article>').join(''))+'</section>';
+   +'<h2 class="v2-section-label">История</h2>'+(!history.length?'<p class="subtle">Нет записей за этот период.</p>':history.slice().reverse().map(l=>'<article class="v2-menu-row"><span><b>'+esc(l.title)+'</b><small>'+new Date(l.createdAt).toLocaleDateString('ru-RU')+' · '+durationMarkup(l)+' · '+(workoutStatus(l)==='completed'?'Завершена'+(l.pending?' · анализ ожидается':''):'Не завершена')+ '</small>'+(editable(l)?'<button type="button" class="text-button" data-action="edit-workout-duration" data-index="'+l.logIndex+'">Уточнить время</button>':'')+'</span><span>'+((l.entries||[]).filter(e=>e.sets?.some(set=>set.done===true)).length)+' упр.</span></article>').join(''))+'</section>';
 }
 
 export function profileView(s) {
