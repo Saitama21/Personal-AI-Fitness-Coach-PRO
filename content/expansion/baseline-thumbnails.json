@@ -232,6 +232,28 @@
       "bytes": 2992,
       "sha256": "926799237f2e9201b48fd291afcb4779ddd3fe73d73f34eb72a429e03736bc53",
       "reviewNote": "Виден единственный груз в одной опущенной руке, свободная рука и обе стопы."
+    },
+    {
+      "id": "calf_raise",
+      "original": "/assets/workouts/diana-gym-calf-hip-machine.webp",
+      "originalSha256": "4faa6efbe9307bdeca07d25a040e48a89683e5a0e11832ab2c8fbabeb93c04b1",
+      "path": "/assets/exercise-expansion/baseline-thumbs/calf_raise-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2034,
+      "sha256": "90a8b514a34f700dd79a5ecaacd0093fe84ef0e69e14704b3f4580de58515e9c",
+      "reviewNote": "Видна вершина подъёма пяток: обувь полностью в кадре, передняя часть стопы остаётся в опоре."
+    },
+    {
+      "id": "lateral_raise",
+      "original": "/assets/workouts/diana-home-shoulder-lat-light.webp",
+      "originalSha256": "f4c332ae049f06baa59abbe57ea0dcdd9d0b3e43239422410a33ba66814bf9c6",
+      "path": "/assets/exercise-expansion/baseline-thumbs/lateral_raise-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3024,
+      "sha256": "f809187bcfbb58cb1eff8188294bff0f35bb30b5a0c46599fc75b599b8580daf",
+      "reviewNote": "Видны обе гантели, мягкие локти, положение плеч и обе опорные стопы."
     }
   ]
 }

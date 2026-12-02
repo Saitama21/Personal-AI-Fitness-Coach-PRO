@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "cards": [
+    {
+      "id": "bodyweight_squat",
+      "startingPosition": "Расположи стопы немного шире таза и разверни носки под удобным углом. Оставь руки свободными для баланса.",
+      "breathing": "Вдох при опускании, выдох при подъёме.",
+      "precautions": [
+        "Не требуй заданной глубины: останавливайся до потери опоры или боли."
+      ],
+      "regressions": [
+        "Сократи глубину или используй сиденье как ориентир."
+      ],
+      "progressions": [
+        "Добавь короткую паузу при сохранении опоры на всей стопе."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+          "use": "Сверка исходного положения, опоры и движения."
+        }
+      ]
+    },
+    {
+      "id": "calf_raise",
+      "startingPosition": "Поставь стопы параллельно на ровный пол; при необходимости держись за устойчивую опору.",
+      "breathing": "Выдох на подъёме пяток, вдох на медленном опускании.",
+      "precautions": [
+        "Не заваливайся к наружному краю стопы и не подпрыгивай."
+      ],
+      "regressions": [
+        "Выполняй без гантелей с опорой на стену."
+      ],
+      "progressions": [
+        "Сделай короткую остановку вверху без раскачки."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/73/standing-calf-raises-wall/",
+          "use": "Сверка исходного положения, опоры и движения."
+        }
+      ]
+    }
+  ]
+}
