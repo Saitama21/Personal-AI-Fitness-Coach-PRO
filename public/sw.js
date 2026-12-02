@@ -1,14 +1,14 @@
-const CACHE = "forma-ai-v2-photo-cutover-2";
+const CACHE = "forma-ai-v2-photo-cutover-3";
 const SHELL = [
- "/", "/index.html", "/styles.css?v=photos-2", "/forma-v2.css?v=photos-2", "/app.js?v=photos-2", "/catalog.js", "/forma-v2.js?v=photos-2",
- "/exercise-cards.js?v=photos-2", "/exercise-cards-view.js?v=photos-2", "/data/exercise-cards.json?v=photos-2", "/diagnostics.js?v=photos-2", "/workout-state.js", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png",
- "/data/catalog-v2.json", "/data/exercises-v2.json?v=photos-2", "/assets/trainers/diana.webp", "/assets/trainers/ivan.webp",
+ "/", "/index.html", "/styles.css?v=photos-3", "/forma-v2.css?v=photos-3", "/app.js?v=photos-3", "/catalog.js", "/forma-v2.js?v=photos-3",
+ "/exercise-cards.js?v=photos-3", "/exercise-cards-view.js?v=photos-3", "/data/exercise-cards.json?v=photos-3", "/diagnostics.js?v=photos-3", "/workout-state.js", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png",
+ "/data/catalog-v2.json", "/data/exercises-v2.json?v=photos-3", "/assets/trainers/diana.webp", "/assets/trainers/ivan.webp",
  "/assets/workout-pilots/diana-core-bridge.webp", "/assets/workout-pilots/ivan-chest-incline.webp"
 ];
 self.addEventListener("install", event => event.waitUntil((async () => {
  const cache = await caches.open(CACHE);
  await cache.addAll(SHELL);
- const {cards} = await (await cache.match("/data/exercise-cards.json?v=photos-2")).json();
+ const {cards} = await (await cache.match("/data/exercise-cards.json?v=photos-3")).json();
  const {cards:workouts} = await (await cache.match("/data/catalog-v2.json")).json();
  const photos = [...new Set([...cards.map(c=>c.illustration?.src),...workouts.filter(c=>!c.visualReview).map(c=>c.cover.src)].filter(Boolean))];
  for(let offset=0;offset<photos.length;offset+=10) await cache.addAll(photos.slice(offset,offset+10));

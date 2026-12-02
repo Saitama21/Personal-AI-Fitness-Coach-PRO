@@ -1,3 +1,4 @@
+import { resolveWorkoutPhoto } from "../public/exercise-cards.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync,readFileSync,readdirSync } from "node:fs";
@@ -16,4 +17,16 @@ test("the installed build and canonical data cannot resolve any retired illustra
  assert.deepEqual(files,expected);
  const hashes=files.map(file=>createHash("sha256").update(readFileSync(new URL(file,imageDir))).digest("hex"));
  assert.equal(new Set(hashes).size,hashes.length);
+});
+
+test("all 200 workout cards have a distinct loadable named trainer image",()=>{
+ const {cards}=json("public/data/exercise-cards.json");
+ const {cards:workouts}=json("public/data/catalog-v2.json");
+ const images=workouts.map(workout=>{
+  const cover=resolveWorkoutPhoto(cards,workouts,workout);
+  assert.ok(cover&&cover.trainerId===workout.trainerId,workout.id);
+  assert.ok(existsSync(new URL("public"+cover.src,root)),cover.src);
+  return cover.src;
+ });
+ assert.equal(new Set(images).size,200);
 });

@@ -1,4 +1,4 @@
-import { resolveExercisePhoto } from "./exercise-cards.js?v=photos-2";
+import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=photos-3";
 import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog } from './catalog.js';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).
@@ -28,7 +28,7 @@ export const icon = name => '<svg viewBox="0 0 24 24" aria-hidden="true" fill="n
 const esc = value => String(value ?? '').replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
 export const photo = (cover, eager = false) => cover ? '<img class="v2-photo" src="'+esc(cover.src)+'" alt="'+esc(cover.alt)+'" width="'+cover.width+'" height="'+cover.height+'" loading="'+(eager ? 'eager' : 'lazy')+'" decoding="async">' : '<div class="v2-photo-placeholder"><b>FORMA</b></div>';
 const cardPhoto = (card, eager, state) => {
-  const cover = card?.visualReview ? resolveExercisePhoto(state.exerciseCards,state.catalog,card.cover?.exerciseId,card.trainerId) : card?.cover;
+  const cover = resolveWorkoutPhoto(state.exerciseCards,state.catalog,card);
   return cover ? photo(cover,eager) : '<span class="v2-technique-label">Техника</span>';
 };
 const ico = (label, action, glyph, attrs = '') => '<button type="button" class="v2-ico" data-action="'+action+'" aria-label="'+esc(label)+'" '+attrs+'>'+icon(glyph)+'</button>';
@@ -43,7 +43,7 @@ const minute = value => Math.round(value/60).toLocaleString('ru-RU')+' мин';
 
 export function homeView(s, today, library) {
   const relevant = s.catalog.find(c=>c.id===coverSamples[s.trainer]) || s.catalog[0];
-  const specific = today?.exercises.map(e=>resolveExercisePhoto(s.exerciseCards,s.catalog,e.id,s.trainer)).find(Boolean);
+  const specific = today?.exercises.map(e=>resolveExercisePhoto(s.exerciseCards,s.catalog,e.id,s.trainer) || resolveExercisePhoto(s.exerciseCards,s.catalog,e.id)).find(Boolean);
   const artMarkup = specific ? photo(specific,true) : "";
   return '<section class="v2-page v2-home"><header class="v2-wordmark"><strong>FORMA <i>AI</i></strong>'+ico('Мой профиль','go-profile','person')+'</header>'
    +'<div class="v2-home-hero"><div class="v2-duet">'+trainerPhoto('diana')+trainerPhoto('ivan')+'</div><h1>Твой персональный<br>фитнес-тренер'+(s.config.aiEnabled?' с AI':'')+'</h1></div>'

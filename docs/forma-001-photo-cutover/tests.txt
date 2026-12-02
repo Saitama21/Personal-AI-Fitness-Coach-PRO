@@ -1,0 +1,42 @@
+
+> forma-ai-mobile@2.0.0-preview.3 check
+> node scripts/catalog-index.mjs --check && node scripts/exercise-card-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js
+
+PASS 200 IDs, 200 unique original WebP hashes, record hashes, exercise links; #119 flagged
+PASS exercise cards: 80 text records, 80 matching reviewed WebPs, 0 image review entries.
+✔ 200 catalog records and approved review marker (11.759599ms)
+✔ applies facets independently and combines with normalized search (21.478894ms)
+✔ converts all workout prescriptions without losing repetitions, time, rest or side (4.715931ms)
+✔ keeps existing exercise IDs and leaves prescriptions and older fields outside the editorial schema (2.37754ms)
+✔ combines equipment, muscle, level, trainer and Russian search without false positives (5.920394ms)
+✔ links exact exercise IDs to real workouts, not their title or cover (0.695975ms)
+✔ photo lookup never returns a white legacy asset or incorrectly assigned trainer (0.640994ms)
+✔ the installed build and canonical data cannot resolve any retired illustration (27.48152ms)
+✔ all 200 workout cards have a distinct loadable named trainer image (9.506802ms)
+✔ generates a mobile-ready weekly plan (12.340383ms)
+✔ progresses load after an easy complete workout (1.051427ms)
+✔ reduces load when pain is reported (0.504933ms)
+✔ does not increase load without evidence of top-range reps (0.340691ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 212.930515
+PASS Safari-independent dock contract protected
+
+Same-origin upgrade, exercise module and regression results:
+PASS same origin: old image genuinely loaded, new worker replaced old cache, retired URL 410 online/offline, profile and plan ID unchanged, in-progress sets and history preserved; dead_bug, hollow_hold and glute_bridge verified through three UI paths.
+PASS 320 dark search, combined facets, long card scrolling, photo/fallback, exact workout link
+PASS 393 light search, combined facets, long card scrolling, photo/fallback, exact workout link
+PASS 402 dark search, combined facets, long card scrolling, photo/fallback, exact workout link + offline photo
+PASS 430 dark search, combined facets, long card scrolling, photo/fallback, exact workout link
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 320 740 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 430 932 dark
+PASS all 200 cached offline and #119 loads; offline log queues and syncs once; online plan progresses; fresh onboarding, no JS page errors

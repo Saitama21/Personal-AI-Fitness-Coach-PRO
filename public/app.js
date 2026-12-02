@@ -1,7 +1,7 @@
-import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=photos-2";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=photos-2";
+import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=photos-3";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=photos-3";
 import { defaultFilters, catalogWorkout } from "./catalog.js";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=photos-2";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=photos-3";
 import { addSetLog, removeLastSetLog } from "./workout-state.js";
 import {
   installRuntimeDiagnostics,
@@ -13,7 +13,7 @@ import {
   sanitizeAppState,
   summarizeReport,
   downloadAuditJson
-} from "./diagnostics.js?v=photos-2";
+} from "./diagnostics.js?v=photos-3";
 
 installRuntimeDiagnostics();
 
@@ -47,7 +47,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я буду менять план по фактическим весам, повторениям и самочувствию. Что нужно скорректировать?" }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-preview.2" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-preview.3" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -177,7 +177,8 @@ function formatTimer() {
 }
 
 function exercisePicture(id, trainer = null, preferred = null) {
-  return resolveExercisePhoto(state.exerciseCards,state.catalog,id,trainer,preferred);
+  return resolveExercisePhoto(state.exerciseCards,state.catalog,id,trainer,preferred)
+    || resolveExercisePhoto(state.exerciseCards,state.catalog,id);
 }
 function exerciseArt(id, trainer = state.trainer) {
   const selected = exercisePicture(id,trainer);
@@ -1600,7 +1601,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=async({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-photo-cutover-2")return;
+    if(data.cache!=="forma-ai-v2-photo-cutover-3")return;
     for(const key of await caches.keys()) {
       if(key.startsWith("forma-ai-")&&key!==data.cache)await caches.delete(key);
     }
@@ -1614,7 +1615,7 @@ async function boot() {
   applyTheme();
   const staticJson = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
   const [catalog, library, config, cards] = await Promise.allSettled([
-    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json?v=photos-2"), api("/api/config"), staticJson("/data/exercise-cards.json?v=photos-2")
+    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json?v=photos-3"), api("/api/config"), staticJson("/data/exercise-cards.json?v=photos-3")
   ]);
   if (cards.status === "fulfilled") state.exerciseCards = cards.value.cards;
   if (catalog.status === "fulfilled") state.catalog = catalog.value.cards;

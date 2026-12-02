@@ -10,7 +10,7 @@ const directory=process.env.SCREENSHOT_DIR;
 if(!before)throw new Error("Set FORMA_PREVIOUS to the installed previous FORMA checkout (PR #8 before photo cutover).");
 if(directory)fs.mkdirSync(directory,{recursive:true});
 const origin="http://127.0.0.1:48792",oldPort=48793,newPort=48794;
-const oldCache="forma-ai-v2-exercise-cards-1",newCache="forma-ai-v2-photo-cutover-2";
+const oldCache="forma-ai-v2-exercise-cards-1",newCache="forma-ai-v2-photo-cutover-3";
 const examples=["dead_bug","hollow_hold","glute_bridge"];
 const retired="/assets/exercises/dead_bug.webp";
 const stateKey="forma-ai-state";
@@ -84,7 +84,7 @@ async function screen(page,n){
    });
   },newCache);
   await button(page,"plan").waitFor();
-  await page.waitForFunction(()=>document.documentElement.dataset.formaPhotoWorker==="forma-ai-v2-photo-cutover-2");
+  await page.waitForFunction(()=>document.documentElement.dataset.formaPhotoWorker==="forma-ai-v2-photo-cutover-3");
   await noLegacy(page);
   assert.equal(await page.evaluate(url=>fetch(url).then(r=>r.status),retired),410);
   const migrated=await snapshot(page);
@@ -102,7 +102,7 @@ async function screen(page,n){
    const card=media.find(c=>c.id===id);
    await page.locator('.exercise-preview[data-exercise="'+id+'"]').first().click();
    const dialog=page.getByRole("dialog");await dialog.waitFor();
-   if(card.illustration&&card.trainerId==="diana")await dialog.locator("img").evaluate(img=>img.decode());
+   if(card.illustration)await dialog.locator("img").evaluate(img=>img.decode());
    else assert.equal(await dialog.locator("img").count(),0);
    await screen(page,"03-technique-offline-"+id);
    await page.keyboard.press("Escape");
@@ -110,7 +110,7 @@ async function screen(page,n){
   await button(page,"start-workout").click();
   for(const [idx,id] of examples.entries()){
    const card=media.find(c=>c.id===id);
-   if(card.illustration&&card.trainerId==="diana")await page.locator(".current-art img").evaluate(img=>img.decode());
+   if(card.illustration)await page.locator(".current-art img").evaluate(img=>img.decode());
    else await page.locator(".v2-technique-compact").waitFor();
    await noLegacy(page);
    await screen(page,"04-session-offline-"+id);
