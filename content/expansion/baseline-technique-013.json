@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "cards": [
+    {
+      "id": "lateral_raise",
+      "startingPosition": "Стой устойчиво с гантелями у бёдер; локти слегка согнуты, кисти нейтральны.",
+      "breathing": "Выдыхай, поднимая руки, и вдыхай, управляя опусканием.",
+      "precautions": [
+        "Не поднимай плечи к ушам и не разгоняй руки корпусом."
+      ],
+      "regressions": [
+        "Уменьши вес или амплитуду, поднимая руки чуть впереди линии корпуса."
+      ],
+      "progressions": [
+        "Добавь паузу в удобной верхней точке перед прибавкой веса."
+      ],
+      "alternatives": [
+        "cable_lateral_raise"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/",
+          "use": "Сверка исходного положения, опоры и движения."
+        }
+      ]
+    },
+    {
+      "id": "neutral_pulldown",
+      "startingPosition": "Сядь у верхнего блока, выставь прижим на бёдра, стопы на пол, ладони обращены друг к другу.",
+      "breathing": "Выдох при тяге, вдох при возврате вверх.",
+      "precautions": [
+        "Не тяни рукоять за голову и не отклоняй корпус рывком."
+      ],
+      "regressions": [
+        "Снизь сопротивление и оставь спокойную амплитуду."
+      ],
+      "progressions": [
+        "Увеличивай сопротивление, если тяга и возврат не меняют положения корпуса."
+      ],
+      "alternatives": [
+        "lat_pulldown"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/blog/training/the-biomechanics-of-the-lat-pulldown-muscles-grip-and-form",
+          "use": "Сверка исходного положения, опоры и движения."
+        }
+      ]
+    }
+  ]
+}
