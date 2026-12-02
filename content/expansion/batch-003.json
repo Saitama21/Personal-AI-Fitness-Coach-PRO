@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "batch": 3,
+  "cards": [
+    {
+      "id": "standing_chest_stretch",
+      "status": "ready",
+      "movementSignature": "standing_bilateral_hands_clasped_shoulder_extension_hold",
+      "nameRu": "Растяжка груди стоя с руками за спиной",
+      "nameEn": "Standing Clasped-Hand Chest Stretch",
+      "category": "stretching",
+      "subcategory": "static_chest_and_anterior_shoulder",
+      "muscles": {
+        "primary": [
+          "Грудные мышцы",
+          "Передняя часть плеча"
+        ],
+        "secondary": [
+          "Мышцы между лопатками"
+        ]
+      },
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань ровно, стопы на ширине таза. Соедини кисти за спиной на уровне таза, оставив локти мягкими.",
+      "technique": [
+        "Сохрани рёбра над тазом и опусти плечи.",
+        "Медленно отведи кисти чуть назад до лёгкого натяжения спереди груди.",
+        "Удерживай положение, затем верни руки к тазу и разомкни кисти."
+      ],
+      "breathing": "Выдох при входе в растяжку, затем дыши свободно.",
+      "mistakes": [
+        {
+          "error": "Прогиб в пояснице",
+          "fix": "Уменьши подъём кистей и верни таз под рёбра."
+        },
+        {
+          "error": "Плечи поднимаются к ушам",
+          "fix": "Ослабь хват и слегка опусти кисти."
+        }
+      ],
+      "precautions": [
+        "Не тяни плечи рывком и не продолжай, если появляется боль или онемение."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Оставь руки разъединёнными и слегка разверни плечи наружу."
+      ],
+      "progressions": [
+        "Увеличивай удержание, сохраняя спокойное дыхание."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "hold",
+        "alt": "Иван стоит ровно и удерживает соединённые кисти позади таза.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Кисти за спиной видны, руки опущены без чрезмерного подъёма; корпус вертикально, обе стопы целиком.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/003/standing_chest_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 29244,
+          "sha256": "2e03435d28c25b8fd81bfe8a6d4b64face8531097ea7110fb864f11f0a28f616"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/003/standing_chest_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 2166,
+          "sha256": "b0d48476b19ca41c77b3c7b64b39247342b30a80900eff0cb5976c7fddf8d8e9"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/209/standing-chest-stretch/",
+          "use": "Сверка варианта с соединёнными за спиной руками и положения корпуса."
+        }
+      ]
+    },
+    {
+      "id": "wall_calf_stretch",
+      "status": "ready",
+      "movementSignature": "wall_supported_split_stance_straight_rear_knee_calf_stretch",
+      "nameRu": "Растяжка икры у стены с прямым коленом",
+      "nameEn": "Straight-Knee Wall Calf Stretch",
+      "category": "stretching",
+      "subcategory": "static_calf",
+      "muscles": {
+        "primary": [
+          "Икроножная мышца задней ноги"
+        ],
+        "secondary": [
+          "Камбаловидная мышца задней ноги"
+        ]
+      },
+      "equipment": [
+        "wall"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Поставь ладони у стены на высоте груди. Шагни одной ногой назад; обе стопы направлены к стене и расставлены примерно на ширину таза.",
+      "technique": [
+        "Согни переднее колено, сохраняя заднее прямым, без продавливания назад.",
+        "Перенеси корпус немного вперёд, не отрывая заднюю пятку.",
+        "Задержись при лёгком натяжении икры, затем вернись и поменяй ноги."
+      ],
+      "breathing": "Сделай выдох при наклоне и продолжай спокойно дышать.",
+      "mistakes": [
+        {
+          "error": "Задняя пятка отрывается",
+          "fix": "Сократи длину шага и приблизь корпус к вертикали."
+        },
+        {
+          "error": "Задняя стопа разворачивается наружу",
+          "fix": "Сократи натяжение, верни носок вперёд и равномерно прижми пятку."
+        }
+      ],
+      "precautions": [
+        "Не пружинь. Если тянет резко или появляется боль у ахиллова сухожилия, выйди из положения."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Укороти стойку и меньше сгибай переднее колено."
+      ],
+      "progressions": [
+        "Продли удержание до верхней границы, не усиливая давление."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана опирается ладонями на стену: переднее колено согнуто, задняя нога выпрямлена, пятка на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Боковой ракурс показывает контакт обеих пяток с полом, прямое заднее колено, параллельное направление стоп и опору ладонями.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/003/wall_calf_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 34298,
+          "sha256": "5fcc5a6c02f500ff22de7f844da54be5afb6d0083ef3c6b53bd0485a0e45ca28"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/003/wall_calf_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 2828,
+          "sha256": "d045e29b56ebda3a77d64aaf8f74e48d8456f36165ebf6ea0df242f62eac9e97"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/152/standing-dorsi-flexion-calf-stretch/",
+          "use": "Сверка прямого заднего колена, направления стоп и контакта пятки с полом."
+        }
+      ]
+    },
+    {
+      "id": "tandem_stance",
+      "status": "ready",
+      "movementSignature": "two_foot_static_heel_to_toe_stance_supported",
+      "nameRu": "Стойка пятка к носку у опоры",
+      "nameEn": "Supported Tandem Stance",
+      "category": "balance",
+      "subcategory": "static_narrow_base",
+      "muscles": {
+        "primary": [
+          "Мышцы стопы и голени",
+          "Средняя ягодичная"
+        ],
+        "secondary": [
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "stable_support_nearby"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань рядом с прочным поручнем или столешницей на ровном полу. Одной рукой держись за опору.",
+      "technique": [
+        "Поставь одну стопу прямо перед другой, пяткой к носку; обе подошвы на полу.",
+        "Выровняй корпус и смотри на точку перед собой, оставив колени слегка мягкими.",
+        "Закончив удержание, поставь стопы рядом, затем поменяй переднюю ногу."
+      ],
+      "breathing": "Дыши свободно и не напрягай плечи.",
+      "mistakes": [
+        {
+          "error": "Стопы перекрещены или передняя стопа развёрнута",
+          "fix": "Поставь обе стопы вдоль одной линии и сократи разножку."
+        },
+        {
+          "error": "Таз резко уходит в сторону",
+          "fix": "Возьмись за опору крепче или поставь переднюю стопу чуть сбоку."
+        }
+      ],
+      "precautions": [
+        "Не выполняй без опоры в пределах руки. Если чувствуешь головокружение, прекрати и сядь."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          10,
+          25
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Полутандем: пятка передней стопы немного сбоку от носка задней."
+      ],
+      "progressions": [
+        "Сохрани обе стопы на месте, уменьшая давление пальцев на поручень."
+      ],
+      "alternatives": [
+        "single_leg_balance"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана держится кончиками пальцев за поручень; передняя пятка расположена перед носком задней стопы.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Обе подошвы на полу, стопы последовательно вдоль линии без переступания, контакт руки с закреплённой опорой и положение корпуса читаются.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/003/tandem_stance-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 34802,
+          "sha256": "34f922a1ceac3d8a4b66663cbac6a0a51e2336e0146b1262eed1048424e8e09c"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/003/tandem_stance-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3278,
+          "sha256": "115ebfa6685d9ab21139f6410c541dbbf6b7c45a5bda4619fede019369b8e0a1"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/home-exercise-programme-falls-prevention",
+          "use": "Исходное положение, опора рукой и смена ведущей ноги."
+        }
+      ]
+    }
+  ]
+}

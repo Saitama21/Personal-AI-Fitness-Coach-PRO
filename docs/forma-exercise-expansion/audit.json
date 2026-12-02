@@ -28,21 +28,31 @@
     }
   },
   "authoring": {
-    "candidates": 7,
-    "ready": 7,
-    "originalPhotos": 8,
-    "thumbnails": 8,
+    "baselineClassification": {
+      "records": 80,
+      "fields": [
+        "nameEn",
+        "category",
+        "subcategory",
+        "location"
+      ],
+      "fullyReverified": 0
+    },
+    "candidates": 10,
+    "ready": 10,
+    "originalPhotos": 11,
+    "thumbnails": 11,
     "byCategory": {
       "free_weights": 1,
       "machines": 0,
       "bodyweight": 2,
       "functional": 1,
-      "stretching": 0,
+      "stretching": 2,
       "mobility": 0,
       "cardio": 2,
       "yoga": 0,
       "pilates": 0,
-      "balance": 1,
+      "balance": 2,
       "warmup_cooldown": 0
     }
   }

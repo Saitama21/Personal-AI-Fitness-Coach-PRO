@@ -1,0 +1,817 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "fieldCoverage": [
+    "nameEn",
+    "category",
+    "subcategory",
+    "location"
+  ],
+  "existingCatalogCommit": "6dfdc225c001ef6085400c7e3e32760fdd77e01b",
+  "cards": [
+    {
+      "id": "goblet_squat",
+      "nameEn": "Dumbbell Goblet Squat",
+      "category": "free_weights",
+      "subcategory": "squat",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "romanian_deadlift",
+      "nameEn": "Romanian Deadlift",
+      "category": "free_weights",
+      "subcategory": "hip_hinge",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "incline_pushup",
+      "nameEn": "Incline Push-Up",
+      "category": "bodyweight",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "lat_pulldown",
+      "nameEn": "Lat Pulldown",
+      "category": "machines",
+      "subcategory": "vertical_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "glute_bridge",
+      "nameEn": "Glute Bridge",
+      "category": "bodyweight",
+      "subcategory": "hip_extension",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "hip_thrust",
+      "nameEn": "Weighted Hip Thrust",
+      "category": "free_weights",
+      "subcategory": "hip_extension",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "reverse_lunge",
+      "nameEn": "Reverse Lunge",
+      "category": "bodyweight",
+      "subcategory": "stepping_lunge",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "split_squat",
+      "nameEn": "Split Squat",
+      "category": "bodyweight",
+      "subcategory": "stationary_split_squat",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "step_up",
+      "nameEn": "Step-Up",
+      "category": "bodyweight",
+      "subcategory": "vertical_step",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "calf_raise",
+      "nameEn": "Standing Calf Raise",
+      "category": "bodyweight",
+      "subcategory": "ankle_plantarflexion",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "leg_abduction",
+      "nameEn": "Machine Hip Abduction",
+      "category": "machines",
+      "subcategory": "hip_abduction",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "back_extension",
+      "nameEn": "Hip-Hinge Back Extension",
+      "category": "machines",
+      "subcategory": "hip_hinge",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell_row",
+      "nameEn": "Supported One-Arm Dumbbell Row",
+      "category": "free_weights",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "face_pull",
+      "nameEn": "Rope Cable Face Pull",
+      "category": "machines",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "rear_delt_fly",
+      "nameEn": "Bent-Over Dumbbell Reverse Fly",
+      "category": "free_weights",
+      "subcategory": "horizontal_abduction",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "shoulder_press",
+      "nameEn": "Seated Dumbbell Shoulder Press",
+      "category": "free_weights",
+      "subcategory": "vertical_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "lateral_raise",
+      "nameEn": "Dumbbell Lateral Raise",
+      "category": "free_weights",
+      "subcategory": "shoulder_abduction",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "dead_bug",
+      "nameEn": "Dead Bug",
+      "category": "bodyweight",
+      "subcategory": "supine_anti_extension",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "plank",
+      "nameEn": "Forearm Plank",
+      "category": "bodyweight",
+      "subcategory": "prone_anti_extension",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "pushup",
+      "nameEn": "Push-Up",
+      "category": "bodyweight",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "floor_press",
+      "nameEn": "Dumbbell Floor Press",
+      "category": "free_weights",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "machine_chest_press",
+      "nameEn": "Machine Chest Press",
+      "category": "machines",
+      "subcategory": "horizontal_push",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable_chest_press",
+      "nameEn": "Standing Cable Chest Press",
+      "category": "machines",
+      "subcategory": "horizontal_push",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "pec_deck",
+      "nameEn": "Pec Deck Fly",
+      "category": "machines",
+      "subcategory": "horizontal_adduction",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable_fly",
+      "nameEn": "Cable Chest Fly",
+      "category": "machines",
+      "subcategory": "horizontal_adduction",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated_cable_row",
+      "nameEn": "Seated Cable Row",
+      "category": "machines",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "machine_row",
+      "nameEn": "Chest-Supported Machine Row",
+      "category": "machines",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell_row",
+      "nameEn": "Bent-Over Barbell Row",
+      "category": "free_weights",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "neutral_pulldown",
+      "nameEn": "Neutral-Grip Lat Pulldown",
+      "category": "machines",
+      "subcategory": "vertical_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "straight_arm_pulldown",
+      "nameEn": "Straight-Arm Cable Pulldown",
+      "category": "machines",
+      "subcategory": "shoulder_extension",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "standing_dumbbell_press",
+      "nameEn": "Standing Dumbbell Shoulder Press",
+      "category": "free_weights",
+      "subcategory": "vertical_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "machine_shoulder_press",
+      "nameEn": "Machine Shoulder Press",
+      "category": "machines",
+      "subcategory": "vertical_push",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "cable_lateral_raise",
+      "nameEn": "Single-Arm Low Cable Lateral Raise",
+      "category": "machines",
+      "subcategory": "shoulder_abduction",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "reverse_pec_deck",
+      "nameEn": "Reverse Pec Deck Fly",
+      "category": "machines",
+      "subcategory": "horizontal_abduction",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell_curl",
+      "nameEn": "Dumbbell Biceps Curl",
+      "category": "free_weights",
+      "subcategory": "elbow_flexion",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "hammer_curl",
+      "nameEn": "Dumbbell Hammer Curl",
+      "category": "free_weights",
+      "subcategory": "elbow_flexion",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell_curl",
+      "nameEn": "Barbell Curl",
+      "category": "free_weights",
+      "subcategory": "elbow_flexion",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "cable_curl",
+      "nameEn": "Low Cable Biceps Curl",
+      "category": "machines",
+      "subcategory": "elbow_flexion",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "triceps_pushdown",
+      "nameEn": "Cable Triceps Pushdown",
+      "category": "machines",
+      "subcategory": "elbow_extension",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "overhead_triceps_extension",
+      "nameEn": "Overhead Dumbbell Triceps Extension",
+      "category": "free_weights",
+      "subcategory": "elbow_extension",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "triceps_kickback",
+      "nameEn": "Dumbbell Triceps Kickback",
+      "category": "free_weights",
+      "subcategory": "elbow_extension",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "close_grip_pushup",
+      "nameEn": "Close-Grip Push-Up",
+      "category": "bodyweight",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "side_plank",
+      "nameEn": "Forearm Side Plank",
+      "category": "bodyweight",
+      "subcategory": "lateral_anti_flexion",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "bird_dog",
+      "nameEn": "Bird Dog",
+      "category": "bodyweight",
+      "subcategory": "quadruped_anti_rotation",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "reverse_crunch",
+      "nameEn": "Reverse Crunch",
+      "category": "bodyweight",
+      "subcategory": "posterior_pelvic_curl",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "crunch",
+      "nameEn": "Abdominal Crunch",
+      "category": "bodyweight",
+      "subcategory": "trunk_flexion",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "pallof_press",
+      "nameEn": "Cable Pallof Press",
+      "category": "machines",
+      "subcategory": "trunk_anti_rotation",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "bodyweight_squat",
+      "nameEn": "Bodyweight Squat",
+      "category": "bodyweight",
+      "subcategory": "squat",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "leg_press",
+      "nameEn": "Machine Leg Press",
+      "category": "machines",
+      "subcategory": "knee_hip_extension",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "seated_leg_curl",
+      "nameEn": "Seated Leg Curl",
+      "category": "machines",
+      "subcategory": "knee_flexion",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "front_raise",
+      "nameEn": "Dumbbell Front Raise",
+      "category": "free_weights",
+      "subcategory": "shoulder_flexion",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "arnold_press",
+      "nameEn": "Dumbbell Arnold Press",
+      "category": "free_weights",
+      "subcategory": "vertical_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "single_arm_dumbbell_press",
+      "nameEn": "Standing Single-Arm Dumbbell Press",
+      "category": "free_weights",
+      "subcategory": "vertical_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "upright_row",
+      "nameEn": "Dumbbell Upright Row",
+      "category": "free_weights",
+      "subcategory": "upright_pull",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "incline_rear_delt_raise",
+      "nameEn": "Chest-Supported Incline Dumbbell Reverse Fly",
+      "category": "free_weights",
+      "subcategory": "horizontal_abduction",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "band_pull_apart",
+      "nameEn": "Band Pull-Apart",
+      "category": "functional",
+      "subcategory": "horizontal_abduction",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "incline_y_raise",
+      "nameEn": "Incline Dumbbell Y Raise",
+      "category": "free_weights",
+      "subcategory": "scapular_upward_rotation",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "barbell_bench_press",
+      "nameEn": "Barbell Bench Press",
+      "category": "free_weights",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell_bench_press",
+      "nameEn": "Dumbbell Bench Press",
+      "category": "free_weights",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "incline_dumbbell_press",
+      "nameEn": "Incline Dumbbell Bench Press",
+      "category": "free_weights",
+      "subcategory": "incline_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "incline_barbell_press",
+      "nameEn": "Incline Barbell Bench Press",
+      "category": "free_weights",
+      "subcategory": "incline_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell_fly",
+      "nameEn": "Dumbbell Bench Fly",
+      "category": "free_weights",
+      "subcategory": "horizontal_adduction",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "knee_pushup",
+      "nameEn": "Kneeling Push-Up",
+      "category": "bodyweight",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "decline_pushup",
+      "nameEn": "Feet-Elevated Push-Up",
+      "category": "bodyweight",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "dumbbell_squeeze_press",
+      "nameEn": "Dumbbell Squeeze Floor Press",
+      "category": "free_weights",
+      "subcategory": "horizontal_push",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "chest_supported_row",
+      "nameEn": "Chest-Supported Dumbbell Row",
+      "category": "free_weights",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "single_arm_cable_row",
+      "nameEn": "Single-Arm Cable Row",
+      "category": "machines",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "underhand_pulldown",
+      "nameEn": "Underhand Lat Pulldown",
+      "category": "machines",
+      "subcategory": "vertical_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "wide_grip_seated_row",
+      "nameEn": "Wide-Grip Seated Cable Row",
+      "category": "machines",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "gym"
+      ]
+    },
+    {
+      "id": "dumbbell_pullover",
+      "nameEn": "Lying Dumbbell Pullover",
+      "category": "free_weights",
+      "subcategory": "shoulder_extension",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "inverted_row",
+      "nameEn": "Inverted Row Under a Bar",
+      "category": "bodyweight",
+      "subcategory": "horizontal_pull",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "prone_w_raise",
+      "nameEn": "Prone W Raise",
+      "category": "bodyweight",
+      "subcategory": "scapular_retraction",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "russian_twist",
+      "nameEn": "Unweighted Russian Twist",
+      "category": "bodyweight",
+      "subcategory": "trunk_rotation",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "mountain_climber",
+      "nameEn": "Mountain Climber",
+      "category": "bodyweight",
+      "subcategory": "plank_alternating_knee_drive",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "hanging_knee_raise",
+      "nameEn": "Hanging Knee Raise",
+      "category": "bodyweight",
+      "subcategory": "hanging_hip_flexion",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "hollow_hold",
+      "nameEn": "Hollow Body Hold",
+      "category": "bodyweight",
+      "subcategory": "supine_anti_extension",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "heel_taps",
+      "nameEn": "Supine Side-to-Side Heel Taps",
+      "category": "bodyweight",
+      "subcategory": "trunk_lateral_flexion",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "plank_shoulder_tap",
+      "nameEn": "High Plank Shoulder Tap",
+      "category": "bodyweight",
+      "subcategory": "prone_anti_rotation",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    },
+    {
+      "id": "suitcase_carry",
+      "nameEn": "Dumbbell Suitcase Carry",
+      "category": "functional",
+      "subcategory": "unilateral_loaded_carry",
+      "location": [
+        "home",
+        "gym"
+      ]
+    },
+    {
+      "id": "bicycle_crunch",
+      "nameEn": "Bicycle Crunch",
+      "category": "bodyweight",
+      "subcategory": "trunk_flexion_rotation",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ]
+    }
+  ]
+}
