@@ -1,4 +1,4 @@
-import {glassMetrics,progressSeries} from "./glass-metrics.js?v=glass-2";
+import {glassMetrics,progressSeries} from "./glass-metrics.js?v=glass-9";
 const fmt=n=>Math.round(n).toLocaleString("ru-RU");
 const escape=value=>String(value??"").replace(/[&<>'"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[c]));
 function daysLabel(series,daily=false){

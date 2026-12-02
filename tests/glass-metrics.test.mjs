@@ -5,7 +5,7 @@ import {glassProgress} from "../public/glass-views.js";
 import {progressView} from "../public/forma-v2.js";
 import {recordedRpe,workoutStatus} from "../public/workout-state.js";
 const now=new Date(2026,11,2,12);
-const log=offset=>({createdAt:new Date(2026,11,2-offset,9).toISOString(),duration:1800,entries:[{unit:"кг",sets:[{weight:20,reps:8,done:true}]},{unit:"сек.",sets:[{weight:10,reps:15,done:true}]}]});
+const log=offset=>({createdAt:new Date(2026,11,2-offset,9).toISOString(),duration:1800,durationSource:"active",entries:[{unit:"кг",sets:[{weight:20,reps:8,done:true}]},{unit:"сек.",sets:[{weight:10,reps:15,done:true}]}]});
 const state={logs:[log(0),log(1),log(7),log(62),log(-1)],plan:{workouts:[{status:"done"},{status:"today"},{status:"planned"}]},profile:{duration:45,daysPerWeek:3},analyses:[{metrics:{readiness:80}}],period:"30"};
 test("rings only show locally recorded values and explicit plan targets",()=>{
  const m=glassMetrics(state,now);

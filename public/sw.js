@@ -1,15 +1,15 @@
-const CACHE = "forma-ai-v2-liquid-glass-8";
+const CACHE = "forma-ai-v2-liquid-glass-9";
 const STAGING = "forma-staging-" + CACHE;
 const IMAGE_CACHE = "forma-offline-images-v1";
 const MANIFEST = "/data/offline-pack.json";
 const SHELL = [
-  "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-8",
-  "/catalog.js", "/coach-safety.js?v=glass-5", "/coach-local.js?v=glass-7", "/coach-adaptation.js", "/profile-edit.js",
-  "/engine/plan-engine.js", "/engine/program-rules.js", "/engine/recommendation-copy.js", "/forma-v2.js?v=glass-5",
-  "/exercise-cards.js?v=glass-5", "/exercise-cards-view.js?v=glass-5", "/data/exercise-cards.json?v=glass-5",
-  "/diagnostics.js?v=glass-5", "/workout-state.js?v=glass-2", "/liquid-glass.css?v=glass-5",
-  "/glass-metrics.js?v=glass-2", "/glass-views.js?v=glass-2", "/manifest.webmanifest?v=glass-8", "/icons/forma-pink-touch-180.png", "/icons/forma-pink-favicon.ico",
-  "/icons/forma-pink-192.png", "/icons/forma-pink-512.png", "/icons/forma-pink-maskable-512.png", "/data/catalog-v2.json", "/data/exercises-v2.json?v=glass-5", MANIFEST,
+  "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-9",
+  "/prescription-label.js", "/workout-timer.js", "/catalog.js", "/coach-safety.js?v=glass-5", "/coach-local.js?v=glass-7", "/coach-adaptation.js", "/profile-edit.js",
+  "/engine/plan-engine.js", "/engine/program-rules.js", "/engine/recommendation-copy.js", "/forma-v2.js?v=glass-9",
+  "/exercise-cards.js?v=glass-5", "/exercise-cards-view.js?v=glass-9", "/data/exercise-cards.json?v=glass-5",
+  "/diagnostics.js?v=glass-9", "/workout-state.js?v=glass-2", "/liquid-glass.css?v=glass-9",
+  "/glass-metrics.js?v=glass-9", "/glass-views.js?v=glass-9", "/manifest.webmanifest?v=glass-9", "/icons/forma-pink-touch-180.png", "/icons/forma-pink-favicon.ico",
+  "/icons/forma-pink-192.png", "/icons/forma-pink-512.png", "/icons/forma-pink-maskable-v2-512.png", "/data/catalog-v2.json", "/data/exercises-v2.json?v=glass-5", MANIFEST,
 ];
 const IMAGE_PATH = /^\/assets\/(?:exercise-photos|exercise-expansion|workouts|workout-pilots|trainers)\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.(?:webp|avif)$/;
 const imageKey = image => new URL(image.path + "?forma-content=" + image.sha256, self.location.origin).href;
