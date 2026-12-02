@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "batch": 8,
+  "plannedWorkouts": 8,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp008-single-dumbbell-press-and-hinge",
+      "title": "Одна гантель: жим над головой и одноногий наклон",
+      "goal": "Силовой контроль плеч и таза по сторонам",
+      "difficulty": "intermediate",
+      "location": "home-basic",
+      "structure": "Подготовка плеч без веса → жим одной рукой → тяга на одной ноге → заминка",
+      "hero": "single_leg_db_rdl",
+      "description": "Возьми одну гантель того веса, который безопасно удерживаешь и в жиме, и в наклоне. В жиме не отклоняй корпус; в тяге не разворачивай таз. Выполни серии обеими руками и отдельно обеими ногами. Если фиксированная гантель слишком тяжела для любого блока, этот вариант не подходит.",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_dumbbell_press",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 95,
+          "rpeTarget": 7,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp008-step-and-chair-hip-control",
+      "title": "Невысокая ступень и стул: контроль колена и бедра",
+      "goal": "Устойчивость одной ноги с лёгкой поддержкой",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Разминка у стула → контролируемый спуск → разгибание бедра → мягкая заминка",
+      "hero": "forward_step_down",
+      "description": "Возьми низкую нескользкую ступень и устойчивый стул без колёс. При спуске лишь коснись пола свободной пяткой, не плюхайся на неё и не переноси вес. Во втором движении удерживайся за стул и отведи прямую ногу назад, не прогибаясь. Сделай обе стороны.",
+      "steps": [
+        {
+          "exerciseId": "seated_hip_march",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_standing_straight_leg_hip_extension",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp008-fitball-posterior-and-side-support",
+      "title": "Фитбол: задняя поверхность бедра и боковая опора",
+      "goal": "Сгибание коленей и устойчивость задней цепи",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Подготовка таза → мост → сгибание ног с мячом → опора на боку",
+      "hero": "swiss_ball_hamstring_curl",
+      "description": "Нужны фитбол и нескользкий коврик. Мост выполняй без мяча, затем уложи обе пятки на фитбол и сгибай колени, удерживая таз от проваливания. Боковая планка выполняется на полу отдельно для каждой стороны. Не удерживай нестабильный мяч любой ценой.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 90,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 45,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp008-one-kettlebell-and-pullup",
+      "title": "Одна гиря и турник: силовой наклон и тяга вверх",
+      "goal": "Сила тазобедренного движения и вертикальной тяги",
+      "difficulty": "intermediate",
+      "location": "combined",
+      "structure": "Разогрев → строгие подтягивания → тяга гири с пола → заминка",
+      "hero": "kettlebell_deadlift",
+      "description": "Не начинай с утомляющего хвата: сначала строгие подтягивания с запасом, затем становые тяги с одиночной гирей между стопами. Для тяги тянись от таза к рукояти, а не округляй спину. Подтягивания делай только если можешь выполнить минимум пять строгих повторений без рывка.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 4,
+          "min": 3,
+          "max": 5,
+          "restSeconds": 125,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 5,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 115,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp008-machines-adductors-and-abductors",
+      "title": "Тренажёры: сведение и разведение бёдер",
+      "goal": "Силовая выносливость мышц таза в двух направлениях",
+      "difficulty": "beginner",
+      "location": "gym",
+      "structure": "Лёгкая подготовка → сведение → разведение → заминка",
+      "hero": "machine_hip_adduction",
+      "description": "Настрой тренажёр перед каждым движением. При сведении подушки давят на внутреннюю сторону бёдер, при разведении — на внешнюю. Держи таз у спинки, возвращай рычаги плавно и не увеличивай амплитуду до неприятного натяжения. Рабочий вес у каждого аппарата свой.",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "leg_abduction",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp008-mini-band-lunge-hip-stability",
+      "title": "Мини-лента и обратный выпад: боковая устойчивость таза",
+      "goal": "Односторонняя устойчивость и выносливость ягодичных",
+      "difficulty": "intermediate",
+      "location": "home-basic",
+      "structure": "Подготовка → шаги с лентой → выпад без ленты → заминка",
+      "hero": "band_lateral_walk",
+      "description": "Сначала пройди приставными шагами с лентой выше коленей. Один шаг и возврат к исходной ширине — одно повторение; выполни серию в каждом направлении. Затем сними ленту и сделай обратный выпад отдельно каждой ногой. Гантели не нужны.",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 50,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "reverse_lunge",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 70,
+          "rpeTarget": 7,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp008-doorframe-chest-triceps-wrists",
+      "title": "Дверной проём: подвижность плеч и предплечий",
+      "goal": "Мягкая растяжка грудных мышц, трицепса и предплечий",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Мягкая подготовка кистей → грудь у проёма → трицепс → разгибатели кисти",
+      "hero": "doorway_pec_stretch",
+      "description": "Опирайся только на прочную часть дверного проёма, не на подвижную дверь. В растяжках держи лишь мягкое натяжение: в проёме не продавливай плечо вперёд, а в движении кисти не дави на пальцы. Стороны выполняй поровну.",
+      "steps": [
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "doorway_pec_stretch",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_extensor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp008-step-jack-cross-touch-and-rope",
+      "title": "Скакалка и боковые шаги: разная ударная нагрузка",
+      "goal": "Интервальное кардио со сменой движений",
+      "difficulty": "intermediate",
+      "location": "home-basic",
+      "structure": "Разминка → короткие прыжки → шаги без прыжка с увеличенным временем",
+      "hero": "jump_rope_basic_bounce",
+      "description": "Используй скакалку только если уверенно приземляешься на две стопы. Закончив короткие отрезки, убери скакалку и продолжи более длинные отрезки боковых шагов без прыжка. Два блока различаются ударной нагрузкой; их не надо выполнять на максимальной скорости.",
+      "steps": [
+        {
+          "exerciseId": "standing_knee_raise_cross_tap",
+          "sets": 1,
+          "min": 35,
+          "max": 45,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 4,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 50,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 4,
+          "min": 55,
+          "max": 75,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

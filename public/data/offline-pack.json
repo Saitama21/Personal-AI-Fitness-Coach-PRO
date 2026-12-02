@@ -37,7 +37,7 @@
       "path": "/assets/exercise-expansion/001/kettlebell_deadlift-thumb.webp",
       "bytes": 4366,
       "sha256": "3ba7f99ceb986bd30ad34828cbe3be9f57cd46280673a5ab84a98c40e176776d",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/001/stationary_bike-full.webp",
@@ -541,7 +541,7 @@
       "path": "/assets/exercise-expansion/008/doorway_pec_stretch-thumb.webp",
       "bytes": 4270,
       "sha256": "c510cb814dcb0709b20bcd44748701c0ac76d1b4d7e135f75be87079d0371125",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/double_kettlebell_front_squat-full.webp",
@@ -565,7 +565,7 @@
       "path": "/assets/exercise-expansion/008/jump_rope_basic_bounce-thumb.webp",
       "bytes": 3404,
       "sha256": "73692d9ceb8d1c8b18928c3f3cd44736c8111ec8a11c2e6311f49efb1110833a",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/knee_to_wall_mobility-full.webp",
@@ -637,7 +637,7 @@
       "path": "/assets/exercise-expansion/009/band_lateral_walk-thumb.webp",
       "bytes": 5956,
       "sha256": "4be64bcf4c95fe19518cfc5280e889fe1b1fbe6eacce9d6bb7896f5c9101c5ac",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/band_wall_slide-full.webp",
