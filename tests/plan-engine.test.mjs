@@ -37,3 +37,27 @@ test("does not increase load without evidence of top-range reps", () => {
   assert.notEqual(partial.state, "progress");
   assert.equal(partial.recommendations[0].nextWeight, 20);
 });
+
+test("an incomplete session has no invented RPE and cannot trigger deload or progression", () => {
+  const entry={exerciseId:"goblet_squat",name:"Присед",unit:"кг",completed:false,repRange:{min:8,max:12}};
+  const unmarked=analyzeWorkout({entries:[{...entry,sets:[{done:false,weight:20,reps:12}]}]});
+  assert.equal(unmarked.state,"insufficient");
+  assert.equal(unmarked.metrics.completion,0);
+  assert.equal(unmarked.metrics.avgRpe,null);
+  assert.deepEqual(unmarked.recommendations,[]);
+  const partial=analyzeWorkout({entries:[{...entry,rpe:10,sets:[{done:true,weight:20,reps:12},{done:false,weight:20,reps:12}]}]});
+  assert.equal(partial.state,"insufficient");
+  assert.equal(partial.metrics.completion,50);
+  assert.equal(partial.metrics.avgRpe,10);
+  assert.deepEqual(partial.recommendations,[]);
+});
+
+test("top-range reps alone never increase weight without a measured RPE", () => {
+  const entry={exerciseId:"goblet_squat",name:"Присед",unit:"кг",weight:20,completed:true,repRange:{min:8,max:12},sets:[{done:true,weight:20,reps:12}]};
+  for (const rpe of [undefined,null,"",0,11]) {
+    const result=analyzeWorkout({readiness:{sleep:8,energy:8,mood:8},entries:[{...entry,rpe}]});
+    assert.equal(result.metrics.avgRpe,null);
+    assert.equal(result.state,"maintain");
+    assert.equal(result.recommendations[0].nextWeight,20);
+  }
+});

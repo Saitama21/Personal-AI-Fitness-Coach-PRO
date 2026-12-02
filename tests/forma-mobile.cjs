@@ -131,27 +131,42 @@ async function frame(page, width, height, name, dock, scheme){
   await action(page,'rest-skip').click();
   while((await action(page,'next-exercise').innerText()).includes('Следующее'))await action(page,'next-exercise').click();
   await action(page,'next-exercise').click(); await action(page,'submit-readiness').click();
-  await waitText(page,'.v2-page','анализ ожидает сети');
+  await waitText(page,'.v2-page','Не завершена');
   let snapshot=await page.evaluate(()=>JSON.parse(localStorage.getItem('forma-ai-state')));
-  assert.equal(snapshot.pending.length,1);
+  assert.equal(snapshot.pending.length,0);
   assert.equal(snapshot.logs.length,drafts.length+1);
+  assert.equal(snapshot.logs.at(-1).status,'incomplete');
+  assert.equal(snapshot.analyses.length,0);
   assert.equal(snapshot.plan.workouts.find(w=>w.status==='today').id,plan.workouts.find(w=>w.status==='today').id);
   await page.reload();await waitText(page,'#networkStatus','Офлайн');
-  await ctx.setOffline(false);
-  await page.waitForFunction(()=>JSON.parse(localStorage.getItem('forma-ai-state')).pending.length===0);
-  snapshot=await page.evaluate(()=>JSON.parse(localStorage.getItem('forma-ai-state')));
-  assert.equal(snapshot.logs.length,drafts.length+1);
-  assert.equal(snapshot.analyses.length,1);
+  await action(page,'go-coach').first().click();
+  await page.locator('#coachInput').fill('Во время тренировки появилась резкая боль в груди и головокружение. Что делать?');
+  await page.getByRole('button',{name:'Отправить'}).click();
+  await page.locator('.message[role=alert]').waitFor();
+  assert.match(await page.locator('.message[role=alert]').innerText(),/103.*112/);
+  await screen(page,'home').click();
   await action(page,'plan').click();
   assert.match(await page.locator('h1').innerText(),/8 недель/);
-  await action(page,'start-workout').click();
-  await page.locator('[data-set-done]').first().click();
-  while((await action(page,'next-exercise').innerText()).includes('Следующее'))await action(page,'next-exercise').click();
-  await action(page,'next-exercise').click();await action(page,'submit-readiness').click();
+  await action(page,'start-workout').first().click();
+  while(true){
+   const available=page.locator('[data-set-done][aria-pressed=false]');
+   while(await available.count()){
+    await available.first().click();
+    if(await action(page,'rest-skip').count())await action(page,'rest-skip').click();
+   }
+   const label=await action(page,'next-exercise').innerText();
+   await action(page,'next-exercise').click();
+   if(!label.includes('Следующее'))break;
+  }
+  await action(page,'submit-readiness').click();
   await waitText(page,'#profileDialogTitle','Анализ завершён');
   snapshot=await page.evaluate(()=>JSON.parse(localStorage.getItem('forma-ai-state')));
+  assert.equal(snapshot.pending.length,0);
   assert.equal(snapshot.logs.length,drafts.length+2);
+  assert.equal(snapshot.analyses.length,1);
   assert.equal(snapshot.plan.workouts.find(w=>w.status==='today').id,plan.workouts[1].id);
+  await page.reload();await waitText(page,'#networkStatus','Офлайн');
+  assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('forma-ai-state')).logs),snapshot.logs);
   await ctx.close();
   const fresh=await context(393,852,'dark',false);
   await fresh.page.locator('.onboarding').waitFor();
@@ -167,6 +182,6 @@ async function frame(page, width, height, name, dock, scheme){
   await action(fresh.page,'plan').waitFor();
   await fresh.ctx.close();
   assert.deepEqual(errors,[]);
-  console.log('PASS all 200 cached offline and #119 loads; offline log queues and syncs once; online plan progresses; fresh onboarding, no JS page errors');
+  console.log('PASS all 200 cached offline and #119 loads; offline emergency guidance and local completion/progression; storage persists; fresh onboarding, no JS page errors');
  }finally{await browser?.close();server.kill();}
 })().catch(e=>{console.error(e);process.exitCode=1});

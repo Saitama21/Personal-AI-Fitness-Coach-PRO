@@ -1,8 +1,13 @@
+import { emergencyCoachReply } from "./coach-safety.js";
+import { localCoachReply } from "./coach-local.js";
+import { dumbbellRestriction, previewDumbbellAdaptation, capAdaptedPlan } from "./coach-adaptation.js";
+import { checkedProfileEdit, equipmentNames, sexNames } from "./profile-edit.js";
+import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, generatePlan, setExerciseCatalog } from "./engine/plan-engine.js";
 import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=glass-1";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=glass-1";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=glass-2";
 import { defaultFilters, catalogWorkout } from "./catalog.js";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=glass-1";
-import { addSetLog, removeLastSetLog } from "./workout-state.js";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=glass-2";
+import { addSetLog, removeLastSetLog, workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import {
   installRuntimeDiagnostics,
   captureDomSnapshot,
@@ -28,6 +33,7 @@ const state = {
   filterDraft: defaultFilters(),
   selectedCard: null,
   detailTab: "overview",
+  viewedPlanWeek: null,
   period: "30",
   pending: [],
   synchronizing: false,
@@ -48,7 +54,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я буду менять план по фактическим весам, повторениям и самочувствию. Что нужно скорректировать?" }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.1" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.2" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -189,7 +195,7 @@ function exerciseArt(id, trainer = state.trainer) {
 }
 
 function rpeLabel(value) {
-  const labels = { 5: "Легко", 6: "Умеренно", 7: "Рабоче", 8: "Тяжело", 9: "Очень тяжело", 10: "Предел" };
+  const labels = { 1: "Очень легко", 2: "Очень легко", 3: "Легко", 4: "Легко", 5: "Легко", 6: "Умеренно", 7: "Рабоче", 8: "Тяжело", 9: "Очень тяжело", 10: "Предел" };
   return labels[Number(value)] || "Рабоче";
 }
 
@@ -299,6 +305,7 @@ function paintHoldTimer(){
 function lastExercisePerformance(exerciseId) {
   for (let index = state.logs.length - 1; index >= 0; index -= 1) {
     const log = state.logs[index];
+    if (workoutStatus(log) !== "completed") continue;
     const entry = (log.entries || []).find((item) => item.exerciseId === exerciseId);
     if (entry) return { log, entry };
   }
@@ -307,6 +314,7 @@ function lastExercisePerformance(exerciseId) {
 
 function lastExerciseRecommendation(exerciseId) {
   for (let index = state.analyses.length - 1; index >= 0; index -= 1) {
+    if (state.analyses[index].metrics?.completion !== 100) continue;
     const rec = (state.analyses[index].recommendations || []).find((item) => item.exerciseId === exerciseId);
     if (rec) return rec;
   }
@@ -334,7 +342,7 @@ function workoutInsightMarkup(exercise) {
   const previousDate = previous ? new Date(previous.log.createdAt).toLocaleDateString("ru-RU", { day: "2-digit", month: "short" }) : null;
   return `<div class="workout-insights">
     <div class="workout-insight"><span>Сегодня</span><b>${escapeHtml(currentTarget)}</b><small>${exercise.plannedWeight ? `Стартовый ориентир ${exercise.plannedWeight} ${escapeHtml(exercise.unit)}` : "Нагрузка по технике и целевому RPE"}</small></div>
-    <div class="workout-insight"><span>Прошлый раз</span><b>${previous ? escapeHtml(performanceSummary(previous.entry)) : "Первое выполнение"}</b><small>${previous ? `${previousDate} · RPE ${previous.entry.rpe ?? "—"}${Number(previous.entry.pain) > 0 ? ` · боль ${previous.entry.pain}/10` : ""}` : "FORMA сохранит фактические подходы после тренировки"}</small></div>
+    <div class="workout-insight"><span>Прошлый раз</span><b>${previous ? escapeHtml(performanceSummary(previous.entry)) : "Первое выполнение"}</b><small>${previous ? `${previousDate} · RPE ${recordedRpe(previous.entry) ?? "—"}${Number(previous.entry.pain) > 0 ? ` · боль ${previous.entry.pain}/10` : ""}` : "FORMA сохранит фактические подходы после тренировки"}</small></div>
     ${recommendation ? `<div class="workout-insight recommendation"><span>Следующий шаг</span><b>${escapeHtml(recommendation.action)}</b><small>${escapeHtml(recommendation.note)}</small></div>` : ""}
   </div>`;
 }
@@ -384,10 +392,7 @@ async function openReplacement() {
   modalRoot.innerHTML = `<div class="modal-backdrop"><section class="bottom-sheet"><div class="sheet-handle"></div><p class="eyebrow">Безопасная замена</p><h2>Ищу варианты…</h2><p class="subtle">Сохраняю движение, доступное оборудование и уровень.</p></section></div>`;
   try {
     const excludeIds = state.activeWorkout.exercises.map((item) => item.id);
-    const { alternatives } = await api("/api/exercise/alternatives", {
-      method: "POST",
-      body: JSON.stringify({ exerciseId: exercise.id, profile: state.profile, excludeIds, limit: 6 })
-    });
+    const alternatives = findExerciseAlternatives({exerciseId:exercise.id,profile:state.profile,excludeIds,limit:6});
     modalRoot.innerHTML = `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet replacement-sheet"><div class="sheet-handle"></div>
       <div class="sheet-head"><div><p class="eyebrow">Замена упражнения</p><h2>${escapeHtml(exercise.name)}</h2><p class="subtle">Только варианты с тем же movement pattern и совместимым оборудованием. Замена действует на текущую тренировку.</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
       <div class="replacement-list">${alternatives.length ? alternatives.map((item) => `<button class="replacement-option" data-replacement-id="${item.id}"><span class="replacement-art">${exerciseArt(item.id,state.activeWorkout?.trainerId || state.trainer)}</span><span><b>${escapeHtml(item.name)}</b><small>${escapeHtml(item.muscle)} · ${escapeHtml(item.reason)}</small></span><span class="replacement-arrow">→</span></button>`).join("") : `<div class="empty-state"><div class="emoji">↺</div><h3>Совместимой замены пока нет</h3><p class="subtle">FORMA не будет подсовывать другое движение только ради заполнения карточки.</p></div>`}</div>
@@ -426,7 +431,8 @@ function makeReplacementExercise(previous, replacementMeta, setCount) {
     setLogs: Array.from({ length: count }, (_, index) => ({
       set: index + 1, weight: "", reps: previous.repRange?.min || parseInt(previous.target, 10) || 10, done: false
     })),
-    rpe: Number(previous.rpeTarget || 7),
+    rpe: null,
+    rpeRecorded: false,
     pain: 0
   };
 }
@@ -526,7 +532,7 @@ function getTodayWorkout() {
 
 const exerciseMap = () => new Map(state.exercises.map(e => [e.id, e]));
 const currentCard = () => state.catalog.find(c => c.id === state.selectedCard);
-const banner = () => !state.online ? '<p class="v2-network" role="status">Офлайн · каталог, сохранённый план и журнал доступны; помощник и расчёт прогрессии требуют сети.</p>' :
+const banner = () => !state.online ? '<p class="v2-network" role="status">Офлайн · каталог, план, журнал, помощник и расчёт прогрессии работают на устройстве.</p>' :
   state.pending.length ? '<p class="v2-network" role="status">Ожидают анализа: ' + state.pending.length + ' <button class="text-button" data-action="sync-pending">Повторить</button></p>' : '';
 
 function activeWorkoutStatus(){
@@ -615,14 +621,14 @@ function renderOnboarding() {
     </section>`;
   } else if (step === 2) {
     const options = [
-      ["strength", "⚡️", "Стать сильнее", "Ниже повторения, больше отдыха, прогрессия без форсирования"],
-      ["muscle", "◌", "Набрать мышцы", "Объём, диапазоны повторений и double progression"],
-      ["fat_loss", "↘", "Снизить вес", "Силовая основа и умеренная плотность работы"],
-      ["endurance", "∞", "Выносливость", "Больше повторений и короче отдых"],
-      ["functional", "◇", "Функциональная форма", "Устойчивость, односторонняя работа и всё тело"],
-      ["posture", "↟", "Осанка и спина", "Тяги, лопатки, задняя дельта и контроль корпуса"],
-      ["return", "↺", "Вернуться после перерыва", "Меньше объёма, умеренный RPE, техника прежде нагрузки"],
-      ["wellness", "✦", "Тонус и самочувствие", "Сбалансированная нагрузка без перегруза"]
+      ["strength", "dumbbell", "Стать сильнее", "Ниже повторения, больше отдыха, прогрессия без форсирования"],
+      ["muscle", "arms", "Набрать мышцы", "Объём, диапазоны повторений и double progression"],
+      ["fat_loss", "bars", "Снизить вес", "Силовая основа и умеренная плотность работы"],
+      ["endurance", "pulse", "Выносливость", "Больше повторений и короче отдых"],
+      ["functional", "target", "Функциональная форма", "Устойчивость, односторонняя работа и всё тело"],
+      ["posture", "back", "Осанка и спина", "Тяги, лопатки, задняя дельта и контроль корпуса"],
+      ["return", "calendar", "Вернуться после перерыва", "Меньше объёма, умеренный RPE, техника прежде нагрузки"],
+      ["wellness", "core", "Тонус и самочувствие", "Сбалансированная нагрузка без перегруза"]
     ];
     root.innerHTML = `<section class="onboarding">${state.editingProfile ? '<button class="text-button" data-onboarding="cancel">Отмена</button>' : ""}
       <div class="onboarding-top"><button class="text-button" data-onboarding="back">← Назад</button><span class="step-counter">2 из 3</span></div>
@@ -630,7 +636,7 @@ function renderOnboarding() {
         <p class="eyebrow">Главный ориентир</p>
         <h1>Что сейчас важнее?</h1>
         <p class="subtle">Цель меняет объём, диапазоны повторений, отдых и схему недели — а не просто подпись на карточке.</p>
-        <div class="choice-grid">${options.map(([id, icon, title, text]) => `<button class="choice-card ${draft.goal === id ? "selected" : ""}" data-goal="${id}"><span class="choice-icon">${icon}</span><b>${title}</b><small>${text}</small></button>`).join("")}</div>
+        <div class="choice-grid">${options.map(([id, glyph, title, text]) => `<button class="choice-card ${draft.goal === id ? "selected" : ""}" data-goal="${id}"><span class="choice-icon">${icon(glyph)}</span><b>${title}</b><small>${text}</small></button>`).join("")}</div>
       </div>
       <div class="onboarding-actions"><button class="secondary-button" data-onboarding="back">Назад</button><button class="primary-button" data-onboarding="next">Продолжить ${icons.arrow}</button></div>
     </section>`;
@@ -666,9 +672,15 @@ function renderPlan() {
   const plan = state.plan;
   if (!plan) { root.innerHTML = '<section class="v2-page"><h1>Моя программа</h1><p>Сохранённый план недоступен. Подключись к сети, чтобы восстановить программу.</p><button class="primary-button" data-action="retry-plan">Восстановить план</button></section>'; return; }
   const sessionActive = Boolean(state.activeWorkout);
-  const currentPhase = phaseForWeek(plan);
+  const actualWeek = Number(plan.week) || 1;
+  const selectedPhase = (plan.weeks || []).find(week => Number(week.week) === state.viewedPlanWeek);
+  const selectedWeek = Number(selectedPhase?.week) || actualWeek;
+  const viewingCurrent = selectedWeek === actualWeek;
+  const currentPhase = viewingCurrent ? phaseForWeek(plan) : selectedPhase;
+  const visibleWorkouts = viewingCurrent ? (plan.workouts || []) : (selectedPhase?.workouts || []);
+  const exercisePreview = (exercise) => `<button type="button" class="exercise-preview" data-exercise="${escapeHtml(exercise.id)}" aria-label="${escapeHtml(exercise.name)}"><span class="exercise-preview-art">${exerciseArt(exercise.id)}</span><b>${escapeHtml(exercise.name)}</b><small>${exercise.sets}×${escapeHtml(exercise.target)} · RPE ${exercise.rpeTarget}</small></button>`;
   const weekDays = ["Пн","Вт","Ср","Чт","Пт","Сб","Вс"];
-  const workoutByDay = new Map((plan.workouts || []).map((workout) => [workout.dayIndex, workout]));
+  const workoutByDay = new Map(visibleWorkouts.map((workout) => [Number(workout.dayIndex), workout]));
   root.innerHTML = `<section class="plan-screen">
     <div class="plan-title-row">
       <div><p class="eyebrow">Персональный цикл ${plan.cycleNumber || 1}</p><h1>План на ${plan.cycleWeeks || 8} недель</h1><p class="subtle">${escapeHtml(plan.summary)}</p></div>
@@ -681,20 +693,32 @@ function renderPlan() {
       <article class="policy-card sport-card"><span class="policy-icon warm">${icons.rotate}</span><div><b>Вариации без хаоса</b><small>Движения меняются блоками, паттерны и прогресс сохраняются</small></div></article>
     </div>
 
-    <div class="phase-strip">${(plan.weeks || []).map((week) => `<span class="phase-node ${week.week === plan.week ? "active" : ""} ${week.week < plan.week ? "done" : ""}"><b>${week.week}</b><small>${escapeHtml(week.phaseLabel)}</small></span>`).join("")}</div>
+    <div class="phase-strip" role="group" aria-label="Просмотр недель программы">${(plan.weeks || []).map((week) => {
+      const number = Number(week.week);
+      return `<button type="button" class="phase-node ${number === selectedWeek ? "active" : ""} ${number < actualWeek ? "done" : ""}" aria-pressed="${number === selectedWeek}" ${number === actualWeek ? 'aria-current="step"' : ""} data-plan-week="${number}"><b>${number}</b><small>${escapeHtml(week.phaseLabel)}</small></button>`;
+    }).join("")}</div>
 
-    <div class="section-head compact"><div><p class="eyebrow">${escapeHtml(plan.schemeLabel || "Схема")}</p><h2>Эта неделя</h2></div><span class="rotation-badge">${escapeHtml(currentPhase?.phaseLabel || "Фаза")}</span></div>
+    <div class="section-head compact"><div><p class="eyebrow">${escapeHtml(plan.schemeLabel || "Схема")}</p><h2>${viewingCurrent ? "Эта неделя" : `Неделя ${selectedWeek} · просмотр`}</h2></div><span class="rotation-badge">${escapeHtml(currentPhase?.phaseLabel || "Фаза")}</span></div>
+    ${viewingCurrent ? "" : '<p class="subtle plan-preview-notice">Просмотр не меняет текущую неделю и не запускает тренировки.</p>'}
 
-    ${(plan.workouts || []).map((workout) => `<article class="plan-card premium-card ${workout.status === "today" ? "today" : ""}">
-      <div class="plan-card-head"><div><div class="day-title"><span class="day-badge">${workout.dayName}</span><h3>${escapeHtml(workout.title)}</h3><span class="duration-pill">${workout.duration} мин</span>${workout.coverage?.status === "limited" ? `<span class="workout-constraint">ограничено</span>` : ""}</div><p class="subtle">${escapeHtml(workout.focus)}</p></div><span class="workout-state ${workout.status}">${workout.status === "done" ? icons.check : workout.exercises.length}</span></div>
-      <div class="exercise-preview-row">${workout.exercises.slice(0,4).map((exercise) => `<button class="exercise-preview" data-exercise="${exercise.id}" aria-label="${escapeHtml(exercise.name)}"><span class="exercise-preview-art">${exerciseArt(exercise.id)}</span><b>${escapeHtml(exercise.name)}</b><small>${exercise.sets}×${escapeHtml(exercise.target)} · RPE ${exercise.rpeTarget}</small></button>`).join("")}</div>
-      <div class="plan-card-footer"><span>${workout.exercises.length} упражнений</span>${workout.status === "today" ? `<button class="start-inline" data-action="start-workout">${icons.play} ${sessionActive ? "Продолжить" : "Начать"}</button>` : `<span class="focus-label">${escapeHtml(workout.phaseLabel || "")}</span>`}</div>
-    </article>`).join("")}
+    ${visibleWorkouts.map((workout) => {
+      const canStart = viewingCurrent && workout.status === "today";
+      const extra = Math.max(0, workout.exercises.length - 4);
+      return `<article class="plan-card premium-card ${canStart ? "today" : ""}" id="plan-day-${Number(workout.dayIndex)}" tabindex="-1">
+        <div class="plan-card-head"><div><div class="day-title"><span class="day-badge">${escapeHtml(workout.dayName)}</span><h3>${escapeHtml(workout.title)}</h3><span class="duration-pill">${workout.duration} мин</span>${workout.coverage?.status === "limited" ? '<span class="workout-constraint">ограничено</span>' : ""}</div><p class="subtle">${escapeHtml(workout.focus)}</p></div><span class="workout-state ${viewingCurrent ? workout.status : "planned"}">${viewingCurrent && workout.status === "done" ? icons.check : workout.exercises.length}</span></div>
+        <div class="exercise-preview-row">${workout.exercises.slice(0,4).map(exercisePreview).join("")}</div>
+        ${extra ? `<details class="plan-extra"><summary>Ещё: +${extra}</summary><div class="exercise-preview-row">${workout.exercises.slice(4).map(exercisePreview).join("")}</div></details>` : ""}
+        <div class="plan-card-footer"><span>Упражнений: ${workout.exercises.length}</span>${canStart ? `<button type="button" class="start-inline" data-action="start-workout">${icons.play} ${sessionActive ? "Продолжить" : "Начать"}</button>` : `<span class="focus-label">${escapeHtml(workout.phaseLabel || "")}</span>`}</div>
+      </article>`;
+    }).join("")}
+    ${visibleWorkouts.length ? "" : '<p class="subtle">Тренировки для этой недели недоступны.</p>'}
 
     <div class="section-head compact"><div><p class="eyebrow">Расписание недели</p><h2>Ритм и восстановление</h2></div></div>
     <div class="schedule-grid">${weekDays.map((dayName, dayIndex) => {
       const workout = workoutByDay.get(dayIndex);
-      return `<div class="schedule-day ${workout ? "training" : "rest"}"><b>${dayName}</b><span>${workout ? escapeHtml(workout.title) : "Отдых"}</span></div>`;
+      return workout
+        ? `<button type="button" class="schedule-day training" data-plan-day="${dayIndex}" aria-controls="plan-day-${dayIndex}"><b>${dayName}</b><span>${escapeHtml(workout.title)}</span></button>`
+        : `<div class="schedule-day rest"><b>${dayName}</b><span>Отдых</span></div>`;
     }).join("")}</div>
 
     <article class="analysis-card premium-card"><span class="analysis-state">Персональный подбор</span><h3>Как устроена программа</h3><p class="subtle">Упражнения подбираются по целям, уровню и доступному оборудованию. Если подходящего варианта нет, программа укажет ограничение.</p></article>
@@ -712,7 +736,8 @@ function initActiveWorkout(selectedWorkout) {
       reps: exercise.repRange?.min || parseInt(exercise.target, 10) || 10,
       done: false
     }));
-    exercise.rpe = Number(exercise.rpeTarget || 7);
+    exercise.rpe = null;
+    exercise.rpeRecorded = false;
     exercise.pain = 0;
   });
   state.activeWorkout = source;
@@ -758,7 +783,7 @@ function renderWorkout() {
         ${exercise.setLogs.map((set, index) => `<span class="set-index">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${set.weight}" placeholder="—" ${exercise.loadMode === "external" ? "" : "disabled"} aria-label="${exercise.loadMode === "external" ? `Вес подхода ${index+1}` : `Внешний вес не используется в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${set.reps}" aria-label="${exercise.unit === "сек." ? "Время" : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
       </div>
       <div class="set-management"><button class="add-set-button" data-action="add-set">${icons.plus}<span>Добавить сет</span></button><button class="remove-set-button" data-action="remove-set" ${exercise.setLogs.length <= 1 ? "disabled" : ""}><span>−</span> Удалить последний</button></div>
-      <div class="effort-grid"><div class="field"><label>Тяжесть, RPE</label><select id="rpe">${[5,6,7,8,9,10].map((value) => `<option value="${value}" ${exercise.rpe == value ? "selected" : ""}>${value} — ${rpeLabel(value)}</option>`).join("")}</select></div><div class="field"><label>Боль, 0–10</label><select id="pain">${[0,1,2,3,4,5,6,7,8,9,10].map((value) => `<option value="${value}" ${exercise.pain == value ? "selected" : ""}>${value} — ${painLabel(value)}</option>`).join("")}</select></div></div>
+      <div class="effort-grid"><div class="field"><label>Тяжесть, RPE</label><select id="rpe"><option value="" ${recordedRpe(exercise) === null ? "selected" : ""}>Не указано</option>${[1,2,3,4,5,6,7,8,9,10].map((value) => `<option value="${value}" ${recordedRpe(exercise) === value ? "selected" : ""}>${value} — ${rpeLabel(value)}</option>`).join("")}</select></div><div class="field"><label>Боль, 0–10</label><select id="pain">${[0,1,2,3,4,5,6,7,8,9,10].map((value) => `<option value="${value}" ${exercise.pain == value ? "selected" : ""}>${value} — ${painLabel(value)}</option>`).join("")}</select></div></div>
       <div id="painGuidance">${painGuidanceMarkup(exercise.pain, exercise.id)}</div>
       <div class="workout-actions"><button class="secondary-button" data-action="prev-exercise" ${state.workoutIndex === 0 ? "disabled" : ""}>Назад</button><button class="primary-button" data-action="next-exercise">${state.workoutIndex === workout.exercises.length - 1 ? "Завершить" : "Следующее"} ${icons.arrow}</button></div>
     </article>
@@ -789,9 +814,9 @@ function exactTrainingVolume(log) {
 
 function renderCoach() {
   root.innerHTML = `<section class="chat"><p class="eyebrow">Персональный помощник</p><h1>ИИ-тренер</h1>
-    <div class="coach-intro glass-panel"><div class="coach-orb"><svg viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 8 0v2a4 4 0 1 1-8 0Z"/><path d="M5 12H3m18 0h-2M12 3V1M7 19l-2 2m12-2 2 2"/></svg></div><div><h3>${state.config.aiEnabled ? "AI подключён" : "Локальный умный режим"}</h3><p>${state.config.aiEnabled ? `Модель ${escapeHtml(state.config.aiModel || "")}` : "Ответы по правилам, без подключения к языковой модели"}</p></div></div>
+    <div class="coach-intro glass-panel"><div class="coach-orb"><svg viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 8 0v2a4 4 0 1 1-8 0Z"/><path d="M5 12H3m18 0h-2M12 3V1M7 19l-2 2m12-2 2 2"/></svg></div><div><h3>Локальный режим</h3><p>Помощник отвечает на устройстве; подключение не требуется</p></div></div>
     <div class="quick-prompts"><button class="prompt-chip">Когда увеличить вес?</button><button class="prompt-chip">Чем заменить упражнение?</button><button class="prompt-chip">Сегодня мало энергии</button></div>
-    <div class="messages" id="messages">${state.messages.map((message) => `<div class="message ${message.role}">${escapeHtml(message.text)}</div>`).join("")}</div>
+    <div class="messages" id="messages">${state.messages.map((message) => `<div class="message ${message.role}" ${message.emergency?'role="alert"':""}>${escapeHtml(message.text)}</div>`).join("")}</div>
     <form class="chat-composer glass-panel" id="coachForm"><textarea id="coachInput" rows="1" placeholder="Напиши, что чувствуешь…"></textarea><button class="send-button" aria-label="Отправить"><svg viewBox="0 0 24 24"><path d="m5 12 14-8-4 16-3-6-7-2Z"/><path d="m12 14 7-10"/></svg></button></form>
   </section>`;
   requestAnimationFrame(() => window.scrollTo({ top: document.body.scrollHeight, behavior: "instant" }));
@@ -1118,7 +1143,7 @@ async function finishOnboarding() {
     return;
   }
   try {
-    const { plan } = await api("/api/plan/generate", { method: "POST", body: JSON.stringify({ profile: draft }) });
+    const plan = generatePlan(draft);
     if (state.editingProfile && state.plan) copySuggestedWeights(state.plan, plan);
     state.profile = structuredClone(draft);
     state.screen = state.editingProfile ? "profile" : "trainers";
@@ -1149,7 +1174,6 @@ function collectCurrentExercise() {
     exercise.setLogs[Number(input.dataset.setWeight)].weight = raw === "" ? "" : (Number(raw) || 0);
   });
   $$('[data-set-reps]').forEach((input) => exercise.setLogs[Number(input.dataset.setReps)].reps = Number(input.value) || 0);
-  if ($("#rpe")) exercise.rpe = Number($("#rpe").value) || 7;
   if ($("#pain")) exercise.pain = Number($("#pain").value) || 0;
 }
 
@@ -1164,6 +1188,7 @@ function applyProgressionToPlan(analysis, plan) {
     if (!recommendation.nextWeight || recommendation.unit !== "кг") continue;
     for (const workouts of collections) {
       for (const workout of workouts) {
+        if (workout.status === "done") continue;
         for (const exercise of workout.exercises || []) {
           if (exercise.id !== recommendation.exerciseId) continue;
           exercise.suggestedWeight = recommendation.nextWeight;
@@ -1195,12 +1220,9 @@ async function advancePlanSchedule(plan) {
     return plan;
   }
   const previousPlan = structuredClone(plan);
-  const { plan: nextPlan } = await api("/api/plan/generate", {
-    method: "POST",
-    body: JSON.stringify({ profile: state.profile, cycleNumber: (plan.cycleNumber || 1) + 1 })
-  });
+  const nextPlan=generatePlan(state.profile,{cycleNumber:(plan.cycleNumber||1)+1});
   copySuggestedWeights(previousPlan, nextPlan);
-  return nextPlan;
+  return capAdaptedPlan(nextPlan,state.profile?.maxDumbbellKg);
 }
 
 async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note = "") {
@@ -1214,18 +1236,21 @@ async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note 
     exerciseType: exercise.exerciseType,
     target: exercise.target,
     repRange: exercise.repRange,
-    completed: exercise.setLogs.every((set) => set.done),
+    completed: exercise.setLogs.length > 0 && exercise.setLogs.every((set) => set.done),
     sets: exercise.setLogs.map((set) => ({ weight: Number(set.weight) || 0, reps: Number(set.reps) || 0, done: Boolean(set.done) })),
     baseWeight: Number(exercise.suggestedWeight) || 0,
     weight: Math.max(...exercise.setLogs.map((set) => Number(set.weight) || 0)),
-    rpe: exercise.rpe,
+    rpe: recordedRpe(exercise),
+    rpeRecorded: recordedRpe(exercise) !== null,
     pain: exercise.pain,
     painFlag: exercise.pain >= 5
   }));
   const id = globalThis.crypto?.randomUUID?.() || Date.now() + "-" + Math.random();
   const log = { id, createdAt: new Date().toISOString(), title: workout.title, phase: workout.phase, catalogId: workout.catalogId,
     duration: Math.max(1, (Date.now() - state.workoutStartedAt) / 1000), entries, readiness, note, pending: true };
-  state.pending.push({id, planId: workout.catalogId ? null : state.plan?.id});
+  log.status = workoutStatus(log);
+  log.pending = log.status === "completed";
+  if (log.pending) state.pending.push({id, planId: workout.catalogId ? null : state.plan?.id});
   state.logs.push(log);
   state.activeWorkout = null;
   state.holdTimer = null;
@@ -1234,25 +1259,29 @@ async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note 
   saveState();
   modalRoot.innerHTML = "";
   setScreen("progress");
-  if (!state.online) { toast("Записано на устройстве. Анализ после подключения."); return; }
+  if (!log.pending) { toast("Сохранено как незавершённая тренировка."); return; }
   await synchronizePending(false, id);
 }
 
 async function synchronizePending(interactive = false, showId = null) {
-  if (state.synchronizing || !state.pending.length || !state.online) return;
+  if (state.synchronizing || !state.pending.length) return;
   state.synchronizing = true;
   try {
-    while (state.pending.length && state.online) {
+    while (state.pending.length) {
       const {id, planId} = state.pending[0];
       const log = state.logs.find(row => row.id === id);
       if (!log) { state.pending.shift(); saveState(); continue; }
-      const history = state.logs.slice(0, state.logs.indexOf(log)).filter(row => !row.pending).slice(-12);
-      const {analysis} = await api("/api/workout/analyze", {method:"POST",body:JSON.stringify({entries:log.entries,readiness:log.readiness,history})});
+      if (workoutStatus(log) !== "completed") {
+        Object.assign(log, {pending:false, status:"incomplete"});
+        state.pending.shift(); saveState(); continue;
+      }
+      const history = state.logs.slice(0, state.logs.indexOf(log)).filter(row => !row.pending && workoutStatus(row) === "completed").slice(-12).map(row => ({ ...row, entries: (row.entries || []).map(entry => ({ ...entry, rpe: recordedRpe(entry) })) }));
+      const analysis = analyzeWorkout({entries:log.entries,readiness:log.readiness,history});
       const beforeCycle = state.plan?.cycleNumber;
       if (planId && planId === state.plan?.id) {
         const workingPlan = structuredClone(state.plan);
         applyProgressionToPlan(analysis, workingPlan);
-        state.plan = await advancePlanSchedule(workingPlan);
+        state.plan = capAdaptedPlan(await advancePlanSchedule(workingPlan),state.profile?.maxDumbbellKg);
       }
       Object.assign(log, {pending:false, analysisState:analysis.state, metrics:analysis.metrics});
       state.analyses.push(analysis);
@@ -1263,7 +1292,7 @@ async function synchronizePending(interactive = false, showId = null) {
       if (id === showId && state.screen === "progress") {
         profileSheet("Анализ завершён", '<h3>'+escapeHtml(analysis.headline)+'</h3><p>'+escapeHtml(analysis.summary)+'</p>'
           + (beforeCycle!==state.plan?.cycleNumber ? '<p>Создан новый 8-недельный цикл.</p>' : '')
-          + '<div class="analysis-metrics"><div><b>'+analysis.metrics.completion+'%</b><small>выполнено</small></div><div><b>'+analysis.metrics.avgRpe+'</b><small>средний RPE</small></div><div><b>'+analysis.metrics.readiness+'%</b><small>готовность</small></div></div>'
+          + '<div class="analysis-metrics"><div><b>'+analysis.metrics.completion+'%</b><small>выполнено</small></div><div><b>'+(analysis.metrics.avgRpe ?? '—')+'</b><small>средний RPE</small></div><div><b>'+analysis.metrics.readiness+'%</b><small>готовность</small></div></div>'
           + '<h3>Что делать дальше</h3><ul class="v2-muscles">'+analysis.recommendations.map(rec=>'<li><b>'+escapeHtml(rec.name)+'</b> · '+escapeHtml(rec.action)+(rec.nextWeight ? ' · '+rec.nextWeight+' '+escapeHtml(rec.unit) : '')+'<p>'+escapeHtml(rec.note)+'</p></li>').join('')+'</ul><p class="safety-note">'+escapeHtml(analysis.safety)+'</p>');
       }
     }
@@ -1276,35 +1305,50 @@ async function synchronizePending(interactive = false, showId = null) {
   }
 }
 
-async function sendCoachMessage(text) {
-  const message = text.trim();
-  if (!message) return;
-  if (!state.online) return toast("Помощник доступен после подключения к сети");
-  state.messages.push({ role: "user", text: message });
+function addCoachReply(reply) {
+  state.messages.push({role:"ai",text:reply.text,emergency:Boolean(reply.emergency)});
   saveState();
-  renderCoach();
-  const messages = $("#messages");
-  const typing = document.createElement("div");
-  typing.className = "message ai typing";
-  typing.textContent = "Думаю ";
-  messages.append(typing);
-  window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
-  try {
-    const { reply } = await api("/api/coach", { method: "POST", body: JSON.stringify({ message, context: { profile: state.profile, plan: state.plan, latestAnalysis: state.analyses.at(-1) || null } }) });
-    state.messages.push({ role: "ai", text: reply.text });
-    saveState();
-    if (state.screen === "coach") renderCoach();
-  } catch (error) {
-    typing.remove();
-    toast(error.message);
+  if (state.screen==="coach") renderCoach();
+}
+
+let pendingAdaptation=null;
+function showAdaptation(restriction) {
+  if (state.activeWorkout || state.pending.length) {
+    return addCoachReply({text:"Заверши текущую тренировку, чтобы не потерять уже записанные подходы. Затем смогу показать замены для оставшихся дней."});
   }
+  const result=previewDumbbellAdaptation({profile:state.profile,plan:state.plan,restriction,generate:generatePlan,compatible:canPerformExercise,alternatives:findExerciseAlternatives,exerciseById:Object.fromEntries(exerciseMap())});
+  if (!result) return addCoachReply({text:"Пока нет плана для адаптации. Ты можешь начать с отжиманий от пола, ягодичного моста и тяги гантели с опорой, если эти движения тебе подходят."});
+  pendingAdaptation={...result,planId:state.plan.id,week:state.plan.week};
+  const cap=restriction.maxDumbbellKg? `Не выше ${restriction.maxDumbbellKg.toLocaleString("ru-RU")} кг на гантель. `:"";
+  const samples=result.changes.slice(0,3).map(c=>c.from+" → "+c.to).join("; ");
+  addCoachReply({text:"Нашёл вариант для дома: только гантели и собственный вес. "+cap+(samples?samples+". ":"")+(result.omitted.length?"Для части движений нет подходящей замены: см. предварительный просмотр. ":"")+"План пока не изменён."});
+  profileSheet("Адаптация плана",'<p>'+escapeHtml(cap+'Текущая неделя, выполненные тренировки и журнал сохранятся.')+'</p>'
+    +(result.changes.length?'<ul class="v2-muscles">'+result.changes.map(c=>'<li>'+escapeHtml(c.from)+' → <b>'+escapeHtml(c.to)+'</b></li>').join('')+'</ul>':'<p>Упражнения, совместимые с этим оборудованием, останутся в плане.</p>')
+    +(result.omitted.length?'<p>Нет равноценной замены: '+escapeHtml(result.omitted.join(', '))+'. Эти упражнения будут убраны из будущих тренировок.</p>':'')
+    +(result.hasEmptyWorkout?'<p class="safety-note">Некоторые дни остались без упражнений. Этот вариант нельзя применить.</p>':'<button class="primary-button wide" data-action="coach-apply-adaptation">Применить к плану</button>')
+    +'<button class="secondary-button wide" data-close-modal>Отмена</button>');
+}
+
+async function sendCoachMessage(text) {
+  const message=text.trim();
+  if (!message) return;
+  state.messages.push({role:"user",text:message});
+  const emergency=emergencyCoachReply(message);
+  if (emergency) return addCoachReply(emergency);
+  const restriction=dumbbellRestriction(message);
+  if (restriction) return showAdaptation(restriction);
+  const context={profile:state.profile,plan:state.plan,latestAnalysis:state.analyses.at(-1)||null};
+  const reply=localCoachReply(message,context);
+  // Private fitness data stays on-device in this acceptance build.
+  return addCoachReply(reply);
 }
 
 function setScreen(screen) {
+  if (screen === "plan" && state.screen !== "plan") state.viewedPlanWeek = null;
   state.screen = screen;
   if (screen === "workout") {
     if (!state.activeWorkout && state.pending.some(x => x.planId)) {
-      state.screen = "plan"; render(); return toast("Анализ предыдущей тренировки ожидает подключения");
+      state.screen = "plan"; render(); return toast("Завершаю расчёт предыдущей тренировки");
     }
     initActiveWorkout();
   }
@@ -1317,6 +1361,21 @@ document.addEventListener("click", async (event) => {
   if (!target) return;
 
   if (target.dataset.screen) return setScreen(target.dataset.screen);
+  if (target.dataset.planWeek !== undefined) {
+    const week = Number(target.dataset.planWeek);
+    if (state.screen !== "plan" || !state.plan?.weeks?.some(item => Number(item.week) === week)) return;
+    const scrollLeft = target.parentElement.scrollLeft;
+    state.viewedPlanWeek = week;
+    renderPlan();
+    const selected = $(`[data-plan-week="${week}"]`);
+    if (selected) { selected.parentElement.scrollLeft = scrollLeft; selected.focus({preventScroll:true}); }
+    return;
+  }
+  if (target.dataset.planDay !== undefined) {
+    const card = document.getElementById(`plan-day-${Number(target.dataset.planDay)}`);
+    if (card) { card.focus({preventScroll:true}); card.scrollIntoView({block:"start", behavior:"instant"}); }
+    return;
+  }
   if (target.dataset.v2TrainerFilter !== undefined) { state.filters.trainer = target.dataset.v2TrainerFilter; render(); return; }
   if (target.dataset.v2ModeFilter !== undefined) { state.filters.mode = target.dataset.v2ModeFilter; render(); return; }
   if (target.dataset.v2DetailTab) { state.detailTab = target.dataset.v2DetailTab; render(); $("[aria-pressed=true][data-v2-detail-tab]")?.focus(); return; }
@@ -1330,6 +1389,7 @@ document.addEventListener("click", async (event) => {
   if (target.dataset.replacementId) return applySessionReplacement(target.dataset.replacementId);
   if (target.dataset.exercise) return openExercise(target.dataset.exercise);
   if (target.hasAttribute("data-close-modal")) {
+    pendingAdaptation=null;
     if (event.target === target || target.matches("button")) closeAppModal();
     return;
   }
@@ -1427,10 +1487,12 @@ document.addEventListener("click", async (event) => {
   }
   if (action === "profile-info") return profileSheet("Мои данные", '<p>Рост: '+escapeHtml(state.profile.height)+' см · Вес: '+escapeHtml(state.profile.weight)+' кг</p><p>Тренировок: '+escapeHtml(state.profile.daysPerWeek)+' в неделю · '+escapeHtml(state.profile.duration)+' мин</p><button class="secondary-button" data-action="profile-edit">Редактировать</button>');
   if (action === "profile-goals") return profileSheet("Цели", '<p>'+escapeHtml(state.plan?.goalLabel || "Цель в профиле")+'</p><button class="secondary-button" data-action="profile-edit">Изменить цель и расписание</button>');
-  if (action === "profile-edit") {
-    if (state.activeWorkout || state.pending.length) return toast("Сначала заверши активную тренировку и анализ журнала");
-    state.editingProfile = true; state.profileDraft = structuredClone(state.profile);
-    state.onboardingStep = 1; modalRoot.innerHTML=""; renderOnboarding(); return;
+  if (action === "profile-edit") return openProfileEditor();
+  if (action === "coach-apply-adaptation") {
+    if (!pendingAdaptation || pendingAdaptation.hasEmptyWorkout || state.activeWorkout || state.pending.length ||
+        pendingAdaptation.planId!==state.plan?.id || pendingAdaptation.week!==state.plan?.week) return toast("План изменился. Запроси новый предварительный просмотр.");
+    state.profile=pendingAdaptation.profile;state.plan=pendingAdaptation.plan;pendingAdaptation=null;
+    modalRoot.innerHTML="";saveState();toast("Изменения применены к оставшимся тренировкам");return;
   }
   if (action === "profile-about") return openProfile();
   if (action === "profile-settings") return profileSettings();
@@ -1571,7 +1633,8 @@ document.addEventListener("change", (event) => {
   if (state.screen !== "workout" || !state.activeWorkout) return;
   const exercise = state.activeWorkout.exercises[state.workoutIndex];
   if (event.target.id === "rpe") {
-    exercise.rpe = Number(event.target.value) || 7;
+    exercise.rpeRecorded = event.target.value !== "";
+    exercise.rpe = exercise.rpeRecorded ? Number(event.target.value) : null;
     saveState();
   }
   if (event.target.id === "pain") {
@@ -1582,6 +1645,16 @@ document.addEventListener("change", (event) => {
 });
 
 document.addEventListener("submit", (event) => {
+  if (event.target.id === "profileEditForm") {
+    event.preventDefault();
+    const form=new FormData(event.target);
+    try {
+      state.profile=checkedProfileEdit(state.profile,{...Object.fromEntries(form),trainingDays:form.getAll("trainingDays"),equipment:form.getAll("equipment")});
+      $("#avatarText").textContent=state.profile.name.charAt(0).toUpperCase();
+      modalRoot.innerHTML="";saveState();render();toast("Профиль сохранён. План и журнал не изменились.");
+    } catch(error){ toast(error.message); }
+    return;
+  }
   if (event.target.id === "catalogSearch") { event.preventDefault(); return; }
   if (event.target.id !== "coachForm") return;
   event.preventDefault();
@@ -1614,7 +1687,7 @@ async function ensureCurrentPlanSchema() {
   const valid = state.plan?.planRevision === 6 && state.plan?.cycleWeeks === 8 && Array.isArray(state.plan?.weeks) && state.plan.weeks.length === 8;
   if (valid) return;
   const previous = state.plan;
-  const { plan } = await api("/api/plan/generate", { method: "POST", body: JSON.stringify({ profile: state.profile, cycleNumber: previous?.cycleNumber || 1 }) });
+  const plan = generatePlan(state.profile,{cycleNumber:previous?.cycleNumber||1});
   if (previous) copySuggestedWeights(previous, plan);
   state.plan = plan;
   if (!state.activeWorkout?.catalogId) { state.activeWorkout = null; state.workoutStartedAt = null; state.restTimer = null; }
@@ -1627,6 +1700,22 @@ function applyTheme() {
   $('meta[name="theme-color"]').content = light ? "#F6F0FB" : "#0B0916";
 }
 matchMedia("(prefers-color-scheme: light)").addEventListener("change", applyTheme);
+
+function openProfileEditor() {
+  const p=state.profile;
+  if (!p) return;
+  pendingAdaptation=null;
+  const options=(name,label,choices)=>'<label class="field">'+label+'<select name="'+name+'">'+Object.entries(choices).map(([key,value])=>'<option value="'+key+'" '+(String(p[name])===key?'selected':'')+'>'+value+'</option>').join('')+'</select></label>';
+  const fields=[["name","Имя","text"],["age","Возраст","numeric"],["height","Рост, см","decimal"],["weight","Вес, кг","decimal"]].map(([key,name,mode])=>'<label class="field">'+name+'<input name="'+key+'" inputmode="'+mode+'" required value="'+escapeHtml(p[key])+'"></label>').join("");
+  const days=(p.trainingDays||[]).map(Number);
+  profileSheet("Редактировать профиль",'<p class="subtle">План, подходы и история не сбрасываются. Новые настройки применятся к будущим расчётам.</p><form id="profileEditForm"><div class="form-grid">'+fields+
+    options("sex","Пол",sexNames)+options("goal","Цель",{strength:"Сила",muscle:"Мышцы",fat_loss:"Снижение веса",endurance:"Выносливость",functional:"Функциональная форма",posture:"Осанка",return:"Возвращение",wellness:"Самочувствие"})+
+    options("level","Уровень",{beginner:"Начинающий",intermediate:"Средний",advanced:"Продвинутый"})+options("focus","Акцент",{balanced:"Баланс",glutes:"Ягодицы / ноги",upper:"Верх тела",posture:"Спина / осанка"})+
+    options("trainingLocation","Где", {home:"Дома",gym:"В зале",mixed:"Дом и зал"})+options("daysPerWeek","Тренировок в неделю",{2:2,3:3,4:4,5:5})+options("duration","Минут",{30:30,45:45,60:60})+'</div>'+
+    '<fieldset><legend>Дни недели</legend><div class="v2-check-grid">'+["Пн","Вт","Ср","Чт","Пт","Сб","Вс"].map((name,i)=>'<label><input type="checkbox" name="trainingDays" value="'+i+'" '+(days.includes(i)?'checked':'')+'> '+name+'</label>').join("")+'</div></fieldset>'+
+    '<fieldset><legend>Оборудование</legend><div class="v2-check-grid">'+Object.entries(equipmentNames).map(([id,name])=>'<label><input type="checkbox" name="equipment" value="'+id+'" '+((p.equipment||[]).includes(id)||id==="bodyweight"?'checked':'')+' '+(id==="bodyweight"?'disabled':'')+'> '+name+'</label>').join("")+
+    '</div></fieldset><button type="submit" class="primary-button wide">Сохранить профиль</button><button type="button" class="secondary-button wide" data-close-modal>Отмена</button></form>');
+}
 
 function profileSheet(title, content) {
   modalRoot.innerHTML = '<div class="modal-backdrop" data-close-modal><section class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="profileDialogTitle"><div class="sheet-handle"></div><div class="sheet-head"><h2 id="profileDialogTitle">'+escapeHtml(title)+'</h2><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>'+content+'</section></div>';
@@ -1688,7 +1777,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=async({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-1")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-2")return;
     for(const key of await caches.keys()) {
       if(key.startsWith("forma-ai-")&&key!==data.cache)await caches.delete(key);
     }
@@ -1702,14 +1791,16 @@ async function boot() {
   applyTheme();
   const staticJson = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
   const [catalog, library, config, cards] = await Promise.allSettled([
-    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json?v=glass-1"), api("/api/config"), staticJson("/data/exercise-cards.json?v=glass-1")
+    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json?v=glass-1"), state.online ? api("/api/config") : Promise.resolve(state.config), staticJson("/data/exercise-cards.json?v=glass-1")
   ]);
   if (cards.status === "fulfilled") state.exerciseCards = cards.value.cards;
   if (catalog.status === "fulfilled") state.catalog = catalog.value.cards;
   if (library.status === "fulfilled") state.exercises = removeRetiredVisuals(library.value.exercises);
   else if (state.online) state.exercises = (await api("/api/exercises").catch(()=>({}))).exercises || [];
   if (config.status === "fulfilled") state.config = config.value;
-  if (state.online && !state.pending.length) await ensureCurrentPlanSchema().catch(console.warn);
+  else if (config.reason?.offline) state.online = false;
+  setExerciseCatalog(state.exercises);
+  if (!state.plan && !state.pending.length && state.exercises.length) await ensureCurrentPlanSchema().catch(console.warn);
   if (state.profile) saveState();
   if (state.profile) $("#avatarText").textContent = (state.profile.name || "И").trim().charAt(0).toUpperCase();
   render();

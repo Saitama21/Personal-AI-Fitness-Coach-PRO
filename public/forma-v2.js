@@ -1,4 +1,6 @@
-import { todayGlass,glassProgress } from "./glass-views.js";
+import { progressSeries } from "./glass-metrics.js?v=glass-2";
+import { workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
+import { todayGlass,glassProgress } from "./glass-views.js?v=glass-2";
 import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=glass-1";
 import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog } from './catalog.js';
 
@@ -108,10 +110,9 @@ export function detailView(s, card, library) {
   +cta(active?.catalogId===card.id?'Продолжить тренировку':'Начать тренировку','catalog-start',conflict?'disabled':'')+'</section>';
 }
 
-export function progressView(s, library, trainingVolume) {
+export function progressView(s, library, trainingVolume, now=new Date()) {
  const periods=[['7','Неделя'],['30','Месяц'],['90','3 месяца'],['365','Год']];
- const since=Date.now()-Number(s.period)*86400000;
- const logs=s.logs.filter(l=>Date.parse(l.createdAt)>=since);
+ const {logs,history}=progressSeries(s,now);
  const sets=new Map(), palette=['#9159e6','#5a7ce2','#ff8a3d','#ffb86b','#b485de','#6ca6ff','#df639a'];
  const durations=logs.reduce((n,l)=>n+Number(l.duration||0),0), volume=logs.reduce((n,l)=>n+(trainingVolume(l)||0),0);
  for(const log of logs){
@@ -126,13 +127,14 @@ export function progressView(s, library, trainingVolume) {
  const shown=distribution.length>6?[...distribution.slice(0,6),['Другие',distribution.slice(6).reduce((n,x)=>n+x[1],0)]]:distribution;
  const sum=shown.reduce((n,x)=>n+x[1],0);let angle=0;
  const stops=shown.map((x,i)=>{const end=angle+x[1]*100/sum;const stop=palette[i]+' '+angle+'% '+end+'%';angle=end;return stop;});
- const last=logs.at(-1)?.metrics?.avgRpe;
- const stats=[['calendar','Тренировок',logs.length],['time','Общее время',minute(durations)],['dumbbell','Объём нагрузки',volume.toLocaleString('ru-RU')+' кг·повт.'],['pulse','Средний RPE (посл.)',last??'—']];
- return '<section class="v2-page">'+header('Прогресс')+'<div class="v2-chips v2-period">'+periods.map(([id,l])=>chip(l,'v2-period',id,s.period)).join('')+'</div>'+glassProgress(s)+'<div class="v2-stat-grid">'
+ const measured=(logs.at(-1)?.entries || []).map(recordedRpe).filter(x=>x!==null);
+ const last=measured.length ? (measured.reduce((sum,value)=>sum+value,0)/measured.length).toLocaleString("ru-RU",{maximumFractionDigits:1}) : null;
+ const stats=[['calendar','Завершено',logs.length],['time','Общее время',minute(durations)],['dumbbell','Объём нагрузки',volume.toLocaleString('ru-RU')+' кг·повт.'],['pulse','Средний RPE (посл.)',last??'—']];
+ return '<section class="v2-page">'+header('Прогресс')+'<div class="v2-chips v2-period">'+periods.map(([id,l])=>chip(l,'v2-period',id,s.period)).join('')+'</div>'+glassProgress(s,now)+'<div class="v2-stat-grid">'
    +stats.map(([i,k,v])=>'<div class="v2-panel v2-stat">'+icon(i)+'<small>'+k+'</small><strong>'+v+'</strong></div>').join('')
    +'</div>'
    +'<article class="v2-panel v2-chart"><h2>Группы мышц</h2>'+(!sum?'<p class="subtle">Распределение появится после записи подходов.</p>':'<div class="v2-donut-row"><div class="v2-donut" style="--slices:'+stops.join(',')+'" aria-hidden="true"></div><ul>'+shown.map(([l,n],i)=>'<li><i style="--slice:'+palette[i]+'"></i><span>'+esc(l)+'</span><b>'+Math.round(100*n/sum)+'%</b></li>').join('')+'</ul></div>')+'</article>'
-   +'<h2 class="v2-section-label">История</h2>'+(!logs.length?'':logs.slice().reverse().map(l=>'<article class="v2-menu-row"><span><b>'+esc(l.title)+'</b><small>'+new Date(l.createdAt).toLocaleDateString('ru-RU')+' · '+minute(l.duration)+(l.pending?' · анализ ожидает сети':'')+'</small></span><span>'+((l.entries||[]).length)+' упр.</span></article>').join(''))+'</section>';
+   +'<h2 class="v2-section-label">История</h2>'+(!history.length?'<p class="subtle">Нет записей за этот период.</p>':history.slice().reverse().map(l=>'<article class="v2-menu-row"><span><b>'+esc(l.title)+'</b><small>'+new Date(l.createdAt).toLocaleDateString('ru-RU')+' · '+minute(l.duration)+' · '+(workoutStatus(l)==='completed'?'Завершена'+(l.pending?' · анализ ожидается':''):'Не завершена')+'</small></span><span>'+((l.entries||[]).filter(e=>e.sets?.some(set=>set.done===true)).length)+' упр.</span></article>').join(''))+'</section>';
 }
 
 export function profileView(s) {

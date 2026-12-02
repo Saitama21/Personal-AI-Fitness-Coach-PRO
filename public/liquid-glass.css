@@ -103,3 +103,59 @@ body {background:var(--lg-rays);background-attachment:fixed}
 .lg-session-end{display:flex;flex-direction:column;align-items:flex-end}
 .lg-session-end button{font-size:11px;min-height:44px;padding:0}
 .lg-bars .lg-zero i {background:var(--track);box-shadow:none}
+
+/* Compact two-line date intervals fit the chart at 320 CSS px. */
+.lg-bars.lg-range-labels span { grid-template-rows: 1fr 26px; }
+.lg-bars.lg-range-labels small, .lg-ticks small { line-height: 12px; }
+/* Mobile review: controls are glass, with a readable selected state. */
+.v2-tabs {
+ padding:4px;gap:4px;border:1px solid var(--lg-glass-border);border-radius:16px;
+ background:var(--surface-muted);
+}
+.v2-tabs .v2-chip {
+ min-height:44px;border:1px solid transparent;border-radius:12px;
+ color:var(--text);background:transparent;padding:4px;box-shadow:none;
+}
+.v2-tabs .v2-chip[aria-pressed=true],
+.phase-node[aria-pressed=true] {
+ color:var(--accent-text);border-color:var(--line-strong);
+ background:var(--surface-strong);
+ background:linear-gradient(145deg,var(--green-soft),var(--surface-strong));
+ box-shadow:inset 0 1px 0 var(--lg-glass-border);
+}
+.phase-node[aria-pressed=true] :is(b,small),.phase-node.done b{color:inherit}
+.phase-node {padding-inline:3px}
+.phase-node small {font-size:10px;overflow-wrap:anywhere}
+.phase-node[aria-current=step] b::after {content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin-inline-start:4px;vertical-align:middle}
+.plan-screen .rotation-badge,.plan-screen .analysis-state {
+ border:1px solid var(--line-strong);color:var(--accent-text);background:var(--surface-strong);
+}
+.phase-node:focus-visible,.schedule-day:focus-visible,.plan-extra summary:focus-visible,.plan-card:focus-visible,.v2-tabs .v2-chip:focus-visible {
+ outline:2px solid var(--accent-text);outline-offset:-2px;
+}
+.plan-card {scroll-margin-top:calc(72px + var(--safe-top))}
+.plan-preview-notice {margin-top:0}
+.exercise-preview-row {align-items:start}
+.exercise-preview {min-height:44px}
+.exercise-preview-art {height:auto;aspect-ratio:3/2;display:grid;align-items:center}
+.exercise-preview b {font-size:11px;min-height:0;overflow:visible;overflow-wrap:anywhere}
+.exercise-preview small {display:block;margin-top:3px;line-height:1.2;font-size:10px;overflow-wrap:anywhere}
+.plan-extra{margin-top:9px}
+.plan-extra summary {min-height:44px;padding:11px;border:1px solid var(--line);border-radius:12px;background:var(--surface-strong);color:var(--accent-text);font-size:13px;cursor:pointer}
+.schedule-day.training {min-height:44px;cursor:pointer}
+.start-inline {min-height:44px}
+.onboarding .brand-mark {
+ background:linear-gradient(145deg,#FFC1DA 2%,#FF8BB4 43%,#F66D96);
+ color:#290C1B;box-shadow:inset 0 1px 0 #FFE0ED88;
+}
+.onboarding .choice-icon {
+ display:grid;place-items:center;color:var(--accent-text);background:var(--surface-strong);
+}
+.onboarding .choice-icon svg{width:19px;height:19px}
+#profileEditForm{display:grid;gap:12px;padding-bottom:8px}
+#profileEditForm fieldset{min-width:0;margin:0;border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+#profileEditForm legend{padding-inline:4px;color:var(--text)}
+.v2-check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px}
+.v2-check-grid label{display:flex;align-items:center;min-height:42px;gap:6px;overflow-wrap:anywhere;font-size:13px}
+.v2-check-grid input{width:16px;height:16px;flex:none;accent-color:var(--accent)}
+.message[role=alert]{border:2px solid var(--line-strong);color:var(--text);font-weight:650}
