@@ -55,7 +55,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я работаю по локальным правилам, без языковой модели. Могу показать адаптацию к инвентарю, объяснить текущую программу и сверить записанную нагрузку." }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.7" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.8" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
