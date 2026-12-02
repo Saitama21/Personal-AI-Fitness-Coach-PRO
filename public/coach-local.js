@@ -1,3 +1,4 @@
+import { formatWorkoutAdvice } from "./engine/recommendation-copy.js";
 import { emergencyCoachReply } from "./coach-safety.js?v=glass-5";
 
 const scripts = {
@@ -9,7 +10,7 @@ const scripts = {
     log: (title, done, total) => `Последняя запись: «${title || "Тренировка"}». Готовых подходов: ${done} из ${total}.`,
     metrics: (completion, rpe) => ` Анализ этой записи: ${completion}% выполнения${rpe == null ? "" : `, средний RPE ${rpe}`}.`,
     pending: " Анализ этой записи ещё не готов.",
-    progress: "Повышай нагрузку только когда все рабочие подходы дошли до верхней границы повторений при стабильной технике и RPE не выше 8. Иначе оставь вес и добавляй повторы постепенно.",
+    progress: "Недостаточно данных, чтобы советовать повышение нагрузки. Для оценки запиши выполненные подходы и фактическое усилие. Для работы на повторения один из ориентиров — RPE не выше 8.",
     recommendation: (name, note) => `По последнему анализу, «${name}»: ${note}`,
     inventory: list => `В профиле указано: ${list}.`,
     limited: n => ` Лимит на одну гантель: ${n} кг.`,
@@ -27,7 +28,7 @@ const scripts = {
     log: (title, done, total) => `Останній запис: «${title || "Тренування"}». Виконано ${done} із ${total} підходів.`,
     metrics: (completion, rpe) => ` Аналіз цього запису: ${completion}% виконання${rpe == null ? "" : `, середній RPE ${rpe}`}.`,
     pending: " Аналіз цього запису ще не готовий.",
-    progress: "Збільшуй навантаження лише коли у всіх робочих підходах досягнуто верхньої межі повторень зі стабільною технікою та RPE не вище 8. Інакше збережи вагу й поступово додавай повторення.",
+    progress: "Недостатньо даних для поради щодо підвищення навантаження. Запиши виконані підходи й фактичне зусилля.",
     recommendation: (name, note) => `За останнім аналізом, «${name}»: ${note}`,
     inventory: list => `У профілі вказано: ${list}.`,
     limited: n => ` Межа на одну гантель: ${n} кг.`,
@@ -45,7 +46,7 @@ const scripts = {
     log: (title, done, total) => `Latest entry: “${title || "Workout"}”. ${done} of ${total} sets completed.`,
     metrics: (completion, rpe) => ` Analysis of this entry: ${completion}% completion${rpe == null ? "" : `, average RPE ${rpe}`}.`,
     pending: " Analysis for this entry is pending.",
-    progress: "Increase the load only after reaching the top of your rep range in every working set with consistent technique and an RPE of 8 or less. Otherwise keep the load and build reps first.",
+    progress: "There is not enough information to suggest an increase. Record completed sets and actual effort first.",
     recommendation: (name, note) => `From your latest analysis, “${name}”: ${note}`,
     inventory: list => `Your profile lists: ${list}.`,
     limited: n => ` Maximum per dumbbell: ${n} kg.`,
@@ -89,10 +90,10 @@ export function localCoachReply(message, context = {}) {
   if (match(/(?<!\p{L})(?:болит|болят|болить|болять|(?:острая|резкая|сильная) боль|(?:гострий|сильний) біль|прострел[а-я]*|онемени[ея]|оніміло|оніміння|головокружени[ея]|кружится голова|запаморочення|паморочиться голова|dizzi(?:ness|er)|dizzy|numbness|hurts?|sharp pain|severe pain)(?!\p{L})/u)) return reply(t.symptom);
   if (match(/мало (?:энергии|сил)|без сил|устал[аи]?|втом[а-яіїє]*|мало енергії|low energy|tired|fatigued/u)) return reply(t.rest);
   if (match(/замен|замін|занят тренаж|тренажер зайнят|нет оборудования|немає обладнання|(?:substitut|replac|alternative)/u)) return reply(t.replace);
-  if (match(/увелич[а-я]* вес|повыс[а-я]* вес|рабоч[а-я]* вес|добав[а-я]* вес|збільш[а-яіїє]* ваг|робоч[а-яіїє]* ваг|increase (?:the |my )?(?:weight|load)|working weight/u)) {
-    const recs = logMatchesAnalysis && Array.isArray(latestAnalysis.recommendations) && lang === "ru" ? latestAnalysis.recommendations : [];
+  if (match(/увелич[а-я]* вес|повыс[а-я]* (?:вес|нагрузку|сопротивление)|увелич[а-я]* (?:нагрузку|сопротивление|время удержания)|рабоч[а-я]* вес|добав[а-я]* вес|збільш[а-яіїє]* ваг|робоч[а-яіїє]* ваг|increase (?:the |my )?(?:weight|load)|working weight/u)) {
+    const recs = logMatchesAnalysis && lang === "ru" ? formatWorkoutAdvice(latestAnalysis, latestLog).recommendations : [];
     const rec = recs.find(r => typeof r.name === "string" && r.name.toLowerCase().replace(/ё/g,"е").length >= 3 && text.includes(r.name.toLowerCase().replace(/ё/g,"е")));
-    return reply(rec?.note ? t.recommendation(rec.name, rec.note) + " " + t.progress : t.progress);
+    return reply(rec?.note ? t.recommendation(rec.name, rec.note) : t.progress);
   }
   if (match(/журнал|результат|прошл[а-я]* тренировк|последн[а-я]* тренировк|останні[а-яіїє]* тренуван|як пройшл|progress|results?|latest (?:session|workout)|workout log|прогресс|прогрес/u)) {
     if (!latestLog) return reply(t.noLog);

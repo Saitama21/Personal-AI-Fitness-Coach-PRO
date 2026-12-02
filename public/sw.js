@@ -1,11 +1,11 @@
-const CACHE = "forma-ai-v2-liquid-glass-5";
+const CACHE = "forma-ai-v2-liquid-glass-6";
 const STAGING = "forma-staging-" + CACHE;
 const IMAGE_CACHE = "forma-offline-images-v1";
 const MANIFEST = "/data/offline-pack.json";
 const SHELL = [
-  "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-5",
-  "/catalog.js", "/coach-safety.js?v=glass-5", "/coach-local.js", "/coach-adaptation.js", "/profile-edit.js",
-  "/engine/plan-engine.js", "/engine/program-rules.js", "/forma-v2.js?v=glass-5",
+  "/", "/index.html", "/styles.css?v=glass-2", "/forma-v2.css?v=glass-2", "/app.js?v=glass-6",
+  "/catalog.js", "/coach-safety.js?v=glass-5", "/coach-local.js?v=glass-6", "/coach-adaptation.js", "/profile-edit.js",
+  "/engine/plan-engine.js", "/engine/program-rules.js", "/engine/recommendation-copy.js", "/forma-v2.js?v=glass-5",
   "/exercise-cards.js?v=glass-5", "/exercise-cards-view.js?v=glass-5", "/data/exercise-cards.json?v=glass-5",
   "/diagnostics.js?v=glass-5", "/workout-state.js?v=glass-2", "/liquid-glass.css?v=glass-5",
   "/glass-metrics.js?v=glass-2", "/glass-views.js?v=glass-2", "/manifest.webmanifest", "/icons/icon-192.png",

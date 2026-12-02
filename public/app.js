@@ -1,5 +1,6 @@
+import { formatWorkoutAdvice, sameRecordedLoad } from "./engine/recommendation-copy.js";
 import { emergencyCoachReply } from "./coach-safety.js?v=glass-5";
-import { localCoachReply } from "./coach-local.js";
+import { localCoachReply } from "./coach-local.js?v=glass-6";
 import { dumbbellRestriction, previewDumbbellAdaptation, previewPlanUpdate, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, dumbbellModes, equipmentNames, inventoryDumbbells, sexNames } from "./profile-edit.js";
 import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, isCompatibleReplacementUnit, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
@@ -54,7 +55,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я работаю по локальным правилам, без языковой модели. Могу показать адаптацию к инвентарю, объяснить текущую программу и сверить записанную нагрузку." }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.5" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.6" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -324,13 +325,11 @@ function lastExercisePerformance(exerciseId) {
   return null;
 }
 
-function lastExerciseRecommendation(exerciseId) {
-  for (let index = state.analyses.length - 1; index >= 0; index -= 1) {
-    if (state.analyses[index].metrics?.completion !== 100) continue;
-    const rec = (state.analyses[index].recommendations || []).find((item) => item.exerciseId === exerciseId);
-    if (rec) return rec;
-  }
-  return null;
+function lastExerciseRecommendation(exercise) {
+  const previous = lastExercisePerformance(exercise.id);
+  if (!previous || !sameRecordedLoad(previous.entry, exercise)) return null;
+  const analysis = state.analyses.findLast(item => item.workoutId === previous.log.id && item.metrics?.completion === 100);
+  return analysis ? formatWorkoutAdvice(analysis, previous.log).recommendations.find(rec => rec.exerciseId === exercise.id) : null;
 }
 
 function performanceSummary(entry) {
@@ -349,7 +348,7 @@ function performanceSummary(entry) {
 
 function workoutInsightMarkup(exercise) {
   const previous = lastExercisePerformance(exercise.id);
-  const recommendation = lastExerciseRecommendation(exercise.id);
+  const recommendation = lastExerciseRecommendation(exercise);
   const currentTarget = `${exercise.setLogs.length}×${exercise.target} · RPE ${exercise.rpeTarget}`;
   const previousDate = previous ? new Date(previous.log.createdAt).toLocaleDateString("ru-RU", { day: "2-digit", month: "short" }) : null;
   return `<div class="workout-insights">
@@ -1232,7 +1231,7 @@ function collectCurrentExercise() {
 
 function openReadinessCheck() {
   collectCurrentExercise();
-  modalRoot.innerHTML = `<div class="modal-backdrop"><section class="bottom-sheet"><div class="sheet-handle"></div><p class="eyebrow">Последний шаг</p><h2>Как ты себя чувствуешь?</h2><p class="subtle">Эти оценки влияют на следующую нагрузку сильнее, чем желание любой ценой добавить вес.</p><div class="form-grid"><div class="field"><label>Сон, 1–10</label><select id="sleepScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===7 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field"><label>Энергия, 1–10</label><select id="energyScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===7 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field full"><label>Настроение, 1–10</label><select id="moodScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===8 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field full"><label>Комментарий</label><input id="workoutNote" placeholder="Например: тяжело дались выпады" /></div></div><button class="primary-button wide" style="margin-top:15px" data-action="submit-readiness">Проанализировать тренировку</button></section></div>`;
+  modalRoot.innerHTML = `<div class="modal-backdrop"><section class="bottom-sheet"><div class="sheet-handle"></div><p class="eyebrow">Последний шаг</p><h2>Как ты себя чувствуешь?</h2><p class="subtle">Эти оценки помогают учесть восстановление при выборе следующей нагрузки.</p><div class="form-grid"><div class="field"><label>Сон, 1–10</label><select id="sleepScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===7 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field"><label>Энергия, 1–10</label><select id="energyScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===7 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field full"><label>Настроение, 1–10</label><select id="moodScore">${[1,2,3,4,5,6,7,8,9,10].map(v => `<option ${v===8 ? "selected" : ""}>${v}</option>`).join("")}</select></div><div class="field full"><label>Комментарий</label><input id="workoutNote" placeholder="Например: тяжело дались выпады" /></div></div><button class="primary-button wide" style="margin-top:15px" data-action="submit-readiness">Проанализировать тренировку</button></section></div>`;
 }
 
 function applyProgressionToPlan(analysis, plan) {
@@ -1347,10 +1346,11 @@ async function synchronizePending(interactive = false, showId = null) {
       $("#networkStatus").innerHTML = banner();
       if (state.screen === "progress") render();
       if (id === showId && state.screen === "progress") {
-        profileSheet("Анализ завершён", '<h3>'+escapeHtml(analysis.headline)+'</h3><p>'+escapeHtml(analysis.summary)+'</p>'
+        const advice = formatWorkoutAdvice(analysis, log);
+        profileSheet("Анализ завершён", '<h3>'+escapeHtml(advice.headline)+'</h3><p>'+escapeHtml(advice.summary)+'</p>'
           + (beforeCycle!==state.plan?.cycleNumber ? '<p>Создан новый 8-недельный цикл.</p>' : '')
           + '<div class="analysis-metrics"><div><b>'+analysis.metrics.completion+'%</b><small>выполнено</small></div><div><b>'+(analysis.metrics.avgRpe ?? '—')+'</b><small>средний RPE</small></div><div><b>'+analysis.metrics.readiness+'%</b><small>готовность</small></div></div>'
-          + '<h3>Что делать дальше</h3><ul class="v2-muscles">'+analysis.recommendations.map(rec=>'<li><b>'+escapeHtml(rec.name)+'</b> · '+escapeHtml(rec.action)+(rec.nextWeight ? ' · '+rec.nextWeight+' '+escapeHtml(rec.unit) : '')+'<p>'+escapeHtml(rec.note)+'</p></li>').join('')+'</ul><p class="safety-note">'+escapeHtml(analysis.safety)+'</p>');
+          + '<h3>Что делать дальше</h3><ul class="v2-muscles">'+advice.recommendations.map(rec=>'<li><b>'+escapeHtml(rec.name)+'</b> · '+escapeHtml(rec.action)+(rec.displayLoad ? ' · '+escapeHtml(rec.displayLoad) : '')+'<p>'+escapeHtml(rec.note)+'</p></li>').join('')+'</ul><p class="safety-note">'+escapeHtml(analysis.safety)+'</p>');
       }
     }
     if (interactive) toast("Анализ журнала обновлён");
@@ -1882,7 +1882,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-5")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-6")return;
     document.documentElement.dataset.formaPhotoWorker=data.cache;
   };
   active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);

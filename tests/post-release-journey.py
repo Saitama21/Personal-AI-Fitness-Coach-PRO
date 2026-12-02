@@ -10,6 +10,7 @@ PATH = os.getenv("CHROMIUM_PATH")
 WIDTH = int(os.getenv("FORMA_WIDTH", "393"))
 EXPECTED_CACHE = os.getenv("FORMA_EXPECTED_CACHE", "forma-ai-v2-liquid-glass-4")
 STATE = "forma-ai-state"
+VERIFY_RECOMMENDATION_COPY = os.getenv("FORMA_VERIFY_RECOMMENDATION_COPY") == "1"
 FLOOR_ONLY = os.getenv("FORMA_FLOOR_ONLY") == "1"
 
 
@@ -143,6 +144,16 @@ with sync_playwright() as p:
     action(page, "confirm-finish-workout").tap()
     action(page, "submit-readiness").tap()
     expect(page.locator(".bottom-sheet")).to_contain_text("Анализ завершён")
+    if VERIFY_RECOMMENDATION_COPY and FLOOR_ONLY:
+        sheet = page.locator(".bottom-sheet")
+        expect(sheet).to_contain_text("Закрепить текущий уровень")
+        expect(sheet).to_contain_text("Сохрани текущий вариант упражнения. Выполняй повторения плавно, с устойчивой техникой.")
+        assert not any(term in sheet.inner_text().lower() for term in ("оставить вес", "сохрани вес", "рабочий вес", "добавить вес", "повысь вес", "снизь вес", "вес не форсируем", "вес остаётся"))
+        assert sheet.locator("li p").evaluate_all("""nodes => nodes.every(node => {
+            const css = getComputedStyle(node);
+            return node.clientHeight >= node.scrollHeight && node.clientWidth >= node.scrollWidth &&
+                css.textOverflow !== 'ellipsis' && css.webkitLineClamp === 'none';
+        })""")
     completed = state(page)
     assert completed["activeSession"] is None and completed["logs"][-1]["status"] == "completed"
     if FLOOR_ONLY:
