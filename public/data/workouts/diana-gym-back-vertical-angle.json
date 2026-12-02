@@ -30,6 +30,13 @@
     "height": 800,
     "fit": "contain"
   },
+  "displayCover": {
+    "src": "/assets/workouts/diana-gym-back-vertical-angle-two-pulls.webp",
+    "alt": "Диана: слева верхняя тяга нейтральным хватом, справа тяга блока прямыми руками.",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
   "exercises": [
     {
       "exerciseId": "neutral_pulldown",

@@ -3,7 +3,7 @@ import { prescriptionLabel } from "./prescription-label.js";
 import { progressSeries } from "./glass-metrics.js?v=glass-9";
 import { workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import { todayGlass,glassProgress } from "./glass-views.js?v=glass-9";
-import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=glass-5";
+import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=glass-10";
 import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout } from './catalog.js';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).

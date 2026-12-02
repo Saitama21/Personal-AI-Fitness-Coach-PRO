@@ -70,8 +70,10 @@ export function resolveExercisePhoto(cards, workouts, id, trainerId = null, pref
 export function resolveWorkoutPhoto(cards, workouts, workout) {
  if(!workout)return null;
  if(workout.visualReview)return resolveExercisePhoto(cards,workouts,workout.cover?.exerciseId,workout.trainerId);
- return workout.cover?.src && /^\/assets\/workout(?:s|-pilots)\/[a-z0-9-]+\.webp$/.test(workout.cover.src)
-  ? {...workout.cover,trainerId:workout.trainerId}:null;
+ // Display-only artwork must never replace an exercise technique photo.
+ const cover = workout.displayCover ?? workout.cover;
+ return cover?.src && /^\/assets\/workout(?:s|-pilots)\/[a-z0-9-]+\.webp$/.test(cover.src)
+  ? {...cover,trainerId:workout.trainerId}:null;
 }
 
 export function removeRetiredVisuals(value) {
