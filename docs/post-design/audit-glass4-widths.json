@@ -1,0 +1,691 @@
+{
+  "320": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 19,
+        "warnings": 1,
+        "failed": 1
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 3,
+        "failed": 12
+      },
+      "visuals": {
+        "total": 135,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "findings": [
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(4)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(5)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(6)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(7)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(8)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "a11y.touch_target.small",
+        "severity": "warn",
+        "message": "Интерактивная область меньше рекомендуемых 44×44 CSS px.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.schedule-grid:nth-of-type(7) > button.schedule-day:nth-of-type(1)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "a11y.touch_target.small",
+        "severity": "warn",
+        "message": "Интерактивная область меньше рекомендуемых 44×44 CSS px.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.schedule-grid:nth-of-type(7) > button.schedule-day:nth-of-type(2)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "a11y.touch_target.small",
+        "severity": "warn",
+        "message": "Интерактивная область меньше рекомендуемых 44×44 CSS px.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.schedule-grid:nth-of-type(7) > button.schedule-day:nth-of-type(3)"
+      },
+      {
+        "screen": "screen:coach",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.chat > div.quick-prompts:nth-of-type(2) > button.prompt-chip:nth-of-type(2)"
+      },
+      {
+        "screen": "screen:coach",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.chat > div.quick-prompts:nth-of-type(2) > button.prompt-chip:nth-of-type(3)"
+      },
+      {
+        "screen": "technique:leg_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_squeeze_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_row",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:glute_bridge",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dead_bug",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      }
+    ],
+    "tests": [
+      {
+        "id": "visual.relative_sharpness",
+        "status": "warn",
+        "message": "Есть assets с резко меньшей детализацией относительно медианы библиотеки.",
+        "details": {
+          "medianSharpness": 882.9,
+          "outliers": [
+            {
+              "exerciseId": "standing_chest_stretch",
+              "sharpnessScore": 259.9,
+              "sharpnessVsMedian": 0.294
+            }
+          ]
+        }
+      },
+      {
+        "id": "layout.no_structural_failures",
+        "status": "fail",
+        "message": "Найдены структурные layout failures.",
+        "details": {
+          "failedCount": 12,
+          "warningCount": 3,
+          "failedByType": {
+            "layout.element.horizontal_escape": 7,
+            "layout.exercise_art_ratio_mismatch": 5
+          },
+          "warningsByType": {
+            "a11y.touch_target.small": 3
+          }
+        }
+      }
+    ]
+  },
+  "375": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 19,
+        "warnings": 1,
+        "failed": 1
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 11
+      },
+      "visuals": {
+        "total": 135,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "findings": [
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(4)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(5)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(6)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(7)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(8)"
+      },
+      {
+        "screen": "screen:coach",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.chat > div.quick-prompts:nth-of-type(2) > button.prompt-chip:nth-of-type(3)"
+      },
+      {
+        "screen": "technique:leg_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_squeeze_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_row",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:glute_bridge",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dead_bug",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      }
+    ],
+    "tests": [
+      {
+        "id": "visual.relative_sharpness",
+        "status": "warn",
+        "message": "Есть assets с резко меньшей детализацией относительно медианы библиотеки.",
+        "details": {
+          "medianSharpness": 882.9,
+          "outliers": [
+            {
+              "exerciseId": "standing_chest_stretch",
+              "sharpnessScore": 259.9,
+              "sharpnessVsMedian": 0.294
+            }
+          ]
+        }
+      },
+      {
+        "id": "layout.no_structural_failures",
+        "status": "fail",
+        "message": "Найдены структурные layout failures.",
+        "details": {
+          "failedCount": 11,
+          "warningCount": 0,
+          "failedByType": {
+            "layout.element.horizontal_escape": 6,
+            "layout.exercise_art_ratio_mismatch": 5
+          },
+          "warningsByType": {}
+        }
+      }
+    ]
+  },
+  "390": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 19,
+        "warnings": 1,
+        "failed": 1
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 10
+      },
+      "visuals": {
+        "total": 135,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "findings": [
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(5)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(6)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(7)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(8)"
+      },
+      {
+        "screen": "screen:coach",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.chat > div.quick-prompts:nth-of-type(2) > button.prompt-chip:nth-of-type(3)"
+      },
+      {
+        "screen": "technique:leg_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_squeeze_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_row",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:glute_bridge",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dead_bug",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      }
+    ],
+    "tests": [
+      {
+        "id": "visual.relative_sharpness",
+        "status": "warn",
+        "message": "Есть assets с резко меньшей детализацией относительно медианы библиотеки.",
+        "details": {
+          "medianSharpness": 882.9,
+          "outliers": [
+            {
+              "exerciseId": "standing_chest_stretch",
+              "sharpnessScore": 259.9,
+              "sharpnessVsMedian": 0.294
+            }
+          ]
+        }
+      },
+      {
+        "id": "layout.no_structural_failures",
+        "status": "fail",
+        "message": "Найдены структурные layout failures.",
+        "details": {
+          "failedCount": 10,
+          "warningCount": 0,
+          "failedByType": {
+            "layout.element.horizontal_escape": 5,
+            "layout.exercise_art_ratio_mismatch": 5
+          },
+          "warningsByType": {}
+        }
+      }
+    ]
+  },
+  "393": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 19,
+        "warnings": 1,
+        "failed": 1
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 10
+      },
+      "visuals": {
+        "total": 135,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "findings": [
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(5)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(6)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(7)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(8)"
+      },
+      {
+        "screen": "screen:coach",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.chat > div.quick-prompts:nth-of-type(2) > button.prompt-chip:nth-of-type(3)"
+      },
+      {
+        "screen": "technique:leg_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_squeeze_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_row",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:glute_bridge",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dead_bug",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      }
+    ],
+    "tests": [
+      {
+        "id": "visual.relative_sharpness",
+        "status": "warn",
+        "message": "Есть assets с резко меньшей детализацией относительно медианы библиотеки.",
+        "details": {
+          "medianSharpness": 882.9,
+          "outliers": [
+            {
+              "exerciseId": "standing_chest_stretch",
+              "sharpnessScore": 259.9,
+              "sharpnessVsMedian": 0.294
+            }
+          ]
+        }
+      },
+      {
+        "id": "layout.no_structural_failures",
+        "status": "fail",
+        "message": "Найдены структурные layout failures.",
+        "details": {
+          "failedCount": 10,
+          "warningCount": 0,
+          "failedByType": {
+            "layout.element.horizontal_escape": 5,
+            "layout.exercise_art_ratio_mismatch": 5
+          },
+          "warningsByType": {}
+        }
+      }
+    ]
+  },
+  "430": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 19,
+        "warnings": 1,
+        "failed": 1
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 10
+      },
+      "visuals": {
+        "total": 135,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "findings": [
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(5)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(6)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(7)"
+      },
+      {
+        "screen": "screen:plan",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.plan-screen > div.phase-strip:nth-of-type(4) > button.phase-node:nth-of-type(8)"
+      },
+      {
+        "screen": "screen:coach",
+        "id": "layout.element.horizontal_escape",
+        "severity": "fail",
+        "message": "Элемент выходит за горизонтальные границы viewport.",
+        "selector": "div.app-shell:nth-of-type(1) > main.screen-root > section.chat > div.quick-prompts:nth-of-type(2) > button.prompt-chip:nth-of-type(3)"
+      },
+      {
+        "screen": "technique:leg_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_squeeze_press",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dumbbell_row",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:glute_bridge",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      },
+      {
+        "screen": "technique:dead_bug",
+        "id": "layout.exercise_art_ratio_mismatch",
+        "severity": "fail",
+        "message": "Большой visual упражнения нарушает единый контракт 3:2.",
+        "selector": "div:nth-of-type(2) > div.modal-backdrop > section.bottom-sheet > figure"
+      }
+    ],
+    "tests": [
+      {
+        "id": "visual.relative_sharpness",
+        "status": "warn",
+        "message": "Есть assets с резко меньшей детализацией относительно медианы библиотеки.",
+        "details": {
+          "medianSharpness": 882.9,
+          "outliers": [
+            {
+              "exerciseId": "standing_chest_stretch",
+              "sharpnessScore": 259.9,
+              "sharpnessVsMedian": 0.294
+            }
+          ]
+        }
+      },
+      {
+        "id": "layout.no_structural_failures",
+        "status": "fail",
+        "message": "Найдены структурные layout failures.",
+        "details": {
+          "failedCount": 10,
+          "warningCount": 0,
+          "failedByType": {
+            "layout.element.horizontal_escape": 5,
+            "layout.exercise_art_ratio_mismatch": 5
+          },
+          "warningsByType": {}
+        }
+      }
+    ]
+  }
+}

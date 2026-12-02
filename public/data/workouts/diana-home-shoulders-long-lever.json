@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-shoulders-long-lever",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Дельты дома: контроль длинного рычага",
+  "description": "Жим Арнольда, подъёмы перед собой и разведения в наклоне.",
+  "difficulty": "intermediate",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench"
+  ],
+  "muscleGroups": [
+    "Передние дельты",
+    "Задние дельты",
+    "Верх спины"
+  ],
+  "safety": [
+    "Не добавляй амплитуду ценой прогиба спины. На подъёмах используй плавный темп.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-shoulders-long-lever.webp",
+    "alt": "Диана поднимает две лёгкие гантели перед собой",
+    "exerciseId": "front_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "arnold_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "front_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

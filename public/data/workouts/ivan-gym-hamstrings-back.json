@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-hamstrings-back",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Задняя цепь: тяга и гиперэкстензия",
+  "description": "Румынская тяга со штангой, сгибание ног сидя и гиперэкстензия.",
+  "difficulty": "intermediate",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "seated_leg_curl_machine",
+    "back_extension_bench"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Разгибатели спины"
+  ],
+  "safety": [
+    "Отводи таз назад; останови опускание, пока сохраняешь нейтральную спину. В гиперэкстензии не прогибайся выше прямой линии.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-hamstrings-back.webp",
+    "alt": "Иван выполняет румынскую тягу со штангой",
+    "exerciseId": "romanian_deadlift",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "back_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "diana-gym-hams-lat-energy",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Задняя цепь и спина в одной тренировке",
+  "description": "Румынская тяга, сгибание ног, тяга нейтральным хватом и жим Палофа.",
+  "difficulty": "intermediate",
+  "durationMinutes": 43,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "seated_leg_curl_machine",
+    "lat_pulldown_machine",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Широчайшие",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "При наклоне двигай таз назад, не превращая движение в присед. Сохраняй спокойное дыхание.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-hams-lat-energy.webp",
+    "alt": "Диана выполняет румынскую тягу двумя гантелями",
+    "exerciseId": "romanian_deadlift",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "pallof_press",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

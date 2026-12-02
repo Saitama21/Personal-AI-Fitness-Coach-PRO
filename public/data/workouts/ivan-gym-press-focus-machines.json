@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-press-focus-machines",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Жим от груди: тренажёр и гантели",
+  "description": "Жим от груди в тренажёре, жим на наклонной скамье и сведение на блоках.",
+  "difficulty": "intermediate",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "chest_press_machine",
+    "incline_bench",
+    "dumbbells",
+    "dual_cable_station"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "В жиме не уводи локти за комфортную амплитуду. На сведении слегка согни локти.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-press-focus-machines.webp",
+    "alt": "Иван выполняет наклонный жим с двумя гантелями",
+    "exerciseId": "incline_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "cable_fly",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

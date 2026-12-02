@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-lats-postural-balanced",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Спина: вертикальная тяга и нижняя трапеция",
+  "description": "Тяга сверху, тяга с опорой грудью и подъём рук Y.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "dumbbells",
+    "incline_bench"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Нижняя трапеция"
+  ],
+  "safety": [
+    "Не тяни рукоять за голову; в подъёмах Y не приподнимай плечи к ушам.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-lats-postural-balanced.webp",
+    "alt": "Диана тянет прямую рукоять к верхней части груди",
+    "exerciseId": "lat_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "lat_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "chest_supported_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_y_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

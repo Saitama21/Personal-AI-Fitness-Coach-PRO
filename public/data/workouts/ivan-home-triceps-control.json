@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-triceps-control",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Трицепс дома: три варианта нагрузки",
+  "description": "Узкие отжимания, разгибание над головой и разгибание руки в наклоне.",
+  "difficulty": "intermediate",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Трицепс",
+    "Грудные",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Не раскрывай рёбра и не смещай локти рывком. Снижай вес, если кисти нестабильны.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-triceps-control.webp",
+    "alt": "Иван удерживает одну гантель двумя руками над головой",
+    "exerciseId": "overhead_triceps_extension",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "close_grip_pushup",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-back-neutral-posture",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина: нейтральный хват и лопатки",
+  "description": "Тяга блока нейтральным хватом, тяга с упором и обратные разведения.",
+  "difficulty": "intermediate",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "lat_pulldown_machine",
+    "chest_supported_row_machine",
+    "reverse_pec_deck_machine"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Тяни локти вниз и не откидывайся назад. Положение плеч должно оставаться симметричным.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-back-neutral-posture.webp",
+    "alt": "Иван выполняет тягу рукояти с нейтральным хватом",
+    "exerciseId": "neutral_pulldown",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "machine_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

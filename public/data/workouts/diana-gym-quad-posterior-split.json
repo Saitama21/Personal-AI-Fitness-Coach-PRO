@@ -1,0 +1,66 @@
+{
+  "id": "diana-gym-quad-posterior-split",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги: платформа и односторонний акцент",
+  "description": "Жим ногами, обратный выпад, шаг на платформу и отведение ноги.",
+  "difficulty": "intermediate",
+  "durationMinutes": 40,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "dumbbells",
+    "step_platform",
+    "hip_abduction_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные"
+  ],
+  "safety": [
+    "Полностью ставь стопу на платформу. В жиме держи таз на опоре.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-quad-posterior-split.webp",
+    "alt": "Диана выполняет подъём на низкую платформу",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "leg_abduction",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

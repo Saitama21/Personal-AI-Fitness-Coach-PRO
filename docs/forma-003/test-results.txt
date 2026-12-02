@@ -1,0 +1,28 @@
+
+> forma-ai-mobile@2.0.0-preview.1 check
+> node scripts/catalog-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js
+
+PASS 200 IDs, 200 unique original WebP hashes, record hashes, exercise links; #119 flagged
+✔ 200 catalog records and approved review marker (8.808331ms)
+✔ applies facets independently and combines with normalized search (17.548345ms)
+✔ converts all workout prescriptions without losing repetitions, time, rest or side (4.685049ms)
+✔ generates a mobile-ready weekly plan (14.07739ms)
+✔ progresses load after an easy complete workout (0.97778ms)
+✔ reduces load when pain is reported (0.434309ms)
+✔ does not increase load without evidence of top-range reps (0.236899ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 140.819129
+PASS Safari-independent dock contract protected
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 320 740 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 430 932 dark
+PASS all 200 cached offline and #119 loads; offline log queues and syncs once; online plan progresses; fresh onboarding, no JS page errors

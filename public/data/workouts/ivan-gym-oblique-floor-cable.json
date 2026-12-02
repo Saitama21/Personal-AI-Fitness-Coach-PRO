@@ -1,0 +1,58 @@
+{
+  "id": "ivan-gym-oblique-floor-cable",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Боковая устойчивость: блок и переноска",
+  "description": "Жим Палофа, боковая планка и переноска гантели.",
+  "difficulty": "advanced",
+  "durationMinutes": 28,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Косые мышцы живота",
+    "Мышцы кора",
+    "Предплечья"
+  ],
+  "safety": [
+    "Держи рёбра над тазом и плечи ровно; снизь вес, если блок разворачивает корпус.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-oblique-floor-cable.webp",
+    "alt": "Иван выталкивает рукоять вперёд, удерживая трос сбоку",
+    "exerciseId": "pallof_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "pallof_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 40,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-hip-hinge-hipthrust",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ягодицы: тяга и хип-траст",
+  "description": "Хип-траст, румынская тяга с гантелями и гиперэкстензия без рывка.",
+  "difficulty": "advanced",
+  "durationMinutes": 42,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "bench",
+    "back_extension_bench"
+  ],
+  "muscleGroups": [
+    "Ягодичные",
+    "Задняя поверхность бедра",
+    "Разгибатели спины"
+  ],
+  "safety": [
+    "Не прогибай поясницу в верхней точке; в тяге останови опускание до округления спины.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-hip-hinge-hipthrust.webp",
+    "alt": "Диана опускает гантели близко к ногам в румынской тяге",
+    "exerciseId": "romanian_deadlift",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hip_thrust",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "back_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

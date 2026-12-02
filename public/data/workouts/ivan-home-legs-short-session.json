@@ -1,0 +1,56 @@
+{
+  "id": "ivan-home-legs-short-session",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Короткий комплекс ног без тренажёров",
+  "description": "Присед, обратные выпады и подъёмы на носки стоя.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Не спеши при смене ног, сначала освой движение без нагрузки. Сохраняй пятки на полу в приседе.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-legs-short-session.webp",
+    "alt": "Иван выполняет приседание без веса",
+    "exerciseId": "bodyweight_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bodyweight_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

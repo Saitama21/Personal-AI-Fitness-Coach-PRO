@@ -1,0 +1,56 @@
+{
+  "id": "diana-gym-abdominal-control",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Контроль корпуса с блоком и на коврике",
+  "description": "Жим Палофа, обратные скручивания и короткие удержания полого корпуса.",
+  "difficulty": "intermediate",
+  "durationMinutes": 27,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "В скручиваниях поднимай таз без маха ногами. В жиме Палофа не позволяй блоку поворачивать корпус.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-abdominal-control.webp",
+    "alt": "Диана удерживает рукоять блока перед грудью в жиме Палофа",
+    "exerciseId": "pallof_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "pallof_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "reverse_crunch",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hollow_hold",
+      "sets": 2,
+      "holdSecondsMin": 15,
+      "holdSecondsMax": 25,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "bodyweight": {
+    "reverse_lunge": {
+      "phase": "bottom",
+      "alt": "Диана опустилась после шага назад, передняя стопа полностью на полу, заднее колено немного выше пола, руки пустые.",
+      "full": {
+        "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-bottom-full.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 69846,
+        "sha256": "276ba1ca6c4431effba490d867ca7d0052a1db153d949f1f2f626ef1bfeb2e44"
+      },
+      "thumb": {
+        "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-bottom-thumb.webp",
+        "width": 360,
+        "height": 240,
+        "bytes": 3982,
+        "sha256": "6fd9e6baa72fa769cfd0ee795368e0c0afca476cb11fc0a047093a187bb3bcd0"
+      },
+      "trainerId": "diana",
+      "review": {
+        "status": "pass",
+        "date": "2026-12-02",
+        "note": "Фазы отличаются шагом назад от параллельной опоры; нижняя позиция сохраняет полную переднюю стопу, опору носком сзади и пустые руки."
+      },
+      "sources": [
+        "https://www.acefitness.org/resources/everyone/blog/6971/5-lunge-variations-for-leaner-legs/"
+      ],
+      "additionalPhotos": [
+        {
+          "phase": "start",
+          "alt": "Диана стоит прямо, стопы рядом на полу и кисти свободны перед шагом назад.",
+          "full": {
+            "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-start-full.webp",
+            "width": 1200,
+            "height": 800,
+            "bytes": 59090,
+            "sha256": "4606ccc4ce724b6b1ecaeb445aab224e62bac104472ca53f6c41a8990254b89f"
+          },
+          "thumb": {
+            "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-start-thumb.webp",
+            "width": 360,
+            "height": 240,
+            "bytes": 2954,
+            "sha256": "afff19120a39bae29e6d5a859d56daa99508ade06ec23b1ab502bfad0f0663c6"
+          }
+        }
+      ]
+    },
+    "split_squat": {
+      "phase": "bottom",
+      "alt": "Диана опускает таз в той же разножке, сгибая обе ноги, передняя пятка в опоре, ладони на поясе.",
+      "full": {
+        "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-bottom-full.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 65418,
+        "sha256": "63cb3efbf17c48a6cec07b53e7f6619f11b3d71b2c8832c7563e87fa67007d44"
+      },
+      "thumb": {
+        "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-bottom-thumb.webp",
+        "width": 360,
+        "height": 240,
+        "bytes": 4080,
+        "sha256": "4eaef63f007add5de8a686e6359d1d0377378dfff796552808c0d76c362c76b5"
+      },
+      "trainerId": "diana",
+      "review": {
+        "status": "pass",
+        "date": "2026-12-02",
+        "note": "Обе фазы сохраняют неподвижную разножку, с видимой опорной стопой, согнутым задним коленом внизу и пустыми руками."
+      },
+      "sources": [
+        "https://www.nasm.org/resource-center/blog/squat-alternatives"
+      ],
+      "additionalPhotos": [
+        {
+          "phase": "start",
+          "alt": "Диана стоит в разножке: передняя стопа полностью на полу, задняя на носке, руки на поясе.",
+          "full": {
+            "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-start-full.webp",
+            "width": 1200,
+            "height": 800,
+            "bytes": 58678,
+            "sha256": "43dbcab9d45beac9605ae2ee87181e9724f63b3e6a93040f74d1f5f15a0437ef"
+          },
+          "thumb": {
+            "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-start-thumb.webp",
+            "width": 360,
+            "height": 240,
+            "bytes": 3352,
+            "sha256": "6a70ab825ab4425947dd215c4a56c02b1076f3f7c489cf9e85d2353c8ac129d2"
+          }
+        }
+      ]
+    }
+  }
+}

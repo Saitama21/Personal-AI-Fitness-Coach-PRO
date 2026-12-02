@@ -1,0 +1,69 @@
+{
+  "id": "diana-gym-full-body-unilateral",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Всё тело: гантели и односторонняя тяга",
+  "description": "Шаги на платформу, жим гантелей, односторонняя тяга блока и переноска.",
+  "difficulty": "intermediate",
+  "durationMinutes": 40,
+  "warmupMinutes": 5,
+  "equipment": [
+    "step_platform",
+    "dumbbells",
+    "flat_bench",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "В переноске держи плечи ровно. Для платформы подбери высоту, на которой не приходится отталкиваться второй ногой.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-full-body-unilateral.webp",
+    "alt": "Диана шагает с одной гантелью",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "dumbbell_bench_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "single_arm_cable_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

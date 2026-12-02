@@ -1,0 +1,56 @@
+{
+  "id": "diana-home-core-stability",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Устойчивость корпуса на коврике",
+  "description": "Диагональная стабилизация, касания пяток и короткие удержания планки.",
+  "difficulty": "beginner",
+  "durationMinutes": 22,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Разгибатели спины"
+  ],
+  "safety": [
+    "Сохраняй таз ровным; если поясница прогибается, укороти амплитуду или подход. Не задерживай дыхание.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-core-stability.webp",
+    "alt": "Диана выполняет разноимённое вытяжение на четвереньках",
+    "exerciseId": "bird_dog",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "bird_dog",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "heel_taps",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

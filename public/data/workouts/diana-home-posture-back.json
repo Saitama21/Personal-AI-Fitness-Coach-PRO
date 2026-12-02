@@ -1,0 +1,59 @@
+{
+  "id": "diana-home-posture-back",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Верх спины: тяга и работа лопаток",
+  "description": "Тяга гантели, разведение ленты и подъёмы W лёжа.",
+  "difficulty": "beginner",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "bench",
+    "band",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Задние дельты"
+  ],
+  "safety": [
+    "Выставь ладонь и колено устойчиво. Поднимай гантель к боку, не разворачивая таз.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-posture-back.webp",
+    "alt": "Диана выполняет тягу гантели одной рукой с опорой",
+    "exerciseId": "dumbbell_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "prone_w_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

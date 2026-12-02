@@ -1,0 +1,67 @@
+{
+  "id": "ivan-gym-squat-alternative",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги в зале без штанги на плечах",
+  "description": "Гоблет-присед, жим ногами, сгибание ног и работа на икры.",
+  "difficulty": "intermediate",
+  "durationMinutes": 36,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "leg_press_machine",
+    "seated_leg_curl_machine"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра",
+    "Икроножные"
+  ],
+  "safety": [
+    "В жиме ногами сохраняй опору таза на спинке и не выпрямляй колени рывком.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-squat-alternative.webp",
+    "alt": "Иван приседает с одной гантелью, удерживая её у груди",
+    "exerciseId": "goblet_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "leg_press",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

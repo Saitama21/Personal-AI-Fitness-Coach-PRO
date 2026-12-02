@@ -1,0 +1,68 @@
+{
+  "id": "diana-home-full-body-strength-core",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Силовое всё тело дома: ноги, жим и баланс",
+  "description": "Гоблет-присед, жим с пола, тяга одной рукой и односторонняя переноска.",
+  "difficulty": "advanced",
+  "durationMinutes": 41,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Косые мышцы живота"
+  ],
+  "safety": [
+    "При переноске держи плечи ровно. Не ускоряй движение ценой устойчивости.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-full-body-strength-core.webp",
+    "alt": "Диана переносит одну гантель, не наклоняя корпус",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 100
+    },
+    {
+      "exerciseId": "floor_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 100
+    },
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 85
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 40,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

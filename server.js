@@ -2,7 +2,7 @@ import http from "node:http";
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { generatePlan, analyzeWorkout, findExerciseAlternatives } from "./src/plan-engine.js";
+import { validatePlanProfile, generatePlan, analyzeWorkout, findExerciseAlternatives } from "./src/plan-engine.js";
 import { coachReply } from "./src/ai.js";
 import { exerciseList } from "./src/exercises.js";
 
@@ -22,6 +22,7 @@ const mimeTypes = {
   ".svg": "image/svg+xml",
   ".png": "image/png",
   ".webp": "image/webp",
+  ".avif": "image/avif",
   ".ico": "image/x-icon"
 };
 
@@ -87,15 +88,6 @@ async function readJson(req) {
   }
 }
 
-function validateProfile(profile = {}) {
-  const errors = [];
-  if (!Number(profile.age) || profile.age < 14 || profile.age > 90) errors.push("Возраст должен быть от 14 до 90 лет.");
-  if (!Number(profile.height) || profile.height < 120 || profile.height > 230) errors.push("Рост должен быть от 120 до 230 см.");
-  if (!Number(profile.weight) || profile.weight < 30 || profile.weight > 300) errors.push("Вес должен быть от 30 до 300 кг.");
-  if (!profile.goal) errors.push("Выберите цель.");
-  return errors;
-}
-
 function validateWorkoutAnalysis(payload = {}) {
   const errors = [];
   if (!Array.isArray(payload.entries) || payload.entries.length === 0) {
@@ -117,7 +109,7 @@ async function handleApi(req, res, url) {
   if (req.method === "GET" && url.pathname === "/api/config") {
     return sendJson(res, 200, {
       appName: process.env.APP_NAME || "FORMA AI",
-      version: "0.4.4",
+      version: "2.0.0-glass.7",
       aiEnabled: Boolean(process.env.OPENAI_API_KEY),
       aiModel: process.env.OPENAI_MODEL || "gpt-5-mini",
       mode: process.env.OPENAI_API_KEY ? "hybrid" : "local"
@@ -130,7 +122,7 @@ async function handleApi(req, res, url) {
 
   if (req.method === "POST" && url.pathname === "/api/plan/generate") {
     const body = await readJson(req);
-    const errors = validateProfile(body.profile);
+    const errors = validatePlanProfile(body.profile);
     if (errors.length) return sendJson(res, 422, { error: "profile_invalid", details: errors });
     return sendJson(res, 200, { plan: generatePlan(body.profile, { cycleNumber: body.cycleNumber }) });
   }
@@ -170,6 +162,7 @@ async function handleApi(req, res, url) {
 
 async function serveStatic(req, res, url) {
   let pathname = decodeURIComponent(url.pathname);
+  if (/^\/assets\/exercises(?:\/|$)/i.test(pathname)) return sendJson(res, 410, { error: "retired_asset" });
   if (pathname === "/") pathname = "/index.html";
   const requested = path.normalize(path.join(publicDir, pathname));
   if (!requested.startsWith(publicDir)) return sendJson(res, 403, { error: "forbidden" });
@@ -180,7 +173,7 @@ async function serveStatic(req, res, url) {
     if (fileStat.isDirectory()) filePath = path.join(filePath, "index.html");
     const content = await readFile(filePath);
     const ext = path.extname(filePath).toLowerCase();
-    const cache = [".png", ".webp", ".svg"].includes(ext)
+    const cache = [".png", ".webp", ".avif", ".svg"].includes(ext)
       ? "public, max-age=86400"
       : "no-cache";
     res.writeHead(200, {
@@ -216,7 +209,7 @@ const server = http.createServer(async (req, res) => {
   if (req.method === "GET" && url.pathname === "/health") {
     return sendJson(res, 200, {
       status: "healthy",
-      version: "0.4.4",
+      version: "2.0.0-glass.7",
       uptime: Math.round(process.uptime()),
       timestamp: new Date().toISOString()
     });

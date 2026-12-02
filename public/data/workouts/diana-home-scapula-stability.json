@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-scapula-stability",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Лопатки и задние дельты дома",
+  "description": "Разведение ленты, W-подъём и разведение гантелей в наклоне.",
+  "difficulty": "beginner",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "band",
+    "mat",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Задние дельты",
+    "Ромбовидные",
+    "Средняя трапеция"
+  ],
+  "safety": [
+    "Проверь ленту на трещины, не направляй её к лицу; держи плечи опущенными.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-scapula-stability.webp",
+    "alt": "Диана разводит эластичную ленту на уровне груди",
+    "exerciseId": "band_pull_apart",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "prone_w_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

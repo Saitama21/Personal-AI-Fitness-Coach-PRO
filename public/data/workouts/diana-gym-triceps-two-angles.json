@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-triceps-two-angles",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Трицепс: блок и гантель",
+  "description": "Жим от груди, разгибание на блоке и разгибание с гантелью над головой.",
+  "difficulty": "intermediate",
+  "durationMinutes": 32,
+  "warmupMinutes": 5,
+  "equipment": [
+    "chest_press_machine",
+    "cable",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Трицепс",
+    "Грудные",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Держи локти спокойно и не прогибайся. При дискомфорте в плече прекрати подход.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-triceps-two-angles.webp",
+    "alt": "Диана разгибает руки с одной гантелью над головой",
+    "exerciseId": "overhead_triceps_extension",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "machine_chest_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

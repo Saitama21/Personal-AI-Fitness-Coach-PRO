@@ -218,6 +218,22 @@ function visibleChildOverflow(element, axis) {
   return Math.max(0, overflow);
 }
 
+// Offscreen items in a bounded, user-scrollable row are reachable, not document overflow.
+function belongsToHorizontalScroller(element, viewportWidth) {
+  const childBounds = element.getBoundingClientRect();
+  for (let parent = element.parentElement; parent && parent !== document.body; parent = parent.parentElement) {
+    const style = getComputedStyle(parent);
+    if (!["auto", "scroll"].includes(style.overflowX) || parent.scrollWidth <= parent.clientWidth + 2) continue;
+    const bounds = parent.getBoundingClientRect();
+    if (bounds.width <= 0 || bounds.left < -2 || bounds.right > viewportWidth + 2) continue;
+    const alignmentOffset = style.direction === "rtl" ? parent.clientWidth - parent.scrollWidth : 0;
+    const contentLeft = bounds.left + parent.clientLeft + alignmentOffset - parent.scrollLeft;
+    const contentRight = contentLeft + parent.scrollWidth;
+    if (childBounds.left >= contentLeft - 2 && childBounds.right <= contentRight + 2) return true;
+  }
+  return false;
+}
+
 function scanLayoutIssues(scope = document) {
   const issues = [];
   const issueCounts = new Map();
@@ -251,7 +267,7 @@ function scanLayoutIssues(scope = document) {
     const rect = element.getBoundingClientRect();
     const style = getComputedStyle(element);
 
-    if (rect.left < -2 || rect.right > viewportWidth + 2) {
+    if ((rect.left < -2 || rect.right > viewportWidth + 2) && !belongsToHorizontalScroller(element, viewportWidth)) {
       addIssue(issue("layout.element.horizontal_escape", "fail", "Элемент выходит за горизонтальные границы viewport.", element, {
         viewportWidth,
         escapeLeftPx: round(Math.max(0, -rect.left)),
@@ -312,7 +328,7 @@ function scanLayoutIssues(scope = document) {
         relativeError: round(ratioError, 4)
       }));
     }
-    const image = frame.querySelector("img.exercise-art-image");
+    const image = frame.matches("img") ? frame : frame.querySelector("img.exercise-art-image, img.v2-photo");
     if (image?.naturalWidth && image?.naturalHeight) {
       const naturalRatio = image.naturalWidth / image.naturalHeight;
       const assetError = Math.abs(naturalRatio - expectedRatio) / expectedRatio;
@@ -360,7 +376,7 @@ function scanLayoutIssues(scope = document) {
 function keyElementSnapshot(scope = document) {
   const selectors = [
     ".app-shell", ".topbar", ".screen-root", ".bottom-nav", ".workout-header", ".progress-track",
-    ".current-exercise", ".exercise-art-frame", ".current-art", ".exercise-art-image", ".exercise-title-row", ".exercise-title-actions", ".workout-insights", ".sets-grid", ".set-management",
+    ".current-exercise", ".exercise-art-frame", ".current-art", ".exercise-art-image, .exercise-art-frame .v2-photo, img[data-art-contract='exercise-3x2']", ".exercise-title-row", ".exercise-title-actions", ".workout-insights", ".sets-grid", ".set-management",
     ".rest-timer", ".pain-guidance", ".add-set-button", ".remove-set-button", ".rest-setting-button", ".effort-grid", ".workout-actions", ".plan-card", ".hero-card", ".stat-grid",
     ".bottom-sheet", ".instruction-art", ".technique-strip"
   ];
@@ -724,7 +740,7 @@ export function auditDataIntegrity({ state, exercises }) {
     .filter((exercise) => exercise && exercise.visualReady === false)
     .map((exercise) => [exercise.id, { exerciseId: exercise.id, visualIssue: exercise.visualIssue || "visual_pending" }])).values()];
   push("data.plan_visual_readiness", visualPending.length ? "warn" : "pass",
-    visualPending.length ? "В плане есть корректные упражнения с забракованным или ещё неготовым visual pack; UI должен показывать placeholder, а не неправильное изображение." : "Все упражнения текущего плана имеют готовый visual pack.",
+    visualPending.length ? "В плане есть корректные упражнения с забракованным или ещё неготовым visual pack; интерфейс показывает текстовую технику вместо неподтверждённой фотографии." : "Все упражнения текущего плана имеют готовый visual pack.",
     { pending: visualPending });
 
   return tests;

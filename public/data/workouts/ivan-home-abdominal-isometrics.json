@@ -1,0 +1,56 @@
+{
+  "id": "ivan-home-abdominal-isometrics",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Кор дома: удержание и контроль дыхания",
+  "description": "Передняя и боковая планки плюс короткие удержания полого корпуса.",
+  "difficulty": "advanced",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat"
+  ],
+  "muscleGroups": [
+    "Мышцы кора",
+    "Косые мышцы живота",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Дыши спокойно. Заканчивай удержание до прогиба поясницы; при необходимости начни с колен.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-abdominal-isometrics.webp",
+    "alt": "Иван удерживает планку на предплечьях",
+    "exerciseId": "plank",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "plank",
+      "sets": 3,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 40,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "side_plank",
+      "sets": 3,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "hollow_hold",
+      "sets": 2,
+      "holdSecondsMin": 20,
+      "holdSecondsMax": 30,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

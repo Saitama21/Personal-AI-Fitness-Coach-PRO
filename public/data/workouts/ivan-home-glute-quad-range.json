@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-glute-quad-range",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Ноги дома: присед, выпад и мост",
+  "description": "Присед с гантелью, выпад назад и ягодичный мост без веса.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Оставляй пятки на полу. Не выбирай глубину, на которой таз и спина перестают контролироваться.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-glute-quad-range.webp",
+    "alt": "Иван удерживает гантель у груди в гоблет-приседе",
+    "exerciseId": "goblet_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 80
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

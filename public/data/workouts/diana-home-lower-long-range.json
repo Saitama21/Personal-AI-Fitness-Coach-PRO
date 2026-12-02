@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-lower-long-range",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги дома: присед и задняя цепь",
+  "description": "Гоблет-присед, румынская тяга и ягодичный мост.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Выбирай глубину, где пятки не отрываются. В тяге веди гантели у ног.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-lower-long-range.webp",
+    "alt": "Диана удерживает одну гантель перед грудью в приседе",
+    "exerciseId": "goblet_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 70
+    }
+  ]
+}

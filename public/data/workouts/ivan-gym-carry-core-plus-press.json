@@ -1,0 +1,71 @@
+{
+  "id": "ivan-gym-carry-core-plus-press",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Всё тело: силовой жим и переноска",
+  "description": "Жим ногами, жим штанги лёжа, широкая тяга блока и переноска.",
+  "difficulty": "advanced",
+  "durationMinutes": 48,
+  "warmupMinutes": 5,
+  "equipment": [
+    "leg_press_machine",
+    "barbell",
+    "rack",
+    "flat_bench",
+    "cable",
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора",
+    "Предплечья"
+  ],
+  "safety": [
+    "В жиме настрой страховочные упоры. При переноске сократи шаг, если таз начинает вращаться.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-carry-core-plus-press.webp",
+    "alt": "Иван несёт одну гантель, не наклоняясь в сторону",
+    "exerciseId": "suitcase_carry",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "leg_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 120
+    },
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 4,
+      "repsMin": 5,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 150
+    },
+    {
+      "exerciseId": "wide_grip_seated_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 40,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

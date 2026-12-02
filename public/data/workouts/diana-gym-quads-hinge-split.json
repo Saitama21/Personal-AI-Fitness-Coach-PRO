@@ -1,0 +1,65 @@
+{
+  "id": "diana-gym-quads-hinge-split",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги: силовая работа в разножке",
+  "description": "Сплит-присед, гоблет-присед, румынская тяга и икры.",
+  "difficulty": "advanced",
+  "durationMinutes": 42,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра",
+    "Икроножные"
+  ],
+  "safety": [
+    "Даже при большом усилии передняя стопа не отрывается. В последние повторы не укорачивай амплитуду рывком.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-quads-hinge-split.webp",
+    "alt": "Диана выполняет сплит-присед с двумя гантелями",
+    "exerciseId": "split_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "split_squat",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "goblet_squat",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 100
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 100
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 16,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-scapula-hip-mat",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Коврик и лента: лопатки и таз",
+  "description": "Разведение ленты, ягодичный мост и диагональное вытяжение.",
+  "difficulty": "beginner",
+  "durationMinutes": 22,
+  "warmupMinutes": 5,
+  "equipment": [
+    "band",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Задние дельты",
+    "Ягодичные",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Осмотри ленту и не направляй её к лицу. В мосте не увеличивай высоту прогибом спины.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-scapula-hip-mat.webp",
+    "alt": "Диана разводит ленту перед грудью",
+    "exerciseId": "band_pull_apart",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "band_pull_apart",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 70
+    },
+    {
+      "exerciseId": "bird_dog",
+      "sets": 2,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

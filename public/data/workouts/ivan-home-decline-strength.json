@@ -1,0 +1,58 @@
+{
+  "id": "ivan-home-decline-strength",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Продвинутый домашний жим: ноги на опоре",
+  "description": "Отжимания с ногами на опоре, жим с приведением и разгибание на трицепс.",
+  "difficulty": "advanced",
+  "durationMinutes": 34,
+  "warmupMinutes": 5,
+  "equipment": [
+    "stable_support",
+    "dumbbells",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты"
+  ],
+  "safety": [
+    "Проверь, что опора не сдвигается. Снизь её высоту, если спина прогибается или плечи теряют контроль.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-decline-strength.webp",
+    "alt": "Иван выполняет отжимание с ногами на низкой опоре",
+    "exerciseId": "decline_pushup",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "decline_pushup",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "dumbbell_squeeze_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

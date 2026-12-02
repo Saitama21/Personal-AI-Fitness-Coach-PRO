@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-arms-and-lats-strong",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Тяга и руки с гантелями без тренажёров",
+  "description": "Односторонняя тяга, молотковые сгибания и разгибания над головой.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Бицепс",
+    "Трицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "В тяге сохраняй устойчивую опору. Не уводи локти вперёд в сгибании.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-arms-and-lats-strong.webp",
+    "alt": "Диана выполняет сгибание с гантелями нейтральным хватом",
+    "exerciseId": "hammer_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_row",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 85
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

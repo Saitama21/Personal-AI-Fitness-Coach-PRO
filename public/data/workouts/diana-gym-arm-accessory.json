@@ -1,0 +1,58 @@
+{
+  "id": "diana-gym-arm-accessory",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Руки: дополнение после базовой тренировки",
+  "description": "Сгибание на нижнем блоке, молотковые сгибания и разгибание на блоке.",
+  "difficulty": "intermediate",
+  "durationMinutes": 25,
+  "warmupMinutes": 5,
+  "equipment": [
+    "cable",
+    "dumbbells",
+    "rope_attachment"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Трицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "Не поднимай плечи и не раскачивай корпус. Сохраняй запас повторений после основной нагрузки.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-arm-accessory.webp",
+    "alt": "Диана выполняет попеременное молотковое сгибание",
+    "exerciseId": "hammer_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "cable_curl",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-step-posterior",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Платформа и задняя цепь",
+  "description": "Невысокий шаг, румынская тяга и ягодичный мост.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "step_platform",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Ягодичные",
+    "Задняя поверхность бедра",
+    "Квадрицепсы"
+  ],
+  "safety": [
+    "Контролируй спуск с платформы; не ставь стопу только носком.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-step-posterior.webp",
+    "alt": "Диана переносит вес на полностью поставленную стопу",
+    "exerciseId": "step_up",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "step_up",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    }
+  ]
+}

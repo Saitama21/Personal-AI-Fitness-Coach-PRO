@@ -1,0 +1,62 @@
+{
+  "id": "diana-gym-chest-shoulders-power",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Силовой жим: грудь и плечи",
+  "description": "Жим штанги лёжа, жим гантелей сидя и отведение на нижнем блоке.",
+  "difficulty": "advanced",
+  "durationMinutes": 43,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "flat_bench",
+    "dumbbells",
+    "incline_bench",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Передние дельты",
+    "Средние дельты"
+  ],
+  "safety": [
+    "Используй страховочные упоры для штанги. Не дожимай за счёт прогиба поясницы.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-gym-chest-shoulders-power.webp",
+    "alt": "Диана выполняет жим гантелей сидя с неподвижной спиной",
+    "exerciseId": "shoulder_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 4,
+      "repsMin": 5,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 150
+    },
+    {
+      "exerciseId": "shoulder_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "cable_lateral_raise",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

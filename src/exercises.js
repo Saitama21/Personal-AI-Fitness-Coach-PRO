@@ -1,3 +1,8 @@
+import { readFileSync } from "node:fs";
+import { releaseCards, releaseEngineExercise } from "./exercise-release.js";
+// The checked-in projection is also the browser catalog and the sole media source.
+const reviewedMedia = new Map(JSON.parse(readFileSync(new URL("../public/data/exercise-cards.json",import.meta.url),"utf8")).cards.map(card=>[card.id,card.illustration]));
+
 export const exercises = {
   goblet_squat: {
     id: "goblet_squat",
@@ -3166,8 +3171,13 @@ for (const id of ["barbell_bench_press", "incline_barbell_press"]) {
 }
 exerciseMetadata.heel_taps.movementPattern = "trunk_lateral_flexion";
 
+const exerciseNames=JSON.parse(readFileSync(new URL("./exercise-names.json",import.meta.url),"utf8"));
 for (const exercise of Object.values(exercises)) {
   const metadata = exerciseMetadata[exercise.id] || {};
+  if(exerciseNames[exercise.id]&&exercise.name!==exerciseNames[exercise.id]){
+    exercise.legacyName=exercise.name;
+    exercise.name=exerciseNames[exercise.id];
+  }
   Object.assign(exercise, {
     movementPattern: metadata.movementPattern || exercise.pattern,
     primaryMuscle: metadata.primaryMuscle || exercise.muscleGroups?.[0] || exercise.muscle,
@@ -3180,11 +3190,15 @@ for (const exercise of Object.values(exercises)) {
     recommendedRpeRange: [6, 9],
     progression: metadata.progression || "Сначала качество и повторения, затем нагрузка.",
     regression: metadata.regression || exercise.alternative,
-    visualReady: metadata.visualReady !== false,
-    visualIssue: metadata.visualIssue || null,
-    visual: metadata.visualReady === false ? null : `/assets/exercises/${exercise.id}.webp`,
+    visualReady: Boolean(reviewedMedia.get(exercise.id)),
+    visualIssue: reviewedMedia.get(exercise.id) ? null : "illustration_pending",
+    visual: reviewedMedia.get(exercise.id)?.src || null,
     productionReady: metadata.productionReady !== false
   });
 }
 
+for (const card of releaseCards) {
+  if (Object.hasOwn(exercises,card.id)) throw new Error("Duplicate release exercise " + card.id);
+  exercises[card.id] = releaseEngineExercise(card);
+}
 export const exerciseList = Object.values(exercises);

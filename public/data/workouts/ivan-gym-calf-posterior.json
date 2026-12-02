@@ -1,0 +1,68 @@
+{
+  "id": "ivan-gym-calf-posterior",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Бёдра и икры: акцент на заднюю цепь",
+  "description": "Сгибание ног, хип-траст, гиперэкстензия и икры.",
+  "difficulty": "intermediate",
+  "durationMinutes": 41,
+  "warmupMinutes": 5,
+  "equipment": [
+    "seated_leg_curl_machine",
+    "dumbbells",
+    "bench",
+    "back_extension_bench"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Разгибатели спины",
+    "Икроножные"
+  ],
+  "safety": [
+    "Двигай стопами плавно. В гиперэкстензии не поднимай корпус выше прямой линии.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-calf-posterior.webp",
+    "alt": "Иван поднимается на носки с двумя гантелями",
+    "exerciseId": "calf_raise",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "seated_leg_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "hip_thrust",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "back_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 18,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

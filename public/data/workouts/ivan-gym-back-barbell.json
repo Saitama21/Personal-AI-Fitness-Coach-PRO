@@ -1,0 +1,59 @@
+{
+  "id": "ivan-gym-back-barbell",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Спина: тяга штанги и два угла тяги",
+  "description": "Тяга штанги, верхний блок нейтральным хватом и тяга с упором грудью.",
+  "difficulty": "advanced",
+  "durationMinutes": 42,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "lat_pulldown_machine",
+    "chest_supported_row_machine"
+  ],
+  "muscleGroups": [
+    "Широчайшие",
+    "Ромбовидные",
+    "Разгибатели спины",
+    "Бицепс"
+  ],
+  "safety": [
+    "Держи корпус неподвижным; вес не должен заставлять выпрямляться на каждом повторении.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-back-barbell.webp",
+    "alt": "Иван выполняет тягу штанги в наклоне",
+    "exerciseId": "barbell_row",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_row",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 135
+    },
+    {
+      "exerciseId": "neutral_pulldown",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "machine_row",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    }
+  ]
+}

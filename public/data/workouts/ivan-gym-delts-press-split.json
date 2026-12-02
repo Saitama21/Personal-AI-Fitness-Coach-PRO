@@ -1,0 +1,57 @@
+{
+  "id": "ivan-gym-delts-press-split",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Плечи: жим Арнольда и задние дельты",
+  "description": "Жим Арнольда, обратные разведения в тренажёре и подъёмы Y.",
+  "difficulty": "advanced",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "reverse_pec_deck_machine",
+    "incline_bench"
+  ],
+  "muscleGroups": [
+    "Дельты",
+    "Верх спины"
+  ],
+  "safety": [
+    "Не форсируй разворот плеча. Используй веса, с которыми обе стороны двигаются без рывка.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-delts-press-split.webp",
+    "alt": "Иван держит гантели перед плечами в исходном положении жима Арнольда",
+    "exerciseId": "arnold_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "arnold_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "reverse_pec_deck",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 65
+    },
+    {
+      "exerciseId": "incline_y_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 65
+    }
+  ]
+}

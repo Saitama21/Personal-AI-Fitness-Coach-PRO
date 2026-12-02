@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-flat-press-rear",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Верх дома: жим и задние дельты",
+  "description": "Горизонтальный жим, разведения в наклоне и разгибание на трицепс.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "flat_bench"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Задние дельты",
+    "Трицепс"
+  ],
+  "safety": [
+    "В наклоне удерживай спину нейтрально. Снизь вес, если движение начинается рывком.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-flat-press-rear.webp",
+    "alt": "Диана разводит лёгкие гантели в наклоне",
+    "exerciseId": "rear_delt_fly",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_bench_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 3,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "diana-home-arms-neutral",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Руки с гантелями: нейтральный хват",
+  "description": "Молотковые сгибания, разгибание над головой и разгибание руки в наклоне.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Предплечья",
+    "Трицепс"
+  ],
+  "safety": [
+    "Держи кисть на одной линии с предплечьем. Уменьши вес, если приходится раскачиваться.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-arms-neutral.webp",
+    "alt": "Диана выполняет молотковое сгибание с двумя гантелями",
+    "exerciseId": "hammer_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "hammer_curl",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "triceps_kickback",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

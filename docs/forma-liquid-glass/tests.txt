@@ -1,0 +1,41 @@
+
+> forma-ai-mobile@2.0.0-glass.1 check
+> node scripts/catalog-index.mjs --check && node scripts/exercise-card-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js
+
+PASS 200 IDs, 200 unique original WebP hashes, record hashes, exercise links; #119 flagged
+PASS exercise cards: 80 text records, 80 matching reviewed WebPs, 0 image review entries.
+✔ 200 catalog records and approved review marker (9.730856ms)
+✔ applies facets independently and combines with normalized search (14.578122ms)
+✔ converts all workout prescriptions without losing repetitions, time, rest or side (3.453805ms)
+✔ keeps existing exercise IDs and leaves prescriptions and older fields outside the editorial schema (2.821735ms)
+✔ combines equipment, muscle, level, trainer and Russian search without false positives (6.185877ms)
+✔ links exact exercise IDs to real workouts, not their title or cover (0.809873ms)
+✔ photo lookup never returns a white legacy asset or incorrectly assigned trainer (0.861298ms)
+✔ rings only show locally recorded values and explicit plan targets (2.127733ms)
+✔ periods include real local calendar dates and recorded completed load only (0.495249ms)
+✔ the installed build and canonical data cannot resolve any retired illustration (30.679303ms)
+✔ all 200 workout cards have a distinct loadable named trainer image (7.727166ms)
+✔ generates a mobile-ready weekly plan (22.461108ms)
+✔ progresses load after an easy complete workout (1.23611ms)
+✔ reduces load when pain is reported (0.533015ms)
+✔ does not increase load without evidence of top-range reps (0.464634ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 199.940388
+PASS Safari-independent dock contract protected
+
+Browser checks:
+PASS hold countdown pause/resume, active session banner, cancel, offline completion from outside workout
+PASS same origin: old image genuinely loaded, new worker replaced old cache, retired URL 410 online/offline, profile and plan ID unchanged, in-progress sets and history preserved; dead_bug, hollow_hold and glute_bridge verified through three UI paths.
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 402 874 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 393 852 light
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 320 740 dark
+PASS 8 screens, filters/search/tabs/favourites, progress, persistent theme/session, timer and fixed dock 430 932 dark
+PASS all 200 cached offline and #119 loads; offline log queues and syncs once; online plan progresses; fresh onboarding, no JS page errors

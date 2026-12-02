@@ -1,0 +1,58 @@
+{
+  "id": "diana-home-chest-low-gear-advance",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Жим дома: грудь и кор без скамьи",
+  "description": "Жим на полу, отжимания с ногами на опоре и планка с касаниями.",
+  "difficulty": "advanced",
+  "durationMinutes": 35,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Грудные",
+    "Трицепс",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Опускай руки без удара о пол. Опора для ног не должна смещаться; уменьши высоту при провисании поясницы.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-chest-low-gear-advance.webp",
+    "alt": "Диана выполняет жим двух гантелей на полу",
+    "exerciseId": "floor_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "floor_press",
+      "sets": 4,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 100
+    },
+    {
+      "exerciseId": "decline_pushup",
+      "sets": 3,
+      "repsMin": 6,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "plank_shoulder_tap",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": true,
+      "restSeconds": 65
+    }
+  ]
+}

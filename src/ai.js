@@ -1,30 +1,6 @@
+import { emergencyCoachReply } from "../public/coach-safety.js";
+import { localCoachReply } from "../public/coach-local.js";
 const OPENAI_URL = "https://api.openai.com/v1/responses";
-
-function localCoachReply(message, context = {}) {
-  const text = String(message || "").toLowerCase();
-  if (/бол|прострел|онем|головокруж|тошнот|дыхани/.test(text)) {
-    return {
-      provider: "local",
-      text: "Не продолжай упражнение через острую или необычную боль. Останови нагрузку, отметь место и характер симптома. Для подбора безопасной замены нужны упражнение, момент появления боли и её интенсивность по шкале 0–10. При сильной, нарастающей боли, онемении, головокружении или затруднённом дыхании нужна медицинская оценка."
-    };
-  }
-  if (/увелич|вес|прогресс/.test(text)) {
-    return {
-      provider: "local",
-      text: "FORMA использует double progression: сначала доведи все рабочие подходы до верхней границы заданного диапазона при стабильной технике и RPE не выше 8. Только после этого повышается нагрузка небольшим шагом. Если часть подходов остаётся внутри диапазона — вес сохраняется, а следующая цель состоит в добавлении повторений."
-    };
-  }
-  if (/замен|занят тренаж|нет оборудования/.test(text)) {
-    return {
-      provider: "local",
-      text: "Подбирай замену по движению, а не только по мышце: присед заменяется приседом или шагом, горизонтальная тяга — другой горизонтальной тягой, жим — жимом с комфортной траекторией. Напиши название упражнения и доступное оборудование — предложу точную замену."
-    };
-  }
-  return {
-    provider: "local",
-    text: `Ориентир на сегодня: тренируйся с запасом 2–3 повторения, не жертвуй техникой ради цифры и запиши фактический вес, повторения и тяжесть подходов. ${context?.profile?.name ? `${context.profile.name}, ` : ""}по этим данным план скорректируется точнее.`
-  };
-}
 
 function extractOutputText(response) {
   if (typeof response?.output_text === "string") return response.output_text.trim();
@@ -38,6 +14,8 @@ function extractOutputText(response) {
 }
 
 export async function coachReply({ message, context = {} }) {
+  const urgent=emergencyCoachReply(message);
+  if(urgent) return urgent;
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) return localCoachReply(message, context);
 

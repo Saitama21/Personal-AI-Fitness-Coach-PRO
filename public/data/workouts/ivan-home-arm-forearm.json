@@ -1,0 +1,57 @@
+{
+  "id": "ivan-home-arm-forearm",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Руки и хват: гантели без скамьи",
+  "description": "Чередование сгибаний с супинацией, разгибаний над головой и переносок.",
+  "difficulty": "intermediate",
+  "durationMinutes": 29,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Трицепс",
+    "Предплечья",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Оставляй локоть рядом с корпусом; при переноске не наклоняйся в сторону веса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-home-arm-forearm.webp",
+    "alt": "Иван выполняет сгибание с гантелью ладонью вверх",
+    "exerciseId": "dumbbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "dumbbell_curl",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "overhead_triceps_extension",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "suitcase_carry",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": true,
+      "restSeconds": 60
+    }
+  ]
+}

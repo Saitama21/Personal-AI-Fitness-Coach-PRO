@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-thigh-mat-light",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги дома: короткий комплекс без веса",
+  "description": "Обратные выпады, ягодичный мост и невысокая платформа.",
+  "difficulty": "beginner",
+  "durationMinutes": 23,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "step_platform"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Задняя поверхность бедра"
+  ],
+  "safety": [
+    "Двигайся медленно, колено направляй по линии носка. На платформу ставь всю стопу.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-thigh-mat-light.webp",
+    "alt": "Диана выполняет обратный выпад без отягощения",
+    "exerciseId": "reverse_lunge",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "reverse_lunge",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "step_up",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    }
+  ]
+}

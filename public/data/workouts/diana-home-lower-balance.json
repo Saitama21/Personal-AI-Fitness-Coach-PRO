@@ -1,0 +1,57 @@
+{
+  "id": "diana-home-lower-balance",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Ноги: устойчивость в разножке",
+  "description": "Сплит-присед, ягодичный мост и подъёмы на носки в домашних условиях.",
+  "difficulty": "beginner",
+  "durationMinutes": 24,
+  "warmupMinutes": 5,
+  "equipment": [
+    "mat",
+    "stable_support"
+  ],
+  "muscleGroups": [
+    "Квадрицепсы",
+    "Ягодичные",
+    "Икроножные"
+  ],
+  "safety": [
+    "Стопы стоят на ширине таза, а не на одной линии; при необходимости придерживайся устойчивой опоры.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-lower-balance.webp",
+    "alt": "Диана выполняет сплит-присед без отягощения",
+    "exerciseId": "split_squat",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "split_squat",
+      "sets": 2,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "glute_bridge",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "calf_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 16,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

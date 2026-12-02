@@ -1,0 +1,69 @@
+{
+  "id": "ivan-gym-full-body-barbell",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Всё тело: силовой комплекс со штангой",
+  "description": "Румынская тяга, горизонтальный жим, тяга штанги и планка.",
+  "difficulty": "advanced",
+  "durationMinutes": 47,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "rack",
+    "flat_bench",
+    "mat"
+  ],
+  "muscleGroups": [
+    "Задняя поверхность бедра",
+    "Ягодичные",
+    "Грудные",
+    "Широчайшие",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "В жиме выставь страховочные упоры; в тяге останавливай опускание до потери нейтрального положения спины.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-full-body-barbell.webp",
+    "alt": "Иван удерживает штангу чуть ниже коленей в румынской тяге",
+    "exerciseId": "romanian_deadlift",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "romanian_deadlift",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 135
+    },
+    {
+      "exerciseId": "barbell_bench_press",
+      "sets": 4,
+      "repsMin": 6,
+      "repsMax": 8,
+      "perSide": false,
+      "restSeconds": 135
+    },
+    {
+      "exerciseId": "barbell_row",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": false,
+      "restSeconds": 105
+    },
+    {
+      "exerciseId": "plank",
+      "sets": 2,
+      "holdSecondsMin": 25,
+      "holdSecondsMax": 35,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

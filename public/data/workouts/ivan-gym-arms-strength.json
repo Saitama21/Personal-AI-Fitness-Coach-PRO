@@ -1,0 +1,57 @@
+{
+  "id": "ivan-gym-arms-strength",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Руки в зале: сгибания и разгибания",
+  "description": "Работа на бицепс и трицепс со штангой и нижним блоком.",
+  "difficulty": "intermediate",
+  "durationMinutes": 33,
+  "warmupMinutes": 5,
+  "equipment": [
+    "barbell",
+    "cable"
+  ],
+  "muscleGroups": [
+    "Бицепс",
+    "Трицепс",
+    "Предплечья"
+  ],
+  "safety": [
+    "Опускай гриф плавно, не раскачивайся и оставляй локти у корпуса.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-arms-strength.webp",
+    "alt": "Иван выполняет сгибание рук со штангой стоя",
+    "exerciseId": "barbell_curl",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "barbell_curl",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "triceps_pushdown",
+      "sets": 3,
+      "repsMin": 10,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 75
+    },
+    {
+      "exerciseId": "cable_curl",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

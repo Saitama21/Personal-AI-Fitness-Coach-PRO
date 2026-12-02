@@ -1,0 +1,56 @@
+{
+  "id": "ivan-gym-delt-bench",
+  "trainerId": "ivan",
+  "trainerName": "Иван",
+  "title": "Дельты и лопатки со скамьёй",
+  "description": "Жим сидя, разведение в наклоне с опорой и подъёмы рук буквой Y.",
+  "difficulty": "intermediate",
+  "durationMinutes": 31,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells",
+    "incline_bench"
+  ],
+  "muscleGroups": [
+    "Дельты",
+    "Верх спины"
+  ],
+  "safety": [
+    "Не отрывай поясницу от опоры; сохраняй нейтральную кисть. Для подъёмов Y возьми лёгкий вес.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/ivan-gym-delt-bench.webp",
+    "alt": "Иван выполняет жим гантелей сидя с опорой спины",
+    "exerciseId": "shoulder_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "shoulder_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 12,
+      "perSide": false,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "incline_rear_delt_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "incline_y_raise",
+      "sets": 2,
+      "repsMin": 10,
+      "repsMax": 14,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}

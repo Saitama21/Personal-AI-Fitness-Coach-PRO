@@ -1,0 +1,56 @@
+{
+  "id": "diana-home-standing-shoulders",
+  "trainerId": "diana",
+  "trainerName": "Диана",
+  "title": "Плечи: жим одной рукой и разведения",
+  "description": "Односторонний жим, подъёмы рук в стороны и разведения в наклоне.",
+  "difficulty": "intermediate",
+  "durationMinutes": 30,
+  "warmupMinutes": 5,
+  "equipment": [
+    "dumbbells"
+  ],
+  "muscleGroups": [
+    "Дельты",
+    "Верх спины",
+    "Мышцы кора"
+  ],
+  "safety": [
+    "Не выгибай поясницу и не смещай корпус в сторону. Выбирай небольшой вес для разведений.",
+    "При острой боли, головокружении или необычной одышке прекрати тренировку."
+  ],
+  "cover": {
+    "src": "/assets/workouts/diana-home-standing-shoulders.webp",
+    "alt": "Диана выполняет жим одной гантели стоя",
+    "exerciseId": "single_arm_dumbbell_press",
+    "width": 1200,
+    "height": 800,
+    "fit": "contain"
+  },
+  "exercises": [
+    {
+      "exerciseId": "single_arm_dumbbell_press",
+      "sets": 3,
+      "repsMin": 8,
+      "repsMax": 10,
+      "perSide": true,
+      "restSeconds": 90
+    },
+    {
+      "exerciseId": "lateral_raise",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    },
+    {
+      "exerciseId": "rear_delt_fly",
+      "sets": 2,
+      "repsMin": 12,
+      "repsMax": 15,
+      "perSide": false,
+      "restSeconds": 60
+    }
+  ]
+}
