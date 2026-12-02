@@ -2,8 +2,9 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { exerciseList } from "../src/exercises.js";
-import { catalogWorkout, defaultFilters, filterCatalog, equipFilters, equipmentLabels, muscles } from "../public/catalog.js";
+import { catalogMatchesProfile, catalogWorkout, defaultFilters, filterCatalog, equipFilters, equipmentLabels, muscles } from "../public/catalog.js";
 const {cards} = JSON.parse(readFileSync(new URL("../public/data/catalog-v2.json", import.meta.url)));
+const {cards:expanded}=JSON.parse(readFileSync(new URL("../public/data/catalog-expansion-v1.json",import.meta.url)));
 const library = new Map(exerciseList.map(x=>[x.id,x]));
 const select = f => filterCatalog(cards,{...defaultFilters(),...f},library);
 test("200 catalog records and approved review marker",()=>{
@@ -14,7 +15,7 @@ test("200 catalog records and approved review marker",()=>{
 });
 test("applies facets independently and combines with normalized search",()=>{
  for(const key of Object.keys(muscles)) assert.ok(select({muscle:key}).length>0,key);
- for(const key of Object.keys(equipFilters)) assert.ok(select({equipment:key}).length>0,key);
+ for(const key of Object.keys(equipFilters)) assert.ok(filterCatalog([...cards,...expanded],{...defaultFilters(),equipment:key},library).length>0,key);
  const filtered = select({trainer:"diana",difficulty:"beginner",equipment:"dumbbells",query:"гАнТеЛи"});
  assert.ok(filtered.length>0&&filtered.length<100);
  assert.ok(filtered.every(c=>c.trainerId==="diana"&&c.difficulty==="beginner"&&c.equipment.includes("dumbbells")));
@@ -52,4 +53,16 @@ test("the two reviewed cards record actual load mode and never infer it from unr
     ["glute_bridge",["bodyweight"],"повт.","bodyweight"],["dead_bug",["bodyweight"],"повт.","bodyweight"],["side_plank",["bodyweight"],"сек.","none"]
   ]);
   for (const c of cards) for (const e of catalogWorkout(c,library).exercises) assert.ok(e.equipmentUsed.length,`${c.id}: ${e.id}`);
+});
+
+test("preview filters equipment without inferring gear, preserves RPE and separates covers from technique",()=>{
+ const bike=expanded.find(c=>c.id==="exp001-cycle-easy"), pilates=expanded.find(c=>c.id==="exp001-mat-pilates-center");
+ const profile={equipment:["bodyweight"],trainingLocation:"home"};
+ assert.equal(catalogMatchesProfile(bike,profile,library),false);
+ assert.equal(catalogMatchesProfile(pilates,profile,library),true);
+ assert.equal(catalogMatchesProfile(bike,{...profile,equipment:["chair","wall","upright_cycle"]},library),true);
+ const result=filterCatalog(expanded,{...defaultFilters(),mode:"compatible",profile},library);
+ assert.ok(result.length>0&&result.every(w=>w.equipment.length===0));
+ assert.notEqual(pilates.cover.src,pilates.cover.source);
+ assert.deepEqual(catalogWorkout(pilates,library).exercises.map(e=>e.rpeTarget),pilates.exercises.map(e=>e.rpeTarget));
 });

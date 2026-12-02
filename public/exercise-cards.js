@@ -54,7 +54,7 @@ export function resolveExercisePhoto(cards, workouts, id, trainerId = null, pref
    // A requested no-load picture must not fall back to a weighted archive cover.
    return !trainerId || trainerId===art.trainerId ? normalized(art,art.trainerId,art.phase) : null;
  }
- if(preferred && !preferred.visualReview && preferred.cover?.exerciseId===id && preferred.trainerId===trainerId) {
+ if(preferred && !preferred.batch && !preferred.visualReview && preferred.cover?.exerciseId===id && preferred.trainerId===trainerId) {
    const photo=normalized(preferred.cover,trainerId);
    if(photo)return photo;
  }
@@ -63,7 +63,7 @@ export function resolveExercisePhoto(cards, workouts, id, trainerId = null, pref
    if(photo)return photo;
  }
  if(!trainerId)return null;
- const source = workouts.find(w=>!w.visualReview && w.trainerId===trainerId && w.cover?.exerciseId===id);
+ const source = workouts.find(w=>!w.batch && !w.visualReview && w.trainerId===trainerId && w.cover?.exerciseId===id);
  return source ? normalized(source.cover,trainerId):null;
 }
 

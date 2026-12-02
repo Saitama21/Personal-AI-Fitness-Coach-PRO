@@ -1,6 +1,6 @@
 const freeWeights = new Set(["dumbbells", "barbell", "kettlebell", "double_kettlebell", "slam_ball"]);
 const resistance = new Set(["band", "mini_band", "cable", "machine", "leg_extension_machine", "seated_calf_machine", "hip_adductor_machine"]);
-const supports = new Set(["bodyweight", "bench", "rack", "pullup_bar", "parallel_bars", "fixed_bar", "stable_support", "chair", "wall", "mat", "step", "suspension_trainer"]);
+const supports = new Set(["bodyweight", "bench", "rack", "pullup_bar", "parallel_bars", "fixed_bar", "stable_support", "chair", "wall", "mat", "step", "suspension_trainer", "overhead_anchor"]);
 
 const measuredResistance = new Set(["cable", "machine", "leg_extension_machine", "seated_calf_machine", "hip_adductor_machine"]);
 
