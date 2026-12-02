@@ -10,7 +10,7 @@
     "samePublicImages": 231,
     "publicImageBytes": 10237608,
     "exerciseIndexBytes": 135318,
-    "assetsWithoutDedicatedThumb": 73,
+    "assetsWithoutDedicatedThumb": 69,
     "missingAsStructuredFields": {
       "nameEn": 80,
       "category": 80,
@@ -29,7 +29,7 @@
   },
   "authoring": {
     "baselineThumbnails": {
-      "verified": 7
+      "verified": 11
     },
     "baselineClassification": {
       "records": 80,
@@ -46,18 +46,18 @@
       "linkedPrescriptions": 644
     },
     "baselineTechnique": {
-      "partiallyReviewed": 24
+      "partiallyReviewed": 27
     },
-    "candidates": 55,
-    "ready": 52,
-    "originalPhotos": 63,
-    "thumbnails": 63,
+    "candidates": 59,
+    "ready": 56,
+    "originalPhotos": 68,
+    "thumbnails": 68,
     "byCategory": {
-      "free_weights": 4,
+      "free_weights": 6,
       "machines": 4,
       "bodyweight": 7,
-      "functional": 5,
-      "stretching": 8,
+      "functional": 6,
+      "stretching": 9,
       "mobility": 7,
       "cardio": 5,
       "yoga": 4,
@@ -66,11 +66,11 @@
       "warmup_cooldown": 2
     },
     "readyByCategory": {
-      "free_weights": 4,
+      "free_weights": 6,
       "machines": 3,
       "bodyweight": 7,
-      "functional": 5,
-      "stretching": 8,
+      "functional": 6,
+      "stretching": 9,
       "mobility": 6,
       "cardio": 5,
       "yoga": 4,

@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "batch": 11,
+  "cards": [
+    {
+      "id": "swiss_ball_hamstring_curl",
+      "status": "ready",
+      "movementSignature": "supine_bridge_bilateral_heel_supported_ball_knee_flexion",
+      "nameRu": "Сгибание ног лёжа с пятками на фитболе",
+      "nameEn": "Stability Ball Hamstring Curl",
+      "category": "functional",
+      "subcategory": "supine_ball_knee_flexion",
+      "muscles": {
+        "primary": [
+          "Задняя группа мышц бедра"
+        ],
+        "secondary": [
+          "Большая ягодичная мышца",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "stability_ball",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на спину, руки свободно разведи для опоры. Положи обе пятки на фитбол и подними таз без прогиба в пояснице.",
+      "technique": [
+        "Сохраняй затылок и плечи на полу.",
+        "Согни колени и плавно прикати мяч к себе пятками, не опуская таз резко.",
+        "Медленно выкати мяч обратно, сохраняя опору обеими пятками."
+      ],
+      "breathing": "Выдох при подтягивании мяча, вдох при возврате.",
+      "mistakes": [
+        {
+          "error": "Таз падает на пол",
+          "fix": "Сократи амплитуду либо сначала отработай мост без мяча."
+        },
+        {
+          "error": "Мяч уходит в сторону",
+          "fix": "Уравняй давление пяток и замедли спуск."
+        }
+      ],
+      "precautions": [
+        "Используй целый фитбол на нескользком полу. Освободи место вокруг, не дави затылком в пол."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни с ягодичного моста на полу."
+      ],
+      "progressions": [
+        "Добавь короткую паузу в согнутом положении при стабильной опоре."
+      ],
+      "alternatives": [
+        "seated_leg_curl"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана лежит на спине с поднятым тазом и согнутыми коленями, обе пятки сверху на фитболе.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "В обеих фазах затылок, плечи и руки на коврике; стопы сохраняют опору пятками на том же мяче, угол коленей отчётливо меняется.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "Диана выпрямила обе ноги, пятки на фитболе, таз приподнят.",
+            "full": {
+              "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 50230,
+              "sha256": "4c6b6ae9a102c2b6c561129933957bcd6f8e88b977011822569598dfdf47abd7"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 3510,
+              "sha256": "f2ff9d2f044b43bd43cfa7875827a3a7dee8bc787879d7c818437f11c626b7c2"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 47488,
+          "sha256": "b30c59b118d2f51e83042fda75c46dd0ecfcfe0446b793e0e8e58a0c706d50d7"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3574,
+          "sha256": "f516e12ccba002ff916606dd38ca2b5698ecf754e9e64a4168849cc4f6b0f1e3"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/59/stability-ball-hamstring-curl/",
+          "use": "Сверка техники и исходного положения; формулировки FORMA."
+        }
+      ]
+    },
+    {
+      "id": "single_leg_db_rdl",
+      "status": "ready",
+      "movementSignature": "unilateral_standing_contralateral_db_hip_hinge",
+      "nameRu": "Румынская тяга на одной ноге с гантелью",
+      "nameEn": "Single-Arm Single-Leg Dumbbell Romanian Deadlift",
+      "category": "free_weights",
+      "subcategory": "unilateral_hip_hinge",
+      "muscles": {
+        "primary": [
+          "Задняя группа мышц бедра",
+          "Большая ягодичная мышца"
+        ],
+        "secondary": [
+          "Средняя ягодичная мышца",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "dumbbells"
+      ],
+      "difficulty": "advanced",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань на одну ногу, слегка согни её колено. Гантель в противоположной руке, грудная клетка над тазом.",
+      "technique": [
+        "Отведи таз назад, одновременно вытяни свободную ногу назад.",
+        "Опускай гантель под плечом, не разворачивая таз.",
+        "Нажми всей стопой в пол и вернись к вертикали. Повтори на другую сторону."
+      ],
+      "breathing": "Вдох при наклоне, выдох при возвращении.",
+      "mistakes": [
+        {
+          "error": "Таз раскрывается в сторону поднятой ноги",
+          "fix": "Сократи глубину и направь пальцы свободной стопы в пол."
+        },
+        {
+          "error": "Тяга превращается в приседание",
+          "fix": "Оставь небольшой сгиб колена и отводи таз назад."
+        }
+      ],
+      "precautions": [
+        "Не тянись гантелью до пола ценой баланса. При боли или потере контроля уменьши нагрузку и используй упрощённый вариант."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Отработай движение без гантели, свободной рукой можно легко опереться."
+      ],
+      "progressions": [
+        "При одинаковом контроле обеих сторон немного увеличь вес."
+      ],
+      "alternatives": [
+        "romanian_deadlift"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана наклонилась от таза на одной опорной ноге, свободная нога вытянута назад, гантель в противоположной опоре руке.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Фаза наклона от таза; опорная стопа стоит целиком, свободная нога поднята, одна гантель под плечом; нет обрезки стоп.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/011/single_leg_db_rdl-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 58100,
+          "sha256": "4c10f93ff58a76e0ac5820fcd5b6b4b0537382c9313f8026fe8f0be3b6a7a0db"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/011/single_leg_db_rdl-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3596,
+          "sha256": "c83078898ee33b65b34013a53fa285b4b2faa5267f2053b6e3ee0014f601ad6e"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/127/single-arm-single-leg-romanian-dead-lift/",
+          "use": "Сверка техники и исходного положения; формулировки FORMA."
+        }
+      ]
+    },
+    {
+      "id": "db_shrug",
+      "status": "ready",
+      "movementSignature": "standing_bilateral_loaded_scapular_elevation_db",
+      "nameRu": "Подъём плеч с гантелями",
+      "nameEn": "Standing Dumbbell Shrug",
+      "category": "free_weights",
+      "subcategory": "scapular_elevation",
+      "muscles": {
+        "primary": [
+          "Верхняя часть трапециевидной мышцы"
+        ],
+        "secondary": [
+          "Мышца, поднимающая лопатку",
+          "Мышцы предплечий"
+        ]
+      },
+      "equipment": [
+        "dumbbells"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань ровно, гантели вдоль бёдер, ладони обращены к телу. Локти почти прямые, смотри вперёд.",
+      "technique": [
+        "Подними оба плеча вертикально, не сгибая локти.",
+        "На секунду задержись в комфортной верхней позиции.",
+        "Медленно опусти плечи, не бросая гантели вниз."
+      ],
+      "breathing": "Выдыхай при подъёме и вдыхай при опускании.",
+      "mistakes": [
+        {
+          "error": "Плечи описывают круг",
+          "fix": "Оставь только движение вверх и вниз."
+        },
+        {
+          "error": "Голова наклоняется вперёд",
+          "fix": "Снизь вес и держи затылок над спиной."
+        }
+      ],
+      "precautions": [
+        "Не дави плечами в шею и не делай через острую боль. Выбери вес, который не нарушает симметрию."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Используй лёгкие гантели и небольшую амплитуду."
+      ],
+      "progressions": [
+        "При чистом движении увеличь время опускания."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван держит по гантели у бёдер на прямых руках, оба плеча симметрично приподняты.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны закрытый хват каждой рукояти, прямые руки, симметричный подъём плеч и нейтральная шея.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/011/db_shrug-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 41576,
+          "sha256": "63a59e112c5eafcefd0aa47065a4b2857be8945d53ede33efcb8d4c430034ebe"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/011/db_shrug-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 2886,
+          "sha256": "34507a54b1d96626f0eaefd13b0e2de7e35a2cf4f3b2b2f1bd07a3d0cab194f6"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/75/standing-shrug/",
+          "use": "Сверка техники и исходного положения; формулировки FORMA."
+        }
+      ]
+    },
+    {
+      "id": "standing_overhead_triceps_stretch",
+      "status": "ready",
+      "movementSignature": "standing_unilateral_overhead_flexed_elbow_triceps_hold",
+      "nameRu": "Растяжка трицепса над головой стоя",
+      "nameEn": "Standing Overhead Triceps Stretch",
+      "category": "stretching",
+      "subcategory": "elbow_flexion_shoulder_elevation_hold",
+      "muscles": {
+        "primary": [
+          "Длинная головка трицепса"
+        ],
+        "secondary": [
+          "Мышцы плечевого пояса"
+        ]
+      },
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань устойчиво, подними руку над головой и согни локоть. Кисть опусти к верхней части спины.",
+      "technique": [
+        "Свободной рукой легко коснись плеча над согнутым локтем.",
+        "Удерживай лёгкое натяжение по задней поверхности плеча без качания.",
+        "Медленно отпусти локоть и повтори с другой стороны."
+      ],
+      "breathing": "Дыши спокойно, не задерживая дыхание.",
+      "mistakes": [
+        {
+          "error": "Сильно тянешь локоть вниз",
+          "fix": "Ослабь давление и найди положение с лёгким натяжением."
+        },
+        {
+          "error": "Рёбра уходят вперёд",
+          "fix": "Сократи амплитуду и держи рёбра над тазом."
+        }
+      ],
+      "precautions": [
+        "Не доводи до боли в плече или локте. Не пружинь и не тяни голову рукой."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Подними локоть только до комфортной высоты без давления второй рукой."
+      ],
+      "progressions": [
+        "Немного продли удержание без усиления давления."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "hold",
+        "alt": "Иван поднял правый локоть, опустил кисть к верхней части спины и поддерживает локоть левой рукой.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Обе кисти отдельны; поддерживающая рука касается плеча у локтя; корпус вертикален, весь силуэт виден.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 46340,
+          "sha256": "19e343ce443df7485d64c7e5527fd29b677432575079142b059b355edf65e8dd"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 2550,
+          "sha256": "dc6f11ed5654b0e45f7130c697b37a22e3d847219abdf2db610422e50bfbe778"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/174/overhead-triceps-stretch/",
+          "use": "Сверка техники и исходного положения; формулировки FORMA."
+        }
+      ]
+    }
+  ]
+}

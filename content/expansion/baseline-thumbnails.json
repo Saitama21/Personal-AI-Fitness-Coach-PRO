@@ -78,6 +78,50 @@
       "bytes": 4360,
       "sha256": "19aaa124ce170e339e24d15a258d184403f2168aeb6afbdb90ca29706a016183",
       "reviewNote": "Видны обе гантели, скамья и обе опорные стопы; без обрезки."
+    },
+    {
+      "id": "plank",
+      "original": "/assets/workouts/diana-home-core-low-abs.webp",
+      "originalSha256": "19ef83cfc03790a200fc26066c5176858d6d81bcd46939cb81f9eb556d3fc563",
+      "path": "/assets/exercise-expansion/baseline-thumbs/plank-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3516,
+      "sha256": "f561d53f756840e8be7d58fe4699b6018aaa5faf8d0e739f8aba83bc3953948d",
+      "reviewNote": "Видны опора предплечьями, вытянутый корпус, носки и коврик."
+    },
+    {
+      "id": "hammer_curl",
+      "original": "/assets/workouts/diana-gym-arm-accessory.webp",
+      "originalSha256": "b4f78097f7c4d293932b6739b10675b79c56734c00fdeab5d899ab2d5f2fc4e7",
+      "path": "/assets/exercise-expansion/baseline-thumbs/hammer_curl-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2526,
+      "sha256": "4ede9d629bbf7d2d29d59ccc90f75c6262c045fbc64ce3a27cdc658524c308ee",
+      "reviewNote": "Видны обе гантели и нейтральный хват рабочей кисти."
+    },
+    {
+      "id": "step_up",
+      "original": "/assets/workouts/diana-gym-lower-squat-step-power.webp",
+      "originalSha256": "0386c8fec8366eba9ba7104cc76d07ea63d56198322fb15a7b3e61d4989824fd",
+      "path": "/assets/exercise-expansion/baseline-thumbs/step_up-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3272,
+      "sha256": "45379a30a656ab5e5b8b5868843b9b758046c0549f951360e56d236260cb6367",
+      "reviewNote": "В кадре вся устойчивая ступень, ведущая стопа полностью стоит сверху."
+    },
+    {
+      "id": "triceps_pushdown",
+      "original": "/assets/workouts/diana-gym-biceps-rope-lats.webp",
+      "originalSha256": "84f6e576e47f4201b8fd0736d6cd4b3f369141837a2cff724604775c16638fab",
+      "path": "/assets/exercise-expansion/baseline-thumbs/triceps_pushdown-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3434,
+      "sha256": "0a0d37f0e5aba537e46144410d5859f12fa784346bc2b76388eb6fbbb71a4d3b",
+      "reviewNote": "В кадре верхний блок, натянутый трос, единый канат и обе кисти."
     }
   ]
 }
