@@ -1114,6 +1114,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/diana-gym-back-vertical-angle-two-pulls.webp",
+      "bytes": 87962,
+      "sha256": "1b55f3197eff727069427cc90fdf9f9a7ab5375cfacb2bae978fec411c5962f0",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/diana-gym-back-vertical-angle.webp",
       "bytes": 41534,
       "sha256": "3eea94e3180c51f075edbf82df359f1931e6481b6776f89bb61043869b51044f",

@@ -1,6 +1,6 @@
 {
   "name": "forma-ai-mobile",
-  "version": "2.0.0-glass.9",
+  "version": "2.0.0-glass.10",
   "private": true,
   "description": "Constraint-based adaptive fitness coach PWA with periodization and double progression",
   "type": "module",

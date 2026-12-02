@@ -5,10 +5,10 @@ import { localCoachReply } from "./coach-local.js?v=glass-7";
 import { dumbbellRestriction, previewDumbbellAdaptation, previewPlanUpdate, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, dumbbellModes, equipmentNames, inventoryDumbbells, sexNames } from "./profile-edit.js";
 import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, isCompatibleReplacementUnit, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
-import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=glass-5";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=glass-9";
+import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=glass-10";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=glass-10";
 import { defaultFilters, catalogWorkout } from "./catalog.js";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=glass-9";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=glass-10";
 import { addSetLog, removeLastSetLog, workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import {
   installRuntimeDiagnostics,
@@ -62,7 +62,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я работаю по локальным правилам, без языковой модели. Могу показать адаптацию к инвентарю, объяснить текущую программу и сверить записанную нагрузку." }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.9" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.10" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -2046,7 +2046,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-9")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-10")return;
     document.documentElement.dataset.formaPhotoWorker=data.cache;
   };
   active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);
