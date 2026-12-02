@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "batch": 2,
+  "cards": [
+    {
+      "id": "clamshell",
+      "movementSignature": "side_lying_bent_knee_hip_external_rotation",
+      "nameRu": "Ракушка лёжа на боку",
+      "nameEn": "Side-Lying Clamshell",
+      "category": "bodyweight",
+      "subcategory": "hip_external_rotation",
+      "muscles": {
+        "primary": [
+          "Средняя ягодичная",
+          "Наружные ротаторы бедра"
+        ],
+        "secondary": [
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на бок, подложи нижнюю руку под голову. Согни обе ноги, сложи стопы и расположи верхнее бедро точно над нижним. Верхней ладонью опирайся на пол перед грудью.",
+      "technique": [
+        "Оставь пятки вместе, а нижнюю ногу на коврике.",
+        "Плавно раскрой верхнее колено до точки, где таз ещё не катится назад.",
+        "Задержись на секунду и опусти колено, не уводя стопы врозь.",
+        "Заверши подход и повтори на другом боку."
+      ],
+      "breathing": "Выдох при раскрытии, вдох при закрытии.",
+      "mistakes": [
+        {
+          "error": "Таз и плечи откатываются назад",
+          "fix": "Уменьши угол раскрытия и выстрой таз вертикально."
+        },
+        {
+          "error": "Верхняя стопа отрывается",
+          "fix": "Сохрани лёгкий контакт пяток и двигай только верхним бедром."
+        }
+      ],
+      "precautions": [
+        "Выбери амплитуду без боли в тазобедренном суставе. Если лежать на боку неприятно, не дави на болезненную область."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Уменьши угол раскрытия до контролируемого движения."
+      ],
+      "progressions": [
+        "Добавь лёгкую мини-ленту чуть выше колен, сохраняя неподвижный таз."
+      ],
+      "alternatives": [
+        "leg_abduction"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/pros/expert-articles/6022/5-exercises-to-add-to-your-lower-back-exercise-program/",
+          "use": "Сверка контакта пяток, бокового положения и контроля таза."
+        }
+      ],
+      "status": "ready",
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана лежит на боку с согнутыми ногами, раскрывая верхнее колено при сложенных стопах.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Колени разделены, стопы в контакте, нижнее бедро на коврике. Кадр показывает вращение бедра, а не прямой подъём ноги.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/002/clamshell-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 58518,
+          "sha256": "753203a3c8a4c455123b2788e705e510e694272deb5ec5eddcb8a334f92dcd42"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/002/clamshell-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3968,
+          "sha256": "cab8df17eeda7037cf2358e1aa9e75ef9d6381b0a11e95f6df1b120594f3418f"
+        }
+      }
+    },
+    {
+      "id": "single_leg_balance",
+      "movementSignature": "unsupported_static_single_leg_stance",
+      "nameRu": "Удержание равновесия на одной ноге",
+      "nameEn": "Single-Leg Balance Hold",
+      "category": "balance",
+      "subcategory": "static_single_leg_stance",
+      "muscles": {
+        "primary": [
+          "Средняя ягодичная опорной ноги",
+          "Мышцы стопы и голени"
+        ],
+        "secondary": [
+          "Квадрицепс",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "stable_support_nearby"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань рядом с закреплённым поручнем или столешницей на ровной нескользкой поверхности. Смотри на неподвижную точку перед собой.",
+      "technique": [
+        "Мягко перенеси вес на одну ногу, оставляя пятку и переднюю часть стопы на поверхности.",
+        "Приподними вторую стопу на несколько сантиметров, слегка смягчив опорное колено.",
+        "Удерживай таз ровно. Касайся опоры, если теряешь равновесие.",
+        "Опусти стопу под контролем и повтори на другой стороне."
+      ],
+      "breathing": "Дыши свободно, не замирай на вдохе.",
+      "mistakes": [
+        {
+          "error": "Вес уходит на внешний край стопы",
+          "fix": "Распредели опору между пяткой и основаниями большого пальца и мизинца."
+        },
+        {
+          "error": "Таз заваливается или колено уходит внутрь",
+          "fix": "Возьми опору пальцами и сократи время удержания."
+        }
+      ],
+      "precautions": [
+        "Не начинай без устойчивой опоры в пределах руки. При головокружении сядь и прекрати упражнение."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          10,
+          30
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Оставь носок свободной ноги на полу и удерживайся двумя пальцами."
+      ],
+      "progressions": [
+        "Постепенно увеличивай время без касания опоры на том же ровном полу."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/112/single-leg-stand/",
+          "use": "Сверка классификации статической стойки на одной ноге."
+        }
+      ],
+      "status": "ready",
+      "photo": {
+        "trainer": "ivan",
+        "phase": "hold",
+        "alt": "Иван удерживает равновесие на правой ноге рядом с закреплённым поручнем, не касаясь его.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Нагрузка на одну стопу, свободная нога не касается земли, опорное колено мягкое, поручень доступен, все конечности в кадре.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/002/single_leg_balance-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 40120,
+          "sha256": "b96504b3b2f8bcac2e47bb90ae43a9134ea06728de3ca93e66aabd0dae633fb8"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/002/single_leg_balance-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3402,
+          "sha256": "dbe6b54466b9104c1a71bcb95ff692ed4b90746b618341d1a69b91b2f2d2c1b2"
+        }
+      }
+    },
+    {
+      "id": "treadmill_walk",
+      "movementSignature": "continuous_level_belt_walking_gait",
+      "nameRu": "Ходьба на беговой дорожке",
+      "nameEn": "Level Treadmill Walking",
+      "category": "cardio",
+      "subcategory": "level_walking",
+      "muscles": {
+        "primary": [
+          "Квадрицепсы",
+          "Ягодичные",
+          "Икроножные"
+        ],
+        "secondary": [
+          "Задняя поверхность бедра",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "treadmill"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Установи нулевой наклон, закрепи аварийный клип на одежде. Для запуска и входа на полотно сверяйся с инструкцией своей модели; держись за поручни, когда полотно начинает движение.",
+      "technique": [
+        "Начни на минимальной контролируемой скорости.",
+        "Иди в центре полотна обычными шагами, не вытягивай стопу далеко вперёд.",
+        "Когда шаг станет уверенным, отпусти поручни, если это безопасно. Не ускоряйся, если без опоры не можешь удерживать темп.",
+        "Сбавь скорость, дождись полной остановки полотна и только потом сойди."
+      ],
+      "breathing": "Дыши ритмично. Для лёгкой ходьбы выбери темп, при котором можешь говорить полными фразами.",
+      "mistakes": [
+        {
+          "error": "Приходится висеть на поручнях",
+          "fix": "Снизь скорость; если неустойчивость остаётся, остановись."
+        },
+        {
+          "error": "Стопа уходит к краю полотна",
+          "fix": "Замедлись и вернись в центр, не поворачиваясь на ходу."
+        }
+      ],
+      "precautions": [
+        "Не сходи с движущегося полотна и не допускай к нему детей или животных. При боли в груди, выраженной одышке или головокружении остановись."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          300,
+          1200
+        ],
+        "restSeconds": [
+          60,
+          120
+        ]
+      },
+      "measurement": [
+        "time",
+        "distance"
+      ],
+      "regressions": [
+        "Начни с короткого отрезка ходьбы и минимальной управляемой скорости."
+      ],
+      "progressions": [
+        "Сначала продли ходьбу, не меняя скорость и уклон."
+      ],
+      "alternatives": [
+        "stationary_bike"
+      ],
+      "sources": [
+        {
+          "url": "https://support.lifefitness.com/hc/en-us/articles/42814171096215-Life-Fitness-Atmos-Treadmill-How-to-Set-Up-a-Manual-Workout-on-Your-SL-Console",
+          "use": "Аварийный клип, поручни при запуске, положение на полотне."
+        }
+      ],
+      "status": "ready",
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана шагает в центре полотна дорожки с аварийным клипом на поясе.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Передняя пятка и задний носок на полотне, плечи свободны, красный клип закреплён, консоль и полотно распознаются.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/002/treadmill_walk-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 48954,
+          "sha256": "44d742529d4597969bb2e0479463ca2d96fa360d2720e23b58fff46f5163904b"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/002/treadmill_walk-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4456,
+          "sha256": "0f82ad8c5b13f42b7d97b1a9c57ad96feb04aea376db0be953cd9bacd9e9a1cb"
+        }
+      }
+    }
+  ]
+}

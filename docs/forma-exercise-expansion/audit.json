@@ -28,19 +28,21 @@
     }
   },
   "authoring": {
-    "candidates": 4,
-    "ready": 4,
+    "candidates": 7,
+    "ready": 7,
+    "originalPhotos": 8,
+    "thumbnails": 8,
     "byCategory": {
       "free_weights": 1,
       "machines": 0,
-      "bodyweight": 1,
+      "bodyweight": 2,
       "functional": 1,
       "stretching": 0,
       "mobility": 0,
-      "cardio": 1,
+      "cardio": 2,
       "yoga": 0,
       "pilates": 0,
-      "balance": 0,
+      "balance": 1,
       "warmup_cooldown": 0
     }
   }
