@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "batch": 9,
+  "cards": [
+    {
+      "id": "band_lateral_walk",
+      "status": "ready",
+      "movementSignature": "shallow_squat_lateral_gait_miniband_thighs",
+      "nameRu": "Боковые шаги с мини-лентой",
+      "nameEn": "Mini-Band Lateral Walk",
+      "category": "functional",
+      "subcategory": "resisted_lateral_gait",
+      "muscles": {
+        "primary": [
+          "Средняя ягодичная",
+          "Малая ягодичная"
+        ],
+        "secondary": [
+          "Большая ягодичная",
+          "Квадрицепс"
+        ]
+      },
+      "equipment": [
+        "mini_band"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Надень замкнутую ленту на бёдра чуть выше колен. Слегка согни колени и таз, стопы направь вперёд.",
+      "technique": [
+        "Перенеси вес на одну ногу и сделай короткий шаг другой в сторону.",
+        "Перенеси вес на ведущую ногу и подтяни другую, оставляя небольшое натяжение.",
+        "После серии пройди столько же шагов назад, не разворачиваясь."
+      ],
+      "breathing": "Дыши свободно; не задерживай дыхание в полуприседе.",
+      "mistakes": [
+        {
+          "error": "Колени уходят внутрь",
+          "fix": "Уменьши натяжение и веди колени по направлению носков."
+        },
+        {
+          "error": "Стопы хлопают друг о друга",
+          "fix": "Сократи шаг и сохраняй умеренное натяжение."
+        }
+      ],
+      "precautions": [
+        "Не клади ленту на коленные чашечки; используй нескользкий пол."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          75
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Возьми мягкую ленту и шагай короче."
+      ],
+      "progressions": [
+        "При устойчивых коленях сделай немного больше шагов."
+      ],
+      "alternatives": [
+        "supported_side_steps"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана в неглубоком полуприседе после шага в сторону, резинка натянута на бёдрах над коленями.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Замкнутая лента обхватывает оба бедра над коленями; стопы и колени полностью в кадре.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/009/band_lateral_walk-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 60006,
+          "sha256": "5894d1046a9d311d09cfb35ca6c4fb8a84ace736496c3f2cdc1247f39c5b930e"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/009/band_lateral_walk-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5956,
+          "sha256": "4be64bcf4c95fe19518cfc5280e889fe1b1fbe6eacce9d6bb7896f5c9101c5ac"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/pros/expert-articles/6936/6-glute-medius-exercises-for-strength-amp-stability/",
+          "use": "Боковые шаги, работа опорной ноги и расположение ленты."
+        }
+      ]
+    },
+    {
+      "id": "band_wall_slide",
+      "status": "ready",
+      "movementSignature": "wall_supported_bilateral_elevation_with_wrist_abduction_tension",
+      "nameRu": "Скольжение предплечьями по стене с лентой",
+      "nameEn": "Banded Forearm Wall Slide",
+      "category": "mobility",
+      "subcategory": "scapular_upward_rotation",
+      "muscles": {
+        "primary": [
+          "Передняя зубчатая мышца",
+          "Нижние волокна трапециевидной мышцы"
+        ],
+        "secondary": [
+          "Наружные ротаторы плеча"
+        ]
+      },
+      "equipment": [
+        "wall",
+        "mini_band"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань лицом к стене, положи на неё предплечья, локти согнуты. Надень мини-ленту на запястья и слегка разведи кисти.",
+      "technique": [
+        "Удерживай лёгкое давление предплечьями на стену.",
+        "Плавно скользи вверх и немного наружу, не запрокидывая грудную клетку.",
+        "Верни предплечья, сохраняя натяжение и контакт со стеной."
+      ],
+      "breathing": "Выдох при подъёме, вдох при возврате.",
+      "mistakes": [
+        {
+          "error": "Поясница прогибается",
+          "fix": "Сократи высоту подъёма и держи рёбра над тазом."
+        },
+        {
+          "error": "Запястья сходятся",
+          "fix": "Возьми ленту с меньшим сопротивлением."
+        }
+      ],
+      "precautions": [
+        "Двигайся в диапазоне без боли, не продавливай плечо выше доступной амплитуды."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Отработай движение без ленты."
+      ],
+      "progressions": [
+        "Добавь короткую паузу в верхней точке без прогиба."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "setup",
+        "alt": "Иван стоит лицом к стене, прижав предплечья к стене, с лентой на запястьях.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Контакт предплечий со стеной виден сбоку, локти согнуты, лента между запястьями, обе стопы видны.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/009/band_wall_slide-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 48504,
+          "sha256": "2cfca239074ebcc419d32e8661eea7e9976795cb7111dff5e4dfaa518728f893"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/009/band_wall_slide-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5194,
+          "sha256": "2a437464a227b7b96afd90fd653dba0bd2c83f3a60c3f51b74baeaf2fddefd00"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.wwl.nhs.uk/media/.leaflets/66d9a4865a1cd1.63418272.pdf#page=6",
+          "use": "Скольжение по стене и положение ленты на запястьях."
+        }
+      ]
+    },
+    {
+      "id": "band_ankle_eversion",
+      "status": "draft",
+      "movementSignature": "seated_unilateral_ankle_eversion_medial_band_pull",
+      "nameRu": "Разворот стопы наружу с лентой",
+      "nameEn": "Resistance Band Ankle Eversion",
+      "category": "mobility",
+      "subcategory": "ankle_eversion",
+      "muscles": {
+        "primary": [
+          "Длинная малоберцовая мышца",
+          "Короткая малоберцовая мышца"
+        ],
+        "secondary": [
+          "Стабилизаторы стопы"
+        ]
+      },
+      "equipment": [
+        "resistance_band",
+        "low_anchor"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь, вытяни рабочую ногу и опри пятку. Надень ленту на передний отдел стопы, закрепи другой конец с внутренней стороны на низкой неподвижной опоре.",
+      "technique": [
+        "Удерживай колено и пятку неподвижно.",
+        "Медленно поверни подошву наружу против тяги ленты.",
+        "Плавно вернись в нейтраль; повтори другой ногой."
+      ],
+      "breathing": "Выдох на повороте, вдох на возврате.",
+      "mistakes": [
+        {
+          "error": "Вместе со стопой поворачивается колено",
+          "fix": "Уменьши амплитуду и держи колено направленным вверх."
+        },
+        {
+          "error": "Лента тянет пятку за собой",
+          "fix": "Ослабь натяжение до устойчивой опоры пяткой."
+        }
+      ],
+      "precautions": [
+        "Перед началом проверь крепление и целостность ленты; не делай через острую боль."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни без ленты, отрабатывая только движение стопы."
+      ],
+      "progressions": [
+        "Увеличь натяжение, если пятка и колено остаются неподвижны."
+      ],
+      "alternatives": [],
+      "photo": null,
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/pros/expert-articles/9158/ankles-knees-and-hips-10-joint-friendly-exercises-for-the-lower-extremity/",
+          "use": "Проверка направления эверсии, сопротивления и опоры."
+        }
+      ]
+    },
+    {
+      "id": "jumping_jack",
+      "status": "ready",
+      "movementSignature": "bilateral_frontal_plane_jumps_with_overhead_arm_raise",
+      "nameRu": "Прыжки «ноги врозь, руки вверх»",
+      "nameEn": "Jumping Jack",
+      "category": "cardio",
+      "subcategory": "bilateral_jump_abduction",
+      "muscles": {
+        "primary": [
+          "Квадрицепс",
+          "Икроножные мышцы"
+        ],
+        "secondary": [
+          "Средняя ягодичная",
+          "Дельтовидные мышцы"
+        ]
+      },
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Стой прямо, стопы почти вместе, руки свободно по бокам. Освободи место над головой и по сторонам.",
+      "technique": [
+        "Невысоко подпрыгни, разведи стопы и одновременно подними руки дугой.",
+        "Приземлись мягко, слегка сгибая колени и направляя их по линии стоп.",
+        "Следующим небольшим прыжком собери ноги и опусти руки."
+      ],
+      "breathing": "Дыши ритмично без задержек.",
+      "mistakes": [
+        {
+          "error": "Приземляешься жёстко",
+          "fix": "Уменьши высоту и темп, прими нагрузку с мягкими коленями."
+        },
+        {
+          "error": "Руки бросаешь вверх через дискомфорт",
+          "fix": "Поднимай руки только до комфортной высоты."
+        }
+      ],
+      "precautions": [
+        "Выбери нескользкое покрытие. Если прыжки вызывают боль, перейди на шаги в сторону."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          40
+        ],
+        "restSeconds": [
+          30,
+          75
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Шагай поочерёдно в стороны без отрыва обеих стоп."
+      ],
+      "progressions": [
+        "Чуть увеличь время серии, только сохраняя мягкое приземление."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван приземляется с разведёнными стопами и поднятыми над головой руками.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Стопы разведены, колени мягкие, руки симметричны; пальцы и обувь не обрезаны.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/009/jumping_jack-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 32912,
+          "sha256": "b096e36a5d65bc2a3e7793a06804a9311929fc3c6f94494e0efa680d0f330727"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/009/jumping_jack-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 2960,
+          "sha256": "2c52be7ec78b5edc94c0a047d3dd16b064c4fad284973c40bb8ad2a2fde7b9c3"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/cp/pdfs/FitnessMatters/Sept07.pdf#page=12",
+          "use": "Журнал ACE: двустороннее кардиодвижение jumping jacks."
+        }
+      ]
+    },
+    {
+      "id": "cable_kneeling_chop",
+      "status": "draft",
+      "movementSignature": "bilateral_tall_kneel_cable_high_low_diagonal_chop",
+      "nameRu": "Диагональная тяга верхнего блока с двух колен",
+      "nameEn": "Tall-Kneeling High-to-Low Cable Chop",
+      "category": "machines",
+      "subcategory": "trunk_stability_diagonal_pull",
+      "muscles": {
+        "primary": [
+          "Косые мышцы живота",
+          "Мышцы плечевого пояса"
+        ],
+        "secondary": [
+          "Ягодичные мышцы",
+          "Разгибатели спины"
+        ]
+      },
+      "equipment": [
+        "cable_station",
+        "rope_attachment",
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "gym"
+      ],
+      "startingPosition": "Установи каретку блока высоко. Встань на оба колена боком к стойке, таз над коленями, обеими руками возьмись за канат ближе к верхнему плечу.",
+      "technique": [
+        "Сохраняй таз ровным, не отклоняясь от блока.",
+        "Проведи рукоять вниз наискосок к противоположному бедру.",
+        "Медленно отпусти рукоять к исходной точке, не давая блоку дёрнуть руки."
+      ],
+      "breathing": "Выдыхай на тяге вниз, вдыхай при возврате.",
+      "mistakes": [
+        {
+          "error": "Наклоняешься вслед за тросом",
+          "fix": "Уменьши вес и держи грудную клетку над тазом."
+        },
+        {
+          "error": "Резко крутишь поясницу",
+          "fix": "Сократи диагональ и веди рукоять руками с устойчивым тазом."
+        }
+      ],
+      "precautions": [
+        "Сверь фиксацию каретки и карабина. Начни с малой нагрузки и используй опору под коленями."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Отработай диагональ без нагрузки."
+      ],
+      "progressions": [
+        "При неизменной осанке добавь небольшую нагрузку."
+      ],
+      "alternatives": [
+        "pallof_press"
+      ],
+      "photo": null,
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2953333/",
+          "use": "Диагональный chop, стойка на обоих коленях и контроль корпуса."
+        },
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/340/kneeling-wood-chop/",
+          "use": "Настройка верхнего блока и каната; опора ACE здесь отличается, см. первый источник."
+        }
+      ]
+    },
+    {
+      "id": "battle_rope_waves",
+      "status": "ready",
+      "movementSignature": "standing_bilateral_asynchronous_vertical_rope_waves",
+      "nameRu": "Попеременные волны с канатами",
+      "nameEn": "Alternating Battle Rope Waves",
+      "category": "functional",
+      "subcategory": "alternating_rope_waves",
+      "muscles": {
+        "primary": [
+          "Дельтовидные мышцы",
+          "Мышцы предплечий"
+        ],
+        "secondary": [
+          "Мышцы корпуса",
+          "Квадрицепс"
+        ]
+      },
+      "equipment": [
+        "battle_rope",
+        "low_anchor"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань лицом к надёжному креплению каната, возьми по концу в каждую руку и оставь немного свободной длины. Согни колени и таз.",
+      "technique": [
+        "Подними одну кисть и опусти её, пока другая начинает подъём.",
+        "Создавай две небольшие чередующиеся волны, идущие к креплению.",
+        "Заканчивай подход контролируемо: замедли волны и положи концы."
+      ],
+      "breathing": "Дыши непрерывно в ритме движений.",
+      "mistakes": [
+        {
+          "error": "Подпрыгиваешь всем телом",
+          "fix": "Уменьши размах кистей и сохрани стопы на полу."
+        },
+        {
+          "error": "Канат остаётся натянут прямо",
+          "fix": "Подойди на полшага ближе к креплению, чтобы волна могла пройти."
+        }
+      ],
+      "precautions": [
+        "Не обматывай канат вокруг кистей; держи проход и пространство перед собой свободными."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          10,
+          20
+        ],
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Укороти серию и работай небольшими волнами."
+      ],
+      "progressions": [
+        "Добавь несколько секунд без потери устойчивости."
+      ],
+      "alternatives": [
+        "stationary_bike"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана держит по концу каната в каждой руке, одна рука выше другой, обе волны идут к напольному креплению.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Два отдельных конца в ладонях идут к одному напольному анкеру; стопы устойчивы, канат не обвит вокруг кистей.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/009/battle_rope_waves-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 49348,
+          "sha256": "7920b9ed98ba258e15704cbd7d05b5498d4fab50412bdf96d395b9d5afd0ba80"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/009/battle_rope_waves-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4206,
+          "sha256": "ddb711f29c238a5d29195b5e987ec9091bc4ba5b8967cb85154eaa354353020c"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/continuing-education/certified/march-2023/8267/battle-rope-ready-a-research-based-workout/",
+          "use": "Попеременная работа руками и интервальная организация."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "targetExerciseCount": 1000,
+  "workoutCompatibilityCount": 200,
+  "milestones": [250, 500, 750, 1000],
+  "categoryTargets": {
+    "free_weights": 200, "machines": 180, "bodyweight": 120, "functional": 100,
+    "stretching": 100, "mobility": 80, "cardio": 60, "yoga": 60,
+    "pilates": 50, "balance": 30, "warmup_cooldown": 20
+  },
+  "rules": {
+    "counting": "Only individually verified exercises. Home/gym labels and alternate angles never make a duplicate into another exercise.",
+    "status": "draft = authoring only; ready = complete fields, distinct movement, verified references, measured images and visual QA.",
+    "measurement": ["reps", "time", "distance", "weight"],
+    "photoPhases": ["setup", "intermediate", "end", "hold"],
+    "captureNotes": "Original FORMA WebP 1200x800 and thumbnail 360x240. Additional phases where the exercise is otherwise ambiguous. Photo-specific Russian alt and visual audit required.",
+    "integration": "Immutable original IDs, separate workout entities. No production change during authoring.",
+    "pwa": "Versioned catalog index and per-batch data; lazy thumbs; full size on demand; explicit opt-in offline packs with byte budget; keep journal and plan state."
+  }
+}

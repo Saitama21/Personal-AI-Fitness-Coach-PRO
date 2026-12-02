@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "batch": 13,
+  "cards": [
+    {
+      "id": "lateral_weight_shift",
+      "status": "ready",
+      "movementSignature": "planted_feet_lateral_center_of_mass_shift_no_step",
+      "nameRu": "Перенос веса с ноги на ногу без шага",
+      "nameEn": "Standing Lateral Weight Shift",
+      "category": "balance",
+      "subcategory": "frontal_plane_weight_transfer",
+      "muscles": {
+        "primary": [
+          "Средняя ягодичная опорной стороны"
+        ],
+        "secondary": [
+          "Приводящие мышцы бедра",
+          "Мышцы голени и стопы"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Поставь обе стопы на пол шире таза, слегка согни колени. Оставь рядом прочную опору для руки.",
+      "technique": [
+        "Медленно смести таз и грудную клетку вправо, не сгибаясь в талии.",
+        "Оставь обе стопы на полу, а колено нагруженной ноги направь вдоль стопы.",
+        "Плавно вернись к центру и перенеси вес влево; не делай шагов."
+      ],
+      "breathing": "Дыши ровно, не задерживай дыхание.",
+      "mistakes": [
+        {
+          "error": "Корпус падает вбок или край стопы отрывается",
+          "fix": "Уменьши амплитуду и держи корпус над тазом."
+        }
+      ],
+      "precautions": [
+        "Убери скользкие коврики. Если чувствуешь неустойчивость, держись за надёжную опору."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          4,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Переноси вес на меньшее расстояние, держась за столешницу."
+      ],
+      "progressions": [
+        "Добавь короткую остановку на каждом боку, не отрывая стопы."
+      ],
+      "alternatives": [
+        "supported_side_steps"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана сместила таз над правой ногой, обе стопы остаются на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Смещение таза и асимметрия нагрузки читаются; нет шага, подъёма пятки или глубокого выпада. Первый кадр был почти симметричен и содержал логотип; не опубликован.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/013/lateral_weight_shift-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 32260,
+          "sha256": "af9f8b75d55ee2e267648e82d4f81f253f09cd75fca203b0cc324bdf283625bc"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/013/lateral_weight_shift-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3636,
+          "sha256": "cc0b47537d7438a438983bc28f0aa46d22bdbdffb0f2e5487ea7c08cd0b14003"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.worcsacute.nhs.uk/leaflets/balance-exercise-booklet-one/",
+          "use": "Сверка техники и условий выполнения; оригинальное описание FORMA."
+        }
+      ]
+    },
+    {
+      "id": "low_impact_step_jack",
+      "status": "ready",
+      "movementSignature": "alternate_lateral_step_tap_with_bilateral_arm_arc_no_flight",
+      "nameRu": "Шаги в стороны с подъёмом рук без прыжка",
+      "nameEn": "Low-Impact Step Jack",
+      "category": "cardio",
+      "subcategory": "low_impact_lateral_step",
+      "muscles": {
+        "primary": [
+          "Средняя ягодичная мышца",
+          "Дельтовидные мышцы"
+        ],
+        "secondary": [
+          "Квадрицепсы",
+          "Икроножные мышцы"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань, поставь стопы на ширине таза и опусти руки вдоль корпуса.",
+      "technique": [
+        "Шагни правой ногой в сторону и одновременно подними обе руки через стороны до удобной высоты.",
+        "Верни правую стопу и руки в исходное положение. Не подпрыгивай.",
+        "Повтори влево, чередуя стороны в ровном темпе."
+      ],
+      "breathing": "Дыши в ритме шагов; начинай в темпе, позволяющем говорить.",
+      "mistakes": [
+        {
+          "error": "Обе стопы отрываются от пола",
+          "fix": "Укороти шаг и оставляй одну стопу на полу."
+        }
+      ],
+      "precautions": [
+        "Освободи место по бокам. При дискомфорте в плече опускай высоту подъёма рук."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          20,
+          45
+        ],
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Делай короткие шаги и веди руки не выше плеч."
+      ],
+      "progressions": [
+        "Добавь время при том же низкоударном движении."
+      ],
+      "alternatives": [
+        "supported_march"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "intermediate",
+        "alt": "Иван отвёл одну ногу в сторону с касанием пола и поднял обе руки; вторая стопа осталась в опоре.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "В кадре целиком видны руки и обувь, есть опора одной стопой и лёгкое касание другой. Исходник с эмблемами на одежде отклонён; проверена правка без внешних логотипов.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/013/low_impact_step_jack-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 32296,
+          "sha256": "bd0a3b9ababe8ed9daa78e59e6467b782d6bba478a0d6ba9ea6c46a758b95b1f"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/013/low_impact_step_jack-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3502,
+          "sha256": "ab696624a9a6ff821ae5215a80c89b13043245e25b28c53817b5224c09f39484"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/activity/aerobic-exercises",
+          "use": "Сверка техники и условий выполнения; оригинальное описание FORMA."
+        }
+      ]
+    },
+    {
+      "id": "wrist_extensor_stretch",
+      "status": "ready",
+      "movementSignature": "supported_passive_wrist_flexion_pronated_extensor_stretch",
+      "nameRu": "Растяжка разгибателей кисти с помощью второй руки",
+      "nameEn": "Assisted Wrist Extensor Stretch",
+      "category": "stretching",
+      "subcategory": "forearm_extensor_stretch",
+      "muscles": {
+        "primary": [
+          "Разгибатели кисти"
+        ],
+        "secondary": [
+          "Разгибатели пальцев"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Вытяни одну руку перед собой, не запирая локоть. Разверни ладонь вниз.",
+      "technique": [
+        "Расслабь пальцы и согни кисть вниз.",
+        "Второй ладонью слегка надави на тыльную сторону кисти до мягкого натяжения сверху предплечья.",
+        "Удерживай без пружинящих движений, затем спокойно отпусти и поменяй руку."
+      ],
+      "breathing": "Дыши спокойно во время удержания.",
+      "mistakes": [
+        {
+          "error": "Вторая рука резко тянет пальцы по одному",
+          "fix": "Перенеси контакт на тыльную сторону кисти и уменьши давление."
+        }
+      ],
+      "precautions": [
+        "Не тяни через боль, покалывание или онемение. После недавней травмы не форсируй амплитуду."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          10,
+          30
+        ],
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Согни кисть только своим движением, без помощи второй руки."
+      ],
+      "progressions": [
+        "Увеличь время удержания в пределах удобной амплитуды."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана сгибает кисть вытянутой руки вниз и мягко придерживает её с тыльной стороны второй ладонью.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Проверены пронация, контакт тыльной стороны кисти, направление пальцев и спокойное положение плеча. Кадр с внешней эмблемой отклонён; итоговый кадр без неё.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/013/wrist_extensor_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 34660,
+          "sha256": "aee6186e27170177009205337695a401977e8a424a70f2f4e3e1119d1b111292"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/013/wrist_extensor_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4066,
+          "sha256": "363abe24d62b670d2246f038c00e56d75a8638ad37afc8cf06cec1344700b890"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.orthoinfo.org/globalassets/pdfs/2022-therapeutic-exercise-program-for-epicondylitis.pdf#page=2",
+          "use": "Сверка техники и условий выполнения; оригинальное описание FORMA."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "cards": [
+    {
+      "id": "hammer_curl",
+      "startingPosition": "Стой устойчиво, гантели по бокам, большие пальцы направлены вперёд.",
+      "breathing": "Выдох на сгибании локтя, вдох на опускании.",
+      "precautions": [
+        "Не подбрасывай гантель раскачкой и не разгибай кисть назад."
+      ],
+      "regressions": [
+        "Уменьши вес и выполняй попеременно."
+      ],
+      "progressions": [
+        "Добавь короткую паузу без движения плеча."
+      ],
+      "alternatives": [
+        "dumbbell_curl"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/10/hammer-curl/",
+          "use": "Сверка исходного положения и техники."
+        }
+      ]
+    },
+    {
+      "id": "triceps_pushdown",
+      "startingPosition": "Встань лицом к блоку, закрепи канат наверху, держи локти у корпуса.",
+      "breathing": "Выдох при разгибании, вдох при контролируемом возврате.",
+      "precautions": [
+        "Проверь карабин; не наклоняйся всем телом, чтобы продавить вес."
+      ],
+      "regressions": [
+        "Уменьши вес и работай только в контролируемом диапазоне."
+      ],
+      "progressions": [
+        "Плавно добавляй вес при неподвижных плечах."
+      ],
+      "alternatives": [
+        "triceps_kickback"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/3/triceps-pressdown/",
+          "use": "Сверка исходного положения и техники."
+        }
+      ]
+    },
+    {
+      "id": "step_up",
+      "startingPosition": "Встань перед устойчивой невысокой платформой, поставь ведущую стопу на неё полностью.",
+      "breathing": "Выдох на подъёме, вдох на контролируемом спуске.",
+      "precautions": [
+        "Не отталкивайся сильно задней ногой и не используй шаткую опору."
+      ],
+      "regressions": [
+        "Начни с меньшей высоты и без гантелей."
+      ],
+      "progressions": [
+        "Добавь лёгкое отягощение, только если спуск остаётся плавным."
+      ],
+      "alternatives": [
+        "split_squat"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/",
+          "use": "Сверка исходного положения и техники."
+        }
+      ]
+    }
+  ]
+}

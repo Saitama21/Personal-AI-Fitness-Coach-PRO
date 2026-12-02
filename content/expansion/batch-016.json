@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "batch": 16,
+  "cards": [
+    {
+      "id": "standing_adductor_stretch",
+      "status": "ready",
+      "movementSignature": "static_wide_stance_lateral_load_opposite_adductor_lengthening",
+      "nameRu": "Растяжка приводящих мышц в широкой стойке",
+      "nameEn": "Standing Wide-Stance Adductor Stretch",
+      "category": "stretching",
+      "subcategory": "standing_hip_adductor_hold",
+      "muscles": {
+        "primary": [
+          "Длинная и короткая приводящие мышцы",
+          "Тонкая мышца"
+        ],
+        "secondary": [
+          "Ягодичные и мышцы опорной ноги"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Расставь стопы шире плеч, сохрани обе подошвы на полу и направь носки вперёд или немного наружу.",
+      "technique": [
+        "Перенеси таз к одной ноге и мягко согни её колено, оставив вторую ногу прямой.",
+        "Остановись при мягком натяжении на внутренней стороне прямой ноги. Не опускайся в глубокий выпад.",
+        "Спокойно удерживай положение, затем вернись к центру и поменяй сторону."
+      ],
+      "breathing": "Дыши свободно, не задерживай дыхание.",
+      "mistakes": [
+        {
+          "error": "У прямой ноги поднимается пятка или появляется боль в паху",
+          "fix": "Сузь стойку и уменьши смещение до комфортной амплитуды."
+        }
+      ],
+      "precautions": [
+        "Пол должен быть нескользким. При острой боли не углубляй растяжку."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Выбери более узкую стойку и опирайся рукой на устойчивую поверхность."
+      ],
+      "progressions": [
+        "Постепенно увеличь время в той же удобной позиции."
+      ],
+      "alternatives": [
+        "butterfly_stretch"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана в широкой стойке мягко согнула правое колено и оставила левую ногу прямой.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Полностью видны обе стопы и руки; пятки на полу, растяжение задано положением противоположной ноги, а не глубоким выпадом.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/016/standing_adductor_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 26942,
+          "sha256": "46694ccc81cab12e588f7055aace77f245dff0d0109b2e6093b6a73db8e46b56"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/016/standing_adductor_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3370,
+          "sha256": "489d6125e9247675f74f102463d27b7c1a1c552aed5cfea47080daf3e43d5a56"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/exercise-library/static-standing-adductor-stretch",
+          "use": "Сверка движения и типичных компенсаций; оригинальная редакция FORMA."
+        }
+      ]
+    },
+    {
+      "id": "side_lying_db_external_rotation",
+      "status": "ready",
+      "movementSignature": "side_lying_superior_humerus_at_ribs_gravity_external_shoulder_rotation",
+      "nameRu": "Наружная ротация плеча с гантелью лёжа на боку",
+      "nameEn": "Side-Lying Dumbbell Shoulder External Rotation",
+      "category": "free_weights",
+      "subcategory": "rotator_cuff_external_rotation",
+      "muscles": {
+        "primary": [
+          "Подостная мышца",
+          "Малая круглая мышца"
+        ],
+        "secondary": [
+          "Задняя дельтовидная",
+          "Мышцы лопатки"
+        ]
+      },
+      "equipment": [
+        "dumbbells"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на бок, поддержи голову. Согни верхний локоть примерно под прямым углом и прижми его к боку; можно проложить тонкое полотенце. Возьми лёгкую гантель верхней рукой.",
+      "technique": [
+        "Держи локоть неподвижно возле рёбер и не разворачивай корпус назад.",
+        "Поверни плечо так, чтобы предплечье поднялось от живота в комфортном диапазоне; кисть продолжает линию предплечья.",
+        "Плавно верни гантель к исходной точке, сохраняя угол локтя."
+      ],
+      "breathing": "Выдох при подъёме предплечья, вдох при опускании.",
+      "mistakes": [
+        {
+          "error": "Локоть отходит от рёбер, а корпус перекатывается назад",
+          "fix": "Возьми меньший вес и останавливай подъём раньше."
+        }
+      ],
+      "precautions": [
+        "Не подбирай большой груз. При боли в плече и после недавней операции не форсируй амплитуду."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Сначала пройди траекторию пустой рукой."
+      ],
+      "progressions": [
+        "Замедли возврат, прежде чем увеличивать вес."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван лёжа на боку поднял предплечье с гантелью, сохранив локоть у рёбер.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "В двух фазах сверены одна и та же рука, гантель, полотенце и опоры; локоть остаётся у бока, корпус не перекатывается.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "Лёжа на боку, Иван держит гантель перед животом верхней рукой, локоть прижат к боку.",
+            "full": {
+              "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 45726,
+              "sha256": "76a998722c69afa1296cb78871ea4f7ffab53e47db2a1e475aa7ec4a4626b55a"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 4294,
+              "sha256": "b3a7283f37cf9155daa179bd5a37024ae6515423c91c07389e8b58be38dc5359"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 40476,
+          "sha256": "8f669315988e7a54466359e1541c7f45cb56f9a9ee72c6a9ea50112ea56c2336"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4554,
+          "sha256": "840cc798fdb5f0f7cf52f9e2641bf74e5b2916d85d11a8afb780a6fbdd6ee183"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-and-shoulder-conditioning-program/",
+          "use": "Сверка движения и типичных компенсаций; оригинальная редакция FORMA."
+        }
+      ]
+    },
+    {
+      "id": "low_impact_aerobic_v_step",
+      "status": "ready",
+      "movementSignature": "forward_diagonal_open_open_then_back_close_close_four_count_v",
+      "nameRu": "Аэробный V-шаг без прыжков",
+      "nameEn": "Low-Impact Aerobic V-Step",
+      "category": "cardio",
+      "subcategory": "four_count_forward_diagonal_step",
+      "muscles": {
+        "primary": [
+          "Квадрицепсы",
+          "Средняя ягодичная мышца"
+        ],
+        "secondary": [
+          "Икроножные мышцы и мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань прямо, стопы рядом, перед телом есть свободное место для двух коротких диагональных шагов.",
+      "technique": [
+        "На первый счёт шагни правой стопой по диагонали вперёд-вправо, на второй — левой вперёд-влево.",
+        "На третий счёт верни правую стопу к исходной точке, на четвёртый — левую рядом с ней.",
+        "Не подпрыгивай. Закончив несколько полных циклов, поменяй ведущую ногу."
+      ],
+      "breathing": "Дыши в ритме шагов, начни в темпе, в котором можешь говорить.",
+      "mistakes": [
+        {
+          "error": "Стопы скрещиваются или движение превращается в боковой приставной шаг",
+          "fix": "Разметь воображаемую букву V: два отдельных шага вперёд-наружу, два назад-внутрь."
+        }
+      ],
+      "precautions": [
+        "Освободи пространство спереди и сзади; начинай короткими шагами на нескользком полу."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          40
+        ],
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Уменьши длину шага и проговаривай четыре счёта."
+      ],
+      "progressions": [
+        "Увеличь длительность, сохраняя последовательность и контроль."
+      ],
+      "alternatives": [
+        "low_impact_step_jack"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Первый счёт: Диана поставила правую стопу по диагонали вперёд, левая осталась в исходной точке.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "В кадрах одинаковый ракурс и контакт ведущей стопы; второй кадр показывает выход второй стопы вперёд-наружу. Возврат указан в технике.",
+        "additional": [
+          {
+            "phase": "end",
+            "alt": "Второй счёт: обе стопы стоят широко на передней линии перед шагами обратно.",
+            "full": {
+              "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-end-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 31162,
+              "sha256": "b00debbceeb97a0b8fa113a4112a99e8737b723de4569d6ca05d513b2548efbb"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-end-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 3804,
+              "sha256": "a6a9805e2f78d53ad9731f0bb03bb44677ec959621ddaaeed676a628b8de2e5e"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 30754,
+          "sha256": "d1ee00c4e5308f776eff84f6ad3eed80e1cc6b091b81ef779c6626b2b0f992ab"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3612,
+          "sha256": "9046898f44404f6c55689ebc10719c7a23087b05629dc944ed6cd2afd505d2f8"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/activity/aerobic-exercises",
+          "use": "Сверка движения и типичных компенсаций; оригинальная редакция FORMA."
+        }
+      ]
+    }
+  ]
+}

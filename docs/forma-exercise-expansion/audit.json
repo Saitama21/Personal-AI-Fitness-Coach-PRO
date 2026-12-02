@@ -1,0 +1,82 @@
+{
+  "baseline": {
+    "exercises": 80,
+    "workouts": 200,
+    "photoReady": 80,
+    "photoTrainers": {
+      "diana": 53,
+      "ivan": 27
+    },
+    "samePublicImages": 231,
+    "publicImageBytes": 10237608,
+    "exerciseIndexBytes": 135318,
+    "assetsWithoutDedicatedThumb": 57,
+    "missingAsStructuredFields": {
+      "nameEn": 80,
+      "category": 80,
+      "subcategory": 80,
+      "location": 80,
+      "startingPosition": 80,
+      "breathing": 80,
+      "precautions": 80,
+      "prescription": 80,
+      "measurement": 80,
+      "regressions": 80,
+      "progressions": 80,
+      "alternatives": 80,
+      "sources": 80
+    }
+  },
+  "authoring": {
+    "baselineThumbnails": {
+      "verified": 23
+    },
+    "baselineClassification": {
+      "records": 80,
+      "fields": [
+        "nameEn",
+        "category",
+        "subcategory",
+        "location"
+      ],
+      "fullyReverified": 0
+    },
+    "baselineWorkoutUsage": {
+      "records": 80,
+      "linkedPrescriptions": 644
+    },
+    "baselineTechnique": {
+      "partiallyReviewed": 41
+    },
+    "candidates": 90,
+    "ready": 85,
+    "originalPhotos": 103,
+    "thumbnails": 103,
+    "byCategory": {
+      "free_weights": 10,
+      "machines": 5,
+      "bodyweight": 11,
+      "functional": 8,
+      "stretching": 12,
+      "mobility": 17,
+      "cardio": 8,
+      "yoga": 5,
+      "pilates": 5,
+      "balance": 7,
+      "warmup_cooldown": 2
+    },
+    "readyByCategory": {
+      "free_weights": 10,
+      "machines": 3,
+      "bodyweight": 11,
+      "functional": 8,
+      "stretching": 12,
+      "mobility": 16,
+      "cardio": 8,
+      "yoga": 5,
+      "pilates": 4,
+      "balance": 6,
+      "warmup_cooldown": 2
+    }
+  }
+}

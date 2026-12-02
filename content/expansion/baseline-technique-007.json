@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "cards": [
+    {
+      "id": "dumbbell_row",
+      "startingPosition": "Поставь одно колено и одноимённую ладонь на устойчивую скамью; другой стопой упрись в пол. Свободная рука с гантелью под плечом.",
+      "breathing": "Выдох на тяге вдоль корпуса, вдох при опускании.",
+      "precautions": [
+        "Не скручивай таз и не дёргай гантель вверх спиной."
+      ],
+      "regressions": [
+        "Снизь вес или используй тягу грудью на скамье."
+      ],
+      "progressions": [
+        "Добавляй вес только при одинаковом контроле подъёма и спуска."
+      ],
+      "alternatives": [
+        "chest_supported_row"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/126/single-arm-row/",
+          "use": "Сверка исходного положения и техники."
+        }
+      ]
+    },
+    {
+      "id": "hip_thrust",
+      "startingPosition": "Подготовь устойчивую скамью. Обопрись верхом спины у края, стопы поставь на пол, размести мягкую накладку под отягощением на тазу.",
+      "breathing": "Выдох при подъёме таза, вдох при опускании.",
+      "precautions": [
+        "Не опирайся шеей на скамью и не добирай высоту прогибом поясницы."
+      ],
+      "regressions": [
+        "Начни с ягодичного моста на полу."
+      ],
+      "progressions": [
+        "Плавно прибавляй вес, сохраняя опору на обе стопы."
+      ],
+      "alternatives": [
+        "glute_bridge"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/pros/expert-articles/5675/5-benefits-of-dumbbell-training/",
+          "use": "Сверка исходного положения и техники."
+        }
+      ]
+    }
+  ]
+}

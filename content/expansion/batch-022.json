@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "batch": 22,
+  "cards": [
+    {
+      "id": "seated_hip_march",
+      "status": "ready",
+      "movementSignature": "seated_alternating_unloaded_hip_flexion_with_bent_knee",
+      "nameRu": "Поочерёдный подъём коленей сидя",
+      "nameEn": "Seated Hip March",
+      "category": "mobility",
+      "subcategory": "seated_active_hip_flexion",
+      "muscles": {
+        "primary": [
+          "Подвздошно-поясничная мышца",
+          "Прямая мышца бедра"
+        ],
+        "secondary": [
+          "Мышцы корпуса, удерживающие таз и туловище"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на устойчивый стул без колёс и подлокотников. Обе стопы на полу, ладони на боковых краях сиденья, спина не опирается на спинку.",
+      "technique": [
+        "Подними одно бедро на небольшую высоту. Колено остаётся согнутым, вторая стопа на полу.",
+        "Опусти рабочую стопу с контролем, не перекатываясь на край сиденья.",
+        "Повтори другой ногой. Чередуй стороны, сохраняя вертикальное положение корпуса."
+      ],
+      "breathing": "Спокойно выдыхай при подъёме, вдыхай при опускании.",
+      "mistakes": [
+        {
+          "error": "Корпус отклоняется назад или рабочая нога распрямляется в колене.",
+          "fix": "Поднимай бедро ниже, сохраняя сгибание колена. Не помогай себе руками."
+        }
+      ],
+      "precautions": [
+        "Используй стул, который не скользит и не качается. Не поднимай колено через боль в бедре."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          5,
+          8
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни с минимального отрыва всей стопы от пола и паузы между сторонами."
+      ],
+      "progressions": [
+        "Добавь повторения на каждую ногу, если корпус остаётся устойчивым."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+          "use": "Раздел Hip marching: посадка, поочерёдное сгибание бедра с согнутым коленом, контролируемый возврат."
+        }
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван на стуле поднял одно согнутое колено; другая стопа на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Таз на сиденье, корпус не отклоняется, рабочий ботинок полностью над полом, колено согнуто, опорная стопа на полу. Руки не тянут ногу.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/022/seated_hip_march-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 29120,
+          "sha256": "823ae89b250046a4a94ba8bef28eaca01b2aa53ed811efdb78934027f37425e9"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/022/seated_hip_march-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3612,
+          "sha256": "5d196075fe7b52b381204dca8f25a1a189710a3590958a5e262dee22bbd74316"
+        }
+      }
+    },
+    {
+      "id": "seated_upright_thoracic_rotation",
+      "status": "ready",
+      "movementSignature": "seated_upright_unloaded_thoracic_rotation_fixed_pelvis_and_feet",
+      "nameRu": "Мягкий поворот грудной клетки сидя",
+      "nameEn": "Upright Seated Thoracic Rotation",
+      "category": "mobility",
+      "subcategory": "seated_thoracic_rotation_with_fixed_pelvis",
+      "muscles": {
+        "primary": [
+          "Косые мышцы живота",
+          "Глубокие мышцы спины, помогающие развороту грудной клетки"
+        ],
+        "secondary": [
+          "Мышцы, удерживающие вертикальное положение корпуса"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь прямо на устойчивый стул, обе стопы поставь на пол. Скрести руки на груди и положи ладони ближе к противоположным плечам.",
+      "technique": [
+        "Плавно разверни грудную клетку в одну сторону. Таз, колени и стопы сохраняют исходное положение.",
+        "Удержи поворот около пяти секунд в удобной амплитуде, без рывка и наклона.",
+        "Вернись в центр и повтори в другую сторону. Не тяни голову отдельно от корпуса."
+      ],
+      "breathing": "Мягкий выдох при повороте, спокойное дыхание в паузе.",
+      "mistakes": [
+        {
+          "error": "Таз разворачивается вместе с плечами или одна стопа отрывается.",
+          "fix": "Уменьши амплитуду и держи обе стопы полностью на полу."
+        }
+      ],
+      "precautions": [
+        "Не дожимай поворот руками о стул и не удерживай положение при боли или головокружении."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          3,
+          5
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни с небольшого угла и более короткой паузы."
+      ],
+      "progressions": [
+        "Добавь повторения до пяти на сторону без потери опоры."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+          "use": "Раздел Upper-body twist: скрещённые руки, вертикальный корпус, неподвижный таз и пятисекундная пауза."
+        }
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана сидит со скрещёнными руками и поворачивает грудную клетку; стопы на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Плечи и грудная клетка повернуты относительно таза и коленей, обе стопы на полу, голова следует повороту. Нет наклона назад или рычага от стула.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/022/seated_upright_thoracic_rotation-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 26388,
+          "sha256": "5675f9e3dcf4fb3d9a7b3e69ba633053d8686785493246f0b575ccebce7c6acd"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/022/seated_upright_thoracic_rotation-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3496,
+          "sha256": "8b89ef14dcd248bcdcfdc25cee13e518f41b355edb8b14ff455beb5b63ef0af0"
+        }
+      }
+    }
+  ]
+}

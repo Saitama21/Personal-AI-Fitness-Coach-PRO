@@ -1,0 +1,1768 @@
+{
+  "schemaVersion": 1,
+  "source": "public/data/catalog-v2.json",
+  "sourceSha256": "c3ddb6d2089cb4bcd8cf4621cb618577c49f36b7fb73edd7f2aa9b714bf591b1",
+  "meaning": "Historical workout values, not editorial exercise recommendations or individual prescriptions.",
+  "cards": [
+    {
+      "id": "arnold_press",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          8,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "back_extension",
+      "occurrences": 4,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          75,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "band_pull_apart",
+      "occurrences": 15,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          12,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "barbell_bench_press",
+      "occurrences": 8,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          135,
+          150
+        ],
+        "reps": [
+          5,
+          8
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "barbell_curl",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          75,
+          75
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "barbell_row",
+      "occurrences": 5,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          105,
+          135
+        ],
+        "reps": [
+          6,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "bicycle_crunch",
+      "occurrences": 1,
+      "perSideOccurrences": 1,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          65,
+          65
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "bird_dog",
+      "occurrences": 11,
+      "perSideOccurrences": 11,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          6,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "bodyweight_squat",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          75,
+          75
+        ],
+        "reps": [
+          8,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "cable_chest_press",
+      "occurrences": 2,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          90,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "cable_curl",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "cable_fly",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          65,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "cable_lateral_raise",
+      "occurrences": 6,
+      "perSideOccurrences": 6,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "calf_raise",
+      "occurrences": 24,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          12,
+          18
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "chest_supported_row",
+      "occurrences": 11,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "close_grip_pushup",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          80,
+          90
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "crunch",
+      "occurrences": 1,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "dead_bug",
+      "occurrences": 9,
+      "perSideOccurrences": 9,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          6,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "decline_pushup",
+      "occurrences": 2,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          6,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "dumbbell_bench_press",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "dumbbell_curl",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "reps": [
+          8,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "dumbbell_fly",
+      "occurrences": 2,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          75,
+          75
+        ],
+        "reps": [
+          10,
+          14
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "dumbbell_pullover",
+      "occurrences": 2,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          75,
+          75
+        ],
+        "reps": [
+          10,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "dumbbell_row",
+      "occurrences": 15,
+      "perSideOccurrences": 15,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          75,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "dumbbell_squeeze_press",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "face_pull",
+      "occurrences": 8,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          12,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "floor_press",
+      "occurrences": 13,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          75,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "front_raise",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          10,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "glute_bridge",
+      "occurrences": 15,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          70,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "goblet_squat",
+      "occurrences": 13,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          90,
+          100
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "hammer_curl",
+      "occurrences": 16,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "hanging_knee_raise",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          90,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "heel_taps",
+      "occurrences": 5,
+      "perSideOccurrences": 5,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "hip_thrust",
+      "occurrences": 8,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          95,
+          120
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "hollow_hold",
+      "occurrences": 6,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "holdSeconds": [
+          15,
+          35
+        ]
+      },
+      "units": [
+        "time"
+      ]
+    },
+    {
+      "id": "incline_barbell_press",
+      "occurrences": 2,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          4,
+          4
+        ],
+        "restSeconds": [
+          135,
+          135
+        ],
+        "reps": [
+          6,
+          8
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "incline_dumbbell_press",
+      "occurrences": 11,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          120
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "incline_pushup",
+      "occurrences": 12,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          75,
+          75
+        ],
+        "reps": [
+          8,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "incline_rear_delt_raise",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "incline_y_raise",
+      "occurrences": 6,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          10,
+          14
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "inverted_row",
+      "occurrences": 1,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          105,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "knee_pushup",
+      "occurrences": 4,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          75,
+          75
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "lat_pulldown",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          90,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "lateral_raise",
+      "occurrences": 12,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          12,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "leg_abduction",
+      "occurrences": 6,
+      "perSideOccurrences": 6,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          12,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "leg_press",
+      "occurrences": 20,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          120
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "machine_chest_press",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "machine_row",
+      "occurrences": 7,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "machine_shoulder_press",
+      "occurrences": 4,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          90,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "mountain_climber",
+      "occurrences": 1,
+      "perSideOccurrences": 1,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          65,
+          65
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "neutral_pulldown",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "overhead_triceps_extension",
+      "occurrences": 15,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "pallof_press",
+      "occurrences": 12,
+      "perSideOccurrences": 12,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "pec_deck",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          65,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "plank",
+      "occurrences": 13,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "holdSeconds": [
+          20,
+          40
+        ]
+      },
+      "units": [
+        "time"
+      ]
+    },
+    {
+      "id": "plank_shoulder_tap",
+      "occurrences": 5,
+      "perSideOccurrences": 5,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "prone_w_raise",
+      "occurrences": 5,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          10,
+          14
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "pushup",
+      "occurrences": 2,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          90,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "rear_delt_fly",
+      "occurrences": 10,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          12,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "reverse_crunch",
+      "occurrences": 5,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "reverse_lunge",
+      "occurrences": 9,
+      "perSideOccurrences": 9,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          75,
+          90
+        ],
+        "reps": [
+          8,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "reverse_pec_deck",
+      "occurrences": 10,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          65
+        ],
+        "reps": [
+          12,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "romanian_deadlift",
+      "occurrences": 18,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          135
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "russian_twist",
+      "occurrences": 1,
+      "perSideOccurrences": 1,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          65,
+          65
+        ],
+        "reps": [
+          8,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "seated_cable_row",
+      "occurrences": 9,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "seated_leg_curl",
+      "occurrences": 14,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "shoulder_press",
+      "occurrences": 5,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          90,
+          120
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "side_plank",
+      "occurrences": 27,
+      "perSideOccurrences": 27,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "holdSeconds": [
+          20,
+          35
+        ]
+      },
+      "units": [
+        "time"
+      ]
+    },
+    {
+      "id": "single_arm_cable_row",
+      "occurrences": 5,
+      "perSideOccurrences": 5,
+      "observed": {
+        "sets": [
+          3,
+          4
+        ],
+        "restSeconds": [
+          75,
+          85
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "single_arm_dumbbell_press",
+      "occurrences": 5,
+      "perSideOccurrences": 5,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          80,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "split_squat",
+      "occurrences": 15,
+      "perSideOccurrences": 15,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          75,
+          105
+        ],
+        "reps": [
+          6,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "standing_dumbbell_press",
+      "occurrences": 4,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          90,
+          90
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "step_up",
+      "occurrences": 18,
+      "perSideOccurrences": 18,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          75,
+          90
+        ],
+        "reps": [
+          8,
+          10
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "straight_arm_pulldown",
+      "occurrences": 3,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "suitcase_carry",
+      "occurrences": 20,
+      "perSideOccurrences": 20,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "holdSeconds": [
+          20,
+          40
+        ]
+      },
+      "units": [
+        "time"
+      ]
+    },
+    {
+      "id": "triceps_kickback",
+      "occurrences": 8,
+      "perSideOccurrences": 8,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          60
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "triceps_pushdown",
+      "occurrences": 13,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          3
+        ],
+        "restSeconds": [
+          60,
+          75
+        ],
+        "reps": [
+          10,
+          15
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "underhand_pulldown",
+      "occurrences": 6,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          4
+        ],
+        "restSeconds": [
+          90,
+          105
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "upright_row",
+      "occurrences": 1,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          2,
+          2
+        ],
+        "restSeconds": [
+          65,
+          65
+        ],
+        "reps": [
+          10,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    },
+    {
+      "id": "wide_grip_seated_row",
+      "occurrences": 8,
+      "perSideOccurrences": 0,
+      "observed": {
+        "sets": [
+          3,
+          3
+        ],
+        "restSeconds": [
+          90,
+          95
+        ],
+        "reps": [
+          8,
+          12
+        ]
+      },
+      "units": [
+        "reps"
+      ]
+    }
+  ]
+}

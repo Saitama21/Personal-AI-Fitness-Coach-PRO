@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "batch": 17,
+  "cards": [
+    {
+      "id": "seated_neck_rotation",
+      "status": "ready",
+      "movementSignature": "sitting_cervical_axial_rotation_shoulders_stationary",
+      "nameRu": "Повороты головы сидя",
+      "nameEn": "Seated Neck Rotation",
+      "category": "mobility",
+      "subcategory": "cervical_axial_rotation",
+      "muscles": {
+        "primary": [
+          "Грудино-ключично-сосцевидная мышца",
+          "Ременные мышцы головы и шеи"
+        ],
+        "secondary": [
+          "Глубокие мышцы шеи"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь прямо на устойчивый стул без колёс. Поставь обе стопы на пол и положи ладони на бёдра.",
+      "technique": [
+        "Медленно поверни голову в одну сторону, не двигая плечами и не поднимая подбородок.",
+        "В удобной точке ненадолго задержись, не дожимая движение рукой.",
+        "Вернись к центру и повтори в другую сторону."
+      ],
+      "breathing": "Дыши спокойно; не задерживай дыхание в паузе.",
+      "mistakes": [
+        {
+          "error": "Вместе с головой разворачивается грудная клетка или подбородок уходит вверх.",
+          "fix": "Уменьши угол поворота, сохрани плечи ровными и взгляд на одном уровне."
+        }
+      ],
+      "precautions": [
+        "Не форсируй поворот; прекрати упражнение при боли или головокружении."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          2,
+          3
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Поворачивай голову на меньший угол без паузы."
+      ],
+      "progressions": [
+        "Когда движение остаётся плавным, задерживайся до пяти секунд без давления рукой."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван сидит ровно на стуле и повернул голову влево, не разворачивая плечи.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Обе стопы стоят на полу, плечи ровные, руки лежат на бёдрах, поворот виден отдельно от корпуса.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/017/seated_neck_rotation-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 27186,
+          "sha256": "4a4b5328951d0ab6ad6fca89d8cd35d561d0359f0401623278b25070eb82b7cf"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/017/seated_neck_rotation-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3166,
+          "sha256": "a34af5d48dfacd6d7d00b0b7a8bd27f8c98af2a20dcebcc28da2603eb75eec12"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+          "use": "Сверка исходного положения и движения; текст и кадры FORMA."
+        }
+      ]
+    },
+    {
+      "id": "side_lying_hip_adduction",
+      "status": "ready",
+      "movementSignature": "sidelying_lower_extended_leg_gravity_hip_adduction_upper_foot_grounded",
+      "nameRu": "Приведение нижней ноги лёжа на боку",
+      "nameEn": "Side-Lying Hip Adduction",
+      "category": "bodyweight",
+      "subcategory": "lower_leg_open_chain_hip_adduction",
+      "muscles": {
+        "primary": [
+          "Длинная, короткая и большая приводящие мышцы",
+          "Тонкая мышца"
+        ],
+        "secondary": [
+          "Боковые мышцы корпуса, удерживающие таз"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на бок и поддержи голову нижней рукой. Выпрями обе ноги и выведи нижнюю немного вперёд, чтобы стопы не перекрывались.",
+      "technique": [
+        "Оставь верхнюю стопу на полу позади нижней. Не перекатывай таз назад.",
+        "Подними прямую нижнюю ногу на несколько сантиметров без разворота колена.",
+        "Плавно опусти стопу, затем сделай столько же повторений на другом боку."
+      ],
+      "breathing": "Выдыхай при подъёме ноги и вдыхай при опускании.",
+      "mistakes": [
+        {
+          "error": "Вместо нижней ноги поднимается верхняя или таз разворачивается.",
+          "fix": "Сохрани контакт верхней стопы с полом и сделай подъём короче."
+        }
+      ],
+      "precautions": [
+        "Если появилась резкая боль с внутренней стороны бедра, прекрати подход."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Отрывай нижнюю стопу от пола только на пару сантиметров."
+      ],
+      "progressions": [
+        "Добавь короткую паузу наверху, не меняя положение таза."
+      ],
+      "alternatives": [
+        "machine_hip_adduction"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван лёжа на боку слегка поднял прямую нижнюю ногу, верхняя стопа осталась на коврике.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "В начале и конце различимы обе вытянутые ноги и контакт дальней верхней стопы с ковриком. В верхней точке виден зазор под передней нижней стопой. Корпус и таз не перекатываются.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "В исходном положении обе стопы на коврике; нижняя нога лежит чуть впереди верхней.",
+            "full": {
+              "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 42406,
+              "sha256": "17448ba429e5d7b351ed763228d7f50f9a15801a3d56a73f6bdbef1d8fa27152"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 4138,
+              "sha256": "a599936fa60c096bbee37c6518797a5db79b5fdd2bac1bef5cd3219b3f74d29f"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 47124,
+          "sha256": "8568bee4540d4303d7ef5a5e53bee5010e521cf958f3144e0e3ae9550ce780a4"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4016,
+          "sha256": "e4adcbae08d666881022fe6bc8befa7bc414e979c1cd0d59f40d6b1b7af55776"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/39/side-lying-hip-adduction/",
+          "use": "Сверка исходного положения и движения; текст и кадры FORMA."
+        }
+      ]
+    }
+  ]
+}

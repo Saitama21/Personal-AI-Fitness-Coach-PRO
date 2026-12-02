@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "cards": [
+    {
+      "id": "dumbbell_bench_press",
+      "original": "/assets/workouts/diana-gym-triceps-and-chest.webp",
+      "originalSha256": "8144c34a1752a0de8d336c9115907e0998c9a14876458b00b72d061a3f769e82",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_bench_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4516,
+      "sha256": "00589c47cb07c56fc922b2a89eaea5714cbb5c28bfc0b8f52cbd8c69a5071270",
+      "reviewNote": "Полностью видны скамья, обе гантели и обе опорные стопы."
+    },
+    {
+      "id": "dumbbell_fly",
+      "original": "/assets/exercise-photos/dumbbell_fly.webp",
+      "originalSha256": "410bd0072b6e473abd46423be8c5260655110318ec0e277a7b1cfc07f9d8aeec",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_fly-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4340,
+      "sha256": "72897b65123b3034325403b6304bc1782b870b1a91465ec4235d08461d40e5fc",
+      "reviewNote": "В кадре скамья, руки, гантели и стопы; локти мягкие."
+    },
+    {
+      "id": "goblet_squat",
+      "original": "/assets/workout-pilots/diana-legs-goblet.webp",
+      "originalSha256": "d76ffd1dba759d3c572c6b1b7a9d42d6eb45f1058e31681abc688f418b349adb",
+      "path": "/assets/exercise-expansion/baseline-thumbs/goblet_squat-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3706,
+      "sha256": "a789d083c3f035b1a09beff67e59fde43dab68c9b0fd0ea9cf95380a1689e688",
+      "reviewNote": "В кадре одна гантель у груди, обе опорные стопы и колени."
+    },
+    {
+      "id": "dumbbell_row",
+      "original": "/assets/workout-pilots/ivan-back-row.webp",
+      "originalSha256": "f38b4f0d7835e7239c61b176f387a6580431c230b581ff9118105008b3d55b56",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4674,
+      "sha256": "3001c6627bd1e837326afb62c13a9e92fab844c8e09f7a1cc9aee82491209097",
+      "reviewNote": "В кадре обе опорные точки на скамье, опорная стопа и гантель у корпуса."
+    },
+    {
+      "id": "glute_bridge",
+      "original": "/assets/workout-pilots/diana-core-bridge.webp",
+      "originalSha256": "60bbafe504e1a1537597c52fbff528f02580cd7a1f2b4bda1c682ad3c7e44a74",
+      "path": "/assets/exercise-expansion/baseline-thumbs/glute_bridge-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2978,
+      "sha256": "43f52377470b7b672dfa2c8d2a74f2cd66e8d7c2dfa1855bd151f09e02d4a303",
+      "reviewNote": "Видны коврик, верх спины, согнутые колени и опора стоп."
+    },
+    {
+      "id": "back_extension",
+      "original": "/assets/exercise-photos/back_extension.webp",
+      "originalSha256": "3693907d70f6220645f6d869ad15a1f39559f67aad9fd85d8b7f33cd39325295",
+      "path": "/assets/exercise-expansion/baseline-thumbs/back_extension-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3562,
+      "sha256": "2b65ab60e4eb79d6de4731ef81db6a401eac9ed748826f93aa2cf6db8b967d24",
+      "reviewNote": "В кадре опора таза, упор стоп и положение корпуса на римском стуле."
+    },
+    {
+      "id": "shoulder_press",
+      "original": "/assets/workouts/diana-gym-chest-shoulders-power.webp",
+      "originalSha256": "699a47d72587f02553de2e77f077be0f10c8d7b456afba35a84f59dd04ac41e0",
+      "path": "/assets/exercise-expansion/baseline-thumbs/shoulder_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4360,
+      "sha256": "19aaa124ce170e339e24d15a258d184403f2168aeb6afbdb90ca29706a016183",
+      "reviewNote": "Видны обе гантели, скамья и обе опорные стопы; без обрезки."
+    },
+    {
+      "id": "plank",
+      "original": "/assets/workouts/diana-home-core-low-abs.webp",
+      "originalSha256": "19ef83cfc03790a200fc26066c5176858d6d81bcd46939cb81f9eb556d3fc563",
+      "path": "/assets/exercise-expansion/baseline-thumbs/plank-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3516,
+      "sha256": "f561d53f756840e8be7d58fe4699b6018aaa5faf8d0e739f8aba83bc3953948d",
+      "reviewNote": "Видны опора предплечьями, вытянутый корпус, носки и коврик."
+    },
+    {
+      "id": "hammer_curl",
+      "original": "/assets/workouts/diana-gym-arm-accessory.webp",
+      "originalSha256": "b4f78097f7c4d293932b6739b10675b79c56734c00fdeab5d899ab2d5f2fc4e7",
+      "path": "/assets/exercise-expansion/baseline-thumbs/hammer_curl-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2526,
+      "sha256": "4ede9d629bbf7d2d29d59ccc90f75c6262c045fbc64ce3a27cdc658524c308ee",
+      "reviewNote": "Видны обе гантели и нейтральный хват рабочей кисти."
+    },
+    {
+      "id": "step_up",
+      "original": "/assets/workouts/diana-gym-lower-squat-step-power.webp",
+      "originalSha256": "0386c8fec8366eba9ba7104cc76d07ea63d56198322fb15a7b3e61d4989824fd",
+      "path": "/assets/exercise-expansion/baseline-thumbs/step_up-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3272,
+      "sha256": "45379a30a656ab5e5b8b5868843b9b758046c0549f951360e56d236260cb6367",
+      "reviewNote": "В кадре вся устойчивая ступень, ведущая стопа полностью стоит сверху."
+    },
+    {
+      "id": "triceps_pushdown",
+      "original": "/assets/workouts/diana-gym-biceps-rope-lats.webp",
+      "originalSha256": "84f6e576e47f4201b8fd0736d6cd4b3f369141837a2cff724604775c16638fab",
+      "path": "/assets/exercise-expansion/baseline-thumbs/triceps_pushdown-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3434,
+      "sha256": "0a0d37f0e5aba537e46144410d5859f12fa784346bc2b76388eb6fbbb71a4d3b",
+      "reviewNote": "В кадре верхний блок, натянутый трос, единый канат и обе кисти."
+    },
+    {
+      "id": "incline_pushup",
+      "original": "/assets/workouts/diana-home-chest-floor-and-support.webp",
+      "originalSha256": "78205426f00ffe4e5d504a51eb63ab7ad2ffc9e04a90270670e25c71104e65f5",
+      "path": "/assets/exercise-expansion/baseline-thumbs/incline_pushup-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3648,
+      "sha256": "cc7ee97390a5946da11b45d4845046ea826a77413e26b04ffee630a414abf0aa",
+      "reviewNote": "Целиком видны передняя опора, ладони и обе стопы; корпус вытянут."
+    },
+    {
+      "id": "seated_cable_row",
+      "original": "/assets/exercise-photos/seated_cable_row.webp",
+      "originalSha256": "ca1bc7329bc1f942fa3cf2a1dd964c0c66c28f21ac59377d579d01807c227982",
+      "path": "/assets/exercise-expansion/baseline-thumbs/seated_cable_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 6140,
+      "sha256": "8cbb0c942835e4f4e02421325ccc69ee4807b43ddabf2da50474234d88f2b161",
+      "reviewNote": "Виден непрерывный трос от низкого ролика к рукояти, стопы на упорах."
+    },
+    {
+      "id": "dumbbell_curl",
+      "original": "/assets/workouts/diana-home-arm-compact-curl.webp",
+      "originalSha256": "317e07aa6bfc6e789dfe58f31c7b9e5db935b1363d0602312ea73207aeb8becb",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_curl-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2880,
+      "sha256": "d58418068d41e376a35d973b46c794426d72bc81debe6259e50876eeeaa7038f",
+      "reviewNote": "Целиком видны обе стопы, две гантели, опущенная и согнутая руки."
+    },
+    {
+      "id": "seated_leg_curl",
+      "original": "/assets/exercise-photos/seated_leg_curl.webp",
+      "originalSha256": "a5860b451154268f29e2958e1d289c3905f48e75092c9ca38e32dee2377e6b6b",
+      "path": "/assets/exercise-expansion/baseline-thumbs/seated_leg_curl-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 7738,
+      "sha256": "dced8eeed1d158c92f685177a90c8eea3ae09bfe162813e99d303cf644f5d075",
+      "reviewNote": "В кадре упоры бёдер и голеней, сиденье и спинка без обрезки."
+    },
+    {
+      "id": "barbell_row",
+      "original": "/assets/workouts/ivan-gym-back-angle-strength.webp",
+      "originalSha256": "df584e332f08a5ea307b34dab46cdfe23f1955fb37ced0e37f289ba0caf68d44",
+      "path": "/assets/exercise-expansion/baseline-thumbs/barbell_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 5924,
+      "sha256": "3632faf82048c913048f844ab8484e9a1d8d209cfeaeb7298857c6dcd20e3c2e",
+      "reviewNote": "В миниатюре видны оба конца грифа, хват, положение таза и подошвы; гриф удерживается у нижних рёбер."
+    },
+    {
+      "id": "pallof_press",
+      "original": "/assets/workouts/diana-gym-abdominal-control.webp",
+      "originalSha256": "404f5f91f9ed945981556f19a4eced88045d14b6f45bdc906215cc5a0d7edda6",
+      "path": "/assets/exercise-expansion/baseline-thumbs/pallof_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3926,
+      "sha256": "d3a05896bcfc24fbd347a33b060bd99896fa0938496ca1d377e43de931b7ed85",
+      "reviewNote": "В миниатюре не обрезаны обе стопы, видны блок, прямая линия троса и выпрямленные перед корпусом руки."
+    },
+    {
+      "id": "bodyweight_squat",
+      "original": "/assets/workouts/diana-home-full-body-no-bench.webp",
+      "originalSha256": "42e9df3b584b882dedc5c11f5438a429c61848183dfe7a104fbe849f337c9e89",
+      "path": "/assets/exercise-expansion/baseline-thumbs/bodyweight_squat-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3508,
+      "sha256": "47a5f5488f66e2b89488dde47a3a4cc9fdb57bfcd343ccc677157f96b7d77310",
+      "reviewNote": "В миниатюре полностью видны обе стопы, положение коленей и вытянутые вперёд руки; внешнего груза нет."
+    },
+    {
+      "id": "incline_dumbbell_press",
+      "original": "/assets/workouts/ivan-gym-press-upper-chest-density.webp",
+      "originalSha256": "9e415e86580e05f9db7adc4d2abe6bd66e33ce1cd3120437344ee804f29aafd6",
+      "path": "/assets/exercise-expansion/baseline-thumbs/incline_dumbbell_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 6270,
+      "sha256": "ede953bccf1fb58410ab3e545559303314ae84d1e495f8029a85aa3a0d15c6bb",
+      "reviewNote": "Видны наклон скамьи, обе гантели, кисти и стопы в опоре."
+    },
+    {
+      "id": "inverted_row",
+      "original": "/assets/workouts/ivan-gym-forearms-pull.webp",
+      "originalSha256": "e0d255c14b69dad12014402a18b3b44a947848140b0b351ff64ba9cc049b1aed",
+      "path": "/assets/exercise-expansion/baseline-thumbs/inverted_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 5778,
+      "sha256": "ae0420dbd67e34cf929c7f915480ad56166b6e0f516d7abad0345f538403a1be",
+      "reviewNote": "В кадре читаются низкая закреплённая перекладина, хват сверху, пятки и линия корпуса."
+    },
+    {
+      "id": "suitcase_carry",
+      "original": "/assets/workouts/diana-gym-full-body-unilateral.webp",
+      "originalSha256": "19ee575bd7931e22d80b9bf0a5ab939539a3209b2cba19b220e8a4cd4edc9f54",
+      "path": "/assets/exercise-expansion/baseline-thumbs/suitcase_carry-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2992,
+      "sha256": "926799237f2e9201b48fd291afcb4779ddd3fe73d73f34eb72a429e03736bc53",
+      "reviewNote": "Виден единственный груз в одной опущенной руке, свободная рука и обе стопы."
+    },
+    {
+      "id": "calf_raise",
+      "original": "/assets/workouts/diana-gym-calf-hip-machine.webp",
+      "originalSha256": "4faa6efbe9307bdeca07d25a040e48a89683e5a0e11832ab2c8fbabeb93c04b1",
+      "path": "/assets/exercise-expansion/baseline-thumbs/calf_raise-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2034,
+      "sha256": "90a8b514a34f700dd79a5ecaacd0093fe84ef0e69e14704b3f4580de58515e9c",
+      "reviewNote": "Видна вершина подъёма пяток: обувь полностью в кадре, передняя часть стопы остаётся в опоре."
+    },
+    {
+      "id": "lateral_raise",
+      "original": "/assets/workouts/diana-home-shoulder-lat-light.webp",
+      "originalSha256": "f4c332ae049f06baa59abbe57ea0dcdd9d0b3e43239422410a33ba66814bf9c6",
+      "path": "/assets/exercise-expansion/baseline-thumbs/lateral_raise-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3024,
+      "sha256": "f809187bcfbb58cb1eff8188294bff0f35bb30b5a0c46599fc75b599b8580daf",
+      "reviewNote": "Видны обе гантели, мягкие локти, положение плеч и обе опорные стопы."
+    }
+  ]
+}

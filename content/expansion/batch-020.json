@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "batch": 20,
+  "cards": [
+    {
+      "status": "ready",
+      "category": "mobility",
+      "difficulty": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван сидит на скамье: обе пятки приподняты, передние части стоп остаются на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны обе приподнятые пятки и контакт носков с полом. Колени согнуты, внешнего отягощения нет.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 27678,
+          "sha256": "36e2b45078ea8eaeb986da67b2ac9fe35a4c425776e65df1fe7c663d70894c47"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3324,
+          "sha256": "9880f8971e28e5f349253856f21ca32161c7f1c7d3c917cb78396f7352aca40b"
+        }
+      },
+      "id": "seated_unloaded_heel_raise",
+      "movementSignature": "sitting_unloaded_bilateral_ankle_plantarflexion_forefeet_grounded",
+      "nameRu": "Подъём пяток сидя без отягощения",
+      "nameEn": "Unloaded Seated Heel Raise",
+      "subcategory": "seated_ankle_plantarflexion",
+      "muscles": {
+        "primary": [
+          "Камбаловидная мышца"
+        ],
+        "secondary": [
+          "Икроножная мышца",
+          "Мышцы стопы"
+        ]
+      },
+      "startingPosition": "Сядь на устойчивый стул или скамью. Поставь стопы параллельно, колени согни примерно под прямым углом. Руки лежат свободно на бёдрах.",
+      "technique": [
+        "Оставь передние части обеих стоп на полу и плавно подними пятки.",
+        "Не надавливай руками на колени и не выпрямляй ноги. Сохрани опору на подушечках под пальцами.",
+        "Медленно опусти обе пятки, пока они не коснутся пола."
+      ],
+      "breathing": "Выдыхай при подъёме, вдыхай при опускании.",
+      "mistakes": [
+        {
+          "error": "Колени раскачиваются, а стопы заваливаются наружу.",
+          "fix": "Подними пятки ниже и держи передние части стоп устойчиво на полу."
+        }
+      ],
+      "precautions": [
+        "Стул не должен катиться или скользить. Прекрати подход при резкой боли в стопе или голеностопе."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Уменьши высоту подъёма и работай в медленном темпе."
+      ],
+      "progressions": [
+        "Задержись на секунду в верхней точке, не добавляя отягощение."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient%20Information%20Leaflets/Clinical%20Support%20Services/Therapies/Physiotherapy/Chair%20Exercises%20.pdf#page=4",
+          "use": "Опора передней частью стопы и подъём пятки сидя без внешнего отягощения."
+        }
+      ]
+    },
+    {
+      "status": "ready",
+      "category": "mobility",
+      "difficulty": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана слегка наклонила корпус вправо и опустила правую ладонь ниже по бедру.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Кадр фронтальный, обе стопы полностью видны на полу. Корпус наклонён в сторону без поворота, колени не сгибаются в выпад.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 23724,
+          "sha256": "53f49f61329d694ab68514acfc97474f8c8eb2f9b3b22e7f118bd9da8de060f7"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3092,
+          "sha256": "a36e01ba0034e133f802d76157dbad23eb9f6e185c7d6293d9e3ad41b11631dc"
+        }
+      },
+      "id": "standing_unloaded_trunk_side_bend",
+      "movementSignature": "standing_active_trunk_lateral_flexion_ipsilateral_hand_slide_without_load",
+      "nameRu": "Боковые наклоны корпуса стоя",
+      "nameEn": "Standing Unloaded Trunk Side Bend",
+      "subcategory": "trunk_lateral_flexion_mobility",
+      "muscles": {
+        "primary": [
+          "Косые мышцы живота",
+          "Квадратная мышца поясницы"
+        ],
+        "secondary": [
+          "Мышцы, стабилизирующие таз"
+        ]
+      },
+      "startingPosition": "Встань прямо, стопы примерно на ширине таза. Руки опусти по бокам, колени не блокируй.",
+      "technique": [
+        "Мягко наклони корпус вправо, скользя правой ладонью по наружной стороне бедра.",
+        "Обе стопы оставь на полу. Грудь смотрит вперёд, таз не уходит в противоположную сторону.",
+        "Вернись в вертикаль и повтори влево."
+      ],
+      "breathing": "На наклоне медленно выдохни, на возврате вдохни.",
+      "mistakes": [
+        {
+          "error": "Наклон уходит одновременно вперёд и вбок или плечи поворачиваются.",
+          "fix": "Уменьши боковой наклон и сохраняй грудь обращённой вперёд."
+        }
+      ],
+      "precautions": [
+        "Не тянись рукой к полу и не пружинь. Остановись при боли или головокружении."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          3,
+          6
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Сделай небольшой наклон, опуская ладонь всего на несколько сантиметров."
+      ],
+      "progressions": [
+        "Если движение плавное, задержись в удобной точке на одну-две секунды."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+          "use": "Техника раздела Sideways bend: направление движения, опора и скольжение руки."
+        }
+      ]
+    }
+  ]
+}

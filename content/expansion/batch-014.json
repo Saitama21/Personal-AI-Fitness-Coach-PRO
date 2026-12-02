@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "batch": 14,
+  "cards": [
+    {
+      "id": "standing_knee_raise_cross_tap",
+      "status": "ready",
+      "movementSignature": "alternating_standing_knee_flexed_hip_flexion_with_contralateral_tap",
+      "nameRu": "Подъёмы колена с касанием противоположной рукой",
+      "nameEn": "Standing Cross-Body Knee Tap",
+      "category": "cardio",
+      "subcategory": "low_impact_cross_body_coordination",
+      "muscles": {
+        "primary": [
+          "Сгибатели бедра"
+        ],
+        "secondary": [
+          "Средняя ягодичная опорной ноги",
+          "Косые мышцы живота"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань прямо, руки вдоль тела, стопы на ширине таза.",
+      "technique": [
+        "Приподними правое согнутое колено до удобной высоты, не наклоняясь к нему.",
+        "Слегка коснись верхней части бедра левой ладонью; не ударяй по колену.",
+        "Плавно поставь стопу и повтори на другую сторону, не подпрыгивая."
+      ],
+      "breathing": "Дыши свободно, подстраиваясь под шаг.",
+      "mistakes": [
+        {
+          "error": "Тянешься к ноге корпусом и теряешь равновесие",
+          "fix": "Поднимай колено ниже и при необходимости откажись от касания."
+        }
+      ],
+      "precautions": [
+        "Делай на нескользком полу. При неустойчивости держись за опору и не тянись через корпус."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          45
+        ],
+        "restSeconds": [
+          25,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Вместо касания делай небольшие подъёмы колен с опорой."
+      ],
+      "progressions": [
+        "Увеличь время, сохраняя ровный ритм и контроль опорной ноги."
+      ],
+      "alternatives": [
+        "supported_march"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана устойчиво стоит на одной ноге и касается приподнятого противоположного бедра левой рукой.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны противоположные рука и бедро, подошва несущей стопы в контакте, нет прыжка или наклона корпуса.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/014/standing_knee_raise_cross_tap-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 25476,
+          "sha256": "1cd3daff9017fe2c9e778a749cb16dbbd0c3896a1a6fe6f522fa79a54afc0694"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/014/standing_knee_raise_cross_tap-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3032,
+          "sha256": "0b2455e14158ca5f2225c47740bf5d9b0c534b4fff8ecd6c2c532f91de8ed479"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/activity/warm-up-exercises",
+          "use": "Сверка техники и оборудования; оригинальные формулировки FORMA."
+        }
+      ]
+    },
+    {
+      "id": "seated_knee_extension_unloaded",
+      "status": "ready",
+      "movementSignature": "seated_open_chain_single_knee_extension_gravity_only",
+      "nameRu": "Разгибание ноги сидя без отягощения",
+      "nameEn": "Unloaded Seated Knee Extension",
+      "category": "bodyweight",
+      "subcategory": "unloaded_open_chain_knee_extension",
+      "muscles": {
+        "primary": [
+          "Квадрицепс"
+        ],
+        "secondary": [
+          "Мышцы корпуса и таза"
+        ]
+      },
+      "equipment": [
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на устойчивую скамью, бёдра на опоре, колени согнуты, обе стопы на полу.",
+      "technique": [
+        "Не отрывая бедра, плавно выпрями одно колено до удобной точки.",
+        "Остановись ненадолго, не вдавливая колено в переразгибание.",
+        "Плавно опусти голень к полу, затем повтори другой ногой."
+      ],
+      "breathing": "Выдох на разгибании, вдох при опускании.",
+      "mistakes": [
+        {
+          "error": "Уходишь назад корпусом и разгоняешь ногу рывком",
+          "fix": "Уменьши амплитуду и опускай голень под контролем."
+        }
+      ],
+      "precautions": [
+        "Скамья не должна качаться. Не форсируй конечную точку при боли."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          25,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Разгибай колено в меньшей комфортной амплитуде."
+      ],
+      "progressions": [
+        "Добавь 1–2 секунды остановки, не прикрепляя груз к стопе."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван сидит на скамье, выпрямляет одну ногу почти до горизонтали и держит вторую стопу на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "В боковом ракурсе различимы обе ноги и их контакты, устойчивые ножки скамьи, отягощения и ремни отсутствуют.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/014/seated_knee_extension_unloaded-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 31146,
+          "sha256": "90e7e0f206f1d3c02e93aadb7d144b1de1817437c3ac848dfeb232f8981a28d0"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/014/seated_knee_extension_unloaded-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3640,
+          "sha256": "d451d32313c1d9a5071a580c1e0d71df7e0499882806e325788795e708674cd3"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.opalreturntowork.nhs.uk/exercises/seated-knee-extension/",
+          "use": "Сверка техники и оборудования; оригинальные формулировки FORMA."
+        }
+      ]
+    },
+    {
+      "id": "quadruped_rockback",
+      "status": "ready",
+      "movementSignature": "quadruped_bilateral_hip_flexion_rockback_neutral_spine",
+      "nameRu": "Отведение таза назад на четвереньках",
+      "nameEn": "Quadruped Neutral-Spine Rock Back",
+      "category": "mobility",
+      "subcategory": "quadruped_hip_flexion",
+      "muscles": {
+        "primary": [
+          "Мышцы вокруг тазобедренного сустава"
+        ],
+        "secondary": [
+          "Мышцы живота",
+          "Плечевой пояс"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань на ладони и колени: ладони под плечами, колени под тазом. Спина и шея в нейтральном положении.",
+      "technique": [
+        "Сохрани ладони и колени на месте.",
+        "Медленно смести таз назад, сгибаясь в тазобедренных суставах, пока спина остаётся в исходной форме.",
+        "Плавно верни плечи над ладонями, не раскачиваясь."
+      ],
+      "breathing": "Выдох при движении назад, вдох на возврате.",
+      "mistakes": [
+        {
+          "error": "Поясница округляется, когда таз пытается дойти до пяток",
+          "fix": "Остановись раньше, сохраняя форму спины."
+        }
+      ],
+      "precautions": [
+        "Подложи мягкий коврик под колени. При боли в коленях или запястьях уменьши амплитуду или пропусти движение."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          5,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          25,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Смещай таз назад лишь на несколько сантиметров."
+      ],
+      "progressions": [
+        "Добавь короткую остановку в крайней контролируемой точке."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана отвела таз ближе к пяткам, сохраняя ладони и колени на тех же опорах.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Начальный и промежуточный кадры сверены вместе: нейтральное положение головы, неподвижные точки опоры, читаемое небольшое сгибание в тазобедренных суставах. Первый основной кадр с поднятым подбородком отклонён.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "В начале Диана ставит плечи над ладонями и таз над коленями.",
+            "full": {
+              "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 29918,
+              "sha256": "75fabe274c0f23391ab0da735c4bee9103a5f692ccd1625d6bf7c918bd137d2c"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 3670,
+              "sha256": "d77241f88be1a3e54c790fc01255660be169723c7e3c136fbe09a09f1a979794"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/014/quadruped_rockback-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 28694,
+          "sha256": "1eaaf4da1da067acb0392dca27d35b04f0b762aacbfa22e25801134443640b5e"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/014/quadruped_rockback-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3716,
+          "sha256": "9f5d89bd0f9b43e1e5cf4c1c1254fcef8cb92672e2408114df4213f5b8c513e4"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.urmc.rochester.edu/getmedia/14674e3b-279d-40f6-ba40-71ddca285990/Pregnancy-Exercise-Program-Booklet.pdf#page=24",
+          "use": "Сверка техники и оборудования; оригинальные формулировки FORMA."
+        }
+      ]
+    },
+    {
+      "id": "supported_db_wrist_radial_deviation",
+      "status": "ready",
+      "movementSignature": "forearm_supported_thumb_up_dumbbell_radial_deviation_only",
+      "nameRu": "Лучевое отведение кисти с гантелью",
+      "nameEn": "Supported Dumbbell Wrist Radial Deviation",
+      "category": "free_weights",
+      "subcategory": "wrist_radial_deviation",
+      "muscles": {
+        "primary": [
+          "Лучевые разгибатели кисти",
+          "Лучевой сгибатель кисти"
+        ],
+        "secondary": [
+          "Мышцы хвата"
+        ]
+      },
+      "equipment": [
+        "dumbbells",
+        "stable_support"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь у устойчивой опоры. Положи предплечье на локтевую сторону, кисть свесь за край, большой палец сверху, в руке лёгкая гантель.",
+      "technique": [
+        "Оставляй предплечье в контакте с опорой.",
+        "Небольшим движением подними кисть в сторону большого пальца, без разворота ладони.",
+        "Верни кисть в исходное положение, не бросая гантель вниз."
+      ],
+      "breathing": "Дыши свободно; выдох при подъёме кисти.",
+      "mistakes": [
+        {
+          "error": "Поднимаешь предплечье или сгибаешь локоть",
+          "fix": "Уменьши вес или выполняй движение без гантели, удерживая предплечье на опоре."
+        }
+      ],
+      "precautions": [
+        "Не используй тяжёлую гантель и не продолжай при боли или покалывании."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          25,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Повтори ту же траекторию без груза."
+      ],
+      "progressions": [
+        "Замедли опускание, прежде чем пробовать больший вес."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван слегка поднял кисть в сторону большого пальца, оставив предплечье на опоре.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Сопоставлены две фазы: неподвижны локоть и предплечье, кисть поднялась, ось гантели наклонилась в сторону локтя при неизменном положении ладони. Первый кадр не включён из-за неполной опоры предплечья.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "Предплечье Ивана лежит на столе, кисть за краем удерживает вертикальную гантель.",
+            "full": {
+              "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 26882,
+              "sha256": "6738f73746290cf31bd54012228789b5d2b0d0b3c2ae74258c300dff9176d229"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 3268,
+              "sha256": "ee22947622161b61a07a484eaefecf5a83098a16b65aba2c99b9cc6ca29ddc78"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 27846,
+          "sha256": "bf89031733ddf36b4be1034f1950428f84831465cc2b8db87c4308482d9dac29"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3374,
+          "sha256": "2bed92983e3b30c37cf22a079f350a9c134c5c60e86ac5da235ca7883c00be1e"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.kentcht.nhs.uk/leaflet/wrist-strength/",
+          "use": "Сверка техники и оборудования; оригинальные формулировки FORMA."
+        }
+      ]
+    }
+  ]
+}
