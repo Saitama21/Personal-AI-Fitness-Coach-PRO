@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "batch": 4,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp004-hip-adductors-abductors-floor",
+      "title": "Внутренняя и наружная поверхность бедра лёжа на боку",
+      "goal": "Локальная работа приводящих и отводящих мышц",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Подготовка на полу → приведение нижней ноги → отведение согнутого бедра → заминка",
+      "hero": "side_lying_hip_adduction",
+      "description": "В первом основном движении поднимается прямая нижняя нога, верхняя стопа остаётся на полу. Во втором раскрывается верхнее согнутое колено при соединённых стопах. Не меняй положение таза ради амплитуды; сделай обе стороны.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "side_lying_hip_adduction",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "clamshell",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp004-mini-band-wall-shoulders-hips",
+      "title": "Мини-лента и стена: плечи и устойчивость таза",
+      "goal": "Контроль лопаток и таза под умеренным сопротивлением",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Разминка у стены → скольжение предплечьями → шаги с лентой → упор спиной",
+      "hero": "band_wall_slide",
+      "description": "Начни с лёгкой мини-ленты. При скольжении размести её на запястьях и держи предплечья у стены. Для шагов перенеси ленту выше коленей. Один шаг и подтягивание второй ноги до исходной ширины — одно повторение. Выполни указанное число в каждом направлении.",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_wall_slide",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_sit",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp004-supported-lateral-shift-step-reach",
+      "title": "Баланс у опоры: перенос, приставной шаг и касание носком",
+      "goal": "Устойчивость во фронтальной плоскости",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Перенос веса → приставные шаги → точные касания носком",
+      "hero": "single_leg_stance_lateral_toe_reach",
+      "description": "Используй закреплённую опору с доступом вдоль неё. В начале переноси вес без шага; затем двигайся боком, не скрещивая стопы. Заверши касаниями носком в сторону, не наваливаясь на опору. Это не упражнение на скорость.",
+      "steps": [
+        {
+          "exerciseId": "lateral_weight_shift",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 3,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_stance_lateral_toe_reach",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

@@ -649,7 +649,7 @@
       "path": "/assets/exercise-expansion/009/band_wall_slide-thumb.webp",
       "bytes": 5194,
       "sha256": "2a437464a227b7b96afd90fd653dba0bd2c83f3a60c3f51b74baeaf2fddefd00",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/battle_rope_waves-full.webp",
@@ -925,7 +925,7 @@
       "path": "/assets/exercise-expansion/015/single_leg_stance_lateral_toe_reach-thumb.webp",
       "bytes": 3316,
       "sha256": "e7877d08d7fc7a0a009550e657017c1776731a03db5e6be03304376fe79bd909",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-end-full.webp",
@@ -997,7 +997,7 @@
       "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-thumb.webp",
       "bytes": 4016,
       "sha256": "e4adcbae08d666881022fe6bc8befa7bc414e979c1cd0d59f40d6b1b7af55776",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/018/quadruped_bent_knee_hip_extension-full.webp",
