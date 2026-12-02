@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "batch": 10,
+  "cards": [
+    {
+      "id": "suspension_y_fly",
+      "status": "ready",
+      "movementSignature": "supported_bodyweight_standing_suspension_y_raise",
+      "nameRu": "Y-разведение на подвесных петлях",
+      "nameEn": "Suspension Trainer Y Fly",
+      "category": "functional",
+      "subcategory": "suspension_scapular_elevation",
+      "muscles": {
+        "primary": [
+          "Нижняя и средняя части трапециевидной мышцы",
+          "Задняя часть дельтовидной мышцы"
+        ],
+        "secondary": [
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "suspension_trainer",
+        "overhead_anchor"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань лицом к креплению, возьмись за обе рукояти. Поставь стопы устойчиво, выпрями корпус и слегка отклонись назад при натянутых стропах.",
+      "technique": [
+        "Плавно разведи почти прямые руки в диагонали вверх, на букву Y.",
+        "Подтяни корпус к вертикали движением рук, сохраняя положение таза.",
+        "Верни руки вперёд и отклонись в исходное положение без провисания строп."
+      ],
+      "breathing": "Выдох на подъёме корпуса, вдох на возврате.",
+      "mistakes": [
+        {
+          "error": "Поднимаешь плечи к ушам и прогибаешься",
+          "fix": "Поставь стопы так, чтобы корпус был ближе к вертикали, и сократи амплитуду."
+        }
+      ],
+      "precautions": [
+        "До нагрузки проверь анкер, обе стропы и нескользкую опору. Не продолжай через боль в плече."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Почти вертикальный корпус и малый наклон."
+      ],
+      "progressions": [
+        "Чуть увеличь отклонение, сохраняя натяжение и ровный корпус."
+      ],
+      "alternatives": [
+        "incline_y_raise"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана держит обе руки наверху в форме Y, две стропы натянуты к общему верхнему креплению.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Две отдельные рукояти и общий анкер видны в обеих фазах; при подъёме угол наклона корпуса уменьшается.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "Диана отклонена назад с прямым корпусом и вытянутыми вперёд руками, стропы натянуты.",
+            "full": {
+              "path": "/assets/exercise-expansion/010/suspension_y_fly-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 39436,
+              "sha256": "96f637707f009138c77a5dd0f5f2e675f5672cdf721ef073eadf01c5c6101e1e"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/010/suspension_y_fly-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 2846,
+              "sha256": "bd3b955e044696e8df3bcdb28e3d9871f16d70e6f61ab7892572e119691ff2b9"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/010/suspension_y_fly-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 60566,
+          "sha256": "7468d33dcaf04f6a2245b537c093d1ac84e4a72e4641264935e3a8a00346ea39"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/010/suspension_y_fly-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 6046,
+          "sha256": "e802154e8811534ee0e21bc6130e367e6624925d49a7667601b16766375503ce"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.trxtraining.com/blogs/news/12-week-suspension-training-workout-plan",
+          "use": "Y Fly: настройка строп, угол корпуса и контроль плеч."
+        }
+      ]
+    },
+    {
+      "id": "parallel_bar_support_hold",
+      "status": "ready",
+      "movementSignature": "upright_static_bilateral_straight_arm_parallel_bar_support",
+      "nameRu": "Статический упор на брусьях",
+      "nameEn": "Parallel Bar Support Hold",
+      "category": "bodyweight",
+      "subcategory": "gymnastics_straight_arm_support",
+      "muscles": {
+        "primary": [
+          "Трицепс",
+          "Нижняя часть трапециевидной мышцы"
+        ],
+        "secondary": [
+          "Передняя дельтовидная мышца",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "parallel_bars"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань между устойчивыми параллельными брусьями. Возьмись каждой рукой за свою перекладину и поднимись в упор с устойчивой ступени.",
+      "technique": [
+        "Выпрями руки без жёсткого переразгибания локтей.",
+        "Оттолкнись от брусьев, сохраняя плечи вдали от ушей и корпус вертикально.",
+        "Удерживайся без раскачки и спустись обратно на ступень."
+      ],
+      "breathing": "Дыши спокойно во всём удержании.",
+      "mistakes": [
+        {
+          "error": "Плечи поднимаются к ушам, ноги раскачиваются",
+          "fix": "Сократи удержание или частично опирайся носками на ступень."
+        }
+      ],
+      "precautions": [
+        "Проверь неподвижность и высоту брусьев. Не запрыгивай в упор, если не можешь контролировать выход."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          8,
+          25
+        ],
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Удерживай часть веса на ступени под ногами."
+      ],
+      "progressions": [
+        "Понемногу увеличивай время, сохраняя контроль плеч."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "hold",
+        "alt": "Иван удерживает себя над полом на прямых руках между двумя брусьями.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Две отдельные опоры брусьев и закрытый хват видны, локти прямые, стопы не касаются пола.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/010/parallel_bar_support_hold-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 63742,
+          "sha256": "1602f3e2fa06ea28184c4b829b9b0af9bd382f666b4cf9d461d370d426e69ec3"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/010/parallel_bar_support_hold-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 6562,
+          "sha256": "ff935df49be9968bddc26f3e0928f9201f7654f96560b820b93dfc0518608bee"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.crossfit.com/legacy-pdf/cf-journal/Gymnastics_tumbling/Stunts_Records_pg-344-357.pdf#page=10",
+          "use": "Вертикальный упор с прямыми руками на параллельных брусьях, отдельный от динамических отжиманий."
+        }
+      ]
+    },
+    {
+      "id": "medicine_ball_slam",
+      "status": "ready",
+      "movementSignature": "bilateral_standing_overhead_medicine_ball_vertical_floor_release",
+      "nameRu": "Бросок слэмбола в пол из положения над головой",
+      "nameEn": "Overhead Medicine Ball Slam",
+      "category": "functional",
+      "subcategory": "ballistic_vertical_throw",
+      "muscles": {
+        "primary": [
+          "Широчайшие мышцы спины",
+          "Прямая мышца живота"
+        ],
+        "secondary": [
+          "Дельтовидные мышцы",
+          "Ягодичные мышцы",
+          "Квадрицепс"
+        ]
+      },
+      "equipment": [
+        "slam_ball",
+        "impact_safe_floor"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань устойчиво, удерживая лёгкий мяч без сильного отскока двумя руками перед грудью. Убедись, что пол рассчитан на броски и пространство свободно.",
+      "technique": [
+        "Подними мяч над макушкой без чрезмерного прогиба; не уводи его далеко за голову.",
+        "Одновременно согнись в тазобедренных суставах и коленях и направь мяч резко вниз перед собой, слегка впереди стоп.",
+        "Дай мячу остановиться и подними его с пола, сгибаясь в тазу и коленях."
+      ],
+      "breathing": "Выдох на броске, вдох во время подготовки.",
+      "mistakes": [
+        {
+          "error": "Мяч падает у носков или отскакивает к лицу",
+          "fix": "Используй слэмбол с малым отскоком, направляй бросок вперёд от стоп и не лови отскок."
+        }
+      ],
+      "precautions": [
+        "Только площадка, допускающая удары. Оставь запас пространства над головой и не бросай через боль в плече или спине."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          5,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Возьми более лёгкий мяч и уменьшай скорость броска."
+      ],
+      "progressions": [
+        "Увеличивай скорость с тем же лёгким мячом, только если место приземления стабильно."
+      ],
+      "alternatives": [
+        "battle_rope_waves"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван согнул колени и наклонился от таза после броска, слэмбол лежит перед стопами.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Две фазы: мяч над макушкой в обеих руках и отдельно на полу впереди стоп; обе руки, мяч и опора полностью в кадре.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "Иван стоит с обеими стопами на полу и держит слэмбол над головой двумя руками.",
+            "full": {
+              "path": "/assets/exercise-expansion/010/medicine_ball_slam-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 45406,
+              "sha256": "1364cfaca27f5d0d94dcccb548a023ed0e986a5015b3b4c35e1df5189464f834"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/010/medicine_ball_slam-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 2794,
+              "sha256": "573f52b0394369bf3cee5788af278e0cfad731a0fae8ebb6f1d4bc63d670afef"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/010/medicine_ball_slam-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 51156,
+          "sha256": "04b6faf2f24bc10b23447205521c8c7c2d7969614267b2f9126601f0247acfdf"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/010/medicine_ball_slam-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3414,
+          "sha256": "1fa330055f3196975461ea6f67c466e184a323e8716d6d6f7aca71afc0f16cdc"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/182/overhead-slams/",
+          "use": "Подъём мяча над головой, направление броска и участие таза; версия FORMA без ловли отскока."
+        }
+      ]
+    },
+    {
+      "id": "alternating_butt_kicks",
+      "status": "ready",
+      "movementSignature": "alternating_jog_in_place_posterior_heel_kick",
+      "nameRu": "Лёгкий бег на месте с захлёстом голени",
+      "nameEn": "Alternating Butt Kicks",
+      "category": "warmup_cooldown",
+      "subcategory": "dynamic_knee_flexion_jog",
+      "muscles": {
+        "primary": [
+          "Задняя группа мышц бедра",
+          "Икроножные мышцы"
+        ],
+        "secondary": [
+          "Ягодичные мышцы",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Стой прямо на нескользкой поверхности, колени мягкие, локти свободно согнуты.",
+      "technique": [
+        "Начни с коротких лёгких шагов на месте.",
+        "Поочерёдно поднимай пятки назад к ягодицам, не заставляя пятку касаться тела.",
+        "Приземляйся мягко под тазом, перебирая ногами без рывков."
+      ],
+      "breathing": "Дыши свободно; в разминке сохраняй темп, при котором можешь говорить.",
+      "mistakes": [
+        {
+          "error": "Колени уходят далеко вперёд или корпус сильно наклоняется",
+          "fix": "Уменьши темп и высоту пяток, сохраняй ровный корпус."
+        }
+      ],
+      "precautions": [
+        "Не наращивай темп при боли в коленях или нестабильной опоре; начни с варианта без прыжка."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          35
+        ],
+        "restSeconds": [
+          30,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Шагай на месте, чередуя низкие подъёмы пяток без прыжков."
+      ],
+      "progressions": [
+        "Постепенно увеличь частоту шагов без жёстких приземлений."
+      ],
+      "alternatives": [
+        "supported_march"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана стоит на одной ноге, другая согнута, пятка позади направлена к ягодице.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Одна стопа на полу, голень противоположной ноги согнута назад; корпус устойчив, обе стопы в кадре.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/010/alternating_butt_kicks-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 63878,
+          "sha256": "8e6059bbeb1a8e4eb57b07230677fd4de6610ac9745acf4449d257823bd03e65"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/010/alternating_butt_kicks-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4048,
+          "sha256": "09da25e8bf1f76dbf9b422228c4e7199c10d8f5fbdea0f994e4b58fe95905889"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/pros/expert-articles/3813/the-dynamic-warm-up-every-runner-should-try/",
+          "use": "Динамическая разминка, лёгкий темп и захлёст голени."
+        }
+      ]
+    }
+  ]
+}

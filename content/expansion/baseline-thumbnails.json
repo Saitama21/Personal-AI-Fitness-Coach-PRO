@@ -34,6 +34,50 @@
       "bytes": 3706,
       "sha256": "a789d083c3f035b1a09beff67e59fde43dab68c9b0fd0ea9cf95380a1689e688",
       "reviewNote": "В кадре одна гантель у груди, обе опорные стопы и колени."
+    },
+    {
+      "id": "dumbbell_row",
+      "original": "/assets/workout-pilots/ivan-back-row.webp",
+      "originalSha256": "f38b4f0d7835e7239c61b176f387a6580431c230b581ff9118105008b3d55b56",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4674,
+      "sha256": "3001c6627bd1e837326afb62c13a9e92fab844c8e09f7a1cc9aee82491209097",
+      "reviewNote": "В кадре обе опорные точки на скамье, опорная стопа и гантель у корпуса."
+    },
+    {
+      "id": "glute_bridge",
+      "original": "/assets/workout-pilots/diana-core-bridge.webp",
+      "originalSha256": "60bbafe504e1a1537597c52fbff528f02580cd7a1f2b4bda1c682ad3c7e44a74",
+      "path": "/assets/exercise-expansion/baseline-thumbs/glute_bridge-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2978,
+      "sha256": "43f52377470b7b672dfa2c8d2a74f2cd66e8d7c2dfa1855bd151f09e02d4a303",
+      "reviewNote": "Видны коврик, верх спины, согнутые колени и опора стоп."
+    },
+    {
+      "id": "back_extension",
+      "original": "/assets/exercise-photos/back_extension.webp",
+      "originalSha256": "3693907d70f6220645f6d869ad15a1f39559f67aad9fd85d8b7f33cd39325295",
+      "path": "/assets/exercise-expansion/baseline-thumbs/back_extension-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3562,
+      "sha256": "2b65ab60e4eb79d6de4731ef81db6a401eac9ed748826f93aa2cf6db8b967d24",
+      "reviewNote": "В кадре опора таза, упор стоп и положение корпуса на римском стуле."
+    },
+    {
+      "id": "shoulder_press",
+      "original": "/assets/workouts/diana-gym-chest-shoulders-power.webp",
+      "originalSha256": "699a47d72587f02553de2e77f077be0f10c8d7b456afba35a84f59dd04ac41e0",
+      "path": "/assets/exercise-expansion/baseline-thumbs/shoulder_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4360,
+      "sha256": "19aaa124ce170e339e24d15a258d184403f2168aeb6afbdb90ca29706a016183",
+      "reviewNote": "Видны обе гантели, скамья и обе опорные стопы; без обрезки."
     }
   ]
 }
