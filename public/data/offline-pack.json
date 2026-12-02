@@ -49,7 +49,7 @@
       "path": "/assets/exercise-expansion/001/stationary_bike-thumb.webp",
       "bytes": 4518,
       "sha256": "1c175139d50b13fc29a7b4748e805d3f261151a9b838267ba97a5789c0461f9c",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/001/wall_sit-full.webp",
@@ -325,7 +325,7 @@
       "path": "/assets/exercise-expansion/006/barbell_good_morning-thumb.webp",
       "bytes": 4152,
       "sha256": "a518dc3a0ebe4950d6eebf8051556f7da6c3920fa29340cc364f551a1db986c3",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/half_kneel_hip_flexor_stretch-full.webp",
@@ -469,7 +469,7 @@
       "path": "/assets/exercise-expansion/007/machine_seated_calf-thumb.webp",
       "bytes": 4764,
       "sha256": "18baa929cbeb526e05b0a5c8a1ff2b5ef695170bbdcead0027b77668e3398a30",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/pilates_leg_circle-full.webp",
@@ -709,7 +709,7 @@
       "path": "/assets/exercise-expansion/010/medicine_ball_slam-thumb.webp",
       "bytes": 3414,
       "sha256": "1fa330055f3196975461ea6f67c466e184a323e8716d6d6f7aca71afc0f16cdc",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/010/parallel_bar_support_hold-full.webp",
@@ -1213,7 +1213,7 @@
       "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-thumb.webp",
       "bytes": 5952,
       "sha256": "220c741192a342a6f5d6ffb2a2474e068c2b7592f5a1adf7f65dacfe1279ea3c",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/release-pulls/band_anchored_row-full.webp",
