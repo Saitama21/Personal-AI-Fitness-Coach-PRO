@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "exercises": 80,
+    "workouts": 200,
+    "photoReady": 80,
+    "photoTrainers": {
+      "diana": 53,
+      "ivan": 27
+    },
+    "samePublicImages": 231,
+    "publicImageBytes": 10237608,
+    "exerciseIndexBytes": 135318,
+    "assetsWithoutDedicatedThumb": 80,
+    "missingAsStructuredFields": {
+      "nameEn": 80,
+      "category": 80,
+      "subcategory": 80,
+      "location": 80,
+      "startingPosition": 80,
+      "breathing": 80,
+      "precautions": 80,
+      "prescription": 80,
+      "measurement": 80,
+      "regressions": 80,
+      "progressions": 80,
+      "alternatives": 80,
+      "sources": 80
+    }
+  },
+  "authoring": {
+    "candidates": 4,
+    "ready": 4,
+    "byCategory": {
+      "free_weights": 1,
+      "machines": 0,
+      "bodyweight": 1,
+      "functional": 1,
+      "stretching": 0,
+      "mobility": 0,
+      "cardio": 1,
+      "yoga": 0,
+      "pilates": 0,
+      "balance": 0,
+      "warmup_cooldown": 0
+    }
+  }
+}

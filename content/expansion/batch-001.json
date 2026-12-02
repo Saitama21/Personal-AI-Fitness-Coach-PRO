@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "batch": 1,
+  "cards": [
+    {
+      "id": "wall_sit",
+      "status": "ready",
+      "movementSignature": "wall_supported_bilateral_isometric_knee_extension",
+      "nameRu": "Стульчик у стены",
+      "nameEn": "Wall Sit",
+      "category": "bodyweight",
+      "subcategory": "isometric_lower_body",
+      "muscles": {
+        "primary": [
+          "Квадрицепсы"
+        ],
+        "secondary": [
+          "Ягодичные",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "wall"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань спиной к ровной стене на нескользком полу, стопы на ширине таза немного впереди.",
+      "technique": [
+        "Прислони верх спины и таз к стене.",
+        "Скользни вниз до устойчивого положения: стопы целиком на полу, колени направлены вдоль носков.",
+        "Удерживай выбранную глубину, не вдавливая кисти в бёдра.",
+        "Поднимись по стене под контролем, затем подойди к ней ближе."
+      ],
+      "breathing": "Дыши спокойно на протяжении удержания, не задерживай дыхание.",
+      "mistakes": [
+        {
+          "error": "Пятки отрываются",
+          "fix": "Подвинь стопы вперёд или выбери более высокую позицию."
+        },
+        {
+          "error": "Колени уходят внутрь",
+          "fix": "Уменьши глубину и сохрани колени над направлением стоп."
+        }
+      ],
+      "precautions": [
+        "Не выполняй через острую боль. Если глубина раздражает колени, сократи её или выбери безболезненную альтернативу."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          35
+        ],
+        "restSeconds": [
+          30,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Более высокое удержание с меньшим сгибом коленей"
+      ],
+      "progressions": [
+        "Увеличить время удержания при сохранении опоры"
+      ],
+      "alternatives": [
+        "bodyweight_squat"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана опирается спиной на стену, колени согнуты, обе стопы на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Спина и таз у стены, стопы видны целиком.",
+        "full": {
+          "path": "/assets/exercise-expansion/001/wall_sit-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 36246,
+          "sha256": "76f2a9b282d8a4beb902c21bc9499c5db285ed86afefaec3bcda268c83d7d244"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/001/wall_sit-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4138,
+          "sha256": "ca67dba88ef894157ed326d16f21f5b41aed1f316fefeeefee184820fa6e84bb"
+        },
+        "additional": []
+      },
+      "sources": [
+        {
+          "url": "https://www.leicspart.nhs.uk/wp-content/uploads/2026/11/LPT-CHSMSK37-Patellofemoral-Pain.pdf#page=10",
+          "use": "Опора спиной и стопами, вид статического движения. Реабилитационная дозировка источника не переносилась."
+        }
+      ]
+    },
+    {
+      "id": "kettlebell_deadlift",
+      "status": "ready",
+      "movementSignature": "floor_start_bilateral_hip_hinge_single_kettlebell",
+      "nameRu": "Становая тяга гири с пола",
+      "nameEn": "Kettlebell Deadlift",
+      "category": "free_weights",
+      "subcategory": "hip_hinge",
+      "muscles": {
+        "primary": [
+          "Ягодичные",
+          "Мышцы задней поверхности бедра"
+        ],
+        "secondary": [
+          "Квадрицепсы",
+          "Разгибатели спины"
+        ]
+      },
+      "equipment": [
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Поставь гирю между стопами, рукоять примерно над серединой стопы.",
+      "technique": [
+        "Отведи таз назад, слегка согни колени и возьмись за рукоять двумя руками.",
+        "Напряги корпус и встань, отталкиваясь всей стопой; веди гирю близко к телу.",
+        "Закончи в устойчивой стойке без отклонения назад.",
+        "Отведи таз и мягко поставь гирю на пол; перед следующим подъёмом восстанови стойку."
+      ],
+      "breathing": "Вдох в исходном положении, плавный выдох при подъёме; не задерживай дыхание дольше необходимого.",
+      "mistakes": [
+        {
+          "error": "Гиря стоит далеко впереди",
+          "fix": "Переставь её между стопами, чтобы не тянуть нагрузку с вытянутых плеч."
+        },
+        {
+          "error": "Спина округляется внизу",
+          "fix": "Начни с меньшего веса или подними гирю на устойчивую опору."
+        }
+      ],
+      "precautions": [
+        "Проверяй покрытие пола и освобождай место вокруг гири. При острой боли прекращай упражнение."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          4
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          60,
+          105
+        ]
+      },
+      "measurement": [
+        "reps",
+        "weight"
+      ],
+      "regressions": [
+        "Тяга гири с устойчивой возвышенной опоры"
+      ],
+      "progressions": [
+        "Плавно увеличить вес после освоения подъёма с пола"
+      ],
+      "alternatives": [
+        "romanian_deadlift"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "setup",
+        "alt": "Иван держит обеими руками гирю, стоящую между стопами на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Одна гиря, обе кисти на рукояти, две устойчивые стопы, исходный наклон.",
+        "full": {
+          "path": "/assets/exercise-expansion/001/kettlebell_deadlift-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 35210,
+          "sha256": "9218be650d27034e9e6465c749088d8710c76c64fa2d4def406e0700dda10282"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/001/kettlebell_deadlift-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4366,
+          "sha256": "3ba7f99ceb986bd30ad34828cbe3be9f57cd46280673a5ab84a98c40e176776d"
+        },
+        "additional": [
+          {
+            "phase": "end",
+            "alt": "Иван стоит прямо и держит одну гирю двумя руками у бёдер.",
+            "full": {
+              "path": "/assets/exercise-expansion/001/kettlebell_deadlift-end-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 26244,
+              "sha256": "9ccd0c26fafefce064dfbc025a5e82281bd7b916f443fc2741e0f9e74292e264"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/001/kettlebell_deadlift-end-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 3286,
+              "sha256": "0b2bcb9503f3b04d604f43b9772b1608d2e25cf5bf4add80d16e4a8b55c2064f"
+            }
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift",
+          "use": "Сверка движения, инвентаря и рабочих мышц."
+        }
+      ]
+    },
+    {
+      "id": "stationary_bike",
+      "status": "ready",
+      "movementSignature": "seated_upright_continuous_stationary_pedalling",
+      "nameRu": "Ровное педалирование на велотренажёре",
+      "nameEn": "Steady Upright Stationary Cycling",
+      "category": "cardio",
+      "subcategory": "cycle_steady",
+      "muscles": {
+        "primary": [
+          "Квадрицепсы"
+        ],
+        "secondary": [
+          "Ягодичные",
+          "Мышцы задней поверхности бедра",
+          "Икроножные"
+        ]
+      },
+      "equipment": [
+        "upright_cycle"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Отрегулируй седло: в нижней точке педали колено остаётся слегка согнутым и таз не наклоняется.",
+      "technique": [
+        "Закрепи стопы на педалях по инструкции тренажёра; локти чуть согни.",
+        "Начни с низкого сопротивления, постепенно выйди на комфортный ровный темп.",
+        "Сохраняй низкую разницу между усилиями ног и не приподнимай таз.",
+        "Перед остановкой снизь сопротивление и несколько оборотов крути легче."
+      ],
+      "breathing": "Дыши ритмично. Для спокойного кардио держи темп, на котором можешь говорить короткими фразами.",
+      "mistakes": [
+        {
+          "error": "Таз раскачивается на седле",
+          "fix": "Проверь, не слишком ли высоко седло; уменьши сопротивление."
+        },
+        {
+          "error": "Руки держат весь вес тела",
+          "fix": "Придвинься к рулю или настрой его, чтобы плечи оставались расслабленными."
+        }
+      ],
+      "precautions": [
+        "Сначала настрой тренажёр, не крути педали при свободном ремешке или шнурках. При необычной одышке, боли или головокружении остановись."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          1
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          300,
+          1200
+        ],
+        "restSeconds": [
+          0,
+          60
+        ]
+      },
+      "measurement": [
+        "time",
+        "distance"
+      ],
+      "regressions": [
+        "Короткий отрезок на минимальном сопротивлении"
+      ],
+      "progressions": [
+        "Увеличить продолжительность, оставив темп ровным"
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана сидит на вертикальном велотренажёре, обе стопы на педалях, руки на руле.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Седло и стойка опираются на раму, обе педали и обувь различимы; опорная стопа на нижней педали.",
+        "full": {
+          "path": "/assets/exercise-expansion/001/stationary_bike-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 30228,
+          "sha256": "df913ec69724150fb9f53651dd55fbacd2fca629aac66913cba0e353b12a39ac"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/001/stationary_bike-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4518,
+          "sha256": "1c175139d50b13fc29a7b4748e805d3f261151a9b838267ba97a5789c0461f9c"
+        },
+        "additional": []
+      },
+      "sources": [
+        {
+          "url": "https://www.technogym.com/en-AE/stories/how-to-train-on-a-stationary-bike/",
+          "use": "Настройка реального вертикального велотренажёра."
+        }
+      ]
+    },
+    {
+      "id": "farmer_walk",
+      "status": "ready",
+      "movementSignature": "bilateral_loaded_walk_even_dumbbells",
+      "nameRu": "Фермерская прогулка с двумя гантелями",
+      "nameEn": "Dumbbell Farmer’s Carry",
+      "category": "functional",
+      "subcategory": "bilateral_loaded_carry",
+      "muscles": {
+        "primary": [
+          "Мышцы предплечья"
+        ],
+        "secondary": [
+          "Трапециевидные",
+          "Мышцы корпуса",
+          "Ягодичные"
+        ]
+      },
+      "equipment": [
+        "dumbbells"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Подними две одинаковые гантели и выпрямись: руки по бокам, путь свободен.",
+      "technique": [
+        "Распредели нагрузку симметрично и держи рёбра над тазом.",
+        "Иди обычными короткими шагами, не раскачивая гантели.",
+        "Остановись перед разворотом или препятствием; при необходимости поставь гантели на пол.",
+        "Поставь обе гантели через сгибание в тазобедренных и коленных суставах."
+      ],
+      "breathing": "Дыши равномерно во время ходьбы; избегай продолжительной задержки.",
+      "mistakes": [
+        {
+          "error": "Гантели качаются и бьют по бёдрам",
+          "fix": "Укороти шаг, замедли ходьбу и снизь вес."
+        },
+        {
+          "error": "Плечи всё время подняты",
+          "fix": "Уменьши вес и держи плечи в нейтральном положении без пожимания."
+        }
+      ],
+      "precautions": [
+        "Используй свободную ровную дистанцию, не разворачивайся резко с тяжёлыми гантелями."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          4
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          40
+        ],
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "time",
+        "distance",
+        "weight"
+      ],
+      "regressions": [
+        "Короткая прогулка с лёгкими одинаковыми гантелями"
+      ],
+      "progressions": [
+        "Увеличить дистанцию при устойчивой походке"
+      ],
+      "alternatives": [
+        "suitcase_carry"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "intermediate",
+        "alt": "Иван шагает с одинаковыми гантелями в обеих опущенных руках.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Две гантели, симметричная нагрузка, ноги и кисти не обрезаны.",
+        "full": {
+          "path": "/assets/exercise-expansion/001/farmer_walk-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 45584,
+          "sha256": "0a3999371a42b1b9636b02bc8dbe9a3fb3421b8163f9aa5713eb2096022c7cf7"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/001/farmer_walk-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4758,
+          "sha256": "0968cca3b5fd8fbae6ec9cdc3d165b97604a9cb02cf90fc25460012c35fec437"
+        },
+        "additional": []
+      },
+      "sources": [
+        {
+          "url": "https://blog.nasm.org/exercise-programming/3-steps-to-creating-rotational-training-plans",
+          "use": "Сверка двусторонней переноски отдельно от одностороннего suitcase carry."
+        }
+      ]
+    }
+  ]
+}
