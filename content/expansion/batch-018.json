@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "batch": 18,
+  "cards": [
+    {
+      "status": "ready",
+      "difficulty": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана опирается на ладони и одно колено; второе бедро направлено назад, колено согнуто, подошва смотрит вверх.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "В полном кадре видны обе ладони, опорное колено и обе стопы. Поднятое бедро близко к горизонтали, голень вертикальна; движение отличимо от поворота бедра наружу.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/018/quadruped_bent_knee_hip_extension-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 31862,
+          "sha256": "32cc547e30c6e83af3fe4128e45c2e23d4ef97a2a9f26f2b3e0a441300aab193"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/018/quadruped_bent_knee_hip_extension-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4226,
+          "sha256": "043ceacde7db727864b0d20c323415d9ba8f37aef2aa2b4d4ebf94c7fc3dbc8f"
+        }
+      },
+      "id": "quadruped_bent_knee_hip_extension",
+      "movementSignature": "quadruped_unilateral_hip_extension_knee_fixed_flexion",
+      "nameRu": "Разгибание бедра на четвереньках с согнутым коленом",
+      "nameEn": "Quadruped Bent-Knee Hip Extension",
+      "category": "bodyweight",
+      "subcategory": "quadruped_unilateral_hip_extension",
+      "muscles": {
+        "primary": [
+          "Большая ягодичная мышца"
+        ],
+        "secondary": [
+          "Задняя поверхность бедра",
+          "Мышцы корпуса"
+        ]
+      },
+      "startingPosition": "Встань на четвереньки: кисти под плечами, колени под тазом. Сохрани естественный изгиб спины, взгляд в коврик.",
+      "technique": [
+        "Одно колено оставь на полу. Второе, согнутое примерно под прямым углом, уведи назад и вверх за счёт движения в тазобедренном суставе.",
+        "Остановись до того, как поясница начнёт прогибаться или таз повернётся. Бедро не нужно поднимать выше корпуса.",
+        "Медленно верни колено под таз. После подхода повтори с другой стороны."
+      ],
+      "breathing": "Выдыхай при подъёме, вдыхай при возврате.",
+      "mistakes": [
+        {
+          "error": "Таз раскрывается в сторону, а стопа уходит вверх из-за прогиба поясницы.",
+          "fix": "Сократи подъём и держи обе стороны таза направленными к полу."
+        }
+      ],
+      "precautions": [
+        "Выбери нескользкую опору; при болезненном давлении на опорное колено подложи мягкий коврик. Не продолжай при резкой боли."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Оторви колено от коврика и сделай короткое движение назад."
+      ],
+      "progressions": [
+        "Добавь короткую паузу наверху, сохраняя угол в колене и положение таза."
+      ],
+      "alternatives": [
+        "glute_bridge"
+      ],
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/270/quadruped-bent-knee-hip-extensions/",
+          "use": "Сверка положения колена, опор и ограничения амплитуды."
+        }
+      ]
+    },
+    {
+      "status": "ready",
+      "difficulty": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана невысоко приподняла грудь, опираясь на ладони; локти согнуты, таз и ноги остаются на коврике.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Ладони, согнутые локти и обе стопы не обрезаны. Таз и бёдра на коврике; нет выпрямленных рук или отрыва бёдер, характерных для другой позы.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/018/yoga_low_cobra-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 28750,
+          "sha256": "aed61f554a4df01a40db965445c627f5ff304ab2e12f44d14aa7e81bafed3d19"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/018/yoga_low_cobra-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3456,
+          "sha256": "39894854d991fb1a5234134460544946aa642cb768dc22e27a081ae30de7d181"
+        }
+      },
+      "id": "yoga_low_cobra",
+      "movementSignature": "prone_supported_spinal_extension_pelvis_thighs_grounded_elbows_bent",
+      "nameRu": "Низкая кобра",
+      "nameEn": "Low Cobra Pose",
+      "category": "yoga",
+      "subcategory": "prone_supported_spinal_extension",
+      "muscles": {
+        "primary": [
+          "Большая грудная мышца (растяжение)",
+          "Передняя стенка живота (растяжение)"
+        ],
+        "secondary": [
+          "Разгибатели позвоночника",
+          "Мышцы плечевого пояса"
+        ]
+      },
+      "startingPosition": "Ляг на живот. Выпрями ноги, положи тыльные стороны стоп на коврик. Ладони у плеч, локти рядом с корпусом.",
+      "technique": [
+        "Слегка надави ладонями и невысоко приподними грудь; локти остаются согнутыми и направлены назад.",
+        "Сохрани таз и переднюю поверхность бёдер на коврике. Направь взгляд немного вперёд по полу, не запрокидывая голову.",
+        "Ненадолго задержись в комфортной позиции и плавно опусти грудь."
+      ],
+      "breathing": "Вдох при лёгком подъёме, затем дыши свободно и на выдохе опустись.",
+      "mistakes": [
+        {
+          "error": "Выпрямляешь руки и отрываешь таз, чтобы подняться выше.",
+          "fix": "Согни локти, снова положи таз на коврик и подними грудь ниже."
+        }
+      ],
+      "precautions": [
+        "Не форсируй прогиб. Если чувствуешь острую боль или неприятное сдавливание в пояснице, прекрати упражнение."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          5,
+          15
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Начни с небольшого подъёма груди без длительной задержки."
+      ],
+      "progressions": [
+        "Добавь несколько секунд в том же комфортном положении, не увеличивая глубину прогиба."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/exercise-library/floor-prone-cobra",
+          "use": "Сверка базового положения; в FORMA показана низкая версия с согнутыми локтями."
+        }
+      ]
+    }
+  ]
+}

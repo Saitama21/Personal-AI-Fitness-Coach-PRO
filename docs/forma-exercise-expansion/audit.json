@@ -48,19 +48,19 @@
     "baselineTechnique": {
       "partiallyReviewed": 41
     },
-    "candidates": 78,
-    "ready": 74,
-    "originalPhotos": 92,
-    "thumbnails": 92,
+    "candidates": 80,
+    "ready": 76,
+    "originalPhotos": 94,
+    "thumbnails": 94,
     "byCategory": {
       "free_weights": 10,
       "machines": 4,
-      "bodyweight": 9,
+      "bodyweight": 10,
       "functional": 7,
       "stretching": 11,
       "mobility": 11,
       "cardio": 8,
-      "yoga": 4,
+      "yoga": 5,
       "pilates": 5,
       "balance": 7,
       "warmup_cooldown": 2
@@ -68,12 +68,12 @@
     "readyByCategory": {
       "free_weights": 10,
       "machines": 3,
-      "bodyweight": 9,
+      "bodyweight": 10,
       "functional": 7,
       "stretching": 11,
       "mobility": 10,
       "cardio": 8,
-      "yoga": 4,
+      "yoga": 5,
       "pilates": 4,
       "balance": 6,
       "warmup_cooldown": 2
