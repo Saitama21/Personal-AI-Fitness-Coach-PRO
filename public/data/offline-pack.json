@@ -361,7 +361,7 @@
       "path": "/assets/exercise-expansion/006/strict_pullup-thumb.webp",
       "bytes": 3886,
       "sha256": "1c9a0b61d8b0c9dc5387c503fd0d0ce0bcdd87eeb4424e38ea49a745eac4b83f",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/yoga_child_pose-full.webp",
@@ -433,7 +433,7 @@
       "path": "/assets/exercise-expansion/007/machine_hip_adduction-thumb.webp",
       "bytes": 5584,
       "sha256": "5d5b6d70c79999d785d16cba713ac8be652997cb768ee691fb982feed6f7729b",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/machine_leg_extension-full.webp",
@@ -661,7 +661,7 @@
       "path": "/assets/exercise-expansion/009/battle_rope_waves-thumb.webp",
       "bytes": 4206,
       "sha256": "ddb711f29c238a5d29195b5e987ec9091bc4ba5b8967cb85154eaa354353020c",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/jumping_jack-full.webp",
@@ -721,7 +721,7 @@
       "path": "/assets/exercise-expansion/010/parallel_bar_support_hold-thumb.webp",
       "bytes": 6562,
       "sha256": "ff935df49be9968bddc26f3e0928f9201f7654f96560b820b93dfc0518608bee",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/010/suspension_y_fly-full.webp",
@@ -745,7 +745,7 @@
       "path": "/assets/exercise-expansion/010/suspension_y_fly-thumb.webp",
       "bytes": 6046,
       "sha256": "e802154e8811534ee0e21bc6130e367e6624925d49a7667601b16766375503ce",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/011/db_shrug-full.webp",

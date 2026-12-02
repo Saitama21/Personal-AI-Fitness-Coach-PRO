@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "batch": 3,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp003-pullup-lats-and-grip",
+      "title": "Турник: широчайшие и хват без раскачки",
+      "goal": "Сила вертикальной тяги и выносливость хвата",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Разогрев плеч → подтягивания → переноска двух гантелей",
+      "hero": "strict_pullup",
+      "description": "Для тех, кто уже выполняет пять строгих подтягиваний. Начни с нижней границы диапазона; заканчивай каждый подход с запасом и без раскачки. После последнего подхода переноси две гантели по свободному проходу. Переноска дополняет работу хвата, но не заменяет тягу.",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 4,
+          "min": 3,
+          "max": 5,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 3,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp003-bar-support-and-ground-push",
+      "title": "Брусья: короткий упор и жим с пола",
+      "goal": "Устойчивость плеч в упоре и горизонтальный жим",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Разогрев → устойчивый упор → отжимания → лёгкое раскрытие груди",
+      "hero": "parallel_bar_support_hold",
+      "description": "Работа на устойчивых брусьях без отжиманий на брусьях. В упоре держи плечи устойчиво, выходи до потери позиции; для динамического жима спустись на пол и отжимайся с колен. Если самостоятельный упор не получается, не начинай блок на брусьях.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 4,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "knee_pushup",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp003-suspension-band-upper",
+      "title": "Подвесные петли и лента: тяга и контроль лопаток",
+      "goal": "Выносливость верхней части спины",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Разогрев → тяга к корпусу → Y-разведение → расслабление плеч",
+      "hero": "suspension_y_fly",
+      "description": "Для тяги нужен надёжный фиксатор ленты на уровне тяги, а для Y-разведения отдельное надёжное верхнее крепление петель. В Y-разведении выбери небольшой наклон и не прогибай поясницу. Это два разных движения, а не взаимозаменяемые тяги.",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp003-machine-inner-thigh-knee",
+      "title": "Тренажёры: внутренняя поверхность бедра и разгибание колена",
+      "goal": "Локальная силовая работа приводящих и квадрицепса",
+      "difficulty": "beginner",
+      "location": "gym",
+      "structure": "Лёгкая разминка → разгибание колена → приведение бёдер → мягкая заминка",
+      "hero": "machine_hip_adduction",
+      "description": "Сначала настрой тренажёр разгибания под длину голени, затем перейди к сведению бёдер. Возвращай рычаги и упоры плавно, не отпускай отягощение. Два локальных движения не заменяют полноценную тренировку ног.",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "butterfly_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp003-rope-intervals-and-carry",
+      "title": "Канаты и гантели: интервалы и переноска",
+      "goal": "Интервальная выносливость и работа хвата",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Разогрев → серия коротких волн → серия переносок → заминка",
+      "hero": "battle_rope_waves",
+      "description": "Закрепи канат на предназначенном для этого нижнем креплении и освободи проход для переноски. Сначала сделай все интервалы волн, затем ходьбу с двумя гантелями. Для волн важны секунды без провала темпа, количество отдельных взмахов не считают.",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 1,
+          "min": 35,
+          "max": 45,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 5,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 60,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 4,
+          "min": 20,
+          "max": 35,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp003-pilates-hip-control-side",
+      "title": "Пилатес на полу: круги ногой и устойчивый таз",
+      "goal": "Контроль таза при односторонней работе ног",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Подготовка → круги одной ногой → разноимённая опора → мягкая заминка",
+      "hero": "pilates_leg_circle",
+      "description": "Круги выполняй лёжа на спине и ограничивай амплитуду устойчивостью таза. Один полностью завершённый круг — одно повторение; в каждом подходе сделай заданное число каждой ногой. Затем на четвереньках поочерёдно вытяни противоположные руку и ногу, не разворачивая таз.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
