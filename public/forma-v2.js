@@ -4,7 +4,7 @@ import { progressSeries } from "./glass-metrics.js?v=glass-9";
 import { workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import { todayGlass,glassProgress } from "./glass-views.js?v=glass-9";
 import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=catalog-preview-1";
-import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout } from './catalog.js';
+import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout } from './catalog.js?v=catalog-preview-1';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).
 const strokes = {
@@ -72,7 +72,7 @@ export function catalogView(s, library) {
    +(s.filters.exerciseId ? '<button class="text-button" data-action="clear-workout-exercise">Сбросить: '+esc(library.get(s.filters.exerciseId)?.name || 'упражнение')+' ×</button>' : '')
    +'<form id="catalogSearch" class="v2-search" '+(s.showSearch||s.filters.query?'':'hidden')+'><label for="catalogQuery" class="v2-sr">Поиск тренировок</label><input type="search" id="catalogQuery" placeholder="Тренировка или упражнение" value="'+esc(s.filters.query)+'"><button class="v2-ico" data-action="search-clear" type="button" aria-label="Очистить поиск">×</button></form>'
    +'<div class="v2-chips" aria-label="Тренеры">'+chip('Все','v2-trainer-filter','',s.filters.trainer)+Object.entries(trainers).map(([id,name])=>chip(name,'v2-trainer-filter',id,s.filters.trainer)).join('')+'</div>'
-   +'<div class="v2-chips" aria-label="Вид тренировок">'+[['','Любые'],['strength','Силовые'],['bodyweight','Свой вес'],['saved','Избранное'],...(s.profile?[['compatible','По инвентарю']]:[])].map(([id,name])=>chip(name,'v2-mode-filter',id,s.filters.mode)).join('')+'</div>'
+   +'<div class="v2-chips" aria-label="Вид тренировок">'+[['','Любые'],['strength','Силовые'],['bodyweight','Свой вес'],['saved','Избранное'],...(s.profile?[['compatible','Новые по инвентарю']]:[])].map(([id,name])=>chip(name,'v2-mode-filter',id,s.filters.mode)).join('')+'</div>'
    +'<div id="catalogResults">'+catalogResults(s,library)+'</div></section>';
 }
 export function catalogResults(s, library) {
