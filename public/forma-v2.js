@@ -1,4 +1,5 @@
-import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=photos-3";
+import { todayGlass,glassProgress } from "./glass-views.js";
+import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=glass-1";
 import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog } from './catalog.js';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).
@@ -46,9 +47,9 @@ export function homeView(s, today, library) {
   const specific = today?.exercises.map(e=>resolveExercisePhoto(s.exerciseCards,s.catalog,e.id,s.trainer) || resolveExercisePhoto(s.exerciseCards,s.catalog,e.id)).find(Boolean);
   const artMarkup = specific ? photo(specific,true) : "";
   return '<section class="v2-page v2-home"><header class="v2-wordmark"><strong>FORMA <i>AI</i></strong>'+ico('Мой профиль','go-profile','person')+'</header>'
-   +'<div class="v2-home-hero"><div class="v2-duet">'+trainerPhoto('diana')+trainerPhoto('ivan')+'</div><h1>Твой персональный<br>фитнес-тренер'+(s.config.aiEnabled?' с AI':'')+'</h1></div>'
-   +'<div class="v2-quick">'+[['play','Подобрать тренировку','go-catalog'],['calendar','Моя программа','plan'],['bars','Прогресс','go-progress']].map(([i,l,a])=>'<button data-action="'+a+'">'+icon(i)+'<span>'+l+'</span></button>').join('')+'</div>'
-   +(s.activeWorkout?cta('Продолжить тренировку','start-workout'):'')
+   +todayGlass(s)
+   +(s.activeWorkout || today?cta(s.activeWorkout?'Продолжить тренировку':'Начать тренировку','start-workout'):cta('Подобрать тренировку','go-catalog'))
+   +'<div class="v2-quick">'+[['play','Тренировки','go-catalog'],['calendar','Моя программа','plan'],['bars','Прогресс','go-progress']].map(([i,l,a])=>'<button data-action="'+a+'">'+icon(i)+'<span>'+l+'</span></button>').join('')+'</div>'
    +'<h2 class="v2-section-label">'+(today ? 'Тренировка дня по программе' : 'Рекомендуем из каталога')+'</h2>'
    +(today ? '<button class="v2-feature" data-action="start-workout">'+artMarkup+'<span><b>'+esc(today.title)+'</b><small>'+today.exercises.length+' упражнений · '+today.duration+' мин</small></span></button>'
    : relevant ? '<button class="v2-feature" data-action="catalog-open" data-id="'+relevant.id+'">'+cardPhoto(relevant,true,s)+'<span><b>'+esc(relevant.title)+'</b><small>'+relevant.exercises.length+' упражнений · '+relevant.durationMinutes+' мин</small></span></button>' : empty('Каталог загружается','Открой приложение с подключением к интернету.'))
@@ -96,7 +97,7 @@ export function detailView(s, card, library) {
  const coverExercise=library.get(card.cover.exerciseId);
  let panel='';
  if(s.detailTab==='overview') panel='<p>'+esc(card.description)+'</p><h2>Рабочие мышцы</h2><ul class="v2-muscles">'+card.muscleGroups.map(name=>'<li>'+esc(name)+'</li>').join('')+'</ul><p class="subtle">Разминка: '+card.warmupMinutes+' мин</p>';
- if(s.detailTab==='sets') panel=card.exercises.map(e=>'<button class="v2-menu-row" data-exercise="'+e.exerciseId+'"><span><b>'+esc(library.get(e.exerciseId)?.name || e.exerciseId)+'</b><small>'+e.sets+' × '+(e.holdSecondsMin != null ? e.holdSecondsMin+'–'+e.holdSecondsMax+' сек.' : e.repsMin+'–'+e.repsMax+' повт.')+(e.perSide?' на сторону':'')+' · отдых '+e.restSeconds+' сек.</small></span>'+icon('next')+'</button>').join('');
+ if(s.detailTab==='sets') panel=card.exercises.map(e=>{const c=s.exerciseCards.find(t=>t.id===e.exerciseId);const picture=resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId,card.trainerId,card)||resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId);return '<button class="v2-menu-row lg-workout-step" data-exercise="'+e.exerciseId+'">'+(picture?'<i>'+photo(picture)+'</i>':'')+'<span><b>'+esc(library.get(e.exerciseId)?.name || e.exerciseId)+'</b><small>'+e.sets+' × '+(e.holdSecondsMin != null ? e.holdSecondsMin+'–'+e.holdSecondsMax+' сек.' : e.repsMin+'–'+e.repsMax+' повт.')+(e.perSide?' на сторону':'')+' · отдых '+e.restSeconds+' сек.</small>'+(c?'<small>'+esc(c.primaryMuscle.name)+'</small>':'')+'</span>'+icon('next')+'</button>';}).join('');
  if(s.detailTab==='tips') panel='<ul class="v2-muscles">'+[...(card.safety||[]),...(coverExercise?.cues||[])].map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
  return '<section class="v2-page v2-detail"><div class="v2-cover">'+cardPhoto(card,true,s)+ico('К каталогу','go-catalog','arrow')+'</div>'
   +'<header class="v2-detail-head"><h1>'+esc(card.title)+'</h1>'+saved(card.id,s)+'</header><p class="subtle">'+esc(card.trainerName)+' · '+esc(card.muscleGroups.join(', '))+'</p>'
@@ -111,10 +112,9 @@ export function progressView(s, library, trainingVolume) {
  const periods=[['7','Неделя'],['30','Месяц'],['90','3 месяца'],['365','Год']];
  const since=Date.now()-Number(s.period)*86400000;
  const logs=s.logs.filter(l=>Date.parse(l.createdAt)>=since);
- const sets=new Map(), days=new Map(), palette=['#9159e6','#5a7ce2','#ff8a3d','#ffb86b','#b485de','#6ca6ff','#df639a'];
+ const sets=new Map(), palette=['#9159e6','#5a7ce2','#ff8a3d','#ffb86b','#b485de','#6ca6ff','#df639a'];
  const durations=logs.reduce((n,l)=>n+Number(l.duration||0),0), volume=logs.reduce((n,l)=>n+(trainingVolume(l)||0),0);
  for(const log of logs){
-   const key=new Date(log.createdAt).toLocaleDateString('ru-RU',{day:'numeric',month:'short'}); days.set(key,(days.get(key)||0)+1);
    for(const e of log.entries||[]){
      const muscle=library.get(e.exerciseId)?.primaryMuscle || library.get(e.exerciseId)?.muscle;
      if(!muscle)continue;
@@ -126,12 +126,11 @@ export function progressView(s, library, trainingVolume) {
  const shown=distribution.length>6?[...distribution.slice(0,6),['Другие',distribution.slice(6).reduce((n,x)=>n+x[1],0)]]:distribution;
  const sum=shown.reduce((n,x)=>n+x[1],0);let angle=0;
  const stops=shown.map((x,i)=>{const end=angle+x[1]*100/sum;const stop=palette[i]+' '+angle+'% '+end+'%';angle=end;return stop;});
- const timeline=[...days].slice(-14), peak=Math.max(1,...timeline.map(x=>x[1]));
  const last=logs.at(-1)?.metrics?.avgRpe;
  const stats=[['calendar','Тренировок',logs.length],['time','Общее время',minute(durations)],['dumbbell','Объём нагрузки',volume.toLocaleString('ru-RU')+' кг·повт.'],['pulse','Средний RPE (посл.)',last??'—']];
- return '<section class="v2-page">'+header('Прогресс')+'<div class="v2-chips v2-period">'+periods.map(([id,l])=>chip(l,'v2-period',id,s.period)).join('')+'</div><div class="v2-stat-grid">'
+ return '<section class="v2-page">'+header('Прогресс')+'<div class="v2-chips v2-period">'+periods.map(([id,l])=>chip(l,'v2-period',id,s.period)).join('')+'</div>'+glassProgress(s)+'<div class="v2-stat-grid">'
    +stats.map(([i,k,v])=>'<div class="v2-panel v2-stat">'+icon(i)+'<small>'+k+'</small><strong>'+v+'</strong></div>').join('')
-   +'</div><article class="v2-panel v2-chart"><h2>Динамика тренировок</h2>'+(!timeline.length?'<p class="subtle">За выбранный период тренировок пока нет.</p>':'<div class="v2-bars" role="list" aria-label="Тренировки по дням">'+timeline.map(([key,num])=>'<div role="listitem" aria-label="'+esc(key)+': '+num+'"><i style="height:'+Math.max(8,num/peak*100)+'%"></i><small>'+esc(key)+'</small></div>').join('')+'</div>')+'</article>'
+   +'</div>'
    +'<article class="v2-panel v2-chart"><h2>Группы мышц</h2>'+(!sum?'<p class="subtle">Распределение появится после записи подходов.</p>':'<div class="v2-donut-row"><div class="v2-donut" style="--slices:'+stops.join(',')+'" aria-hidden="true"></div><ul>'+shown.map(([l,n],i)=>'<li><i style="--slice:'+palette[i]+'"></i><span>'+esc(l)+'</span><b>'+Math.round(100*n/sum)+'%</b></li>').join('')+'</ul></div>')+'</article>'
    +'<h2 class="v2-section-label">История</h2>'+(!logs.length?'':logs.slice().reverse().map(l=>'<article class="v2-menu-row"><span><b>'+esc(l.title)+'</b><small>'+new Date(l.createdAt).toLocaleDateString('ru-RU')+' · '+minute(l.duration)+(l.pending?' · анализ ожидает сети':'')+'</small></span><span>'+((l.entries||[]).length)+' упр.</span></article>').join(''))+'</section>';
 }

@@ -10,7 +10,7 @@ const directory=process.env.SCREENSHOT_DIR;
 if(!before)throw new Error("Set FORMA_PREVIOUS to the installed previous FORMA checkout (PR #8 before photo cutover).");
 if(directory)fs.mkdirSync(directory,{recursive:true});
 const origin="http://127.0.0.1:48792",oldPort=48793,newPort=48794;
-const oldCache="forma-ai-v2-exercise-cards-1",newCache="forma-ai-v2-photo-cutover-3";
+const oldCache="forma-ai-v2-exercise-cards-1",newCache=process.env.FORMA_CACHE || "forma-ai-v2-liquid-glass-1";
 const examples=["dead_bug","hollow_hold","glute_bridge"];
 const retired="/assets/exercises/dead_bug.webp";
 const stateKey="forma-ai-state";
@@ -84,7 +84,7 @@ async function screen(page,n){
    });
   },newCache);
   await button(page,"plan").waitFor();
-  await page.waitForFunction(()=>document.documentElement.dataset.formaPhotoWorker==="forma-ai-v2-photo-cutover-3");
+  await page.waitForFunction(expected=>document.documentElement.dataset.formaPhotoWorker===expected,newCache);
   await noLegacy(page);
   assert.equal(await page.evaluate(url=>fetch(url).then(r=>r.status),retired),410);
   const migrated=await snapshot(page);
@@ -113,6 +113,18 @@ async function screen(page,n){
    if(card.illustration)await page.locator(".current-art img").evaluate(img=>img.decode());
    else await page.locator(".v2-technique-compact").waitFor();
    await noLegacy(page);
+   if(id==="hollow_hold" && newCache.includes("glass")){
+     const toggle=button(page,"toggle-hold");
+     await toggle.click();
+     assert.match(await toggle.textContent(),/Пауза/);
+     await toggle.click();
+     const reading=await page.locator("#holdClock").textContent();
+     await new Promise(resolve=>setTimeout(resolve,1050));
+     assert.equal(await page.locator("#holdClock").textContent(),reading);
+     assert.match(await toggle.textContent(),/Продолжить/);
+     await screen(page,"04-timer-paused-offline");
+     await toggle.click();
+   }
    await screen(page,"04-session-offline-"+id);
    if(idx<examples.length-1)await button(page,"next-exercise").click();
   }
@@ -120,6 +132,24 @@ async function screen(page,n){
   await page.locator('.bottom-nav [data-screen="progress"]').click();
   assert.match(await page.locator("main").innerText(),/Контрольный журнал до обновления/);
   await screen(page,"05-history-offline");
+  if(newCache.includes("glass")){
+    const bar=page.locator("#activeWorkoutStatus");
+    await bar.locator('[data-action="request-finish-workout"]').click();
+    assert.match(await page.getByRole("dialog").textContent(),/Отмечено/);
+    await page.getByRole("button",{name:"Отмена"}).click();
+    assert.ok((await snapshot(page)).activeSession);
+    await bar.locator('[data-action="resume-session"]').click();
+    assert.equal(await bar.isHidden(),true);
+    await button(page,"exit-workout").click();
+    await bar.locator('[data-action="request-finish-workout"]').click();
+    await button(page,"confirm-finish-workout").click();
+    await button(page,"submit-readiness").click();
+    assert.equal((await snapshot(page)).activeSession,null);
+    assert.equal((await snapshot(page)).logs.length,2);
+    assert.equal((await snapshot(page)).pending.length,1);
+    await screen(page,"06-finish-from-menu-offline");
+    console.log("PASS hold countdown pause/resume, active session banner, cancel, offline completion from outside workout");
+  }
   assert.equal(await page.evaluate(url=>fetch(url).then(r=>r.status),retired),410);
   await noLegacy(page);
   assert.deepEqual(errors,[]);
