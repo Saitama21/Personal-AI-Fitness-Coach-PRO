@@ -78,3 +78,22 @@ export function manuallyCorrectDuration(log, seconds) {
   if (!log || !Number.isSafeInteger(seconds) || seconds < 0) return null;
   return { ...log, originalDuration: Object.hasOwn(log, "originalDuration") ? log.originalDuration : (log.duration ?? null), duration: seconds, durationSource: "manual" };
 }
+
+// The single recorded number is seconds per side; these are two advisory
+// intervals in the same set, not two sets or a change to the logged dose.
+export function intervalSide(timer, perSide) {
+  return perSide ? (timer?.side === 2 ? 2 : 1) : null;
+}
+
+export function intervalComplete(timer, perSide) {
+  return intervalSide(timer, perSide) === 1
+    ? { action: "Начать вторую сторону", note: "Первая сторона завершена. Сменишь сторону — запусти отсчёт." }
+    : { action: "Повторить", note: perSide ? "Обе стороны завершены. Отметь подход." : "Время вышло. Отметь подход, когда закончишь." };
+}
+
+export function startSetInterval({exerciseId,setIndex,seconds,perSide,previous}, now) {
+  const side = perSide && previous && intervalSide(previous, true) === 1 ? 2 : perSide ? 1 : null;
+  const chosen = side === 2 ? previous.seconds ?? seconds : seconds;
+  const duration = Number.isFinite(chosen) ? Math.floor(Math.max(1,Math.min(3600,chosen))) : 20;
+  return {exerciseId,setIndex,until:now+duration*1000,pausedMs:null,notified:false,seconds:duration,...(side ? {side}: {})};
+}

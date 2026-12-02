@@ -83,10 +83,12 @@ const cards = batches.flatMap(batch=>{
         assert.ok(!coverHashes.has(sha),r.id);coverHashes.add(sha);
       }
     }
-    const warmupMinutes=4, cooldownMinutes=3;
+    const hasPrep=batch.batch>=2&&exercises.some(x=>x.phase==="warmup");
+    const hasFinish=batch.batch>=2&&exercises.some(x=>x.phase==="cooldown");
+    const warmupMinutes=hasPrep?0:4, cooldownMinutes=hasFinish?0:3;
     const first=library.get(exercises[0].exerciseId).name;
-    const warmup="Начни с двух минут лёгкой ходьбы или движений на месте; затем попробуй в облегчённом темпе: «"+first+"».";
-    const cooldown="Снизь темп, восстанови спокойное дыхание. Лёгкая ходьба на месте; не дожимай амплитуду через дискомфорт.";
+    const warmup=batch.batch===1?"Начни с двух минут лёгкой ходьбы или движений на месте; затем попробуй в облегчённом темпе: «"+first+"».":hasPrep?"Выполни подготовительные подходы из списка. Они уже входят в расчёт времени.":"До основных подходов выдели 4 минуты на лёгкую подготовку: начни с двух минут ходьбы или движений на месте, затем облегчи первый подход: «"+first+"».";
+    const cooldown=batch.batch===1?"Снизь темп, восстанови спокойное дыхание. Лёгкая ходьба на месте; не дожимай амплитуду через дискомфорт.":hasFinish?"Завершающие подходы из списка уже входят в расчёт времени.":"Оставь 3 минуты для лёгкого движения на месте и возвращения к спокойному дыханию.";
     const cover={src,thumb,alt:art.alt,exerciseId:r.hero,width,height,fit:"contain",origin:reused?"workout-cover-reuses-reviewed-technique":"workout-cover-from-reviewed-technique",source:art.src};
     const w={id:r.id,batch:batch.batch,trainerId:hero.trainerId,trainerName:hero.trainerId==="diana"?"Диана":"Иван",title:r.title,goal:r.goal,description:r.description,location:r.location,structure:r.structure,difficulty:r.difficulty,
       durationMinutes:Math.ceil(totalSecs/60)+warmupMinutes+cooldownMinutes,warmupMinutes,warmup,cooldownMinutes,cooldown,equipment,...focus,
