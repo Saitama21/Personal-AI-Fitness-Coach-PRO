@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "batch": 12,
+  "cards": [
+    {
+      "id": "forward_step_down",
+      "status": "ready",
+      "movementSignature": "low_step_forward_single_leg_eccentric_heel_touch",
+      "nameRu": "Контролируемое опускание со ступени вперёд",
+      "nameEn": "Forward Eccentric Step-Down",
+      "category": "functional",
+      "subcategory": "single_leg_deceleration",
+      "muscles": {
+        "primary": [
+          "Квадрицепс опорной ноги"
+        ],
+        "secondary": [
+          "Средняя ягодичная мышца",
+          "Мышцы голени"
+        ]
+      },
+      "equipment": [
+        "step"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань на низкую устойчивую ступень, полностью поставь одну стопу на верхнюю поверхность. Свободную ногу вынеси вперёд.",
+      "technique": [
+        "Медленно согни опорное колено, удерживая таз ровно.",
+        "Опускай свободную пятку к полу, не перенося на неё вес.",
+        "Вернись наверх за счёт опорной ноги; повтори на другую сторону."
+      ],
+      "breathing": "Вдох на опускании, выдох на подъёме.",
+      "mistakes": [
+        {
+          "error": "Колено опорной ноги падает внутрь или спуск становится резким",
+          "fix": "Уменьши высоту ступени и спокойно веди колено по линии стопы."
+        }
+      ],
+      "precautions": [
+        "Проверь, что ступень не скользит. При неустойчивости используй поручень; не делай через острую боль."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          5,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          75
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Используй ступень ниже и опору рукой."
+      ],
+      "progressions": [
+        "Увеличь время опускания при той же высоте."
+      ],
+      "alternatives": [
+        "step_up"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана стоит одной стопой на низкой ступени, пятка вынесенной вперёд ноги приближается к полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Ступень и обе стопы видны целиком; опорная стопа на поверхности, свободная пятка ещё не принимает вес.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/012/forward_step_down-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 60758,
+          "sha256": "af9e9240309f684ac29c60b30bc750ea47d4ed057aa80def83f90d67a6f80720"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/012/forward_step_down-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5124,
+          "sha256": "0d3ddf98e861d8e119692171a035b8b4d73df19188703ae59da8ebfb57ff1730"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/functional-fitness-exercise-pack",
+          "use": "Сверка техники; оригинальное описание FORMA."
+        }
+      ]
+    },
+    {
+      "id": "seated_db_wrist_extension",
+      "status": "ready",
+      "movementSignature": "seated_supported_pronated_bilateral_db_wrist_extension",
+      "nameRu": "Разгибание кистей с гантелями сидя",
+      "nameEn": "Seated Dumbbell Wrist Extension",
+      "category": "free_weights",
+      "subcategory": "wrist_extension",
+      "muscles": {
+        "primary": [
+          "Разгибатели кисти"
+        ],
+        "secondary": [
+          "Разгибатели пальцев",
+          "Мышцы хвата"
+        ]
+      },
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь, обопрись предплечьями на бёдра, кисти выведи за край колен. Возьми лёгкие гантели закрытым хватом ладонями вниз.",
+      "technique": [
+        "Не отрывая предплечий, плавно подними тыльную сторону кистей.",
+        "Остановись в комфортной верхней точке без рывка.",
+        "Опусти гантели контролируемо, не раскрывая пальцы."
+      ],
+      "breathing": "Выдох при подъёме кистей, вдох при опускании.",
+      "mistakes": [
+        {
+          "error": "Локти приподнимаются вместо движения запястий",
+          "fix": "Снизь вес и удерживай предплечья на бёдрах."
+        }
+      ],
+      "precautions": [
+        "Обходись лёгким весом и не продавливай крайнюю амплитуду при боли или онемении."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          75
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Сделай движение без веса с опорой предплечий."
+      ],
+      "progressions": [
+        "Чуть увеличь время опускания."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "setup",
+        "alt": "Иван сидит с предплечьями на бёдрах, держит гантели ладонями вниз, кисти выступают за колени.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны закрытый хват ладонями вниз, опора обоих предплечий и пространство для движения кистей.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/012/seated_db_wrist_extension-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 71310,
+          "sha256": "74413b11bb08abb75c2e295c6fe952ab8ef6be4a69158a3250f90bf1fce55c92"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/012/seated_db_wrist_extension-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4840,
+          "sha256": "f275957a66240ae467705f4aac9153b927e2fcd0c12bb870ed873091048a3be3"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/29/wrist-curl-extension/",
+          "use": "Сверка техники; оригинальное описание FORMA."
+        }
+      ]
+    },
+    {
+      "id": "seated_db_wrist_flexion",
+      "status": "ready",
+      "movementSignature": "seated_supported_supinated_bilateral_db_wrist_flexion",
+      "nameRu": "Сгибание кистей с гантелями сидя",
+      "nameEn": "Seated Dumbbell Wrist Flexion",
+      "category": "free_weights",
+      "subcategory": "wrist_flexion",
+      "muscles": {
+        "primary": [
+          "Лучевой и локтевой сгибатели кисти"
+        ],
+        "secondary": [
+          "Сгибатели пальцев"
+        ]
+      },
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на скамью и положи предплечья на бёдра ладонями вверх. Кисти выступают за колени; держи гантели в закрытом хвате.",
+      "technique": [
+        "Не двигая локтями, плавно согни запястья, приблизив ладонную сторону кистей к предплечьям.",
+        "Сохраняй одинаковое положение плеч.",
+        "Опусти гантели до комфортной нижней точки; не перекатывай их на кончики пальцев."
+      ],
+      "breathing": "Выдох при сгибании, вдох на возврате.",
+      "mistakes": [
+        {
+          "error": "В нижней точке гантель перекатывается на пальцы",
+          "fix": "Сохраняй закрытый хват и сократи амплитуду."
+        }
+      ],
+      "precautions": [
+        "Возьми лёгкие гантели, не выполняй через боль в кисти и не роняй вес в нижнюю точку."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          30,
+          75
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Делай без веса или с одной очень лёгкой гантелью."
+      ],
+      "progressions": [
+        "Добавь короткую паузу в верхней точке без рывка."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "setup",
+        "alt": "Диана держит гантели ладонями вверх, предплечья лежат на бёдрах, кисти впереди коленей.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Опора предплечий сохранена; обе рукояти захвачены, ладонная сторона кистей обращена вверх.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/012/seated_db_wrist_flexion-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 105478,
+          "sha256": "dc3dcaee4eb0ba46e7b1c5a9ce22b052efa882afff7afee141536e579605120b"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/012/seated_db_wrist_flexion-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 9516,
+          "sha256": "7754b784ed0d088beca17ddace41da88097b8ac3b21b9e9e287285f05356b1e0"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/30/wrist-curl-flexion/",
+          "use": "Сверка техники; оригинальное описание FORMA."
+        }
+      ]
+    },
+    {
+      "id": "standing_wall_hip_press",
+      "status": "draft",
+      "movementSignature": "standing_unilateral_wall_knee_press_frontal_isometric",
+      "nameRu": "Изометрический упор коленом в стену",
+      "nameEn": "Standing Single-Leg Isometric Wall Press",
+      "category": "balance",
+      "subcategory": "isometric_frontal_hip_stability",
+      "muscles": {
+        "primary": [
+          "Средняя ягодичная мышца опорной ноги",
+          "Малая ягодичная мышца опорной ноги"
+        ],
+        "secondary": [
+          "Косые мышцы живота",
+          "Мышцы голени"
+        ]
+      },
+      "equipment": [
+        "wall"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань боком к стене, ближнюю ногу согни и приподними. Упрись наружной стороной бедра над коленом в стену, сохраняя устойчивую дальнюю стопу.",
+      "technique": [
+        "Равномерно прижми опорную стопу к полу.",
+        "Легко надави согнутой ногой в стену, не разворачивая таз.",
+        "Удерживай 10–20 секунд при свободном дыхании, затем поменяй сторону."
+      ],
+      "breathing": "Дыши спокойно во время удержания.",
+      "mistakes": [
+        {
+          "error": "Корпус уходит к стене, таз опускается",
+          "fix": "Уменьши давление и держи вес над опорной стопой."
+        }
+      ],
+      "precautions": [
+        "Не дави коленной чашечкой в стену и не работай на скользкой поверхности. При потере баланса ослабь усилие."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          10,
+          20
+        ],
+        "restSeconds": [
+          30,
+          75
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "При необходимости держись свободной рукой за устойчивую опору."
+      ],
+      "progressions": [
+        "Немного продли удержание при ровном тазе."
+      ],
+      "alternatives": [
+        "single_leg_balance"
+      ],
+      "photo": null,
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/pros/expert-articles/6936/6-glute-medius-exercises-for-strength-amp-stability/",
+          "use": "Сверка техники; оригинальное описание FORMA."
+        }
+      ]
+    }
+  ]
+}

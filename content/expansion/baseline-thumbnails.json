@@ -122,6 +122,50 @@
       "bytes": 3434,
       "sha256": "0a0d37f0e5aba537e46144410d5859f12fa784346bc2b76388eb6fbbb71a4d3b",
       "reviewNote": "В кадре верхний блок, натянутый трос, единый канат и обе кисти."
+    },
+    {
+      "id": "incline_pushup",
+      "original": "/assets/workouts/diana-home-chest-floor-and-support.webp",
+      "originalSha256": "78205426f00ffe4e5d504a51eb63ab7ad2ffc9e04a90270670e25c71104e65f5",
+      "path": "/assets/exercise-expansion/baseline-thumbs/incline_pushup-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3648,
+      "sha256": "cc7ee97390a5946da11b45d4845046ea826a77413e26b04ffee630a414abf0aa",
+      "reviewNote": "Целиком видны передняя опора, ладони и обе стопы; корпус вытянут."
+    },
+    {
+      "id": "seated_cable_row",
+      "original": "/assets/exercise-photos/seated_cable_row.webp",
+      "originalSha256": "ca1bc7329bc1f942fa3cf2a1dd964c0c66c28f21ac59377d579d01807c227982",
+      "path": "/assets/exercise-expansion/baseline-thumbs/seated_cable_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 6140,
+      "sha256": "8cbb0c942835e4f4e02421325ccc69ee4807b43ddabf2da50474234d88f2b161",
+      "reviewNote": "Виден непрерывный трос от низкого ролика к рукояти, стопы на упорах."
+    },
+    {
+      "id": "dumbbell_curl",
+      "original": "/assets/workouts/diana-home-arm-compact-curl.webp",
+      "originalSha256": "317e07aa6bfc6e789dfe58f31c7b9e5db935b1363d0602312ea73207aeb8becb",
+      "path": "/assets/exercise-expansion/baseline-thumbs/dumbbell_curl-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2880,
+      "sha256": "d58418068d41e376a35d973b46c794426d72bc81debe6259e50876eeeaa7038f",
+      "reviewNote": "Целиком видны обе стопы, две гантели, опущенная и согнутая руки."
+    },
+    {
+      "id": "seated_leg_curl",
+      "original": "/assets/exercise-photos/seated_leg_curl.webp",
+      "originalSha256": "a5860b451154268f29e2958e1d289c3905f48e75092c9ca38e32dee2377e6b6b",
+      "path": "/assets/exercise-expansion/baseline-thumbs/seated_leg_curl-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 7738,
+      "sha256": "dced8eeed1d158c92f685177a90c8eea3ae09bfe162813e99d303cf644f5d075",
+      "reviewNote": "В кадре упоры бёдер и голеней, сиденье и спинка без обрезки."
     }
   ]
 }
