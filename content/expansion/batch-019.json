@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "batch": 19,
+  "cards": [
+    {
+      "status": "ready",
+      "difficulty": "beginner",
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана лежит на спине, скрестила ноги «четвёркой» и удерживает нескрещённое бедро обеими руками.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Голова и плечи на коврике; руки держат бедро, а не колено, лодыжка перекрещена у дистальной части бедра, второе колено свободно от давления.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/019/supine_figure_four_glute_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 33546,
+          "sha256": "33a7c4ff436d04c52937ac11cc49610c51042ef235ef25a76036ebc4490ed3df"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/019/supine_figure_four_glute_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3772,
+          "sha256": "bb0e09ba62714789c985ee083359076c91894f2b13f4e193ffa9763c7558bc5d"
+        }
+      },
+      "id": "supine_figure_four_glute_stretch",
+      "movementSignature": "supine_static_crossed_ankle_open_hip_with_opposite_thigh_pull",
+      "nameRu": "Растяжка ягодичных «четвёрка» лёжа",
+      "nameEn": "Supine Figure Four Glute Stretch",
+      "category": "stretching",
+      "subcategory": "supine_hip_external_rotation_hold",
+      "equipment": [
+        "bodyweight"
+      ],
+      "location": [
+        "home",
+        "gym"
+      ],
+      "muscles": {
+        "primary": [
+          "Большая ягодичная мышца (растяжение)"
+        ],
+        "secondary": [
+          "Глубокие наружные ротаторы бедра (растяжение)"
+        ]
+      },
+      "startingPosition": "Ляг на спину, согни колени. Положи правую лодыжку на левое бедро чуть выше колена.",
+      "technique": [
+        "Позволь правому колену направиться в сторону, не надавливая на него рукой.",
+        "Обхвати левое бедро сзади обеими руками и немного подтяни к себе. Голова и плечи остаются на коврике.",
+        "Задержись при мягком натяжении в правой ягодице, затем отпусти бедро и поменяй стороны."
+      ],
+      "breathing": "Дыши спокойно, без задержек.",
+      "mistakes": [
+        {
+          "error": "Руки тянут за колено или голова отрывается от пола.",
+          "fix": "Возьмись за заднюю сторону бедра и сократи амплитуду."
+        }
+      ],
+      "precautions": [
+        "Не дави на коленный сустав. При боли в колене или тазобедренном суставе прекрати упражнение."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          20
+        ],
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Оставь опорную стопу на коврике и не подтягивай бедро, если натяжение уже заметно."
+      ],
+      "progressions": [
+        "Удерживай до верхней границы диапазона, пока можешь расслабить плечи."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+          "use": "Сверка перекрёста ног, хвата за бедро и длительности удержания."
+        }
+      ]
+    },
+    {
+      "status": "draft",
+      "difficulty": "beginner",
+      "photo": null,
+      "id": "machine_prone_leg_curl",
+      "movementSignature": "prone_bilateral_resisted_knee_flexion_selectorized_lever",
+      "nameRu": "Сгибание ног лёжа в тренажёре",
+      "nameEn": "Prone Machine Leg Curl",
+      "category": "machines",
+      "subcategory": "prone_resisted_knee_flexion",
+      "equipment": [
+        "prone_leg_curl_machine"
+      ],
+      "location": [
+        "gym"
+      ],
+      "muscles": {
+        "primary": [
+          "Двуглавая мышца бедра",
+          "Полусухожильная и полуперепончатая мышцы"
+        ],
+        "secondary": [
+          "Икроножная мышца"
+        ]
+      },
+      "startingPosition": "Ляг животом вниз. Настрой тренажёр так, чтобы колени были рядом с осью рычага, а валик лежал на задней поверхности голеней чуть выше лодыжек. Возьмись за рукояти.",
+      "technique": [
+        "Оставь таз на опоре и плавно согни оба колена, поднимая валик пятками по дуге.",
+        "Остановись до подъёма таза, прогиба спины или болезненного сгибания коленей.",
+        "Контролируя валик, вернись к почти прямым ногам без рывка."
+      ],
+      "breathing": "Выдыхай при сгибании и вдыхай при опускании.",
+      "mistakes": [
+        {
+          "error": "Валик давит на пятку, а колени не совпадают с осью рычага.",
+          "fix": "Остановись, сними нагрузку и настрой скамью и валик по инструкции тренажёра."
+        }
+      ],
+      "precautions": [
+        "Зафиксируй регулировки до движения. Не проверяй настройку с большим сопротивлением."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps",
+        "weight"
+      ],
+      "regressions": [
+        "Снизь сопротивление и работай в меньшей комфортной амплитуде."
+      ],
+      "progressions": [
+        "Прибавь сопротивление на минимальный шаг, если все повторы прошли без отрыва таза."
+      ],
+      "alternatives": [
+        "seated_leg_curl"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/exercise-library/lying-leg-curl",
+          "use": "Техника сгибания колена и положение таза."
+        },
+        {
+          "url": "https://www.lifefitness.com/en-eu/catalog/strength-training/selectorized/axiom-series-leg-curl",
+          "use": "Заводской референс скамьи, рычага и конструкции тренажёра."
+        }
+      ],
+      "draftReason": "Две попытки визуализации не прошли проверку: ось рычага не совпадает с осью колена, нагрузочная траектория и исходная фаза не подтверждены."
+    }
+  ]
+}
