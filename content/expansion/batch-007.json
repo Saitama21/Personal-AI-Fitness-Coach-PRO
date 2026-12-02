@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "batch": 7,
+  "cards": [
+    {
+      "id": "machine_leg_extension",
+      "status": "ready",
+      "movementSignature": "seated_selectorized_open_chain_knee_extension",
+      "nameRu": "Разгибание ног в тренажёре",
+      "nameEn": "Seated Machine Leg Extension",
+      "category": "machines",
+      "subcategory": "isolated_knee_extension",
+      "muscles": {
+        "primary": [
+          "Квадрицепсы"
+        ],
+        "secondary": [
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "leg_extension_machine"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "gym"
+      ],
+      "startingPosition": "Сядь с опорой спины. Совмести колени с осью рычага по меткам, помести нижнюю часть голеней за валиком над голеностопом.",
+      "technique": [
+        "Зафиксируй таз и возьмись за ручки.",
+        "Плавно разогни обе ноги до комфортной амплитуды без выбивания коленей.",
+        "Верни рычаг медленно, не роняя груз."
+      ],
+      "breathing": "Выдох при разгибании, вдох на возврате.",
+      "mistakes": [
+        {
+          "error": "Валик давит на стопу",
+          "fix": "Подними его выше голеностопного сустава."
+        },
+        {
+          "error": "Таз отрывается",
+          "fix": "Снизь вес и проверь глубину сиденья."
+        }
+      ],
+      "precautions": [
+        "Проверь регулировки по инструкции модели. Избегай резкой боли и махов, не принуждай колено к полному разгибанию."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps",
+        "weight"
+      ],
+      "regressions": [
+        "Сократи амплитуду и уменьши вес."
+      ],
+      "progressions": [
+        "Увеличь нагрузку после трёх контролируемых серий."
+      ],
+      "alternatives": [
+        "leg_press"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван разгибает колени, толкая нижней частью голеней валик тренажёра вперёд.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Проверены ось у колена, один рабочий рычаг, прямой контакт передней стороны голени с валиком и опора спины.",
+        "additional": [
+          {
+            "phase": "setup",
+            "alt": "Иван начинает разгибание с согнутыми коленями и валиком перед нижней частью голеней.",
+            "full": {
+              "path": "/assets/exercise-expansion/007/machine_leg_extension-setup-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 61654,
+              "sha256": "c93b9d672a8ae5c420da7235ba404c97248cd14713c8332ee6ca766b2d95c568"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/007/machine_leg_extension-setup-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 4946,
+              "sha256": "0a14ebe9607441eefdf5b09a715b2486d7d9d6532550c25f93167f4cf0718a4d"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/007/machine_leg_extension-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 66530,
+          "sha256": "70568726c86d14ece4b6d20b90c73ade6b69547a85a3e85534286da979a1e4ef"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/007/machine_leg_extension-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5322,
+          "sha256": "a0cd5d2fe3afcf5aa096d4225ce39841ff6bb19147fbfe7c0e5d3516f8ff1d93"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.intenzafitness.com/wp-content/uploads/2025/11/Intenza-EL09-Leg-Extension-Owners-Manual.pdf#page=39",
+          "use": "Сверка исходной позиции, движения и соответствия инвентаря."
+        }
+      ]
+    },
+    {
+      "id": "machine_seated_calf",
+      "status": "ready",
+      "movementSignature": "seated_bent_knee_loaded_plantarflexion_fixed_forefoot",
+      "nameRu": "Подъём на носки сидя в тренажёре",
+      "nameEn": "Plate-Loaded Seated Calf Raise",
+      "category": "machines",
+      "subcategory": "bent_knee_ankle_plantarflexion",
+      "muscles": {
+        "primary": [
+          "Камбаловидные"
+        ],
+        "secondary": [
+          "Икроножные"
+        ]
+      },
+      "equipment": [
+        "seated_calf_machine"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "gym"
+      ],
+      "startingPosition": "Поставь переднюю половину стоп на площадку, пятки оставь свободными. Установи подушки на передней поверхности бёдер выше колен.",
+      "technique": [
+        "Проверь устойчивость стоп и полностью сядь на сиденье.",
+        "Подними пятки небольшим плавным движением, сохраняя колени согнутыми.",
+        "Опусти пятки под контролем, верни рычаг на упор перед тем, как вставать."
+      ],
+      "breathing": "Выдох на подъёме, вдох при опускании.",
+      "mistakes": [
+        {
+          "error": "Стопы сдвигаются к краю",
+          "fix": "Увеличь площадь контакта передней части стопы."
+        },
+        {
+          "error": "Колени выпрямляются",
+          "fix": "Отрегулируй подушки и уменьши вес."
+        }
+      ],
+      "precautions": [
+        "Разблокируй рычаг только по инструкции тренажёра и надёжно зафиксируй его после подхода."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          16
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps",
+        "weight"
+      ],
+      "regressions": [
+        "Медленный подъём пяток сидя без внешней нагрузки."
+      ],
+      "progressions": [
+        "Добавь малое отягощение, не пружиня внизу."
+      ],
+      "alternatives": [
+        "calf_raise"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана поднимает пятки в тренажёре сидя, сохраняя переднюю часть стоп на платформе.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Проверены свободные пятки, контакт с площадкой и опора валиков на бёдра.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/007/machine_seated_calf-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 57966,
+          "sha256": "8048c0b51cddcef88945fc4b31e2df28d91ecdc97037c50ed1e24547970bfcde"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/007/machine_seated_calf-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4764,
+          "sha256": "18baa929cbeb526e05b0a5c8a1ff2b5ef695170bbdcead0027b77668e3398a30"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.lifefitness.com/en-us/catalog/strength-training/plate-loaded/plate-loaded-seated-calf-raise",
+          "use": "Сверка исходной позиции, движения и соответствия инвентаря."
+        }
+      ]
+    },
+    {
+      "id": "machine_hip_adduction",
+      "status": "ready",
+      "movementSignature": "seated_selectorized_bilateral_frontal_hip_adduction",
+      "nameRu": "Сведение бёдер в тренажёре",
+      "nameEn": "Seated Machine Hip Adduction",
+      "category": "machines",
+      "subcategory": "hip_adduction",
+      "muscles": {
+        "primary": [
+          "Приводящие мышцы бёдер"
+        ],
+        "secondary": [
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "hip_adductor_machine"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "gym"
+      ],
+      "startingPosition": "Сядь с опорой спины и поставь стопы на подножки. Подушки касаются внутренних сторон бёдер немного выше колен.",
+      "technique": [
+        "Выбери стартовую ширину, при которой нет резкого натяжения.",
+        "Сведи бёдра к центру, не помогая рывком корпуса.",
+        "Верни ноги в исходную ширину, не позволяя грузу резко опуститься."
+      ],
+      "breathing": "Выдох на сведении, вдох на раскрытии.",
+      "mistakes": [
+        {
+          "error": "Таз съезжает вперёд",
+          "fix": "Прижми спину к опоре и снизь нагрузку."
+        },
+        {
+          "error": "Слишком широкий старт",
+          "fix": "Уменьши исходную ширину рычагов."
+        }
+      ],
+      "precautions": [
+        "Не меняй положение подушек под нагрузкой и прекрати при боли в паху."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          45,
+          90
+        ]
+      },
+      "measurement": [
+        "reps",
+        "weight"
+      ],
+      "regressions": [
+        "Используй лёгкий вес и меньшую ширину."
+      ],
+      "progressions": [
+        "Добавь небольшой вес при одинаковом контроле обоих рычагов."
+      ],
+      "alternatives": [
+        "dumbbell_lateral_lunge"
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "setup",
+        "alt": "Иван сидит в тренажёре с разведёнными бёдрами; подушки стоят между коленями.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Проверены обе подушки по внутренней поверхности ближайшей к колену части бедра, отдельные опоры стоп и положение рычагов.",
+        "additional": [
+          {
+            "phase": "end",
+            "alt": "Иван сводит бёдра, две подушки остаются с внутренней стороны, стопы в опорах.",
+            "full": {
+              "path": "/assets/exercise-expansion/007/machine_hip_adduction-end-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 42920,
+              "sha256": "f7b8826ff0f03d4c0b15837440abe8d713ae5b650e4eb7ac973faf1da52a04e6"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/007/machine_hip_adduction-end-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 5332,
+              "sha256": "a53a3266c38e94589bac7fd994fff0aaa682c1636f8370b6d32088ffdcc7eebb"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/007/machine_hip_adduction-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 45738,
+          "sha256": "822ddd21dc63e95a601c4e5b8da22c2ca71acd0189c25e6f7151737caf21a424"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/007/machine_hip_adduction-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5584,
+          "sha256": "5d5b6d70c79999d785d16cba713ac8be652997cb768ee691fb982feed6f7729b"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.technogym.com/en-INT/product/selection-900-adductor_MNQP.html",
+          "use": "Сверка исходной позиции, движения и соответствия инвентаря."
+        }
+      ]
+    },
+    {
+      "id": "pilates_tabletop_hundred",
+      "status": "ready",
+      "movementSignature": "supine_tabletop_iso_trunk_flexion_with_arm_pulses",
+      "nameRu": "Сотня пилатеса с согнутыми ногами",
+      "nameEn": "Pilates Tabletop Hundred",
+      "category": "pilates",
+      "subcategory": "supine_pulsed_arm_curl",
+      "muscles": {
+        "primary": [
+          "Мышцы живота"
+        ],
+        "secondary": [
+          "Сгибатели бедра и мышцы плеч"
+        ]
+      },
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на спину, подними бёдра и голени до положения «столик»: колени над тазом, голени параллельно полу.",
+      "technique": [
+        "На выдохе слегка приподними лопатки и вытяни руки вдоль тела.",
+        "Мелко пружинь прямыми руками вверх-вниз, не раскачивая ноги.",
+        "Опусти голову и ноги с контролем, прежде чем устать до потери техники."
+      ],
+      "breathing": "Пять небольших движений рук на вдох, следующие пять на выдох; сократи цикл, если сбивается дыхание.",
+      "mistakes": [
+        {
+          "error": "Подбородок прижат к груди",
+          "fix": "Удлини шею и смотри в сторону коленей."
+        },
+        {
+          "error": "Поясница меняет положение",
+          "fix": "Поставь стопы на пол или сократи время."
+        }
+      ],
+      "precautions": [
+        "Не удерживай голову через боль в шее, верни её на коврик."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          20,
+          60
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Выполняй со стопами на полу и головой на коврике."
+      ],
+      "progressions": [
+        "Добавь дыхательный цикл, не увеличивая высоту подъёма корпуса."
+      ],
+      "alternatives": [
+        "dead_bug"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана лежит с поднятыми лопатками, коленями над тазом и вытянутыми вдоль корпуса руками.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Голени примерно параллельны полу, ладони не касаются коврика, плечи оторваны без сильного сгиба шеи.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/007/pilates_tabletop_hundred-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 59324,
+          "sha256": "2d7393d54414594aa772c3f3248ebe586fd937dd906301e1165e246f487824c3"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/007/pilates_tabletop_hundred-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4602,
+          "sha256": "3e121239ff5a18566b28b71c8d9af7da1e96c904a19f3678100d1c42da5bf638"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://thecore.pilates.com/it-all-starts-with-the-hundred/",
+          "use": "Сверка исходной позиции, движения и соответствия инвентаря."
+        }
+      ]
+    },
+    {
+      "id": "pilates_spine_stretch",
+      "status": "ready",
+      "movementSignature": "seated_straddle_segmental_spinal_flexion_forward_reach",
+      "nameRu": "Растяжка позвоночника вперёд сидя",
+      "nameEn": "Pilates Spine Stretch Forward",
+      "category": "pilates",
+      "subcategory": "seated_spinal_segmental_flexion",
+      "muscles": {
+        "primary": [
+          "Мышцы живота"
+        ],
+        "secondary": [
+          "Разгибатели позвоночника",
+          "задняя поверхность бедра"
+        ]
+      },
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на седалищные кости, пятки впереди чуть шире таза, руки параллельны полу.",
+      "technique": [
+        "На выдохе начни движение с мягкого кивка и округляй верх спины, вытягивая руки вперёд.",
+        "Оставь пятки на мате и не заваливай таз назад.",
+        "Вернись вверх позвонок за позвонком."
+      ],
+      "breathing": "Выдох при наклоне, вдох при возвращении в вертикаль.",
+      "mistakes": [
+        {
+          "error": "Таз заваливается назад",
+          "fix": "Слегка согни колени или сядь на опору."
+        },
+        {
+          "error": "Руки падают к полу",
+          "fix": "Сократи амплитуду, направляй кисти вперёд."
+        }
+      ],
+      "precautions": [
+        "Если врач ограничил сгибание позвоночника, не выполняй. Не тянись через боль."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          4,
+          8
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Слегка согни колени и округляй только верх спины."
+      ],
+      "progressions": [
+        "Удлини выдох и возврат, не увеличивая глубину рывком."
+      ],
+      "alternatives": [
+        "open_book"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана сидит с вытянутыми ногами и мягко округляет верхнюю часть спины, направляя руки вперёд.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Пятки на коврике, обе руки вытянуты, таз остаётся на опоре.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/007/pilates_spine_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 47128,
+          "sha256": "48f7384a7e48f4afecc1fabc2f6210173c62045762138d1f4b2f9cb82d61b653"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/007/pilates_spine_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4248,
+          "sha256": "d5887cb76fc4dd4623bdb353fcc05316ce28dc886efdb86fc5ce451cc06e06d6"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.pilatesanytime.com/exercise-view/5591/video/Pilates-Spine-Stretch-by-Meredith-Rogers",
+          "use": "Сверка исходной позиции, движения и соответствия инвентаря."
+        }
+      ]
+    },
+    {
+      "id": "pilates_saw",
+      "status": "ready",
+      "movementSignature": "seated_straddle_alternating_rotation_cross_body_reach",
+      "nameRu": "Пила сидя",
+      "nameEn": "Pilates Saw",
+      "category": "pilates",
+      "subcategory": "seated_rotation_and_flexion",
+      "muscles": {
+        "primary": [
+          "Косые мышцы живота"
+        ],
+        "secondary": [
+          "Разгибатели позвоночника",
+          "плечевой пояс"
+        ]
+      },
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь с разведёнными прямыми ногами; пятки на полу, руки вытянуты в стороны.",
+      "technique": [
+        "Поверни грудную клетку к одной ноге, оставляя обе седалищные кости на полу.",
+        "Протяни противоположную кисть к внешнему краю этой стопы, не отрывая опоры.",
+        "Сначала подними корпус, затем вернись в центр и повтори с другой стороны."
+      ],
+      "breathing": "Вдох при повороте, выдох при вытяжении, вдох на подъёме.",
+      "mistakes": [
+        {
+          "error": "Поднимается таз",
+          "fix": "Уменьши угол поворота."
+        },
+        {
+          "error": "Тянешься только плечом",
+          "fix": "Сначала мягко поверни грудную клетку."
+        }
+      ],
+      "precautions": [
+        "Не дави в наклон через боль и не сочетай глубокий наклон с резким поворотом."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          4,
+          8
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Согни колени, тянись к голени, а не к стопе."
+      ],
+      "progressions": [
+        "Чуть удлини движение, сохраняя опору таза."
+      ],
+      "alternatives": [
+        "pilates_spine_stretch"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана тянется противоположной рукой в сторону поднятых носков при повороте корпуса.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Проверены противоположная рука, обе пятки и таз в опоре.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/007/pilates_saw-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 52384,
+          "sha256": "f0711e25e2dd14d4b213a672ad72dbfb4f7c5acac0dd87cf36323b9b37a144ee"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/007/pilates_saw-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4500,
+          "sha256": "0c6b8a6bf74d5f4f9770dd7921fdf64a42cb42d865457d281aa4d2d37211f7ff"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.pilatesanytime.com/exercise-view/5598/video/Pilates-Saw-by-Mychele-Sims",
+          "use": "Сверка исходной позиции, движения и соответствия инвентаря."
+        }
+      ]
+    },
+    {
+      "id": "pilates_leg_circle",
+      "status": "ready",
+      "movementSignature": "supine_single_straight_leg_hip_circumduction_fixed_pelvis",
+      "nameRu": "Круги одной ногой лёжа",
+      "nameEn": "Pilates Single Leg Circle",
+      "category": "pilates",
+      "subcategory": "supine_circumduction",
+      "muscles": {
+        "primary": [
+          "Сгибатели и приводящие бедра"
+        ],
+        "secondary": [
+          "Мышцы корпуса",
+          "ягодичные"
+        ]
+      },
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "intermediate",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на спину, руки вдоль корпуса. Подними одну ногу вверх, вторую оставь на коврике.",
+      "technique": [
+        "Направь поднятую ногу чуть внутрь, затем вниз, наружу и верни в центр.",
+        "Нарисуй маленький плавный круг не вращая тазом.",
+        "Смени направление круга, затем поменяй ногу."
+      ],
+      "breathing": "Дыши свободно. Можно начинать круг на вдохе, а завершать на выдохе.",
+      "mistakes": [
+        {
+          "error": "Таз перекатывается",
+          "fix": "Сделай круг меньше или согни нижнюю ногу."
+        },
+        {
+          "error": "Поднятое колено тянется до боли",
+          "fix": "Оставь его мягким и укороти рычаг."
+        }
+      ],
+      "precautions": [
+        "Выбери комфортный диапазон. Если скручивает поясницу или болит тазобедренный сустав, остановись."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          3
+        ],
+        "repetitions": [
+          4,
+          8
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Сохрани опорную стопу на полу при согнутом колене."
+      ],
+      "progressions": [
+        "Постепенно расширяй круг при неподвижном тазе."
+      ],
+      "alternatives": [
+        "dead_bug"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "setup",
+        "alt": "Диана лежит на спине, одна нога поднята вверх, другая остаётся на коврике.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны исходная позиция поднятой ноги, ровный таз, опорная нога и ближняя рука на коврике.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/007/pilates_leg_circle-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 36878,
+          "sha256": "009cf921451343fe917ca6efacfa1733ed64d9cf28425373ede7b57140403ad8"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/007/pilates_leg_circle-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 2930,
+          "sha256": "8140032f1ec606cfaa5f12330248be0afde7e191f1c32fd1b4b4f753e6a03f14"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.pilatesanytime.com/exercise-view/5637/video/Pilates-Single-Leg-Circle-by-Sarah-Bertucelli",
+          "use": "Сверка исходной позиции, движения и соответствия инвентаря."
+        }
+      ]
+    }
+  ]
+}

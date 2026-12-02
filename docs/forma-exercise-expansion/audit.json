@@ -43,35 +43,35 @@
       "linkedPrescriptions": 644
     },
     "baselineTechnique": {
-      "partiallyReviewed": 13
+      "partiallyReviewed": 17
     },
-    "candidates": 30,
-    "ready": 29,
-    "originalPhotos": 35,
-    "thumbnails": 35,
+    "candidates": 37,
+    "ready": 36,
+    "originalPhotos": 44,
+    "thumbnails": 44,
     "byCategory": {
       "free_weights": 3,
-      "machines": 0,
+      "machines": 3,
       "bodyweight": 5,
       "functional": 1,
       "stretching": 6,
       "mobility": 2,
       "cardio": 3,
       "yoga": 4,
-      "pilates": 1,
+      "pilates": 5,
       "balance": 4,
       "warmup_cooldown": 1
     },
     "readyByCategory": {
       "free_weights": 3,
-      "machines": 0,
+      "machines": 3,
       "bodyweight": 5,
       "functional": 1,
       "stretching": 6,
       "mobility": 2,
       "cardio": 3,
       "yoga": 4,
-      "pilates": 0,
+      "pilates": 4,
       "balance": 4,
       "warmup_cooldown": 1
     }
