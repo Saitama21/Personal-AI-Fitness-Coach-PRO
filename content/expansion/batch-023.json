@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "batch": 23,
+  "cards": [
+    {
+      "id": "seated_unloaded_ankle_pump",
+      "status": "ready",
+      "movementSignature": "seated_unilateral_ankle_flex_extend_knee_still_foot_suspended",
+      "nameRu": "Движения стопой сидя с поднятой ногой",
+      "nameEn": "Seated Ankle Pump with Raised Leg",
+      "category": "mobility",
+      "subcategory": "seated_non_weight_bearing_ankle_flexion_extension",
+      "muscles": {
+        "primary": [
+          "Передняя большеберцовая мышца",
+          "Икроножная и камбаловидная мышцы"
+        ],
+        "secondary": [
+          "Квадрицепс удерживает колено разогнутым"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на устойчивый стул. Одну стопу оставь на полу, другую ногу вытяни вперёд так, чтобы её стопа не касалась пола.",
+      "technique": [
+        "Удерживая колено и бедро на месте, мягко направь носок поднятой ноги от себя.",
+        "Затем потяни носок к голени без рывка. Это одно повторение.",
+        "Закончив серию, спокойно опусти ногу и повтори другой стопой."
+      ],
+      "breathing": "Дыши спокойно, не задерживая дыхание при удержании ноги.",
+      "mistakes": [
+        {
+          "error": "Вместе со стопой раскачивается голень или меняется угол в колене.",
+          "fix": "Уменьши амплитуду и двигай стопой только в голеностопе."
+        }
+      ],
+      "precautions": [
+        "Не тяни стопу через боль и не удерживай поднятую ногу до выраженного утомления."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          5,
+          8
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          45
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Начни с более низкого подъёма ноги и нескольких плавных движений стопой."
+      ],
+      "progressions": [
+        "Добавь повторения без раскачивания голени и без внешнего сопротивления."
+      ],
+      "alternatives": [],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+          "use": "Раздел Ankle stretch: поднятая прямая нога и два направления движения стопы."
+        }
+      ],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван сидит с выпрямленной поднятой ногой, носок подтянут к голени, другая стопа на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видна фаза тыльного сгибания: колено разогнуто, вся рабочая стопа над полом, другая стопа полностью опирается. Противоположная фаза описана в тексте.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/023/seated_unloaded_ankle_pump-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 27142,
+          "sha256": "0f3ecb4f04c0a8d02564499f859e439789ad1ec06a60f5740b11b20938390d20"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/023/seated_unloaded_ankle_pump-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3578,
+          "sha256": "1f34ed98f375a07e9dbf71eda8e91c6a60d17390343f97431493acc5146e398e"
+        }
+      }
+    },
+    {
+      "id": "supported_standing_straight_leg_hip_extension",
+      "status": "ready",
+      "movementSignature": "standing_supported_unloaded_unilateral_hip_extension_straight_knee",
+      "nameRu": "Отведение прямой ноги назад стоя с опорой",
+      "nameEn": "Supported Standing Straight-Leg Hip Extension",
+      "category": "bodyweight",
+      "subcategory": "standing_supported_hip_extension",
+      "muscles": {
+        "primary": [
+          "Большая ягодичная мышца",
+          "Мышцы задней поверхности бедра"
+        ],
+        "secondary": [
+          "Средняя ягодичная опорной ноги",
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Встань за спинкой устойчивого стула без колёс. Обе ладони на спинке, стопы направлены вперёд, корпус вертикален.",
+      "technique": [
+        "Перенеси опору на одну стопу, не разворачивая таз.",
+        "Плавно отведи другую ногу назад от бедра, сохраняя колено почти прямым. Остановись до прогиба в пояснице.",
+        "Коротко задержись, затем плавно верни ногу к исходному положению. Повтори на другую сторону."
+      ],
+      "breathing": "Выдох при отведении ноги, вдох при возвращении.",
+      "mistakes": [
+        {
+          "error": "Нога идёт выше за счёт наклона корпуса, прогиба поясницы или разворота таза.",
+          "fix": "Уменьши высоту подъёма и направляй носок вперёд."
+        }
+      ],
+      "precautions": [
+        "Не опирайся всем весом на стул и не используй неустойчивую опору. Прекрати движение при боли."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": [
+          5,
+          8
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          25,
+          50
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Сделай лёгкое касание пола носком позади без подъёма ноги, сохраняя таз ровным."
+      ],
+      "progressions": [
+        "Постепенно добавь короткую паузу до пяти секунд, если нет прогиба и потери равновесия."
+      ],
+      "alternatives": [
+        "quadruped_bent_knee_hip_extension"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "use": "Раздел Leg extension: прямая нога идёт назад, корпус вертикален, спинка стула служит опорой."
+        }
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "end",
+        "alt": "Диана держит руки на спинке стула и отводит почти прямую ногу назад; опорная стопа на полу.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Видны опора рук на спинке, контакт стула и опорной стопы с полом и зазор под задней стопой. Нога отведена назад от бедра, колено почти прямое, корпус близок к вертикали.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/023/supported_standing_straight_leg_hip_extension-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 25912,
+          "sha256": "e45130273223ee0eea40c21f716793cdbe280e3ab10ec14277e68df5ec42ee64"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/023/supported_standing_straight_leg_hip_extension-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 3264,
+          "sha256": "8022bf396b195a9596cd7115ae6d2a36f77bc9d5c9690b88bfefaccd263f55d3"
+        }
+      }
+    }
+  ]
+}
