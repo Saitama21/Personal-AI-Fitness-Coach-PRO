@@ -11,7 +11,8 @@ const select = f=>findExerciseCards(cards,{...exerciseFilters(),...f});
 test("keeps existing exercise IDs and leaves prescriptions and older fields outside the editorial schema",()=>{
  assert.deepEqual(cards.map(c=>c.id),exerciseList.map(e=>e.id));
  for(const c of cards) {
-  assert.equal(c.legacyName,byId.get(c.id).name);
+  assert.equal(c.legacyName,byId.get(c.id).legacyName??byId.get(c.id).name);
+  assert.equal(c.name,byId.get(c.id).name);
   for(const k of ["sets","reps","rest","weight","repRange","rpeTarget"])assert.ok(!(k in c),c.id+" "+k);
   assert.equal(Boolean(c.illustration),c.status==="ready");
   assert.equal(Boolean(c.trainerId),Boolean(c.illustration));

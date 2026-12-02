@@ -6,10 +6,10 @@ const data = path => JSON.parse(readFileSync(new URL("../public/data/" + path, i
 const { cards } = data("exercise-cards.json");
 const { cards: workouts } = data("catalog-v2.json");
 const images = new Map();
-function add(path) {
+function add(path, forceCore = false) {
   if (path == null) return;
   if (typeof path !== "string" || !/^\/assets\/(?:exercise-photos|exercise-expansion|workouts|workout-pilots|trainers)\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.(?:webp|avif)$/.test(path)) throw Error("Invalid offline photo path: " + path);
-  if (images.has(path)) return;
+  if (images.has(path)) {if(forceCore)images.get(path).core=true;return;}
   const data = readFileSync(new URL("../public" + path, import.meta.url));
   if (!data.length) throw Error("Empty offline photo: " + path);
   images.set(path, {
@@ -18,12 +18,20 @@ function add(path) {
     sha256: createHash("sha256").update(data).digest("hex"),
     // Keep the approved library's existing offline behavior. New full-size images
     // and thumbnails need an explicit pack download, not the initial install.
-    core: !path.startsWith("/assets/exercise-expansion/"),
+    core: forceCore || !path.startsWith("/assets/exercise-expansion/"),
   });
 }
 for (const card of cards) {
   add(card.illustration?.src);
   add(card.illustration?.thumb);
+  for (const variant of Object.values(card.illustrationVariants ?? {})) {
+    add(variant.src,true);
+    add(variant.thumb,true);
+    for (const phase of variant.additionalPhotos ?? []) {
+      add(phase.src,true);
+      add(phase.thumb,true);
+    }
+  }
   for (const photo of card.additionalPhotos ?? []) {
     add(photo.src);
     add(photo.thumb);

@@ -1,4 +1,4 @@
-import { emergencyCoachReply } from "./coach-safety.js?v=glass-4";
+import { emergencyCoachReply } from "./coach-safety.js?v=glass-5";
 
 const scripts = {
   ru: {

@@ -1,7 +1,8 @@
 """Verify the real service worker against a running FORMA build in Chromium.
 
-Optional BASELINE_ORIGIN upgrade: serve glass.3 at FORMA_ORIGIN first through a
-switchable local proxy; POST BASELINE_SWITCH to switch that proxy to glass.4.
+Optional upgrade: serve baseline at FORMA_ORIGIN through a switchable local proxy,
+then POST BASELINE_SWITCH. Set FORMA_BASELINE_VERSION and FORMA_CANDIDATE_VERSION
+(version integers; default 3 and 4) to select the expected cache names.
 The switch endpoint belongs to the test harness, not the app.
 """
 import json
@@ -13,7 +14,10 @@ from playwright.sync_api import sync_playwright
 
 ORIGIN = os.getenv("FORMA_ORIGIN", "http://127.0.0.1:48776").rstrip("/")
 SWITCH = os.getenv("BASELINE_SWITCH")
-CACHE = "forma-ai-v2-liquid-glass-4"
+BASELINE_VERSION = int(os.getenv("FORMA_BASELINE_VERSION","3"))
+CANDIDATE_VERSION = int(os.getenv("FORMA_CANDIDATE_VERSION","4"))
+BASELINE_CACHE = f"forma-ai-v2-liquid-glass-{BASELINE_VERSION}"
+CACHE = f"forma-ai-v2-liquid-glass-{CANDIDATE_VERSION}"
 STATE = "forma-ai-state"
 PROFILE = {"name":"Тест", "age":31, "height":170, "weight":63, "sex":"female",
            "goal":"muscle", "focus":"balanced", "level":"beginner", "daysPerWeek":3,
@@ -83,19 +87,25 @@ with sync_playwright() as pw:
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.add_init_script(script=f"if (!localStorage.getItem('{STATE}')) localStorage.setItem('{STATE}', {json.dumps(json.dumps(seed))});")
     page.goto(ORIGIN, timeout=90000)
+    baseline_assets = {}
     if SWITCH:
-        until(lambda: active_cache(page), lambda key: key == "forma-ai-v2-liquid-glass-3", "glass.3 controller")
+        until(lambda: active_cache(page), lambda key: key == BASELINE_CACHE, "baseline controller")
+        if BASELINE_VERSION >= 4:
+            old_pack = sw_message(page, "WARM_CATALOG", terminal=True)
+            assert old_pack["done"] and old_pack["count"] == old_pack["total"], old_pack
+            old_manifest = page.evaluate("async () => (await fetch('/data/offline-pack.json')).json()")
+            baseline_assets = {x["path"]:x["sha256"] for x in old_manifest["images"]}
         with urllib.request.urlopen(urllib.request.Request(SWITCH, method="POST"), timeout=10) as result:
             assert result.status == 200
         page.evaluate("async () => (await navigator.serviceWorker.getRegistration()).update()")
-    until(lambda: active_cache(page), lambda key: key == CACHE, "glass.4 controller")
+    until(lambda: active_cache(page), lambda key: key == CACHE, "candidate controller")
     if SWITCH:
         try:
             page.goto(ORIGIN + "/", timeout=90000)
         except Exception as exc:
             if "net::ERR_ABORTED" not in str(exc):
                 raise
-        page.locator('script[src*="app.js?v=glass-4"]').wait_for(state="attached")
+        page.locator(f'script[src*="app.js?v=glass-{CANDIDATE_VERSION}"]').wait_for(state="attached")
     page.locator(".bottom-nav").wait_for()
     previous = sw_message(page, "OFFLINE_PACK_STATUS")
     manifest = page.evaluate("async () => (await fetch('/data/offline-pack.json')).json()")
@@ -103,14 +113,16 @@ with sync_playwright() as pw:
     total_bytes = sum(image["bytes"] for image in manifest["images"])
     assert "error" not in previous, previous
     assert previous["total"] == len(manifest["images"]) and previous["totalBytes"] == total_bytes, previous
-    assert previous["count"] == len(core), previous
-    assert previous["cachedBytes"] == sum(image["bytes"] for image in core), previous
+    expected_on_upgrade = [x for x in manifest["images"]
+                           if x["core"] or baseline_assets.get(x["path"]) == x["sha256"]]
+    assert previous["count"] == len(expected_on_upgrade), previous
+    assert previous["cachedBytes"] == sum(image["bytes"] for image in expected_on_upgrade), previous
     result = sw_message(page, "WARM_CATALOG", terminal=True)
     assert result["done"] and result["count"] == result["total"] == len(manifest["images"]), result
     assert result["cachedBytes"] == result["totalBytes"] == total_bytes, result
     assert CACHE in page.evaluate("() => caches.keys()")
     if SWITCH:
-        assert "forma-ai-v2-liquid-glass-3" not in page.evaluate("() => caches.keys()")
+        assert BASELINE_CACHE not in page.evaluate("() => caches.keys()")
 
     context.set_offline(True)
     page.goto(ORIGIN + "/", timeout=90000)
@@ -159,6 +171,6 @@ with sync_playwright() as pw:
     assert get_state(page)["plan"] == completed["plan"]
     assert errors == [], errors
     print(f"PASS: cold offline, {manifest['workouts']} workouts, {manifest['exercises']} exercise cards; "
-          f"{previous['count']} photos core → {result['total']} cached and decoded / {total_bytes} bytes; "
+          f"{previous['count']} photos available before download → {result['total']} cached and decoded / {total_bytes} bytes; "
           "coach, profile/trainer and saved history preserved; new set and progression persisted.")
     browser.close()

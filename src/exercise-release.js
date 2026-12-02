@@ -1,7 +1,14 @@
 import {existsSync,readFileSync} from "node:fs";
 const read=file=>JSON.parse(readFileSync(new URL("./exercise-release-data/"+file,import.meta.url)));
 const priorityFile=new URL("./exercise-release-data/priority-pulls.json",import.meta.url);
-export const releaseCards=[...read("verified-52.json").cards,...(existsSync(priorityFile)?read("priority-pulls.json").cards:[])];
+const originalCards=[...read("verified-52.json").cards,...(existsSync(priorityFile)?read("priority-pulls.json").cards:[])];
+const photoOverrides=read("photo-overrides.json");
+for(const [id,photo] of Object.entries(photoOverrides)){
+ const original=originalCards.find(c=>c.id===id);
+ if(!original || photo.trainer!==original.photo.trainer || photo.visualCheck!=="pass" || photo.phase!==original.photo.phase)
+   throw new Error("Invalid reviewed exercise photo override: "+id);
+}
+export const releaseCards=originalCards.map(card=>Object.hasOwn(photoOverrides,card.id)?{...card,photo:photoOverrides[card.id]}:card);
 export const releaseEquipmentToken={
  none:"bodyweight",mat:"bodyweight",wall:"wall",stable_support_nearby:"stable_support",chair:"chair",
  pull_up_bar:"pullup_bar",kettlebells:"double_kettlebell"

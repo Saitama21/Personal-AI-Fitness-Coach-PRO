@@ -189,3 +189,6 @@ body {background:var(--lg-rays);background-attachment:fixed}
 /* Programmatic/keyboard scrolling must clear the sticky workout control. */
 html:has(.lg-session-banner){scroll-padding-top:calc(83px + var(--safe-top))}
 .plan-card{scroll-margin-top:12px}
+
+/* Keep all seven schedule days and full touch targets on very narrow phones. */
+.schedule-grid{grid-template-columns:repeat(7,minmax(44px,1fr));overflow-x:auto;scrollbar-width:thin}

@@ -1,12 +1,12 @@
-import { emergencyCoachReply } from "./coach-safety.js?v=glass-4";
+import { emergencyCoachReply } from "./coach-safety.js?v=glass-5";
 import { localCoachReply } from "./coach-local.js";
 import { dumbbellRestriction, previewDumbbellAdaptation, previewPlanUpdate, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, dumbbellModes, equipmentNames, inventoryDumbbells, sexNames } from "./profile-edit.js";
-import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
-import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=glass-4";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=glass-4";
+import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, isCompatibleReplacementUnit, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
+import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=glass-5";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=glass-5";
 import { defaultFilters, catalogWorkout } from "./catalog.js";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=glass-4";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=glass-5";
 import { addSetLog, removeLastSetLog, workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import {
   installRuntimeDiagnostics,
@@ -18,7 +18,7 @@ import {
   sanitizeAppState,
   summarizeReport,
   downloadAuditJson
-} from "./diagnostics.js?v=glass-1";
+} from "./diagnostics.js?v=glass-5";
 
 installRuntimeDiagnostics();
 
@@ -54,7 +54,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я работаю по локальным правилам, без языковой модели. Могу показать адаптацию к инвентарю, объяснить текущую программу и сверить записанную нагрузку." }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.4" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.5" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -92,6 +92,8 @@ function scheduleSaveState(delay = 180) {
 }
 
 function saveState() {
+  // App Audit renders temporary workout states. Never persist those simulations.
+  if (state.auditRunning) return;
   const activeSession = state.activeWorkout ? {
     planId: state.plan?.id || null,
     workout: state.activeWorkout,
@@ -185,12 +187,22 @@ function formatTimer() {
   return `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
 }
 
-function exercisePicture(id, trainer = null, preferred = null) {
-  return resolveExercisePhoto(state.exerciseCards,state.catalog,id,trainer,preferred)
-    || resolveExercisePhoto(state.exerciseCards,state.catalog,id);
+const variantPhotoIds=new Set(["reverse_lunge","split_squat"]);
+function photoVariant(id,prescription=null) {
+  if(!variantPhotoIds.has(id)||!prescription)return null;
+  if(prescription.loadMode==="bodyweight")return "bodyweight";
+  if(prescription.loadMode==="external")return null;
+  if(Array.isArray(prescription.equipmentUsed)&&prescription.equipmentUsed.length===1&&prescription.equipmentUsed[0]==="bodyweight")return "bodyweight";
+  const equipment=state.profile?.equipment||[];
+  return equipment.length>0&&equipment.every(e=>e==="bodyweight")?"bodyweight":null;
 }
-function exerciseArt(id, trainer = state.trainer) {
-  const selected = exercisePicture(id,trainer);
+function exercisePicture(id, trainer = null, preferred = null, prescription = null) {
+  const variant=photoVariant(id,prescription);
+  return resolveExercisePhoto(state.exerciseCards,state.catalog,id,trainer,preferred,variant)
+    || resolveExercisePhoto(state.exerciseCards,state.catalog,id,null,null,variant);
+}
+function exerciseArt(id, trainer = state.trainer, prescription = null) {
+  const selected = exercisePicture(id,trainer,null,prescription);
   return selected ? photo(selected) : '<span class="v2-technique-label">Техника</span>';
 }
 
@@ -367,7 +379,7 @@ function openRestEditor() {
   const exercise = state.activeWorkout?.exercises?.[state.workoutIndex];
   if (!exercise) return;
   modalRoot.innerHTML = `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet"><div class="sheet-handle"></div>
-    <div class="sheet-head"><div><p class="eyebrow">Отдых между подходами</p><h2>${escapeHtml(exercise.name)}</h2><p class="subtle">Измени базовый отдых для следующих подходов этого упражнения. Текущий запущенный таймер не пересчитывается.</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
+    <div class="sheet-head"><div><p class="eyebrow">Отдых между подходами</p><h2>${escapeHtml(exerciseName(exercise))}</h2><p class="subtle">Измени базовый отдых для следующих подходов этого упражнения. Текущий запущенный таймер не пересчитывается.</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
     <div class="form-grid"><div class="field full"><label>Секунды</label><input id="restSeconds" inputmode="numeric" type="number" min="30" max="300" step="15" value="${Number(exercise.rest) || 60}" /></div></div>
     <div class="rest-presets">${[45,60,75,90,105,120,150,180].map((value) => `<button data-rest-preset="${value}">${value}с</button>`).join("")}</div>
     <button class="primary-button wide" style="margin-top:12px" data-action="save-rest">Сохранить отдых</button>
@@ -385,22 +397,39 @@ function saveRestEditor() {
   toast(`Отдых: ${exercise.rest} сек.`);
 }
 
+function plannedReplacementOptions(exercise,workout) {
+  return findExerciseAlternatives({exerciseId:exercise.id,profile:state.profile,excludeIds:workout.exercises.map(e=>e.id),limit:6})
+    .filter(option=>isCompatibleReplacementUnit(exercise.unit,exerciseMap().get(option.id)?.unit));
+}
+const floorSquatPause = exercise => exercise?.id==="bodyweight_squat" && exercise.loadMode!=="external" && exercise.formVariant!=="pause" && Number(exercise.pain||0)<4
+  && (exercise.setLogs||[]).some(set=>!set.done);
+
 async function openReplacement() {
   collectCurrentExercise();
-  const exercise = state.activeWorkout?.exercises?.[state.workoutIndex];
+  const workout=state.activeWorkout;
+  const exercise=workout?.exercises?.[state.workoutIndex];
   if (!exercise) return;
-  modalRoot.innerHTML = `<div class="modal-backdrop"><section class="bottom-sheet"><div class="sheet-handle"></div><p class="eyebrow">Безопасная замена</p><h2>Ищу варианты…</h2><p class="subtle">Сохраняю движение, доступное оборудование и уровень.</p></section></div>`;
   try {
-    const excludeIds = state.activeWorkout.exercises.map((item) => item.id);
-    const alternatives = findExerciseAlternatives({exerciseId:exercise.id,profile:state.profile,excludeIds,limit:6}).filter(option=>exerciseMap().get(option.id)?.unit===exercise.unit);
+    const items = plannedReplacementOptions(exercise,workout).map(item=>{
+      const meta=exerciseMap().get(item.id);
+      return `<button class="replacement-option" data-replacement-id="${escapeHtml(item.id)}"><span class="replacement-art">${exerciseArt(item.id,workout.trainerId||state.trainer,exerciseInventory(meta))}</span><span><b>${escapeHtml(exerciseName(item))}</b><small>${escapeHtml(item.muscle)} · ${escapeHtml(item.reason)}</small></span><span class="replacement-arrow">→</span></button>`;
+    });
+    if(floorSquatPause(exercise))items.push(`<button class="replacement-option" data-replacement-variant="pause"><span class="replacement-art">${exerciseArt(exercise.id,state.trainer,exercise)}</span><span><b>${escapeHtml(exerciseName(exercise))}: с паузой</b><small>Тот же присед без инвентаря. Короткая пауза в комфортной глубине.</small></span><span class="replacement-arrow">→</span></button>`);
     modalRoot.innerHTML = `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet replacement-sheet"><div class="sheet-handle"></div>
-      <div class="sheet-head"><div><p class="eyebrow">Замена упражнения</p><h2>${escapeHtml(exercise.name)}</h2><p class="subtle">Только варианты с тем же типом движения и совместимым оборудованием. Замена действует на текущую тренировку.</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
-      <div class="replacement-list">${alternatives.length ? alternatives.map((item) => `<button class="replacement-option" data-replacement-id="${item.id}"><span class="replacement-art">${exerciseArt(item.id,state.activeWorkout?.trainerId || state.trainer)}</span><span><b>${escapeHtml(item.name)}</b><small>${escapeHtml(item.muscle)} · ${escapeHtml(item.reason)}</small></span><span class="replacement-arrow">→</span></button>`).join("") : `<div class="empty-state"><div class="emoji">↺</div><h3>Совместимой замены пока нет</h3><p class="subtle">FORMA не будет подсовывать другое движение только ради заполнения карточки.</p></div>`}</div>
+      <div class="sheet-head"><div><p class="eyebrow">Замена упражнения</p><h2>${escapeHtml(exerciseName(exercise))}</h2><p class="subtle">Только варианты с тем же типом движения и совместимым оборудованием. Замена действует на текущую тренировку.</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
+      <div class="replacement-list">${items.length?items.join(""):`<div class="empty-state"><div class="emoji">↺</div><h3>Совместимой замены пока нет</h3><p class="subtle">FORMA не будет подсовывать другое движение только ради заполнения карточки.</p></div>`}</div>
     </section></div>`;
-  } catch (error) {
-    modalRoot.innerHTML = "";
-    toast(error.message);
-  }
+  } catch (error) { modalRoot.innerHTML = "";toast(error.message); }
+}
+
+function applySquatPause() {
+  collectCurrentExercise();
+  const exercise=state.activeWorkout?.exercises?.[state.workoutIndex];
+  if(!floorSquatPause(exercise))return;
+  exercise.formVariant="pause";
+  for(const set of exercise.setLogs)if(!set.done)set.formVariant="pause";
+  closeAppModal();saveState();renderWorkout();
+  toast("Пауза добавлена только к оставшимся подходам");
 }
 
 function exerciseInventory(meta) {
@@ -414,6 +443,10 @@ function makeReplacementExercise(previous, replacementMeta, setCount) {
   const count = Math.max(1, setCount);
   const inventory=exerciseInventory(replacementMeta);
   const weight=constrainPrescriptionLoad({...inventory,unit:replacementMeta.unit},0);
+  const range=String(replacementMeta.defaultReps||"").match(/\d+/g)?.map(Number)||[];
+  const repRange=range.length?{min:range[0],max:range[1]??range[0]}:previous.repRange;
+  const target=repRange?(repRange.min===repRange.max?repRange.min:repRange.min+"–"+repRange.max)
+    +(replacementMeta.unit==="сек."?" сек.":" повт.")+(replacementMeta.laterality==="unilateral"?" на сторону":""):previous.target;
   return {
     ...previous,
     id: replacementMeta.id,
@@ -422,6 +455,7 @@ function makeReplacementExercise(previous, replacementMeta, setCount) {
     movementPattern: replacementMeta.movementPattern,
     exerciseType: replacementMeta.exerciseType,
     unit: replacementMeta.unit,
+    repRange,target,perSide:replacementMeta.laterality==="unilateral",formVariant:null,
     ...inventory,
     rest: Number(replacementMeta.rest) || previous.rest,
     suggestedWeight: weight,
@@ -430,7 +464,7 @@ function makeReplacementExercise(previous, replacementMeta, setCount) {
     replacedFrom: previous.id,
     stoppedEarly: false,
     setLogs: Array.from({ length: count }, (_, index) => ({
-      set: index + 1, weight:weight||"", reps: previous.repRange?.min || parseInt(previous.target, 10) || 10, done: false
+      set: index + 1, weight:weight||"", reps:repRange?.min||10, done: false
     })),
     rpe: null,
     rpeRecorded: false,
@@ -443,7 +477,7 @@ function applySessionReplacement(replacementId) {
   const replacementMeta = state.exercises.find((item) => item.id === replacementId);
   const workout = state.activeWorkout;
   const current = workout?.exercises?.[state.workoutIndex];
-  if (!replacementMeta || !current || replacementMeta.movementPattern !== current.movementPattern || replacementMeta.unit!==current.unit || !canPerformExercise(replacementMeta,state.profile)) return toast("Замена несовместима с движением или оборудованием.");
+  if (!replacementMeta || !current || !plannedReplacementOptions(current,workout).some(option=>option.id===replacementId)) return toast("Замена несовместима с движением или оборудованием.");
 
   const completed = current.setLogs.filter((set) => set.done);
   const remaining = current.setLogs.length - completed.length;
@@ -535,6 +569,7 @@ function getTodayWorkout() {
 }
 
 const exerciseMap = () => new Map(state.exercises.map(e => [e.id, e]));
+const exerciseName = e => state.exerciseCards.find(card=>card.id===e?.id)?.name || state.exercises.find(x=>x.id===e?.id)?.name || e?.name || e?.id || "";
 const currentCard = () => state.catalog.find(c => c.id === state.selectedCard);
 const banner = () => !state.online ? '<p class="v2-network" role="status">Офлайн · каталог, план, журнал, помощник и расчёт прогрессии работают на устройстве.</p>' :
   state.pending.length ? '<p class="v2-network" role="status">Ожидают анализа: ' + state.pending.length + ' <button class="text-button" data-action="sync-pending">Повторить</button></p>' : '';
@@ -683,7 +718,7 @@ function renderPlan() {
   const viewingCurrent = selectedWeek === actualWeek;
   const currentPhase = viewingCurrent ? phaseForWeek(plan) : selectedPhase;
   const visibleWorkouts = viewingCurrent ? (plan.workouts || []) : (selectedPhase?.workouts || []);
-  const exercisePreview = (exercise) => `<button type="button" class="exercise-preview" data-exercise="${escapeHtml(exercise.id)}" aria-label="${escapeHtml(exercise.name)}"><span class="exercise-preview-art">${exerciseArt(exercise.id)}</span><b>${escapeHtml(exercise.name)}</b><small>${exercise.sets}×${escapeHtml(exercise.target)} · RPE ${exercise.rpeTarget}</small></button>`;
+  const exercisePreview = (exercise) => `<button type="button" class="exercise-preview" data-exercise="${escapeHtml(exercise.id)}" aria-label="${escapeHtml(exerciseName(exercise))}"><span class="exercise-preview-art">${exerciseArt(exercise.id,state.trainer,exercise)}</span><b>${escapeHtml(exerciseName(exercise))}</b><small>${exercise.sets}×${escapeHtml(exercise.target)} · RPE ${exercise.rpeTarget}</small></button>`;
   const weekDays = ["Пн","Вт","Ср","Чт","Пт","Сб","Вс"];
   const workoutByDay = new Map(visibleWorkouts.map((workout) => [Number(workout.dayIndex), workout]));
   root.innerHTML = `<section class="plan-screen">
@@ -770,10 +805,10 @@ function renderWorkout() {
   const allSets = workout.exercises.flatMap(e => e.setLogs);
   const progress = (allSets.filter(item => item.done).length / Math.max(1, allSets.length)) * 100;
   const next = workout.exercises[state.workoutIndex + 1];
-  const nextMarkup = next ? `<div class="v2-panel v2-up-next">${icon("next")} <span><small>Следующее упражнение</small><b>${escapeHtml(next.name)}</b></span></div>` : "";
+  const nextMarkup = next ? `<div class="v2-panel v2-up-next">${icon("next")} <span><small>Следующее упражнение</small><b>${escapeHtml(exerciseName(next))}</b></span></div>` : "";
   const preferred=state.catalog.find(c=>c.id===workout.catalogId);
-  const match=exercisePicture(exercise.id,workout.trainerId || state.trainer,preferred);
-  const art=match ? `<button class="current-art exercise-art-frame" data-art-contract="exercise-3x2" data-exercise="${exercise.id}" aria-label="Открыть технику ${escapeHtml(exercise.name)}">${photo(match,true)}<span class="art-hint">Техника</span></button>` :
+  const match=exercisePicture(exercise.id,workout.trainerId || state.trainer,preferred,exercise);
+  const art=match ? `<button class="current-art exercise-art-frame" data-art-contract="exercise-3x2" data-exercise="${exercise.id}" aria-label="Открыть технику ${escapeHtml(exerciseName(exercise))}">${photo(match,true)}<span class="art-hint">Техника</span></button>` :
     `<button class="secondary-button v2-technique-compact" data-exercise="${exercise.id}">${icon("info")} Техника</button>`;
   root.innerHTML = `<section class="workout-screen">
     <header class="v2-session-head"><button class="v2-ico" data-action="exit-workout" aria-label="Выйти из тренировки">${icon("arrow")}</button><div><b>Тренировка</b><small>${state.workoutIndex + 1} из ${workout.exercises.length}</small></div><div class="lg-session-end"><time id="workoutTimer" aria-label="Время тренировки">${formatTimer()}</time><button class="text-button" data-action="request-finish-workout">Завершить</button></div></header>
@@ -781,7 +816,7 @@ function renderWorkout() {
     <article class="current-exercise premium-card">
       ${art}
       ${restTimerMarkup(exercise)}${nextMarkup}
-      <h1>${escapeHtml(exercise.name)}</h1><p class="subtle v2-target">${escapeHtml(exercise.target)}</p>
+      <h1>${escapeHtml(exerciseName(exercise))}</h1><p class="subtle v2-target">${escapeHtml(exercise.target)}</p>${exercise.formVariant==="pause"?'<p class="subtle v2-target">Оставшиеся подходы: пауза 1–2 сек. в комфортной глубине.</p>':""}
       <div class="exercise-title-row"><div><div class="exercise-meta-row"><span class="muscle-pill">${escapeHtml(exercise.muscle)}</span><button class="rest-setting-button" data-action="edit-rest">Отдых ${exercise.rest} сек. · изменить</button></div></div><div class="exercise-title-actions"><button class="replace-button" data-action="open-replacement" aria-label="Заменить упражнение">${icons.rotate}<span>Заменить</span></button><button class="info-button" data-exercise="${exercise.id}" aria-label="Техника упражнения">i</button></div></div>
       ${holdTimerMarkup(exercise)}
       ${workoutInsightMarkup(exercise)}
@@ -834,8 +869,15 @@ function openExercise(id) {
     const active = document.activeElement;
     const preferred = state.screen==="detail" ? currentCard() : state.screen==="workout" ? state.catalog.find(c=>c.id===state.activeWorkout?.catalogId) : null;
     const trainer = state.screen==="exerciseLibrary" ? null : preferred?.trainerId || (state.screen==="workout" ? state.activeWorkout?.trainerId : null) || state.trainer;
-    const picture=exercisePicture(id,trainer,preferred);
-    const shown={...card,trainerId:picture?.trainerId||null,illustration:picture,review:picture?null:card.review || "Нет сверенного фото для этого тренера."};
+    const actualWeek=state.plan?.week;
+    const shownWeek=state.viewedPlanWeek&&state.viewedPlanWeek!==actualWeek?phaseForWeek(state.plan,state.viewedPlanWeek)?.workouts:state.plan?.workouts;
+    const prescription=state.screen==="workout"?state.activeWorkout?.exercises?.find(e=>e.id===id):
+      state.screen==="plan"?(shownWeek||[]).flatMap(w=>w.exercises).find(e=>e.id===id):
+      state.screen==="detail"&&preferred?catalogWorkout(preferred,exerciseMap()).exercises.find(e=>e.id===id):null;
+    const variant=photoVariant(id,prescription);
+    const picture=exercisePicture(id,trainer,preferred,prescription);
+    const shown={...card,trainerId:picture?.trainerId||null,illustration:picture,
+      ...(variant?{equipmentOptions:[["none"]],additionalPhotos:picture?.additionalPhotos||[]}:{ }),review:picture?null:card.review || "Нет сверенного фото для этого тренера."};
     modalRoot.innerHTML = exerciseCardView(shown,state.screen==="workout",state.catalog.filter(c=>c.exercises.some(e=>e.exerciseId===id)).length,state.exercises.find(e=>e.id===id));
     modalRoot.dataset.exerciseDialog = id;
     modalRoot.querySelector(".close-button")?.focus();
@@ -845,7 +887,7 @@ function openExercise(id) {
   const exercise = state.exercises.find((item) => item.id === id);
   if (!exercise) return;
   const muscleGroups = exercise.muscleGroups?.length ? exercise.muscleGroups : [exercise.muscle];
-  modalRoot.innerHTML = `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet technique-sheet" role="dialog" aria-modal="true" aria-label="Техника ${escapeHtml(exercise.name)}"><div class="sheet-handle"></div><div class="sheet-head"><div><p class="eyebrow">Техника выполнения</p><h2>${escapeHtml(exercise.name)}</h2><p class="subtle">${escapeHtml(exercise.muscle)}</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
+  modalRoot.innerHTML = `<div class="modal-backdrop" data-close-modal><section class="bottom-sheet technique-sheet" role="dialog" aria-modal="true" aria-label="Техника ${escapeHtml(exerciseName(exercise))}"><div class="sheet-handle"></div><div class="sheet-head"><div><p class="eyebrow">Техника выполнения</p><h2>${escapeHtml(exerciseName(exercise))}</h2><p class="subtle">${escapeHtml(exercise.muscle)}</p></div><button class="close-button" data-close-modal aria-label="Закрыть">×</button></div>
 
     <div class="technique-strip">${exercise.cues.map((cue, index) => `<article class="technique-step"><span>${index + 1}</span><p>${escapeHtml(cue)}</p></article>`).join("")}</div>
     <div class="technique-columns">
@@ -1084,7 +1126,9 @@ async function runFullAppAudit() {
     modalRoot.innerHTML = "";
 
     setAuditOverlay("Проверяю visual assets", `${state.exercises.length} упражнений…`);
-    const visualAudit = await auditExerciseVisuals(state.exercises);
+    const variantImages=state.exerciseCards.flatMap(card=>Object.entries(card.illustrationVariants||{}).flatMap(([key,variant])=>
+      [variant,...(variant.additionalPhotos||[])].filter(photo=>photo.src).map((photo,index)=>({id:card.id+":"+key+":"+index,name:card.name,visual:photo.src,visualReady:true}))));
+    const visualAudit = await auditExerciseVisuals([...state.exercises,...variantImages]);
     const runtime = runtimeDiagnosticsSnapshot();
     const tests = [
       ...dataTests,
@@ -1120,7 +1164,6 @@ async function runFullAppAudit() {
     state.restTimer = original.restTimer;
     state.holdTimer = original.holdTimer;
     state.auditRunning = false;
-    saveState();
     modalRoot.innerHTML = "";
     render();
     window.scrollTo({ top: original.scrollY, behavior: "instant" });
@@ -1240,7 +1283,7 @@ async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note 
   const workout = state.activeWorkout;
   const entries = workout.exercises.map((exercise) => ({
     exerciseId: exercise.id,
-    name: exercise.name,
+    name: exerciseName(exercise),
     unit: exercise.unit,
     equipmentUsed:exercise.equipmentUsed ?? null,
     dumbbellMode:exercise.dumbbellMode ?? null,
@@ -1250,7 +1293,7 @@ async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note 
     target: exercise.target,
     repRange: exercise.repRange,
     completed: exercise.setLogs.length > 0 && exercise.setLogs.every((set) => set.done),
-    sets: exercise.setLogs.map((set) => ({ weight: Number(set.weight) || 0, reps: Number(set.reps) || 0, done: Boolean(set.done) })),
+    sets: exercise.setLogs.map((set) => ({ weight: Number(set.weight) || 0, reps: Number(set.reps) || 0, done: Boolean(set.done), ...(set.formVariant?{formVariant:set.formVariant}:{}) })),
     baseWeight: Number(exercise.suggestedWeight) || 0,
     weight: Math.max(...exercise.setLogs.map((set) => Number(set.weight) || 0)),
     rpe: recordedRpe(exercise),
@@ -1408,6 +1451,7 @@ document.addEventListener("click", async (event) => {
     return;
   }
   if (target.dataset.replacementId) return applySessionReplacement(target.dataset.replacementId);
+  if (target.dataset.replacementVariant==="pause") return applySquatPause();
   if (target.dataset.exercise) return openExercise(target.dataset.exercise);
   if (target.hasAttribute("data-close-modal")) {
     pendingAdaptation=null;
@@ -1571,6 +1615,7 @@ document.addEventListener("click", async (event) => {
     const exercise = state.activeWorkout?.exercises?.[state.workoutIndex];
     if (!exercise) return;
     const result = addSetLog(exercise);
+    if(result.added&&exercise.formVariant==="pause")exercise.setLogs.at(-1).formVariant="pause";
     if (!result.added) return toast(result.reason === "max_sets" ? "Максимум 10 сетов на упражнение" : "Не удалось добавить сет");
     saveState();
     renderWorkout();
@@ -1837,7 +1882,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-4")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-5")return;
     document.documentElement.dataset.formaPhotoWorker=data.cache;
   };
   active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);
@@ -1848,7 +1893,7 @@ async function boot() {
   applyTheme();
   const staticJson = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
   const [catalog, library, config, cards] = await Promise.allSettled([
-    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json?v=glass-4"), state.online ? api("/api/config") : Promise.resolve(state.config), staticJson("/data/exercise-cards.json?v=glass-4")
+    staticJson("/data/catalog-v2.json"), staticJson("/data/exercises-v2.json?v=glass-5"), state.online ? api("/api/config") : Promise.resolve(state.config), staticJson("/data/exercise-cards.json?v=glass-5")
   ]);
   if (cards.status === "fulfilled") state.exerciseCards = cards.value.cards;
   if (catalog.status === "fulfilled") state.catalog = catalog.value.cards;

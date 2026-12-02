@@ -3171,8 +3171,13 @@ for (const id of ["barbell_bench_press", "incline_barbell_press"]) {
 }
 exerciseMetadata.heel_taps.movementPattern = "trunk_lateral_flexion";
 
+const exerciseNames=JSON.parse(readFileSync(new URL("./exercise-names.json",import.meta.url),"utf8"));
 for (const exercise of Object.values(exercises)) {
   const metadata = exerciseMetadata[exercise.id] || {};
+  if(exerciseNames[exercise.id]&&exercise.name!==exerciseNames[exercise.id]){
+    exercise.legacyName=exercise.name;
+    exercise.name=exerciseNames[exercise.id];
+  }
   Object.assign(exercise, {
     movementPattern: metadata.movementPattern || exercise.pattern,
     primaryMuscle: metadata.primaryMuscle || exercise.muscleGroups?.[0] || exercise.muscle,

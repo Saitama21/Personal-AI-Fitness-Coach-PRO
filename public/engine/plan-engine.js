@@ -195,6 +195,11 @@ function chooseExercise(slot, context, selectedIds) {
   return best;
 }
 
+export function isCompatibleReplacementUnit(current,candidate) {
+  const timed = unit => unit === "сек." || unit === "сек";
+  return Boolean(current&&candidate)&&timed(current)===timed(candidate);
+}
+
 export function findExerciseAlternatives({ exerciseId, profile = {}, excludeIds = [], limit = 6 } = {}) {
   const current = exercises[exerciseId];
   if (!current?.productionReady) return [];
@@ -208,6 +213,7 @@ export function findExerciseAlternatives({ exerciseId, profile = {}, excludeIds 
       !excluded.has(candidate.id)
       && candidate.productionReady
       && candidate.movementPattern === current.movementPattern
+      && isCompatibleReplacementUnit(current.unit,candidate.unit)
       && canPerformExercise(candidate, profile)
       && levelAllows(candidate, profile.level || "beginner")
     ))

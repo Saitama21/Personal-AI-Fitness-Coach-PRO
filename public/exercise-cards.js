@@ -43,11 +43,17 @@ export function findExerciseCards(cards, filters) {
 }
 
 // Archived workout covers are eligible only when the exercise, trainer and review state match.
-export function resolveExercisePhoto(cards, workouts, id, trainerId = null, preferred = null) {
+export function resolveExercisePhoto(cards, workouts, id, trainerId = null, preferred = null, variant = null) {
  const card = cards.find(row=>row.id===id);
  if(!id)return null;
  const normalized = (cover,trainer,phase=null) => cover?.src && /^\/assets\/(?:(?:exercise-photos|workouts|workout-pilots)\/[a-z0-9_-]+|exercise-expansion\/\d{3}\/[a-z0-9_-]+|exercise-expansion\/release-pulls\/[a-z0-9_-]+)\.webp$/.test(cover.src)
   ? {...cover,trainerId:trainer,phase,width:cover.width || 1200,height:cover.height || 800}:null;
+ const loadMode = typeof variant==="string"?variant:variant?.loadMode;
+ if(loadMode==="bodyweight" && card?.illustrationVariants?.bodyweight){
+   const art=card.illustrationVariants.bodyweight;
+   // A requested no-load picture must not fall back to a weighted archive cover.
+   return !trainerId || trainerId===art.trainerId ? normalized(art,art.trainerId,art.phase) : null;
+ }
  if(preferred && !preferred.visualReview && preferred.cover?.exerciseId===id && preferred.trainerId===trainerId) {
    const photo=normalized(preferred.cover,trainerId);
    if(photo)return photo;

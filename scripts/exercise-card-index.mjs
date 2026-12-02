@@ -18,6 +18,39 @@ function tab(name, size){
  return map;
 }
 const copy=tab("copy",4), steps=tab("steps",2), media=tab("media",4), newMedia=tab("photos",5);
+const visualVariants=json("content/exercise-visual-variants.json");
+const visualVariantHashes=new Set();
+function variantPicture(asset,id,variant){
+ const expected=new RegExp("^/assets/exercise-expansion/release-pulls/"+id+"-"+variant+"-(?:start|bottom|end)-(?:full|thumb)\\.webp$");
+ for(const [ref,w,h] of [[asset.full,1200,800],[asset.thumb,360,240]]){
+   assert.match(ref.path,expected,id);
+   const bytes=read("public"+ref.path);
+   assert.equal(bytes.subarray(0,4).toString(),"RIFF",id);
+   assert.equal(bytes.subarray(8,12).toString(),"WEBP",id);
+   assert.equal(bytes.length,ref.bytes,id);
+   assert.deepEqual([ref.width,ref.height],[w,h],id);
+   const format=bytes.subarray(12,16).toString();
+   const size=format==="VP8 "?[bytes.readUInt16LE(26)&0x3fff,bytes.readUInt16LE(28)&0x3fff]:format==="VP8X"?[bytes.readUIntLE(24,3)+1,bytes.readUIntLE(27,3)+1]:null;
+   assert.deepEqual(size,[w,h],id+" actual WebP dimensions");
+   assert.equal(createHash("sha256").update(bytes).digest("hex"),ref.sha256,id);
+   assert.ok(!visualVariantHashes.has(ref.sha256),id);
+   visualVariantHashes.add(ref.sha256);
+ }
+ assert.ok(asset.alt?.trim()&&phases[asset.phase],id);
+ return {src:asset.full.path,thumb:asset.thumb.path,alt:asset.alt,phase:asset.phase,width:asset.full.width,height:asset.full.height};
+}
+function variantsFor(exercise){
+ const variant=visualVariants.bodyweight[exercise.id];
+ if(!variant)return {};
+ assert.ok(exercise.requiredEquipmentOptions.some(option=>option.length===1&&option[0]==="bodyweight"),exercise.id);
+ assert.ok(coaches[variant.trainerId]&&variant.review?.status==="pass"&&variant.review?.note&&variant.sources.length,exercise.id);
+ assert.ok(variant.sources.every(source=>source.startsWith("https://")),exercise.id);
+ return {illustrationVariants:{bodyweight:{
+   ...variantPicture(variant,exercise.id,"bodyweight"),
+   trainerId:variant.trainerId,origin:"reviewed-bodyweight-variant",
+   additionalPhotos:variant.additionalPhotos.map(asset=>variantPicture(asset,exercise.id,"bodyweight"))
+ }}};
+}
 const manifest=json("public/data/workouts/manifest.json");
 const artSources=json("public/data/catalog-v2.json").cards;
 const allowed = {legs:/квадриц|бицепс бедра|задняя поверхность бедра|икроножн|камбаловидн|приводящ|сгибатели бедра/i, glutes:/ягодич/i, shoulders:/дельт|плечевой пояс/i, chest:/грудн/i, back:/ромбовид|широчай|трапец|спин/i, arms:/бицепс|трицепс|предплеч/i, core:/кор|живот|таз/i};
@@ -115,13 +148,15 @@ const out=exerciseList.filter(e=>!releaseIds.has(e.id)).map(e=>{
    trainerId=row.trainerId;
    illustration={src,alt,phase,sourceWorkoutId:row.id,sourceOrdinal:row.ordinal};
  }
- return {id:e.id,name,legacyName:e.name,description,technique,mistakes,primaryMuscle,secondaryMuscles,equipmentOptions,
+ return {id:e.id,name,legacyName:e.legacyName??e.name,description,technique,mistakes,primaryMuscle,secondaryMuscles,equipmentOptions, ...variantsFor(e),
    equipmentFacets:facets,difficulty:e.difficulty,trainerId,illustration,status:illustration?"ready":"needs-image",
    review:illustration?null:notes[e.id]||"Нет подтверждённой обложки именно этого движения и тренера."};
 });
 assert.equal(copy.size,out.length);
+assert.ok(Object.keys(visualVariants.bodyweight).every(id=>out.some(c=>c.id===id&&c.illustrationVariants?.bodyweight)), "Invalid bodyweight variant ID");
 assert.equal(media.size+newMedia.size,readyImages.size);
 const importedImageHashes=new Set([...readyImages].map(path=>createHash("sha256").update(read("public"+path)).digest("hex")));
+for(const sha of visualVariantHashes){ assert.ok(!importedImageHashes.has(sha),"duplicate bodyweight image SHA"); importedImageHashes.add(sha); }
 for(const row of artSources)importedImageHashes.add(createHash("sha256").update(read("public"+row.cover.src)).digest("hex"));
 const releaseMuscle=name=>{
   const match=[

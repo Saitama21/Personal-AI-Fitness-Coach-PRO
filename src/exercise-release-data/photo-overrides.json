@@ -1,0 +1,26 @@
+{
+  "standing_chest_stretch": {
+    "phase": "hold",
+    "alt": "Иван стоит прямо на двух стопах и удерживает сцепленные кисти позади таза.",
+    "full": {
+      "path": "/assets/exercise-expansion/release-pulls/standing_chest_stretch-sharp-hold-full.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 48892,
+      "sha256": "ceced82d793391647240cb6f8aa3dfe38ad88863a578123eafb377ac8eef6bc2"
+    },
+    "thumb": {
+      "path": "/assets/exercise-expansion/release-pulls/standing_chest_stretch-sharp-hold-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 4304,
+      "sha256": "e0fec5314d087645306c2b5b7cbd9f15cfed2800e374577abb915d2b110703c3"
+    },
+    "trainer": "ivan",
+    "origin": "FORMA AI generated virtual trainer",
+    "visualCheck": "pass",
+    "reviewDate": "2026-12-02",
+    "reviewNote": "Новый кадр: отчётливо видны обе сцепленные кисти, опорные стопы и вертикальное положение корпуса. Без увеличения исходника, с оригинала 1536×1024.",
+    "additional": []
+  }
+}

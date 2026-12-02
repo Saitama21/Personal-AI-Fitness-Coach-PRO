@@ -1,0 +1,259 @@
+{
+  "chromium-320": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 21,
+        "warnings": 0,
+        "failed": 0
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 0
+      },
+      "visuals": {
+        "total": 139,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "layout": {
+      "failedCount": 0,
+      "warningCount": 0,
+      "failedByType": {},
+      "warningsByType": {}
+    },
+    "warnings": [],
+    "changedPhoto": {
+      "exerciseId": "standing_chest_stretch",
+      "naturalWidth": 1200,
+      "naturalHeight": 800,
+      "sharpnessScore": 439.9,
+      "sharpnessVsMedian": 0.506
+    }
+  },
+  "chromium-375": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 21,
+        "warnings": 0,
+        "failed": 0
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 0
+      },
+      "visuals": {
+        "total": 139,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "layout": {
+      "failedCount": 0,
+      "warningCount": 0,
+      "failedByType": {},
+      "warningsByType": {}
+    },
+    "warnings": [],
+    "changedPhoto": {
+      "exerciseId": "standing_chest_stretch",
+      "naturalWidth": 1200,
+      "naturalHeight": 800,
+      "sharpnessScore": 439.9,
+      "sharpnessVsMedian": 0.506
+    }
+  },
+  "chromium-390": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 21,
+        "warnings": 0,
+        "failed": 0
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 0
+      },
+      "visuals": {
+        "total": 139,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "layout": {
+      "failedCount": 0,
+      "warningCount": 0,
+      "failedByType": {},
+      "warningsByType": {}
+    },
+    "warnings": [],
+    "changedPhoto": {
+      "exerciseId": "standing_chest_stretch",
+      "naturalWidth": 1200,
+      "naturalHeight": 800,
+      "sharpnessScore": 439.9,
+      "sharpnessVsMedian": 0.506
+    }
+  },
+  "chromium-393": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 21,
+        "warnings": 0,
+        "failed": 0
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 0
+      },
+      "visuals": {
+        "total": 139,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "layout": {
+      "failedCount": 0,
+      "warningCount": 0,
+      "failedByType": {},
+      "warningsByType": {}
+    },
+    "warnings": [],
+    "changedPhoto": {
+      "exerciseId": "standing_chest_stretch",
+      "naturalWidth": 1200,
+      "naturalHeight": 800,
+      "sharpnessScore": 439.9,
+      "sharpnessVsMedian": 0.506
+    }
+  },
+  "chromium-430": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 21,
+        "warnings": 0,
+        "failed": 0
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 0
+      },
+      "visuals": {
+        "total": 139,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "layout": {
+      "failedCount": 0,
+      "warningCount": 0,
+      "failedByType": {},
+      "warningsByType": {}
+    },
+    "warnings": [],
+    "changedPhoto": {
+      "exerciseId": "standing_chest_stretch",
+      "naturalWidth": 1200,
+      "naturalHeight": 800,
+      "sharpnessScore": 439.9,
+      "sharpnessVsMedian": 0.506
+    }
+  },
+  "webkit-393": {
+    "summary": {
+      "tests": {
+        "total": 21,
+        "passed": 20,
+        "warnings": 1,
+        "failed": 0
+      },
+      "layout": {
+        "snapshots": 15,
+        "warnings": 0,
+        "failed": 0
+      },
+      "visuals": {
+        "total": 139,
+        "broken": 0,
+        "duplicateGroups": 0
+      },
+      "runtime": {
+        "console": 0,
+        "errors": 0,
+        "rejections": 0,
+        "resourceErrors": 0
+      }
+    },
+    "layout": {
+      "failedCount": 0,
+      "warningCount": 0,
+      "failedByType": {},
+      "warningsByType": {}
+    },
+    "warnings": [
+      {
+        "id": "visual.identity_similarity",
+        "status": "warn",
+        "message": "Есть visual assets с одинаковой perceptual signature; их стоит проверить на визуальное дублирование.",
+        "details": {
+          "similarGroups": [
+            {
+              "signature": "046fe7e7e7f718f8",
+              "exerciseIds": [
+                "hammer_curl",
+                "single_arm_dumbbell_press"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "changedPhoto": {
+      "exerciseId": "standing_chest_stretch",
+      "naturalWidth": 1200,
+      "naturalHeight": 800,
+      "sharpnessScore": 1423.1,
+      "sharpnessVsMedian": 0.57
+    }
+  }
+}

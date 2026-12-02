@@ -100,18 +100,6 @@
       "core": false
     },
     {
-      "path": "/assets/exercise-expansion/003/standing_chest_stretch-full.webp",
-      "bytes": 29244,
-      "sha256": "2e03435d28c25b8fd81bfe8a6d4b64face8531097ea7110fb864f11f0a28f616",
-      "core": false
-    },
-    {
-      "path": "/assets/exercise-expansion/003/standing_chest_stretch-thumb.webp",
-      "bytes": 2166,
-      "sha256": "b0d48476b19ca41c77b3c7b64b39247342b30a80900eff0cb5976c7fddf8d8e9",
-      "core": false
-    },
-    {
       "path": "/assets/exercise-expansion/003/tandem_stance-full.webp",
       "bytes": 34802,
       "sha256": "34f922a1ceac3d8a4b66663cbac6a0a51e2336e0146b1262eed1048424e8e09c",
@@ -805,6 +793,66 @@
       "path": "/assets/exercise-expansion/release-pulls/dumbbell_bent_over_row-thumb.webp",
       "bytes": 8626,
       "sha256": "287d577c23cb3098a272adcbdaf12e0b5e29fe278d907cfa4b1be57dcfc4e35e",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-bottom-full.webp",
+      "bytes": 69846,
+      "sha256": "276ba1ca6c4431effba490d867ca7d0052a1db153d949f1f2f626ef1bfeb2e44",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-bottom-thumb.webp",
+      "bytes": 3982,
+      "sha256": "6fd9e6baa72fa769cfd0ee795368e0c0afca476cb11fc0a047093a187bb3bcd0",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-start-full.webp",
+      "bytes": 59090,
+      "sha256": "4606ccc4ce724b6b1ecaeb445aab224e62bac104472ca53f6c41a8990254b89f",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-start-thumb.webp",
+      "bytes": 2954,
+      "sha256": "afff19120a39bae29e6d5a859d56daa99508ade06ec23b1ab502bfad0f0663c6",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-bottom-full.webp",
+      "bytes": 65418,
+      "sha256": "63cb3efbf17c48a6cec07b53e7f6619f11b3d71b2c8832c7563e87fa67007d44",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-bottom-thumb.webp",
+      "bytes": 4080,
+      "sha256": "4eaef63f007add5de8a686e6359d1d0377378dfff796552808c0d76c362c76b5",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-start-full.webp",
+      "bytes": 58678,
+      "sha256": "43dbcab9d45beac9605ae2ee87181e9724f63b3e6a93040f74d1f5f15a0437ef",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/split_squat-bodyweight-start-thumb.webp",
+      "bytes": 3352,
+      "sha256": "6a70ab825ab4425947dd215c4a56c02b1076f3f7c489cf9e85d2353c8ac129d2",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/standing_chest_stretch-sharp-hold-full.webp",
+      "bytes": 48892,
+      "sha256": "ceced82d793391647240cb6f8aa3dfe38ad88863a578123eafb377ac8eef6bc2",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/release-pulls/standing_chest_stretch-sharp-hold-thumb.webp",
+      "bytes": 4304,
+      "sha256": "e0fec5314d087645306c2b5b7cbd9f15cfed2800e374577abb915d2b110703c3",
       "core": false
     },
     {
