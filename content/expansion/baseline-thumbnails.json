@@ -199,6 +199,39 @@
       "bytes": 3508,
       "sha256": "47a5f5488f66e2b89488dde47a3a4cc9fdb57bfcd343ccc677157f96b7d77310",
       "reviewNote": "В миниатюре полностью видны обе стопы, положение коленей и вытянутые вперёд руки; внешнего груза нет."
+    },
+    {
+      "id": "incline_dumbbell_press",
+      "original": "/assets/workouts/ivan-gym-press-upper-chest-density.webp",
+      "originalSha256": "9e415e86580e05f9db7adc4d2abe6bd66e33ce1cd3120437344ee804f29aafd6",
+      "path": "/assets/exercise-expansion/baseline-thumbs/incline_dumbbell_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 6270,
+      "sha256": "ede953bccf1fb58410ab3e545559303314ae84d1e495f8029a85aa3a0d15c6bb",
+      "reviewNote": "Видны наклон скамьи, обе гантели, кисти и стопы в опоре."
+    },
+    {
+      "id": "inverted_row",
+      "original": "/assets/workouts/ivan-gym-forearms-pull.webp",
+      "originalSha256": "e0d255c14b69dad12014402a18b3b44a947848140b0b351ff64ba9cc049b1aed",
+      "path": "/assets/exercise-expansion/baseline-thumbs/inverted_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 5778,
+      "sha256": "ae0420dbd67e34cf929c7f915480ad56166b6e0f516d7abad0345f538403a1be",
+      "reviewNote": "В кадре читаются низкая закреплённая перекладина, хват сверху, пятки и линия корпуса."
+    },
+    {
+      "id": "suitcase_carry",
+      "original": "/assets/workouts/diana-gym-full-body-unilateral.webp",
+      "originalSha256": "19ee575bd7931e22d80b9bf0a5ab939539a3209b2cba19b220e8a4cd4edc9f54",
+      "path": "/assets/exercise-expansion/baseline-thumbs/suitcase_carry-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 2992,
+      "sha256": "926799237f2e9201b48fd291afcb4779ddd3fe73d73f34eb72a429e03736bc53",
+      "reviewNote": "Виден единственный груз в одной опущенной руке, свободная рука и обе стопы."
     }
   ]
 }
