@@ -1,6 +1,6 @@
 {
   "name": "forma-ai-mobile",
-  "version": "2.0.0-glass.10",
+  "version": "2.0.0-glass.10-catalog.1",
   "private": true,
   "description": "Constraint-based adaptive fitness coach PWA with periodization and double progression",
   "type": "module",
@@ -9,7 +9,7 @@
   },
   "scripts": {
     "start": "node server.js",
-    "build": "node scripts/exercise-card-index.mjs && node scripts/catalog-index.mjs && node scripts/offline-pack-index.mjs",
-    "check": "node scripts/catalog-index.mjs --check && node scripts/exercise-card-index.mjs --check && node scripts/offline-pack-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js"
+    "build": "node scripts/exercise-card-index.mjs && node scripts/catalog-index.mjs && node scripts/workout-expansion-index.mjs && node scripts/offline-pack-index.mjs",
+    "check": "node scripts/catalog-index.mjs --check && node scripts/exercise-card-index.mjs --check && node scripts/workout-expansion-index.mjs --check && node scripts/offline-pack-index.mjs --check && node --test tests/*.test.mjs && node tests/ui-dock-contract.mjs && node --check public/app.js && node --check public/sw.js"
   }
 }

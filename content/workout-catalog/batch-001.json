@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "batch": 1,
+  "plannedWorkouts": 20,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp001-ankle-steps",
+      "title": "Голеностоп и уверенный шаг",
+      "goal": "Мобильность и баланс",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Подвижность → перенос веса → ходьба",
+      "hero": "knee_to_wall_mobility",
+      "description": "Подвижность голеностопа перед переносом веса и узким шагом у опоры.",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": false
+        },
+        {
+          "exerciseId": "heel_to_toe_walk",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-hip-rotation",
+      "title": "Подвижность таза в трёх положениях",
+      "goal": "Мобильность",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Лёжа → полувыпад → сидя",
+      "hero": "half_kneel_hip_flexor_stretch",
+      "description": "Смена положения даёт разные направления движения бедра без внешней нагрузки.",
+      "steps": [
+        {
+          "exerciseId": "clamshell",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true
+        },
+        {
+          "exerciseId": "butterfly_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-shoulder-bench-free",
+      "title": "Плечи после рабочего дня",
+      "goal": "Мобильность верхней части тела",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Грудной отдел → лопатки → грудные",
+      "hero": "doorway_pec_stretch",
+      "description": "Ротация грудной клетки и лёгкая работа лопаток перед растяжкой.",
+      "steps": [
+        {
+          "exerciseId": "open_book",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "doorway_pec_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-forearm-desk",
+      "title": "Предплечья и шея: мягкая подвижность",
+      "goal": "Мобильность",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Кисти и шея сидя и стоя",
+      "hero": "seated_forearm_rotation",
+      "description": "Акцент на вращении предплечья, растяжении сгибателей кисти и мягком движении шеи.",
+      "steps": [
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true
+        },
+        {
+          "exerciseId": "seated_neck_side_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-balance-static-dynamic",
+      "title": "Баланс: стойка и смена опоры",
+      "goal": "Баланс и координация",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "От статических стоек к шагам",
+      "hero": "single_leg_balance",
+      "description": "Статическая опора на одной ноге, затем перенос веса в сторону у надёжной опоры.",
+      "steps": [
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "single_leg_balance",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-balance-step-home",
+      "title": "Стабильный шаг и вставание со стула",
+      "goal": "Возвращение после перерыва",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Динамический баланс и сила ног",
+      "hero": "chair_sit_to_stand",
+      "description": "Плавное вставание с опоры и дозированная ходьба с контролем траектории.",
+      "steps": [
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false
+        },
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-mat-pilates-center",
+      "title": "Пилатес на коврике: дыхание и кор",
+      "goal": "Стабилизация",
+      "difficulty": "intermediate",
+      "location": "home-none",
+      "structure": "Стабилизация и движение таза",
+      "hero": "pilates_tabletop_hundred",
+      "description": "Кор удерживает положение, пока движения рук и ноги меняют нагрузку.",
+      "steps": [
+        {
+          "exerciseId": "pilates_tabletop_hundred",
+          "sets": 3,
+          "min": 10,
+          "max": 20,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 2,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-pilates-seated-spine",
+      "title": "Подвижность спины в пилатесе",
+      "goal": "Мобильность позвоночника",
+      "difficulty": "intermediate",
+      "location": "home-none",
+      "structure": "Сгибание → ротация → разгрузка",
+      "hero": "pilates_saw",
+      "description": "Сегментарное сгибание и поворот в лёгком темпе, без силового скручивания.",
+      "steps": [
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 2,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": true
+        },
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-yoga-standing-floor",
+      "title": "Йога: устойчивые ноги и опора руками",
+      "goal": "Координация и подвижность",
+      "difficulty": "intermediate",
+      "location": "home-none",
+      "structure": "Стоя → упор → расслабление",
+      "hero": "yoga_warrior_2",
+      "description": "Переход от раскрытия бедра к устойчивому упору с контролем дыхания.",
+      "steps": [
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": true
+        },
+        {
+          "exerciseId": "yoga_downward_dog",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-yoga-balance-hips",
+      "title": "Йога: баланс и подвижность бёдер",
+      "goal": "Баланс и подвижность",
+      "difficulty": "intermediate",
+      "location": "home-none",
+      "structure": "Стойка на одной ноге → переход на пол",
+      "hero": "yoga_tree",
+      "description": "Баланс с раскрытием бедра, затем работа подвижности без нагрузки на опорную ногу.",
+      "steps": [
+        {
+          "exerciseId": "yoga_tree",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true
+        },
+        {
+          "exerciseId": "butterfly_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 35,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-cycle-easy",
+      "title": "Велотренажёр: ровный аэробный темп",
+      "goal": "Общая выносливость",
+      "difficulty": "beginner",
+      "location": "combined",
+      "structure": "Ровное кардио с подготовкой голеностопа",
+      "hero": "stationary_bike",
+      "description": "Два умеренных отрезка на велотренажёре; скорость вторична, важнее устойчивый темп.",
+      "steps": [
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false
+        },
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 2,
+          "min": 240,
+          "max": 300,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-treadmill-return",
+      "title": "Дорожка: возвращение к ходьбе",
+      "goal": "Возвращение после перерыва",
+      "difficulty": "beginner",
+      "location": "combined",
+      "structure": "Дозированная ходьба и восстановление",
+      "hero": "treadmill_walk",
+      "description": "Короткие отрезки ходьбы с ровной опорой и разговорным темпом.",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 2,
+          "min": 180,
+          "max": 240,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-rowing-posture",
+      "title": "Гребля: ритм тяги и устойчивый корпус",
+      "goal": "Кардио и координация",
+      "difficulty": "intermediate",
+      "location": "combined",
+      "structure": "Мобильность → интервалы техники → кор",
+      "hero": "indoor_rowerg",
+      "description": "Три контролируемых отрезка гребли, затем стабилизация корпуса без инвентаря.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 3,
+          "min": 100,
+          "max": 140,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-skip-landing",
+      "title": "Скакалка: мягкое приземление",
+      "goal": "Кардио и координация",
+      "difficulty": "intermediate",
+      "location": "home-basic",
+      "structure": "Короткие повторные интервалы прыжков",
+      "hero": "jump_rope_basic_bounce",
+      "description": "Короткие прыжковые интервалы с технической паузой, не занятие до отказа.",
+      "steps": [
+        {
+          "exerciseId": "calf_raise",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": false
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 5,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 45,
+          "rpeTarget": 6,
+          "perSide": false
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-ropes-core",
+      "title": "Канат и антиротация корпуса",
+      "goal": "Мышечная выносливость",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Интервалы рук → антиротация → кор",
+      "hero": "battle_rope_waves",
+      "description": "Короткие волны каната чередуются с отдыхом; блок добавляет контролируемую антиротацию.",
+      "steps": [
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 5,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 45,
+          "rpeTarget": 7,
+          "perSide": false
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 50,
+          "rpeTarget": 6,
+          "perSide": true
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 40,
+          "rpeTarget": 6,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-slam-ball-power",
+      "title": "Слэмбол: короткая работа на мощность",
+      "goal": "Мощность и общая подготовка",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Небольшие серии бросков и контроль корпуса",
+      "hero": "medicine_ball_slam",
+      "description": "Короткие серии бросков на подходящее покрытие, затем контролируемые упражнения для кора.",
+      "steps": [
+        {
+          "exerciseId": "medicine_ball_slam",
+          "sets": 4,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 75,
+          "rpeTarget": 7,
+          "perSide": false
+        },
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 50,
+          "rpeTarget": 6,
+          "perSide": false
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-suspension-scapular",
+      "title": "Подвесные петли: лопатки и горизонтальная тяга",
+      "goal": "Стабилизация и силовая основа",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Петли → тяга гантелей → задняя дельта",
+      "hero": "suspension_y_fly",
+      "description": "Два разных вектора работы лопаток с контролем плечевого пояса.",
+      "steps": [
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false
+        },
+        {
+          "exerciseId": "dumbbell_bent_over_row",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 7,
+          "perSide": false
+        },
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-bars-vertical",
+      "title": "Турник и брусья: верх и стабилизация",
+      "goal": "Сила верхней части тела",
+      "difficulty": "advanced",
+      "location": "home-gym",
+      "structure": "Вертикальная тяга → статический упор → кор",
+      "hero": "parallel_bar_support_hold",
+      "description": "Вертикальная тяга и работа в упоре разведены по блокам, без работы до отказа.",
+      "steps": [
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 110,
+          "rpeTarget": 7,
+          "perSide": false
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false
+        },
+        {
+          "exerciseId": "hollow_hold",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 45,
+          "rpeTarget": 6,
+          "perSide": false
+        }
+      ]
+    },
+    {
+      "id": "exp001-one-bell-hinge",
+      "title": "Одна гиря: силовая основа задней цепи",
+      "goal": "Сила и общая подготовка",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Тазобедренное движение → выпады → кор",
+      "hero": "kettlebell_deadlift",
+      "description": "Тяга с одной гирей, затем односторонняя работа без веса и контроль корпуса.",
+      "steps": [
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false
+        },
+        {
+          "exerciseId": "reverse_lunge",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": true
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true
+        }
+      ]
+    },
+    {
+      "id": "exp001-two-bells-legs",
+      "title": "Две гири: присед и боковая устойчивость",
+      "goal": "Сила нижней части тела",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Фронтальный присед → таз → боковой шаг",
+      "hero": "double_kettlebell_front_squat",
+      "description": "Двухгиревой присед с отдыхом, затем работа таза и боковая стабилизация с мини-лентой.",
+      "steps": [
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 4,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 105,
+          "rpeTarget": 7,
+          "perSide": false
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 6,
+          "perSide": true
+        }
+      ]
+    }
+  ]
+}

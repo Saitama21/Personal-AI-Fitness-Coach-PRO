@@ -1678,6 +1678,246 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp001-ankle-steps-cover.webp",
+      "bytes": 40416,
+      "sha256": "d578b99920fe87ba2e97f82ddfbb0d44f9cb8880806241765b64a015eea61074",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-ankle-steps-thumb.webp",
+      "bytes": 5070,
+      "sha256": "17de3c5df8802d61f37e140bc7ea0f83977fd687e22367f5434055e49426cff9",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-balance-static-dynamic-cover.webp",
+      "bytes": 34564,
+      "sha256": "5c04b78db86b85f36b059968428a0d8c0f4693a5b77162891086b0588b4e6126",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-balance-static-dynamic-thumb.webp",
+      "bytes": 3188,
+      "sha256": "27eb85d0083ec5cdeee1b7f5b0a0c611ac579075b69089602a01224c4202fb51",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-balance-step-home-cover.webp",
+      "bytes": 49570,
+      "sha256": "992b4724673640d70de81f9286ca62c47fdb352bd050b029066301dd9cc0e1a3",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-balance-step-home-thumb.webp",
+      "bytes": 5598,
+      "sha256": "24a4fd75e4b9bc68fba4032089752e07ba6530f826234ad1fe3d013dec3db32b",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-bars-vertical-cover.webp",
+      "bytes": 53176,
+      "sha256": "89690709148a74cbdfa043d1454b32cdb596fffda861e0bc98fafa1547d51629",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-bars-vertical-thumb.webp",
+      "bytes": 6200,
+      "sha256": "fffdb2961baf56d0283a4cc8e9c359005cf3c7e46d482a82fea19fc4385fb8a7",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-cycle-easy-cover.webp",
+      "bytes": 28158,
+      "sha256": "49ba670aa4d9210fbcc0420174d248c09ac88691a36f01e6f7671ee53cfe2969",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-cycle-easy-thumb.webp",
+      "bytes": 3810,
+      "sha256": "ffa5a95fabe20ec09cd0db76cd613c6da348364a25e47fd1dccbfd78a8ea1b02",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-forearm-desk-cover.webp",
+      "bytes": 43638,
+      "sha256": "c45612aaa2c8a6b5b50269fa0a4311ee9c526855626c63c193c36418d7903963",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-forearm-desk-thumb.webp",
+      "bytes": 5992,
+      "sha256": "b995f2a264747dc67df40a0f13b207ffa4f2326a49c035f11406bde620176bd5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-hip-rotation-cover.webp",
+      "bytes": 26640,
+      "sha256": "551bcde8b1f10d996e4476caf6846db1a2b276e1cb64c7474f6fb99e4bf7da2e",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-hip-rotation-thumb.webp",
+      "bytes": 2716,
+      "sha256": "6510019abe93ecc7b8315deb0b1dfab2029ea5559d5add453379cedcabc51daf",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-mat-pilates-center-cover.webp",
+      "bytes": 51504,
+      "sha256": "fa5b1fc84437e7eb11d1d69314c829f02c0d1328017788abcce7878541ba3761",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-mat-pilates-center-thumb.webp",
+      "bytes": 4328,
+      "sha256": "e7e41aff7a2d32c3810b2234540635215f02b216a414e3293ab67c00f89055d8",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-one-bell-hinge-cover.webp",
+      "bytes": 31434,
+      "sha256": "30185db346b9363c509729c68271988dccef998f302c4df895e2f34a4158c07c",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-one-bell-hinge-thumb.webp",
+      "bytes": 3694,
+      "sha256": "c2f25f30fd431715b1dedd2a58cc9afd72a3d340283c2300dac139b19b7aafb2",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-pilates-seated-spine-cover.webp",
+      "bytes": 44094,
+      "sha256": "f34dd60159fcbc9cee780474380787384dc9eb7c59ce49bff4cb1a99de8cfdea",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-pilates-seated-spine-thumb.webp",
+      "bytes": 4340,
+      "sha256": "96ec603c08389be0526a86115678d2d784234b48089c82519230fc98e287bbb5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-ropes-core-cover.webp",
+      "bytes": 44542,
+      "sha256": "9e94e400898eccaac8311fec102baa48003f67618accffd597a46b44324029fb",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-ropes-core-thumb.webp",
+      "bytes": 4026,
+      "sha256": "324cfe0a7743e25ee4480747a270cad44724c7a0b11b3bae0130a3680dd4db71",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-rowing-posture-cover.webp",
+      "bytes": 59580,
+      "sha256": "d728d926aa8f8bab0326b95db7540d29d32d5068e6f34ccb644f0a587f41016b",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-rowing-posture-thumb.webp",
+      "bytes": 4562,
+      "sha256": "dc79d22b6edf1475d72c464b2de5869d5006544c67eb138d0d5517b7cb9d7048",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-shoulder-bench-free-cover.webp",
+      "bytes": 29054,
+      "sha256": "9a736703e0dc98bc4f5d1c9c15afeaf9f340e2cc420e1eaba58fe3060ecceb72",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-shoulder-bench-free-thumb.webp",
+      "bytes": 4072,
+      "sha256": "f18f1fa0282bd9314797b4185899f70fb05f55ba161367696fe8a3bc7eba9cab",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-skip-landing-cover.webp",
+      "bytes": 23122,
+      "sha256": "00ac1434d2efd356b0aaaa2723bc8c2608a07568f0a9fa225248470ba577658a",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-skip-landing-thumb.webp",
+      "bytes": 3264,
+      "sha256": "02b8a051b4b1949a8d88fe4fa80b4a77bcbd62c6453d7e70c8e0fd4ff7445736",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-slam-ball-power-cover.webp",
+      "bytes": 43542,
+      "sha256": "2c51870dc18245e16f90691b9c36b87874c5126a546ff0928fc1d6b5f315f1b8",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-slam-ball-power-thumb.webp",
+      "bytes": 3232,
+      "sha256": "40adde6d3085e922b166fba254f32e4eb731343c36b6f7accdd6722d5ea64352",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-suspension-scapular-cover.webp",
+      "bytes": 52398,
+      "sha256": "6abf6cc9b5b41d6d35a953f0a97016777244c56115851882e78fdf994b04a373",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-suspension-scapular-thumb.webp",
+      "bytes": 5696,
+      "sha256": "9968f40754f508f948ef957281202c8d7faaaa8a5df7c46c24bda55a96240774",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-treadmill-return-cover.webp",
+      "bytes": 45596,
+      "sha256": "179b69c76dbb605ba90533205784ffe878abaa2727e5e4a49572793afe227e13",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-treadmill-return-thumb.webp",
+      "bytes": 4262,
+      "sha256": "d772ee5cf25d9d33b987abbebb474242ae1a2c7dc3778b911bddd106729a29e2",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-two-bells-legs-cover.webp",
+      "bytes": 89400,
+      "sha256": "299cac3d4a248788864a599b451923ad2e4cd8909370f713bbcd7e744eb7365a",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-two-bells-legs-thumb.webp",
+      "bytes": 6534,
+      "sha256": "94b5219fd602941d7a2aad8a22b78a26ef43a5ffb613900f3ddaa3483c60258d",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-yoga-balance-hips-cover.webp",
+      "bytes": 20508,
+      "sha256": "461129e778706061a0adc95f8f055448db507062ec5f823e991e0daf899ffa59",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-yoga-balance-hips-thumb.webp",
+      "bytes": 2520,
+      "sha256": "af00564f78863a80197d9b8d47d8e74d82ad23b344e3b145a88b35ebfed3e48f",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp001-yoga-standing-floor-cover.webp",
+      "bytes": 99876,
+      "sha256": "c3e9d5850ba3903558cfdfc9df711e840e25bafb559cd7786978bb3264a1a81e",
+      "core": false
+    },
+    {
+      "path": "/assets/workouts/exp001-yoga-standing-floor-thumb.webp",
+      "bytes": 11204,
+      "sha256": "e3dde864d8897fdb06e2bdf48f3c6fb044020d336593eba38221b72e42a0eee5",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",

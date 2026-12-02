@@ -1,3 +1,4 @@
+import { exerciseEquipment } from "./exercise-cards.js?v=catalog-preview-1";
 import { exerciseLoadFields } from "./engine/recommendation-copy.js";
 
 function catalogExerciseEquipment(card, meta) {
@@ -10,6 +11,12 @@ function catalogExerciseEquipment(card, meta) {
     secure_low_bar:"fixed_bar", step_platform:"step"
   };
   const available = new Set(["bodyweight", ...card.equipment.map(k=>keyMap[k] || k)]);
+  if (Array.isArray(card.explicitEquipment)) {
+    const declared=card.explicitEquipment;
+    if (!(meta.requiredEquipmentOptions||[]).some(option=>option.length===declared.length&&option.every(k=>declared.includes(k))) ||
+       !declared.every(k=>available.has(k))) throw Error("Несовместимый инвентарь: "+meta.id);
+    return declared;
+  }
   if (available.has("bench")) available.add("stable_support");
   if (available.has("band") && available.has("cable")) available.add("band_anchor");
   if (meta.id === "back_extension" && card.equipment.includes("back_extension_bench")) return ["bench"];
@@ -23,6 +30,7 @@ function catalogExerciseEquipment(card, meta) {
 export const trainers = { diana: 'Диана', ivan: 'Иван' };
 export const levels = { beginner: 'Начальный', intermediate: 'Средний', advanced: 'Продвинутый' };
 export const equipmentLabels = {
+  ...exerciseEquipment,
   mat: 'Коврик', band: 'Резинка', dumbbells: 'Гантели', barbell: 'Штанга', bench: 'Скамья',
   incline_bench: 'Наклонная скамья', flat_bench: 'Горизонтальная скамья', adjustable_bench: 'Регулируемая скамья',
   stable_support: 'Устойчивая опора', cable: 'Блок', rope_attachment: 'Канатная рукоять',
@@ -43,13 +51,29 @@ export const equipFilters = {
   dumbbells: ['Гантели', key => key === 'dumbbells'], barbell: ['Штанга', key => key === 'barbell'],
   machine: ['Тренажёры', key => key.includes('machine') || key === 'dual_cable_station'],
   cable: ['Блок', key => /cable|pulldown/u.test(key)], band: ['Резинка', key => key === 'band'],
-  bodyweight: ['Свой вес', key => /^(mat|stable_support|bench|flat_bench|step_platform|pullup_bar|secure_low_bar)$/.test(key)]
+  cardio: ['Кардио', key => /^(upright_cycle|treadmill|rowing_ergometer|jump_rope)$/.test(key)],
+  kettlebell: ['Гири', key => /kettlebell/.test(key)],
+  suspension: ['Петли', key => key === 'suspension_trainer'],
+  bodyweight: ['Свой вес', key => /^(mat|stable_support|bench|flat_bench|step_platform|pullup_bar|secure_low_bar|chair|wall|doorframe)$/.test(key)]
 };
 export const defaultFilters = () => ({ trainer: '', muscle: '', difficulty: '', equipment: '', query: '', mode: '' });
 const normalize = value => String(value ?? '').toLocaleLowerCase('ru-RU').replaceAll('ё', 'е').trim();
+export function catalogMatchesProfile(card, profile, library) {
+  if (!profile) return false;
+  const place=profile.trainingLocation;
+  if (place==="home" && card.location==="gym") return false;
+  if (place==="gym" && card.location?.startsWith("home-")) return false;
+  const capacity=new Set(["bodyweight", ...(profile.equipment||[])]);
+  if(capacity.has("suspension_trainer"))capacity.add("overhead_anchor"); // selector explicitly says with anchor
+  if (!card.batch || !card.equipment.every(k=>capacity.has(k))) return false;
+  try {
+    return catalogWorkout(card,library).exercises.every(e=>e.equipmentUsed.length&&e.equipmentUsed.every(k=>capacity.has(k)));
+  } catch { return false; }
+}
 export function filterCatalog(cards, filters, library) {
   const query = normalize(filters.query).split(/\s+/u).filter(Boolean);
   return cards.filter(card => {
+    if (filters.mode === "compatible" && !catalogMatchesProfile(card, filters.profile, library)) return false;
     if (filters.exerciseId && !card.exercises.some(e=>e.exerciseId===filters.exerciseId)) return false;
     if (filters.trainer && card.trainerId !== filters.trainer) return false;
     if (filters.difficulty && card.difficulty !== filters.difficulty) return false;
@@ -59,7 +83,7 @@ export function filterCatalog(cards, filters, library) {
     if (filters.mode === 'strength' && !card.exercises.some(e => library.get(e.exerciseId)?.unit === 'кг')) return false;
     if (filters.mode === 'bodyweight' && !card.equipment.every(equipFilters.bodyweight[1])) return false;
     if (filters.mode === 'saved' && !filters.saved?.includes(card.id)) return false;
-    const text = normalize([card.title, card.description, card.trainerName, levels[card.difficulty], ...card.muscleGroups,
+    const text = normalize([card.title, card.description, card.goal, card.structure, card.trainerName, levels[card.difficulty], ...card.muscleGroups,
       ...card.equipment.map(key => equipmentLabels[key] || key), ...card.exercises.map(e => library.get(e.exerciseId)?.name)].join(' '));
     return query.every(word => text.includes(word));
   });
@@ -74,11 +98,11 @@ export function catalogWorkout(card, library) {
       const timed = item.holdSecondsMin != null;
       const min = item.holdSecondsMin ?? item.repsMin;
       const max = item.holdSecondsMax ?? item.repsMax ?? min;
-      const load = exerciseLoadFields(catalogExerciseEquipment(card, meta), timed);
+      const load = exerciseLoadFields(catalogExerciseEquipment(item.equipmentUsed?{...card,explicitEquipment:item.equipmentUsed}:card, meta), timed);
       return {
         ...meta, ...load, sets: item.sets, rest: item.restSeconds, perSide: item.perSide,
         target: (min === max ? String(min) : min + '–' + max) + (timed ? ' сек.' : ' повт.') + (item.perSide ? ' на сторону' : ''),
-        repRange: { min, max }, rpeTarget: 7
+        repRange: { min, max }, rpeTarget: item.rpeTarget ?? 7
       };
     })
   };
