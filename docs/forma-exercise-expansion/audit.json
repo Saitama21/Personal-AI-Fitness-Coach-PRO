@@ -38,21 +38,25 @@
       ],
       "fullyReverified": 0
     },
-    "candidates": 10,
-    "ready": 10,
-    "originalPhotos": 11,
-    "thumbnails": 11,
+    "baselineWorkoutUsage": {
+      "records": 80,
+      "linkedPrescriptions": 644
+    },
+    "candidates": 16,
+    "ready": 16,
+    "originalPhotos": 18,
+    "thumbnails": 18,
     "byCategory": {
       "free_weights": 1,
       "machines": 0,
-      "bodyweight": 2,
+      "bodyweight": 4,
       "functional": 1,
-      "stretching": 2,
+      "stretching": 4,
       "mobility": 0,
       "cardio": 2,
       "yoga": 0,
       "pilates": 0,
-      "balance": 2,
+      "balance": 4,
       "warmup_cooldown": 0
     }
   }

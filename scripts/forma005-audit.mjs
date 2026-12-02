@@ -36,6 +36,13 @@ for(const c of classification.cards){
  const name=c.nameEn.trim().toLowerCase();
  assert.ok(!englishNames.has(name),c.id+": duplicate EN title");englishNames.add(name);
 }
+const usage=j("content/expansion/baseline-workout-usage.json");
+assert.equal(usage.sourceSha256,sha(r("public/data/catalog-v2.json")));
+assert.equal(usage.cards.length,oldIds.size);
+assert.equal(new Set(usage.cards.map(c=>c.id)).size,oldIds.size);
+assert.ok(usage.cards.every(c=>oldIds.has(c.id)));
+const linkedPrescriptions=usage.cards.reduce((n,c)=>n+c.occurrences,0);
+assert.equal(linkedPrescriptions,workouts.reduce((n,c)=>n+c.exercises.length,0));
 const cohorts=Object.entries(cards.reduce((a,c)=>(a[c.trainerId]=(a[c.trainerId]||0)+1,a),{})).sort();
 const provisional=Object.fromEntries(Object.keys(j("content/expansion/contract.json").categoryTargets).map(k=>[k,0]));
 const drafts=readdirSync(new URL("content/expansion/",root)).filter(f=>/^batch-\d+\.json$/.test(f)).flatMap(f=>j("content/expansion/"+f).cards);
@@ -95,5 +102,5 @@ for(const c of drafts){
    }
  }
 }
-const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length,missingAsStructuredFields:gaps},authoring:{baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional}};
+const report={baseline:{exercises:cards.length,workouts:workouts.length,photoReady:cards.length,photoTrainers:Object.fromEntries(cohorts),samePublicImages:images.length,publicImageBytes:images.reduce((n,i)=>n+i.bytes,0),exerciseIndexBytes:r("public/data/exercise-cards.json").length,assetsWithoutDedicatedThumb:cards.length,missingAsStructuredFields:gaps},authoring:{baselineClassification:{records:classifiedIds.size,fields:classification.fieldCoverage,fullyReverified:0},baselineWorkoutUsage:{records:usage.cards.length,linkedPrescriptions},candidates:drafts.length,ready:drafts.filter(c=>c.status==="ready").length,originalPhotos:authoredImageCount,thumbnails:authoredImageCount,byCategory:provisional}};
 console.log(JSON.stringify(report,null,2));

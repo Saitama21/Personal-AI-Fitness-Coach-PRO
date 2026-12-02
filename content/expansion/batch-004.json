@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "batch": 4,
+  "cards": [
+    {
+      "id": "chair_sit_to_stand",
+      "status": "ready",
+      "movementSignature": "bilateral_sit_to_stand_from_seated_reset",
+      "nameRu": "Вставание со стула",
+      "nameEn": "Chair Sit-to-Stand",
+      "category": "bodyweight",
+      "subcategory": "chair_transfer",
+      "muscles": {
+        "primary": [
+          "Квадрицепсы",
+          "Ягодичные"
+        ],
+        "secondary": [
+          "Мышцы корпуса",
+          "Икроножные"
+        ]
+      },
+      "equipment": [
+        "chair"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на переднюю половину тяжёлого стула без колёс и поставь стопы на ширине таза.",
+      "technique": [
+        "Слегка наклони корпус вперёд, не отрывая пяток.",
+        "Надави стопами в пол и встань, не разгоняя себя руками.",
+        "Медленно сядь и перед новым повтором полностью перенеси вес на сиденье."
+      ],
+      "breathing": "Выдыхай при вставании, вдыхай при опускании.",
+      "mistakes": [
+        {
+          "error": "Колени сближаются",
+          "fix": "Веди колени в сторону носков."
+        },
+        {
+          "error": "Падение на сиденье",
+          "fix": "Замедли спуск или возьми стул чуть выше."
+        }
+      ],
+      "precautions": [
+        "Зафиксируй скользящий стул у стены или замени его. При неустойчивости используй подлокотники."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": [
+          6,
+          12
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Более высокий стул с подлокотниками."
+      ],
+      "progressions": [
+        "Откажись от помощи рук; затем замедли спуск."
+      ],
+      "alternatives": [
+        "bodyweight_squat"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "setup",
+        "alt": "Диана сидит на устойчивом стуле, стопы на полу, корпус слегка наклонён вперёд перед вставанием.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Стул без колёс, положение перед вставанием, стопы и колени не обрезаны; отдельный кадр показывает полное вставание.",
+        "additional": [
+          {
+            "phase": "end",
+            "alt": "Диана выпрямилась перед стулом, обе стопы остаются на полу.",
+            "full": {
+              "path": "/assets/exercise-expansion/004/chair_sit_to_stand-end-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 41110,
+              "sha256": "68a22c41ee8c352c168a85c97a64487f2b1a7304297be9f58456ff729691a638"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/004/chair_sit_to_stand-end-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 4622,
+              "sha256": "a513a0831c68a80fd14d0692cb5ff395e5bdad7ae89a45a7b70b34fab4684dbb"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/004/chair_sit_to_stand-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 57832,
+          "sha256": "12aa35a3042a3e67121c3457d026bb538e95978bd8d67cba9a58c683c5123dfa"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/004/chair_sit_to_stand-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5928,
+          "sha256": "0e7d540e33b9186eaf51cd4be701016d25c0e1708321cd7d048354215befc374"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+          "use": "Сверка переноса веса, опоры стоп и возвращения на стул."
+        }
+      ]
+    },
+    {
+      "id": "seated_toe_raise",
+      "status": "ready",
+      "movementSignature": "seated_bilateral_ankle_dorsiflexion_fixed_heels",
+      "nameRu": "Подъём носков сидя",
+      "nameEn": "Seated Toe Raise",
+      "category": "bodyweight",
+      "subcategory": "ankle_dorsiflexion",
+      "muscles": {
+        "primary": [
+          "Передняя большеберцовая"
+        ],
+        "secondary": [
+          "Разгибатели пальцев стопы"
+        ]
+      },
+      "equipment": [
+        "chair"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на устойчивый стул, колени примерно под прямым углом, обе подошвы на полу.",
+      "technique": [
+        "Прижми пятки к полу и подними переднюю часть обеих стоп.",
+        "Задержись на секунду, не вытягивая ноги вперёд.",
+        "Мягко опусти носки целиком и повтори без раскачки."
+      ],
+      "breathing": "Не задерживай дыхание; выдыхай при подъёме носков.",
+      "mistakes": [
+        {
+          "error": "Пятки сдвигаются",
+          "fix": "Поставь стопы чуть ближе к стулу."
+        },
+        {
+          "error": "Движутся только пальцы",
+          "fix": "Подними всю переднюю часть стопы через голеностоп."
+        }
+      ],
+      "precautions": [
+        "Не тяни носок до судороги или боли; сократи амплитуду."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": [
+          8,
+          15
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Выполняй одной стопой, вторая лежит на полу."
+      ],
+      "progressions": [
+        "Плавно замедли опускание носков."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "end",
+        "alt": "Иван сидит на стуле и поднимает переднюю часть обеих стоп, опираясь на пятки.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Обе пятки на полу и передние части стоп поднимаются; кисти лежат на бёдрах.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/004/seated_toe_raise-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 61886,
+          "sha256": "b2f9bb3945967f5f6f1a503d3b88b8aca90cfad1b16e8b764d0a3c485461d910"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/004/seated_toe_raise-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5416,
+          "sha256": "a7b95163dfc555be0f920985a17f1c5f2aa3685f5582afb2493734407f04d2de"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.kingstonandrichmond.nhs.uk/patients-and-families/patient-leaflets/home-exercise-programme-falls-prevention",
+          "use": "Сверка изолированного подъёма передней части стопы с неподвижной пяткой."
+        }
+      ]
+    },
+    {
+      "id": "side_lying_quad_stretch",
+      "status": "ready",
+      "movementSignature": "side_lying_static_knee_flexion_quadriceps_stretch",
+      "nameRu": "Растяжка квадрицепса лёжа на боку",
+      "nameEn": "Side-Lying Quadriceps Stretch",
+      "category": "stretching",
+      "subcategory": "static_quadriceps",
+      "muscles": {
+        "primary": [
+          "Квадрицепс верхней ноги"
+        ],
+        "secondary": [
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "mat"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на бок, поддержи голову нижней рукой. Немного согни нижнюю ногу для опоры, а верхнее бедро оставь вдоль корпуса.",
+      "technique": [
+        "Согни верхнее колено, мягко возьмись верхней рукой за голеностоп.",
+        "Сохрани таз ровно и приблизь пятку до лёгкого натяжения передней поверхности бедра.",
+        "Отпусти стопу постепенно и повтори на другом боку."
+      ],
+      "breathing": "Выдыхай при входе в растяжку, затем дыши свободно.",
+      "mistakes": [
+        {
+          "error": "Таз перекатывается назад",
+          "fix": "Сократи сгиб колена и оставь бёдра одно над другим."
+        },
+        {
+          "error": "Тянешь стопу рывком",
+          "fix": "Ослабь хват и входи в положение плавно."
+        }
+      ],
+      "precautions": [
+        "Не дави на колено и не тяни за пальцы стопы. Остановись при резкой боли."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Согни колено меньше; если не дотягиваешься без перекоса, не тяни рукой."
+      ],
+      "progressions": [
+        "Увеличь время, не прижимая пятку силой."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "hold",
+        "alt": "Диана лежит на боку и придерживает голеностоп верхней ноги, сгибая колено.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Верхнее колено согнуто, голеностоп удерживается одноимённой рукой; вся фигура видна, колени не перекрещиваются.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/004/side_lying_quad_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 59954,
+          "sha256": "9b5b6ea90c839222edf05cf3e60330285036ff007ab65c7b11111207831727c5"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/004/side_lying_quad_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 6498,
+          "sha256": "c49976d8283993c7d69f8d42ff07119581de97d85572740fc44587b86d63bfa0"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/149/side-lying-quadriceps-stretch/",
+          "use": "Сверка положения таза, бедра и сгибания колена."
+        }
+      ]
+    },
+    {
+      "id": "seated_neck_side_stretch",
+      "status": "ready",
+      "movementSignature": "seated_static_cervical_side_bend_without_hand_pressure",
+      "nameRu": "Мягкий боковой наклон головы сидя",
+      "nameEn": "Seated Lateral Neck Stretch",
+      "category": "stretching",
+      "subcategory": "static_lateral_neck",
+      "muscles": {
+        "primary": [
+          "Верхние пучки трапециевидной мышцы"
+        ],
+        "secondary": [
+          "Боковые мышцы шеи"
+        ]
+      },
+      "equipment": [
+        "chair"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь прямо, стопы полностью на полу, кисти на бёдрах, взгляд прямо.",
+      "technique": [
+        "Опусти плечи и наклони голову ухом к плечу, не поворачивая подбородок.",
+        "Остановись при лёгком натяжении с противоположной стороны.",
+        "Верни голову в центр и повтори в другую сторону."
+      ],
+      "breathing": "Дыши спокойно, не тужься.",
+      "mistakes": [
+        {
+          "error": "Плечо тянется к уху",
+          "fix": "Верни плечо вниз и уменьши наклон."
+        },
+        {
+          "error": "Подбородок разворачивается",
+          "fix": "Смотри на одну точку и сделай движение чуть меньше."
+        }
+      ],
+      "precautions": [
+        "Не дави руками на голову. При головокружении, онемении или резкой боли прекрати упражнение."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          10,
+          20
+        ],
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Уменьши наклон и время удержания."
+      ],
+      "progressions": [
+        "Немного продли удержание без давления руками."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "hold",
+        "alt": "Иван сидит прямо, не поднимая плеч, и наклоняет ухо к плечу без помощи рук.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Небольшой боковой наклон при ровных плечах и расслабленных кистях.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/004/seated_neck_side_stretch-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 74140,
+          "sha256": "17da89a66425d7453c2af946263defa52be26cd4646d04d38ad40ded86d1a777"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/004/seated_neck_side_stretch-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5414,
+          "sha256": "b100235b89ef0325ab10969f980048d08644e6df655f2e931a1cb356cfa902c6"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.cuh.nhs.uk/patient-information/spinal-range-of-movementstretching-exercises/",
+          "use": "Сверка бокового наклона без форсирования."
+        }
+      ]
+    },
+    {
+      "id": "heel_to_toe_walk",
+      "status": "ready",
+      "movementSignature": "supported_linear_tandem_gait",
+      "nameRu": "Ходьба пятка к носку у поручня",
+      "nameEn": "Supported Heel-to-Toe Walk",
+      "category": "balance",
+      "subcategory": "dynamic_narrow_base",
+      "muscles": {
+        "primary": [
+          "Мышцы стопы и голени",
+          "Средняя ягодичная"
+        ],
+        "secondary": [
+          "Мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "stable_support_nearby"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань боком к длинному закреплённому поручню на ровном полу и придерживайся одной рукой.",
+      "technique": [
+        "Медленно шагни пяткой прямо перед носком опорной стопы.",
+        "Перенеси вес вперёд только после мягкой постановки стопы.",
+        "Продолжи другой ногой по той же линии; остановись обычной стойкой."
+      ],
+      "breathing": "Дыши свободно в ритме шагов.",
+      "mistakes": [
+        {
+          "error": "Стопы перекрещиваются",
+          "fix": "Уменьши длину шага и веди стопы вдоль линии."
+        },
+        {
+          "error": "Шаг превращается в рывок",
+          "fix": "Сначала полностью перенеси вес и удержись за поручень."
+        }
+      ],
+      "precautions": [
+        "Убери предметы с пути и не выполняй без устойчивой опоры рядом."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": [
+          4,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Оставляй небольшой боковой зазор между следами стоп."
+      ],
+      "progressions": [
+        "Увеличь число контролируемых шагов с тем же поручнем."
+      ],
+      "alternatives": [
+        "tandem_stance"
+      ],
+      "photo": {
+        "trainer": "diana",
+        "phase": "intermediate",
+        "alt": "Диана в начале шага пяткой к носку, придерживаясь поручня.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Проверены линия шага, свободная стопа, контакт с закреплённой опорой и полный кадр.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/004/heel_to_toe_walk-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 48746,
+          "sha256": "47fd6567e5cd4629f3d88007fcf05abf29ee43092ebb4c7c2d2d81b025ffb582"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/004/heel_to_toe_walk-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4268,
+          "sha256": "60dbf8303ce963761313b257aafd8385f293c11a3c3517c455f3c18b6bbee264"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/balance-exercises/",
+          "use": "Сверка последовательности пятка к носку и близости стены."
+        }
+      ]
+    },
+    {
+      "id": "supported_side_steps",
+      "status": "ready",
+      "movementSignature": "supported_frontal_plane_step_close_gait",
+      "nameRu": "Приставные шаги вдоль поручня",
+      "nameEn": "Supported Lateral Side Steps",
+      "category": "balance",
+      "subcategory": "dynamic_lateral_gait",
+      "muscles": {
+        "primary": [
+          "Средняя ягодичная",
+          "Квадрицепсы"
+        ],
+        "secondary": [
+          "Приводящие бедра",
+          "Мышцы стопы"
+        ]
+      },
+      "equipment": [
+        "stable_support_nearby"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym",
+        "outdoors"
+      ],
+      "startingPosition": "Встань лицом к закреплённому поручню. Держись за него обеими руками, стопы параллельны, колени немного согнуты.",
+      "technique": [
+        "Шагни одной ногой в сторону, оставив носки направленными к поручню.",
+        "Перенеси часть веса на ведущую стопу и подтяни вторую, не перекрещивая ног.",
+        "После серии в одну сторону сделай столько же шагов обратно."
+      ],
+      "breathing": "Дыши ритмично, не напрягай плечи.",
+      "mistakes": [
+        {
+          "error": "Тянешься корпусом вместо шага",
+          "fix": "Укороти шаг и перенеси таз вместе с опорой."
+        },
+        {
+          "error": "Стопы перекрещиваются",
+          "fix": "Подводи вторую стопу только до обычной ширины стойки."
+        }
+      ],
+      "precautions": [
+        "Выбери свободный нескользкий участок и не используй мебель на колёсах."
+      ],
+      "prescription": {
+        "sets": [
+          2,
+          3
+        ],
+        "repetitions": [
+          4,
+          10
+        ],
+        "workSeconds": null,
+        "restSeconds": [
+          20,
+          60
+        ]
+      },
+      "measurement": [
+        "reps"
+      ],
+      "regressions": [
+        "Сократи шаг и перехватывайся руками после каждой пары шагов."
+      ],
+      "progressions": [
+        "Добавь несколько шагов без потери контроля."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "intermediate",
+        "alt": "Иван шагает в сторону вдоль поручня, держась обеими руками.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Носки и грудь обращены к поручню, обе стопы раскрыты в стороны без перекрёста, виден контакт рук с опорой.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/004/supported_side_steps-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 54426,
+          "sha256": "ade371753a1a82744e6963e841799281d52b26166aaf51497423bef2f05c60af"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/004/supported_side_steps-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4506,
+          "sha256": "eb560f020ba7ea9cf5793f88baab76e7caaf4a741b78df5a748d1687c1a39695"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/live-well/exercise/balance-exercises/",
+          "use": "Сверка шага в сторону и возвращения стопы без перекрёста."
+        }
+      ]
+    }
+  ]
+}
