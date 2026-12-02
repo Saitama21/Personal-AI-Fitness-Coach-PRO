@@ -166,6 +166,39 @@
       "bytes": 7738,
       "sha256": "dced8eeed1d158c92f685177a90c8eea3ae09bfe162813e99d303cf644f5d075",
       "reviewNote": "В кадре упоры бёдер и голеней, сиденье и спинка без обрезки."
+    },
+    {
+      "id": "barbell_row",
+      "original": "/assets/workouts/ivan-gym-back-angle-strength.webp",
+      "originalSha256": "df584e332f08a5ea307b34dab46cdfe23f1955fb37ced0e37f289ba0caf68d44",
+      "path": "/assets/exercise-expansion/baseline-thumbs/barbell_row-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 5924,
+      "sha256": "3632faf82048c913048f844ab8484e9a1d8d209cfeaeb7298857c6dcd20e3c2e",
+      "reviewNote": "В миниатюре видны оба конца грифа, хват, положение таза и подошвы; гриф удерживается у нижних рёбер."
+    },
+    {
+      "id": "pallof_press",
+      "original": "/assets/workouts/diana-gym-abdominal-control.webp",
+      "originalSha256": "404f5f91f9ed945981556f19a4eced88045d14b6f45bdc906215cc5a0d7edda6",
+      "path": "/assets/exercise-expansion/baseline-thumbs/pallof_press-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3926,
+      "sha256": "d3a05896bcfc24fbd347a33b060bd99896fa0938496ca1d377e43de931b7ed85",
+      "reviewNote": "В миниатюре не обрезаны обе стопы, видны блок, прямая линия троса и выпрямленные перед корпусом руки."
+    },
+    {
+      "id": "bodyweight_squat",
+      "original": "/assets/workouts/diana-home-full-body-no-bench.webp",
+      "originalSha256": "42e9df3b584b882dedc5c11f5438a429c61848183dfe7a104fbe849f337c9e89",
+      "path": "/assets/exercise-expansion/baseline-thumbs/bodyweight_squat-thumb.webp",
+      "width": 360,
+      "height": 240,
+      "bytes": 3508,
+      "sha256": "47a5f5488f66e2b89488dde47a3a4cc9fdb57bfcd343ccc677157f96b7d77310",
+      "reviewNote": "В миниатюре полностью видны обе стопы, положение коленей и вытянутые вперёд руки; внешнего груза нет."
     }
   ]
 }
