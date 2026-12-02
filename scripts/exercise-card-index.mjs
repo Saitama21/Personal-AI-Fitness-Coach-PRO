@@ -158,7 +158,9 @@ assert.equal(media.size+newMedia.size,readyImages.size);
 const importedImageHashes=new Set([...readyImages].map(path=>createHash("sha256").update(read("public"+path)).digest("hex")));
 for(const sha of visualVariantHashes){ assert.ok(!importedImageHashes.has(sha),"duplicate bodyweight image SHA"); importedImageHashes.add(sha); }
 for(const row of artSources)importedImageHashes.add(createHash("sha256").update(read("public"+row.cover.src)).digest("hex"));
+const newMuscleLabels=new Map([["Тонкая мышца","legs"],["Малая круглая мышца","shoulders"],["Разгибатели пальцев","arms"],["Сгибатели пальцев","arms"],["Мышцы хвата","arms"],["Мышца, поднимающая лопатку","back"]]);
 const releaseMuscle=name=>{
+  if(newMuscleLabels.has(name))return {name,group:newMuscleLabels.get(name)};
   const match=[
     ["core",/корпус|живот|диафрагм|\bcore\b/i],
     ["shoulders",/плечев.*пояс|часть плеча|мышцы плеч|дельт|ротатор.*плеч|надостн|подостн/i],
@@ -177,7 +179,7 @@ function releaseFacet(id){
    band_anchor:"band", band_high_anchor:"band", pullup_bar:"bar", double_kettlebell:"kettlebell",
    upright_cycle:"cardio", treadmill:"cardio", rowing_ergometer:"cardio", jump_rope:"cardio",
    parallel_bars:"bars", overhead_anchor:"suspension", suspension_trainer:"suspension", safety_collars:"barbell",
-   battle_rope:"functional", low_anchor:"functional", slam_ball:"functional", impact_safe_floor:"functional"
+   stability_ball:"functional", mat:"bench", step:"bench", battle_rope:"functional", low_anchor:"functional", slam_ball:"functional", impact_safe_floor:"functional"
  };
  return id.endsWith("_machine")?"machine":gearGroups[id]||id;
 }
@@ -220,6 +222,7 @@ for(const card of releaseCards){
   primaryMuscle,secondaryMuscles,equipmentOptions,equipmentFacets,difficulty:card.difficulty,trainerId:photo.trainer,
   illustration:{...photoRecord(photo),origin:"verified-catalog-expansion"},additionalPhotos:photo.additional.map(photoRecord),
   status:"ready",review:null,category:card.category,movementPattern:releaseEngineExercise(card).movementPattern,
+  ...(card.integration?{perSide:card.integration.perSide,...(card.measurement.includes("time")?{timeMeaning:card.integration.kind}:{})}:{}),
   precautions:card.precautions,prescription:card.prescription,measurement:card.measurement,alternatives:card.alternatives,
   alternativeLabels:card.alternatives.map(id=>exerciseList.find(e=>e.id===id).name),
   breathing:card.breathing,progressions:card.progressions,regressions:card.regressions,sources:card.sources,

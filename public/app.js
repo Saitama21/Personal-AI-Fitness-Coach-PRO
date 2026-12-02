@@ -5,10 +5,10 @@ import { localCoachReply } from "./coach-local.js?v=glass-7";
 import { dumbbellRestriction, previewDumbbellAdaptation, previewPlanUpdate, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, dumbbellModes, equipmentNames, inventoryDumbbells, sexNames } from "./profile-edit.js";
 import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, isCompatibleReplacementUnit, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
-import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=catalog-preview-1";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=catalog-preview-1";
-import { defaultFilters, catalogWorkout } from "./catalog.js?v=catalog-preview-1";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=catalog-preview-1";
+import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=catalog-preview-2-dev-1";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=catalog-preview-2-dev-1";
+import { defaultFilters, catalogWorkout } from "./catalog.js?v=catalog-preview-2-dev-1";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=catalog-preview-2-dev-1";
 import { addSetLog, removeLastSetLog, workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import {
   installRuntimeDiagnostics,
@@ -62,7 +62,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я работаю по локальным правилам, без языковой модели. Могу показать адаптацию к инвентарю, объяснить текущую программу и сверить записанную нагрузку." }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.10-catalog.1" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.10-catalog.2-dev.1" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -345,7 +345,8 @@ function holdTimerMarkup(exercise){
  const planned=Math.max(1,Number(exercise.setLogs[setIndex]?.reps)||exercise.repRange?.min||20);
  const remaining=timer?holdRemaining(timer):planned*1000;
  const label=!timer?"Запустить":remaining===0?"Повторить":timer.pausedMs!=null?"Продолжить":"Пауза";
- return `<section class="v2-panel lg-hold"><div><small>Удержание · подход ${setIndex+1}</small><output id="holdClock" aria-label="Время удержания">${formatCountdown(Math.ceil(remaining/1000))}</output></div>
+ const isMovement=recordedLoadKind(exercise)==="duration";
+ return `<section class="v2-panel lg-hold"><div><small>${isMovement?"Рабочий интервал":"Удержание"} · подход ${setIndex+1}</small><output id="holdClock" aria-label="${isMovement?"Время рабочего интервала":"Время удержания"}">${formatCountdown(Math.ceil(remaining/1000))}</output></div>
   <button class="primary-button" data-action="toggle-hold" ${restRemainingSeconds()>0&&!timer?"disabled":""}>${label}</button>
   ${timer?'<button class="v2-ico" data-action="reset-hold" aria-label="Сбросить таймер">'+icons.rotate+'</button>':''}
   <small id="holdComplete" role="status">${timer&&remaining===0?"Время вышло. Отметь подход, когда закончишь.":""}</small></section>`;
@@ -2046,7 +2047,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-10-catalog-1")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-10-catalog-2-dev-1")return;
     document.documentElement.dataset.formaPhotoWorker=data.cache;
   };
   active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);

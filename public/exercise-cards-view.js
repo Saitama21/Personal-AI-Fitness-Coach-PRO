@@ -1,6 +1,6 @@
 import { prescriptionLabel } from "./prescription-label.js";
-import { exerciseMuscles, equipmentFacets, exerciseEquipment, exerciseLevels, coaches, phases, findExerciseCards } from "./exercise-cards.js?v=catalog-preview-1";
-import { icon } from "./forma-v2.js?v=catalog-preview-1";
+import { exerciseMuscles, equipmentFacets, exerciseEquipment, exerciseLevels, coaches, phases, findExerciseCards } from "./exercise-cards.js?v=catalog-preview-2-dev-1";
+import { icon } from "./forma-v2.js?v=catalog-preview-2-dev-1";
 const esc = value=>String(value ?? "").replace(/[&<>'"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[c]));
 function filterSelect(key,label,options,selected){
  return `<label class="field">${label}<select data-exercise-facet="${key}"><option value="">Все</option>${Object.entries(options).map(([id,text])=>`<option value="${id}" ${id===selected?"selected":""}>${text}</option>`).join("")}</select></label>`;

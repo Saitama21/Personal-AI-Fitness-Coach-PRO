@@ -1,6 +1,6 @@
 const freeWeights = new Set(["dumbbells", "barbell", "kettlebell", "double_kettlebell", "slam_ball"]);
 const resistance = new Set(["band", "mini_band", "cable", "machine", "leg_extension_machine", "seated_calf_machine", "hip_adductor_machine"]);
-const supports = new Set(["bodyweight", "bench", "rack", "pullup_bar", "parallel_bars", "fixed_bar", "stable_support", "chair", "wall", "mat", "step", "suspension_trainer", "overhead_anchor"]);
+const supports = new Set(["bodyweight", "bench", "rack", "pullup_bar", "parallel_bars", "fixed_bar", "stable_support", "chair", "wall", "mat", "stability_ball", "step", "suspension_trainer", "overhead_anchor"]);
 
 const measuredResistance = new Set(["cable", "machine", "leg_extension_machine", "seated_calf_machine", "hip_adductor_machine"]);
 
@@ -17,7 +17,7 @@ export function loggedWorkingLoad(entry) {
   return sets.every(s => Number(s.weight) === first) ? first : null;
 }
 
-const timedMovement = new Set(["suitcase_carry", "stationary_bike", "farmer_walk", "treadmill_walk", "indoor_rowerg", "supported_march", "jump_rope_basic_bounce", "jumping_jack", "battle_rope_waves", "alternating_butt_kicks"]);
+const timedMovement = new Set(["suitcase_carry", "stationary_bike", "farmer_walk", "treadmill_walk", "indoor_rowerg", "supported_march", "jump_rope_basic_bounce", "jumping_jack", "battle_rope_waves", "alternating_butt_kicks", "low_impact_step_jack", "standing_knee_raise_cross_tap", "low_impact_aerobic_v_step"]);
 
 export function recordedLoadKind(entry) {
   if (entry?.unit === "сек.") return timedMovement.has(entry.exerciseId || entry.id) ? "duration" : "time";

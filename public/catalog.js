@@ -1,4 +1,4 @@
-import { exerciseEquipment } from "./exercise-cards.js?v=catalog-preview-1";
+import { exerciseEquipment } from "./exercise-cards.js?v=catalog-preview-2-dev-1";
 import { exerciseLoadFields } from "./engine/recommendation-copy.js";
 
 function catalogExerciseEquipment(card, meta) {
@@ -70,6 +70,8 @@ export function catalogMatchesProfile(card, profile, library) {
     return catalogWorkout(card,library).exercises.every(e=>e.equipmentUsed.length&&e.equipmentUsed.every(k=>capacity.has(k)));
   } catch { return false; }
 }
+export const workoutFocusLabel = card => card.focusLabel || card.muscleGroups[0] || "";
+const mainSteps = card => card.focusLabel ? card.exercises.filter(step => step.phase === "main") : card.exercises;
 export function filterCatalog(cards, filters, library) {
   const query = normalize(filters.query).split(/\s+/u).filter(Boolean);
   return cards.filter(card => {
@@ -80,17 +82,17 @@ export function filterCatalog(cards, filters, library) {
     if (filters.muscle && !card.muscleGroups.some(name => muscles[filters.muscle]?.[1].test(name))) return false;
     if (filters.equipment === 'bodyweight' && !card.equipment.every(equipFilters.bodyweight[1])) return false;
     if (filters.equipment && filters.equipment !== 'bodyweight' && !card.equipment.some(equipFilters[filters.equipment][1])) return false;
-    if (filters.mode === 'strength' && !card.exercises.some(e => library.get(e.exerciseId)?.unit === 'кг')) return false;
+    if (filters.mode === 'strength' && !mainSteps(card).some(e => library.get(e.exerciseId)?.unit === 'кг')) return false;
     if (filters.mode === 'bodyweight' && !card.equipment.every(equipFilters.bodyweight[1])) return false;
     if (filters.mode === 'saved' && !filters.saved?.includes(card.id)) return false;
-    const text = normalize([card.title, card.description, card.goal, card.structure, card.trainerName, levels[card.difficulty], ...card.muscleGroups,
-      ...card.equipment.map(key => equipmentLabels[key] || key), ...card.exercises.map(e => library.get(e.exerciseId)?.name)].join(' '));
+    const text = normalize([card.title, card.description, card.goal, card.structure, card.trainerName, levels[card.difficulty], workoutFocusLabel(card), ...card.muscleGroups,
+      ...card.equipment.map(key => equipmentLabels[key] || key), ...mainSteps(card).map(e => library.get(e.exerciseId)?.name)].join(' '));
     return query.every(word => text.includes(word));
   });
 }
 export function catalogWorkout(card, library) {
   return {
-    id: card.id, catalogId: card.id, title: card.title, dayName: 'Каталог', duration: card.durationMinutes, focus: card.muscleGroups.join(', '),
+    id: card.id, catalogId: card.id, title: card.title, dayName: 'Каталог', duration: card.durationMinutes, focus: card.focusLabel || card.muscleGroups.join(', '),
     cover: card.cover, trainerId: card.trainerId, muscleGroups: card.muscleGroups,
     exercises: card.exercises.map(item => {
       const meta = library.get(item.exerciseId);
