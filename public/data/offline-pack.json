@@ -61,7 +61,7 @@
       "path": "/assets/exercise-expansion/001/wall_sit-thumb.webp",
       "bytes": 4138,
       "sha256": "ca67dba88ef894157ed326d16f21f5b41aed1f316fefeeefee184820fa6e84bb",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/002/clamshell-full.webp",
@@ -625,7 +625,7 @@
       "path": "/assets/exercise-expansion/008/seated_forearm_rotation-thumb.webp",
       "bytes": 6314,
       "sha256": "96ddc6b1cf5cdf6236d3c23d0676a041681cf4208fa9786f57cd09653cd3b731",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/band_lateral_walk-full.webp",
