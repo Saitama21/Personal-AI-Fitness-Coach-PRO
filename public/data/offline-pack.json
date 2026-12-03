@@ -2602,6 +2602,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp044-dumbbell-floor-press-and-cable-curl-thumb.webp",
+      "bytes": 6554,
+      "sha256": "1ace8221a48ff73cbdce3a146a2ab4adeaa166f1942081b5085439f155e72224",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",

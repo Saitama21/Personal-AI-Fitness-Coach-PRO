@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "batch": 44,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp044-dumbbell-floor-press-and-cable-curl",
+      "title": "Жим гантелей с пола и сгибание рук на нижнем блоке",
+      "goal": "Раздельно нагрузить грудные мышцы и сгибатели локтя",
+      "description": "Ляг на спину, согни колени и поставь стопы на пол. Плавно опускай гантели до лёгкого касания задней части плеча с полом, не отбивай локти. Для нижнего блока возьми прямую рукоять и отдельно подбери сопротивление. Сгибай локти без качания корпуса.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → жим гантелей с пола → сгибание рук на нижнем блоке → растяжка груди",
+      "hero": "floor_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "floor_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 110,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_curl",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "floor_press",
+      "coverThumb": "/assets/workouts/exp044-dumbbell-floor-press-and-cable-curl-thumb.webp"
+    },
+    {
+      "id": "exp044-double-kettlebell-squat-and-bird-dog",
+      "title": "Две гири и коврик: фронтальный присед и разноимённое вытяжение",
+      "goal": "Тренировать двусторонний присед с грузом и отдельно удержание таза на четвереньках",
+      "description": "Возьми две одинаковые гири и поставь их в устойчивое положение у плеч. Плавно присядь на всей стопе. Закончив подходы, положи гири и только потом переходи на коврик. Вытягивай противоположные руку и ногу без разворота таза; после каждого повторения вернись в устойчивое положение.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Присед без груза → присед с двумя гирями → разноимённое вытяжение на четвереньках → растяжка сгибателей бедра",
+      "hero": "double_kettlebell_front_squat",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "double_kettlebell_front_squat"
+    },
+    {
+      "id": "exp044-suspension-y-and-close-grip-pushup",
+      "title": "Петли и пол: разведение рук буквой Y и отжимания узким хватом",
+      "goal": "Отдельно тренировать движение лопаток вверх и горизонтальный жим собственным весом",
+      "description": "Проверь верхнее крепление петель. Начни с небольшого наклона: поднимай руки по диагонали, не выгибая поясницу. На полу ставь ладони немного уже плеч, а не вплотную; корпус и таз поднимай вместе. Не продолжай серию, если жим превращается в прогиб.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → диагональное разведение в петлях → отжимания узким хватом → растяжка трицепса",
+      "hero": "suspension_y_fly",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 4,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "close_grip_pushup",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "suspension_y_fly"
+    },
+    {
+      "id": "exp044-seated-heel-raise-and-line-walk",
+      "title": "Подъём пяток сидя и ходьба по линии у опоры",
+      "goal": "Разделить движение голеностопа без отягощения и узкий шаг с поручнем",
+      "description": "Сядь на устойчивую скамью и поднимай пятки без отягощения, сохраняя носки на полу. Встань только у закреплённого поручня. Шагай, подводя пятку к носку, и переноси вес после постановки стопы. В счёте один шаг равен одному повторению, чередуй ноги.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движение стоп сидя → подъём пяток сидя → узкая ходьба у поручня → растяжка икр",
+      "hero": "heel_to_toe_walk",
+      "steps": [
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_unloaded_heel_raise",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_to_toe_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "heel_to_toe_walk"
+    }
+  ]
+}
