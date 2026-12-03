@@ -577,7 +577,7 @@
       "path": "/assets/exercise-expansion/008/knee_to_wall_mobility-thumb.webp",
       "bytes": 5344,
       "sha256": "476db9143f2ecf5fbaf0eacc7061e6646dc67ee72b90b494812eec28dfa20207",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/pike_pushup-full.webp",
@@ -757,7 +757,7 @@
       "path": "/assets/exercise-expansion/011/db_shrug-thumb.webp",
       "bytes": 2886,
       "sha256": "34507a54b1d96626f0eaefd13b0e2de7e35a2cf4f3b2b2f1bd07a3d0cab194f6",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/011/single_leg_db_rdl-full.webp",

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "batch": 20,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp020-ankle-rocks-and-calf-roller",
+      "title": "Голеностоп: движения сидя, стена и ролик",
+      "goal": "Раздельно двигать стопой без нагрузки и голеностопом с опорой",
+      "description": "Сидя мягко подвигай каждой стопой. У стены веди переднее колено вдоль носков, не отрывая пятку. Заверши лёгким прокатыванием икры; не дави на ахилл и подколенную область.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движения стопой сидя → колено к стене по сторонам → ролик для икры",
+      "hero": "knee_to_wall_mobility",
+      "steps": [
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "foam_roll_single_calf",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp020-double-bell-squat-and-floor-pushup",
+      "title": "Две гири: присед и отжимания от пола",
+      "goal": "Тренировать присед с передней нагрузкой и горизонтальный жим без инвентаря",
+      "description": "Разогрейся приседаниями без веса. Для основного приседа используй две одинаковые по весу гири и оставь запас повторений. Поставь гири на пол в стороне, затем сделай отжимания, не опираясь на рукояти.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → присед с двумя гирями → отжимания от пола",
+      "hero": "double_kettlebell_front_squat",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pushup",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp020-dumbbell-shrug-and-wrist-flexion",
+      "title": "Гантели: подъём плеч и сгибание запястий",
+      "goal": "Нагрузить верх трапеций и отдельно сгибатели кисти",
+      "description": "Поднимай плечи вертикально без кругов и без сгибания локтей. Затем сядь и смени гантели на более лёгкие для кистей; положи предплечья на бёдра и не поднимай локти. В заминке мягкое натяжение без рывков.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Подъём плеч → сгибание кистей сидя → растяжка сгибателей предплечья",
+      "hero": "db_shrug",
+      "steps": [
+        {
+          "exerciseId": "db_shrug",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_flexion",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 1,
+          "min": 12,
+          "max": 18,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp020-adductor-machine-and-floor-bridge",
+      "title": "Сведение бёдер в тренажёре и мост на полу",
+      "goal": "Нагрузить приводящие мышцы и отдельно потренировать разгибание бедра",
+      "description": "На тренажёре выбери исходную ширину без резкого натяжения и не помогай раскачиванием. Затем выполни ягодичный мост без внешнего веса. В заминке остановись при лёгком натяжении, не углубляя выпад.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Сведение бёдер сидя → мост без внешнего веса → лёгкая растяжка",
+      "hero": "machine_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 1,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp020-floor-yoga-hips-and-shoulders",
+      "title": "Мягкая йога: плечи и передняя поверхность бедра",
+      "goal": "Работать с подвижностью плеч в упоре и раскрывать переднюю поверхность бедра",
+      "description": "Начни движением позвоночника на четвереньках. В собаке мордой вниз можно оставить колени слегка согнутыми; не дави пятками в пол. В положении на одном колене не прогибайся в пояснице, затем поменяй сторону.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → собака мордой вниз → растяжка сгибателей бедра",
+      "hero": "yoga_downward_dog",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_downward_dog",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp020-side-steps-and-forward-step-down",
+      "title": "Боковые шаги и контролируемый спуск со ступени",
+      "goal": "Удерживать направление колена и таза при двух разных переносах веса",
+      "description": "Разомнись шагами на месте у неподвижной опоры. Во время боковых шагов не перекрещивай ноги. На низкой устойчивой ступени опускай свободную пятку почти до пола, но возвращайся наверх усилием опорной ноги.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Шаги с опорой → боковые шаги у поручня → спуск со ступени",
+      "hero": "forward_step_down",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}
