@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "batch": 41,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp041-rower-and-supported-side-steps",
+      "title": "Гребля и боковые шаги у опоры",
+      "goal": "Провести умеренную аэробную работу и отработать боковой шаг без скрещивания ног",
+      "description": "В гребке сначала толкай платформу ногами, затем подтяни рукоять. Закончи греблю, слезь с тренажёра и восстанови дыхание. Боковые шаги выполняй у неподвижного поручня; подтягивай вторую стопу без скрещивания. Одна серия в каждом направлении.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Шаги на месте у опоры → ровная гребля → шаги в обе стороны → растяжка икр",
+      "hero": "indoor_rowerg",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 1,
+          "min": 720,
+          "max": 900,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "indoor_rowerg"
+    },
+    {
+      "id": "exp041-forearm-extension-and-triceps",
+      "title": "Предплечья и трицепс: разгибание кистей и рук с гантелями",
+      "goal": "Проработать разгибатели запястья и локтя с разными рабочими весами",
+      "description": "Сначала проверь свободное вращение предплечий. Для кистей возьми лёгкие гантели и оставь предплечья на бёдрах. Отдельно подбери вес для разгибания рук над головой: не раскачивай корпус и не прогибай поясницу, чтобы поднять гантель.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Вращение предплечья → разгибание кистей → разгибание рук над головой → мягкая растяжка кистей",
+      "hero": "seated_db_wrist_extension",
+      "steps": [
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_db_wrist_extension",
+          "sets": 4,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "overhead_triceps_extension",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_extensor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "seated_db_wrist_extension"
+    },
+    {
+      "id": "exp041-warrior-and-thoracic-rotation",
+      "title": "Воин II и поворот грудной клетки на четвереньках",
+      "goal": "Потренировать устойчивую широкую стойку и контролируемый поворот грудной клетки отдельно",
+      "description": "В позе Воина веди переднее колено по линии стопы, не углубляй стойку ценой опоры задней ступни. В повороте на четвереньках оставляй таз над коленями и не переноси вес рывком. Выполняй обе стороны, не добирай амплитуду через поясницу.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → удержание Воина II → грудной поворот → поза ребёнка",
+      "hero": "yoga_warrior_2",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 4,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "yoga_warrior_2"
+    },
+    {
+      "id": "exp041-leg-extension-and-wall-hold",
+      "title": "Квадрицепсы: разгибание ног и удержание у стены",
+      "goal": "Совместить динамическое разгибание коленей и отдельное удержание без отягощения",
+      "description": "Настрой ось тренажёра по коленям, упор размести на нижней части голени выше стопы. Разгибай ноги плавно, без резкой фиксации. После отдыха перейди к стене и выбери высоту удержания, на которой стопы не отрываются и положение остаётся устойчивым.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разгибание колена без нагрузки → тренажёр → удержание у стены → растяжка передней поверхности бедра",
+      "hero": "machine_leg_extension",
+      "steps": [
+        {
+          "exerciseId": "seated_knee_extension_unloaded",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_sit",
+          "sets": 4,
+          "min": 20,
+          "max": 35,
+          "restSeconds": 85,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "machine_leg_extension"
+    }
+  ]
+}
