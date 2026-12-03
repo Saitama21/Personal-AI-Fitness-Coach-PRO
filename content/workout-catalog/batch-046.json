@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "batch": 46,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp046-low-impact-jacks-and-dead-bug",
+      "title": "Шаговые интервалы без прыжков и «Мёртвый жук»",
+      "goal": "Потренировать умеренный аэробный ритм и отдельно контроль корпуса с движением конечностей",
+      "description": "Выбирай темп, при котором можешь говорить. Вместо прыжков шагай в сторону по очереди, мягко возвращая стопу. После шагов восстанови дыхание и ляг на спину. Вытягивай противоположные руку и ногу, не позволяя пояснице выгибаться; вернись и сменяй сторону.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → шаговые интервалы → разноимённое вытяжение лёжа → спокойная заминка",
+      "hero": "low_impact_step_jack",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 5,
+          "min": 60,
+          "max": 90,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "low_impact_step_jack"
+    },
+    {
+      "id": "exp046-dumbbell-row-and-triceps-rope",
+      "title": "Тяга гантелей в наклоне и разгибание рук на верхнем блоке",
+      "goal": "Раздельно нагрузить горизонтальную тягу и разгибатели локтей",
+      "description": "Отведи таз назад и держи спину нейтральной. Подтяни обе гантели к нижним рёбрам, не выпрямляя корпус в конце тяги. Затем перейди к верхнему блоку. Возьми прямую рукоять или канат, подбери отдельное сопротивление и разгибай локти без раскачивания.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка наклона → тяга гантелей → разгибание рук на верхнем блоке → растяжка трицепса",
+      "hero": "dumbbell_bent_over_row",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_bent_over_row",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 115,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "triceps_pushdown",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "dumbbell_bent_over_row"
+    },
+    {
+      "id": "exp046-pilates-seated-fold-and-quadruped-rotation",
+      "title": "Пилатес и мобильность: наклон сидя и поворот на четвереньках",
+      "goal": "Различить плавное сгибание туловища и отдельный поворот грудной клетки",
+      "description": "В наклоне сиди на седалищных костях и мягко округляй спину вперёд без рывка. При необходимости слегка согни колени. Для поворота на четвереньках оставь таз над коленями, одну ладонь на полу и веди локоть другой руки вверх до удобной точки.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → наклон сидя → грудной поворот в упоре → поза ребёнка",
+      "hero": "pilates_spine_stretch",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "pilates_spine_stretch"
+    },
+    {
+      "id": "exp046-lateral-lunge-and-step-down",
+      "title": "Боковые выпады с гантелями и спуск со ступени",
+      "goal": "Разделить боковое усилие с нагрузкой и медленное опускание на одной ноге",
+      "description": "Для выпада поставь всю ведущую стопу на пол и отведи таз назад. После подходов отложи гантели. На низкой нескользкой ступени медленно опускай свободную пятку к полу, не перенося на неё вес. Вернись на ступень движением опорной ноги.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Движение голеностопа у стены → боковые выпады → спуск со ступени без веса → растяжка икр",
+      "hero": "dumbbell_lateral_lunge",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_lateral_lunge",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "dumbbell_lateral_lunge"
+    }
+  ]
+}

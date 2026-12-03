@@ -505,7 +505,7 @@
       "path": "/assets/exercise-expansion/007/pilates_spine_stretch-thumb.webp",
       "bytes": 4248,
       "sha256": "d5887cb76fc4dd4623bdb353fcc05316ce28dc886efdb86fc5ce451cc06e06d6",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/pilates_tabletop_hundred-full.webp",
