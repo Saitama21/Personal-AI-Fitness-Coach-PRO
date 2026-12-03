@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 53,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp053-rower-and-dumbbell-bench",
+      "title": "Гребля в ровном темпе и жим гантелей лёжа",
+      "goal": "Поработать над аэробным темпом и отдельно выполнить горизонтальный жим",
+      "description": "На гребле сначала толкай платформу ногами, затем подключай корпус и руки. Веди рукоять обратно в обратном порядке. После гребли восстанови дыхание. На скамье прижми стопы к полу, опускай гантели подконтрольно и не сталкивай их наверху.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → гребля → жим гантелей лёжа → растяжка груди",
+      "hero": "indoor_rowerg",
+      "focusExercise": "indoor_rowerg",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 2,
+          "min": 180,
+          "max": 240,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_bench_press",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp053-mat-saw-and-side-plank",
+      "title": "Пилатес: «пила» и боковая планка",
+      "goal": "Различить контролируемый поворот сидя и удержание корпуса на боку",
+      "description": "В «пиле» сначала поверни грудную клетку, затем потянись противоположной рукой к стопе. Не отрывай таз ради амплитуды. В боковой планке поставь локоть под плечо, выстрой корпус в линию и дыши свободно. Выполни обе стороны без рывков.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → «пила» → боковая планка → поза ребёнка",
+      "hero": "pilates_saw",
+      "focusExercise": "pilates_saw",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 3,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp053-suspension-y-and-leg-extension",
+      "title": "Подъём рук в петлях и разгибание ног",
+      "goal": "Отработать подъём рук в форме Y и отдельно нагрузить квадрицепсы в тренажёре",
+      "description": "Используй петли только с надёжным верхним креплением. Встань так, чтобы наклон был небольшим и стропы оставались натянутыми. Подними руки в форму Y, не прогибаясь. Затем настрой тренажёр: совмести колени с осью рычага и положи валик на нижнюю часть голеней над стопами. Возвращай валик плавно.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разгибание колена без груза → подъём рук в петлях → разгибание ног в тренажёре → растяжка бёдер",
+      "hero": "suspension_y_fly",
+      "focusExercise": "suspension_y_fly",
+      "steps": [
+        {
+          "exerciseId": "seated_knee_extension_unloaded",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
