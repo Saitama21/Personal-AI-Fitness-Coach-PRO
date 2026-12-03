@@ -2554,6 +2554,18 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp036-barbell-row-pushup-hollow-thumb.webp",
+      "bytes": 8910,
+      "sha256": "88393fd1c029e359c108590b44224c2dd777e35f9ee2b9fd227c6176bea6b00e",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp036-leg-press-and-dead-bug-thumb.webp",
+      "bytes": 12072,
+      "sha256": "c3fbdea7af5f2b03ca76ad0e5ff2b200690f345e11e2f7af2975268f2febf597",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
