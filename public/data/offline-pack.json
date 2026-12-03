@@ -157,7 +157,7 @@
       "path": "/assets/exercise-expansion/004/heel_to_toe_walk-thumb.webp",
       "bytes": 4268,
       "sha256": "60dbf8303ce963761313b257aafd8385f293c11a3c3517c455f3c18b6bbee264",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/004/seated_neck_side_stretch-full.webp",
