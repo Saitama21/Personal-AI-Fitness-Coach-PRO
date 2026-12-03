@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "batch": 32,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp032-bench-pullover-and-supported-row",
+      "title": "Скамья и гантели: тяга с опорой грудью и пуловер",
+      "goal": "Раздельно проработать тягу к корпусу и опускание рук за голову с контролем плеч",
+      "description": "На регулируемой скамье с поднятой спинкой упрись грудью в спинку и тяни гантели к нижним рёбрам. Затем настрой скамью горизонтально и возьми одну более лёгкую гантель для пуловера. Опускай её за голову лишь до позиции, в которой не поднимаются рёбра.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → тяга на наклонной скамье → пуловер на горизонтальной → растяжка",
+      "hero": "chest_supported_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chest_supported_row",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_pullover",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 24,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp032-bench-pullover-and-supported-row-thumb.webp"
+    },
+    {
+      "id": "exp032-cables-press-row-and-anti-rotation",
+      "title": "Блоки: жим от груди, тяга сидя и жим Палофа",
+      "goal": "Сочетать противоположные движения верхней части тела и удержание корпуса от поворота",
+      "description": "Поставь две рукояти для жима и стой устойчиво в разножке. Для тяги сидя поменяй станцию, упрись стопами в платформу и не раскачивайся. Заверши Палофом с одной рукоятью и меньшим сопротивлением; меняй сторону.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Мягкая разминка груди → жим на блоках → тяга сидя → Палоф → растяжка",
+      "hero": "cable_chest_press",
+      "steps": [
+        {
+          "exerciseId": "open_book",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "cable_chest_press",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_cable_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp032-cables-press-row-and-anti-rotation-thumb.webp"
+    },
+    {
+      "id": "exp032-reverse-lunge-and-wall-hold",
+      "title": "Дома: обратный выпад и удержание у стены",
+      "goal": "Сочетать одностороннее движение ног и неподвижное усилие с опорой спиной",
+      "description": "Подготовь таз на четвереньках. В обратном выпаде шагай назад без отягощения и возвращайся через переднюю ногу. Затем в стульчике у стены выбери высоту, которую удерживаешь без задержки дыхания. Закончи растяжкой икр.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Разминка таза → обратные выпады → стульчик на время → растяжка икр",
+      "hero": "wall_sit",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "reverse_lunge",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_sit",
+          "sets": 3,
+          "min": 16,
+          "max": 28,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp032-tree-open-book-and-seated-fold",
+      "title": "Баланс и подвижность: дерево, раскрытие груди и наклон сидя",
+      "goal": "Перейти от удержания равновесия к мягкому повороту и наклону корпуса",
+      "description": "Для дерева ставь стопу на голень, не на колено. В раскрытии грудного отдела лёжа держи колени вместе и не тяни верхнюю руку к полу. Затем сядь и выполни спокойный наклон вперёд от таза без рывка.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Движение позвоночника → дерево → раскрытие лёжа → наклоны сидя",
+      "hero": "yoga_tree",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_tree",
+          "sets": 3,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "open_book",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp032-steady-row-and-floor-bridge",
+      "title": "Гребля в ровном темпе и ягодичный мост",
+      "goal": "Сочетать непрерывный аэробный блок с отдельным контролируемым разгибанием таза",
+      "description": "Разомни таз на четвереньках. На эргометре сначала отталкивайся ногами, затем подключай корпус и руки. Держи разговорный темп. После остановки сойди с тренажёра, сделай мост без веса и закончи растяжкой ягодичных.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Разминка таза → ровная гребля 15–19 минут → мост на полу → растяжка",
+      "hero": "indoor_rowerg",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 1,
+          "min": 900,
+          "max": 1140,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "indoor_rowerg"
+    },
+    {
+      "id": "exp032-fitball-squat-and-supported-lateral-steps",
+      "title": "Фитбол у стены и боковые шаги у опоры",
+      "goal": "Отработать присед с контролем глубины и боковую ходьбу без отягощения",
+      "description": "Присядь с мячом у стены, держа пятки на полу. Убери фитбол перед следующей станцией. Для приставных шагов держись за неподвижный поручень, не перекрещивай ноги и сделай одинаковое число шагов вправо и влево.",
+      "location": "home-gym",
+      "difficulty": "beginner",
+      "structure": "Подготовка голеностопа → присед с фитболом → приставные шаги с опорой → растяжка",
+      "hero": "stability_ball_wall_squat",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stability_ball_wall_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 24,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
