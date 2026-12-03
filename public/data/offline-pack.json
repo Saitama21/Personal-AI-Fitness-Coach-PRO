@@ -1273,7 +1273,7 @@
       "path": "/assets/exercise-expansion/release-pulls/dumbbell_bent_over_row-thumb.webp",
       "bytes": 8626,
       "sha256": "287d577c23cb3098a272adcbdaf12e0b5e29fe278d907cfa4b1be57dcfc4e35e",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-bottom-full.webp",
@@ -2413,6 +2413,18 @@
       "path": "/assets/workouts/exp002-home-squat-push-stability-thumb.webp",
       "bytes": 4174,
       "sha256": "abf398fb130e9de7e39364ae22bc3e2d61ad7f6b8cddd0ed0ba1f467c18007c7",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp021-cable-back-unilateral-and-pallof-thumb.webp",
+      "bytes": 10282,
+      "sha256": "cd01dd230e5a85ac5a516df44242ee4e4b6b3f6e2e5f8883af3d7956c452c0b0",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp021-floor-control-four-point-to-side-thumb.webp",
+      "bytes": 7540,
+      "sha256": "0b75f55acefaaaa6871e7d5d6df26dffcb1237890cbd4b78ab23bf56738781d8",
       "core": true
     },
     {
