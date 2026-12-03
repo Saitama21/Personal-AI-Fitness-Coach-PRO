@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "batch": 22,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp022-pilates-hip-circle-and-adduction",
+      "title": "Пилатес: круги ногой и приведение на боку",
+      "goal": "Контролировать таз при круге ногой и при подъёме нижней ноги на боку",
+      "description": "Начни мягким движением на четвереньках. Лёжа на спине делай небольшие круги без переката таза. За подход сделай суммарно 4–8 кругов на ногу, поровну в каждом направлении. В приведении верхнюю ногу согни, поставь стопу на коврик и поднимай только прямую нижнюю.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Разминка на четвереньках → круги ногой и приведение → вытяжение сидя → поза ребёнка",
+      "hero": "pilates_leg_circle",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 3,
+          "min": 4,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_hip_adduction",
+          "sets": 2,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp022-cable-elbows-and-delts",
+      "title": "Блок: руки и средняя дельта",
+      "goal": "Отдельно нагрузить сгибатели и разгибатели локтя и среднюю дельту",
+      "description": "Начни с лёгкой тяги к лицу. В сгибании и разгибании рук не раскачивай корпус. Для отвода руки используй меньшую нагрузку и поднимай её только в комфортном диапазоне; на отведение положены подходы на каждую сторону.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Лёгкая тяга к лицу → сгибание рук → разгибание → отведение руки в сторону",
+      "hero": "cable_curl",
+      "steps": [
+        {
+          "exerciseId": "face_pull",
+          "sets": 2,
+          "min": 10,
+          "max": 13,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "cable_curl",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "triceps_pushdown",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_lateral_raise",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp022-cable-elbows-and-delts-thumb.webp"
+    },
+    {
+      "id": "exp022-high-band-pull-and-suspension-y",
+      "title": "Высокая тяга ленты и подъём рук в петлях",
+      "goal": "Тренировать вертикальную тягу и контроль лопаток в диагональном подъёме рук",
+      "description": "Разомни верх спины лёгким разведением ленты. Вертикальную тягу выполняй с отдельным надёжным высоким креплением. В петлях начни с небольшого наклона, не прогибай поясницу и не отпускай рукояти под нагрузкой.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Лёгкие разведения ленты → тяга сверху → подъём рук в Y → растяжка груди",
+      "hero": "band_anchored_pulldown",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 2,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp022-dumbbell-lateral-lunge-press-and-carry",
+      "title": "Гантели: боковой выпад, жим и переноска",
+      "goal": "Развивать силу ног вбок, жим над головой и выносливость хвата",
+      "description": "Начни с шагов на месте. В боковом выпаде удерживай всю стопу опорной ноги на полу. Для жима подбери нагрузку без прогиба поясницы, а для переноски оставь свободный проход. Меняй вес между движениями, если отличаются рабочие усилия.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Шаги без прыжка → боковой выпад → жим стоя → переноска → растяжка",
+      "hero": "dumbbell_lateral_lunge",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_lateral_lunge",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_dumbbell_press",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 22,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp022-pullup-and-locked-arm-support",
+      "title": "Турник и брусья: подтягивания и статический упор",
+      "goal": "Развивать строгую вертикальную тягу и устойчивость плеч на прямых руках",
+      "description": "Разогрей верх спины лёгким разведением ленты. На турнике оставляй запас, без рывка и маха. На брусьях удерживай спокойную опору с прямыми, но не переразогнутыми локтями; не превращай упор в отжимания.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разведения ленты → строгие подтягивания → статический упор → заминка",
+      "hero": "parallel_bar_support_hold",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 3,
+          "max": 6,
+          "restSeconds": 110,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 3,
+          "min": 12,
+          "max": 22,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

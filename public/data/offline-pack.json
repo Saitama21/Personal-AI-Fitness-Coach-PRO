@@ -2428,6 +2428,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp022-cable-elbows-and-delts-thumb.webp",
+      "bytes": 7576,
+      "sha256": "263823291be535daa6d239fd4587e844b9545e7257d5344049dc82711a3bd6df",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
