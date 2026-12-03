@@ -181,7 +181,7 @@
       "path": "/assets/exercise-expansion/004/seated_toe_raise-thumb.webp",
       "bytes": 5416,
       "sha256": "a7b95163dfc555be0f920985a17f1c5f2aa3685f5582afb2493734407f04d2de",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/004/side_lying_quad_stretch-full.webp",
@@ -2647,6 +2647,12 @@
       "path": "/assets/workouts/exp065-cable-face-pull-and-elbow-curl-thumb.webp",
       "bytes": 7552,
       "sha256": "5e60bc4e44803a8706381e14537c4fd5ddb3922ec56d9744ae45c41059ba92a0",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp066-single-cable-row-and-squeeze-press-thumb.webp",
+      "bytes": 8922,
+      "sha256": "f47a875a9725d0106fea3e77935f0821651687a927c6c93d1301bc39d4355efe",
       "core": true
     },
     {
