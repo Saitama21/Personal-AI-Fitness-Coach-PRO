@@ -2476,6 +2476,24 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp029-barbell-curl-overhead-triceps-and-wrist-thumb.webp",
+      "bytes": 4662,
+      "sha256": "7c4dda2b1ce488dc297c746f6806a8b2475949f18fe45559efe48260ff303d2a",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp029-flat-bench-fly-press-and-kickback-thumb.webp",
+      "bytes": 6472,
+      "sha256": "a1ef5a256a914d26d0670b18468201ee0923b4ffc8da66b6ac810c6c4ba0f9dc",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp029-kettlebell-deadlift-and-pallof-thumb.webp",
+      "bytes": 5424,
+      "sha256": "082f11d96cbb012b371d560c597cd83e59f85576f8fb144c3d3d750c229f50c5",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
