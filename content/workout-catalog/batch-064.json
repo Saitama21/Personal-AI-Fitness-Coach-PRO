@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 64,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp064-hanging-knees-and-rope-face-pull",
+      "title": "Подъём коленей в висе и тяга каната к лицу",
+      "goal": "Отработать движение таза в висе и затем нагрузить заднюю часть плеч на блоке",
+      "description": "Начни с подъёмов коленей, пока хват не утомлён. На надёжной перекладине сначала погаси раскачивание, затем плавно поднимай согнутые колени и контролируй опускание. Останови подход, если теряешь хват. Для тяги каната встань устойчиво и веди концы каната к вискам, не отклоняя туловище.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разведение ленты → подъём коленей в висе → тяга каната → растяжка груди",
+      "hero": "hanging_knee_raise",
+      "coverThumb": "/assets/workouts/exp064-hanging-knees-and-rope-face-pull-thumb.webp",
+      "focusExercise": "hanging_knee_raise",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "hanging_knee_raise",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "face_pull",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp064-adductor-machine-and-wall-hold",
+      "title": "Сведение бёдер в тренажёре и стульчик у стены",
+      "goal": "Раздельно нагрузить приводящие мышцы и удержать устойчивое положение в полуприседе",
+      "description": "Настрой тренажёр приведения так, чтобы подушки упирались во внутреннюю сторону бёдер, а стартовая ширина не вызывала резкого натяжения. Своди бёдра плавно. Затем прижми спину и таз к стене, опирайся на обе стопы и выбери глубину, на которой контролируешь колени. В стульчике записывай время, а не сопротивление тренажёра.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Присед без веса → сведение бёдер → стульчик у стены → растяжка приводящих",
+      "hero": "machine_hip_adduction",
+      "focusExercise": "machine_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_sit",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 1,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp064-chair-rise-and-thoracic-turn",
+      "title": "Вставание со стула и повороты грудного отдела сидя",
+      "goal": "Совместить вставание без помощи рук и мягкий поворот корпуса сидя",
+      "description": "Возьми устойчивый стул без колёс. Для вставания поставь стопы на пол и перенеси корпус немного вперёд; садись медленно и сначала перенеси вес на сиденье, прежде чем вставать снова. Затем сложи руки у груди и мягко поверни грудную клетку, оставляя таз и стопы неподвижными. Один поворот с возвратом к центру — одно повторение на эту сторону.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Повороты предплечья → вставание со стула → повороты корпуса → мягкий боковой наклон головы",
+      "hero": "chair_sit_to_stand",
+      "focusExercise": "chair_sit_to_stand",
+      "steps": [
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_upright_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_neck_side_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
