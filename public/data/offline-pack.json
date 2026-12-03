@@ -613,7 +613,7 @@
       "path": "/assets/exercise-expansion/008/quadruped_thoracic_rotation-thumb.webp",
       "bytes": 6544,
       "sha256": "c4a8b0e1f328b89b595caeb9caebcc3df147b6ed01b98aed84616113b7d3584e",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/seated_forearm_rotation-full.webp",
@@ -2431,6 +2431,18 @@
       "path": "/assets/workouts/exp022-cable-elbows-and-delts-thumb.webp",
       "bytes": 7576,
       "sha256": "263823291be535daa6d239fd4587e844b9545e7257d5344049dc82711a3bd6df",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp024-dumbbells-press-hammer-and-triceps-thumb.webp",
+      "bytes": 7850,
+      "sha256": "829cbb260dd94c0bf90a97590308e61fcb154c64e82f61eb771487d4c8f1f0b5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp024-push-pull-press-machines-thumb.webp",
+      "bytes": 8474,
+      "sha256": "13196910840ffd2d07d2130fb9ae6a376ad0830baee4a975246b53fdd36e75c5",
       "core": true
     },
     {
