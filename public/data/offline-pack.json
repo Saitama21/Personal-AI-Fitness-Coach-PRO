@@ -673,7 +673,7 @@
       "path": "/assets/exercise-expansion/009/jumping_jack-thumb.webp",
       "bytes": 2960,
       "sha256": "2c52be7ec78b5edc94c0a047d3dd16b064c4fad284973c40bb8ad2a2fde7b9c3",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/010/alternating_butt_kicks-full.webp",
@@ -2455,6 +2455,12 @@
       "path": "/assets/workouts/exp026-barbell-bench-and-row-thumb.webp",
       "bytes": 11798,
       "sha256": "ef81e3ee717df81a6b6ebaa38d39f484cdfa8879d57f17eb8440b27955b46b58",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp027-cable-seated-row-fly-and-triceps-thumb.webp",
+      "bytes": 8398,
+      "sha256": "3a2316ab254e5f153548f2d03524284033f247e7ed614ecafad84a9ff01e7eab",
       "core": true
     },
     {
