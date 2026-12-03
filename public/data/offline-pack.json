@@ -2608,6 +2608,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp045-single-dumbbell-press-and-band-walk-thumb.webp",
+      "bytes": 3690,
+      "sha256": "c2af276702e6f6395944fd3e89e1b921b90e0f59038251c4f245e9ea936e4ded",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
