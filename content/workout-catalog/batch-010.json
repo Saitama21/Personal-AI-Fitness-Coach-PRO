@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": 10,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp010-bench-dumbbells-forearms-and-upper-back",
+      "title": "Наклонная скамья: верх спины и разгибатели кисти",
+      "goal": "Тренировать верх спины и отдельно разгибатели кисти",
+      "description": "На тяге грудь остаётся на скамье. Для работы кистей сядь устойчиво и обопрись предплечьями; используй гантели легче, чем для тяги.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Тяга с опорой грудью → отдельный кистевой блок → короткая растяжка",
+      "hero": "seated_db_wrist_extension",
+      "steps": [
+        {
+          "exerciseId": "chest_supported_row",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_extension",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp010-suspension-and-wall-slide",
+      "title": "Подвесные петли и стена: контроль лопаток",
+      "goal": "Тренировать подъём рук и контроль лопаток без тяжёлого жима",
+      "description": "У стены сначала отработай подъём с мини-лентой. На петлях проверь верхнее крепление и начни в положении ближе к вертикали. Сохраняй устойчивую опору стоп, не отклоняйся резко.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка грудного отдела → лента у стены → подвесные петли",
+      "hero": "suspension_y_fly",
+      "steps": [
+        {
+          "exerciseId": "open_book",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_wall_slide",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp010-wall-roller-calf-mobility",
+      "title": "Стена и ролик: подвижность голеностопа",
+      "goal": "Упражнять движение голеностопа и мягко разгрузить икры после ходьбы",
+      "description": "Подводи колено к стене, не отрывая пятку. Ролик веди по мышце икры без давления на подколенную область. Для растяжки не пружинь; делай работу на обеих ногах.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Активная подвижность → мягкое прокатывание → растяжка",
+      "hero": "foam_roll_single_calf",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "foam_roll_single_calf",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp010-high-anchor-band-and-wall-sit",
+      "title": "Эспандер и стена: тяга сверху и стульчик",
+      "goal": "Совместить вертикальную тягу с изометрической работой ног",
+      "description": "Проверь верхнее крепление ленты по инструкции производителя. Сначала закончи тягу, затем у стены выбери удобную глубину стульчика, не стремясь обязательно к прямому углу.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Лёгкая подготовка плеч → вертикальная тяга → удержания у стены",
+      "hero": "band_anchored_pulldown",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_sit",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp010-seated-calf-machine-and-chair-toes",
+      "title": "Голень: икроножный тренажёр и подъёмы носков сидя",
+      "goal": "Тренировать разные направления движения стопы",
+      "description": "Первым блоком сделай подъёмы пяток в тренажёре: выбери небольшой вес и двигайся без рывка. Затем на устойчивом стуле оставляй пятки на полу и поднимай носки.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Подъёмы пяток с нагрузкой → подъёмы носков без веса → лёгкая растяжка",
+      "hero": "machine_seated_calf",
+      "steps": [
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
