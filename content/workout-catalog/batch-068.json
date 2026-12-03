@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 68,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp068-strict-pullup-and-pike-press",
+      "title": "Строгие подтягивания и отжимания с высоким тазом",
+      "goal": "Потренировать вертикальную тягу на перекладине и жим с собственным весом",
+      "description": "На надёжной перекладине выполни строгие подтягивания без маха, медленно опускайся и оставляй запас повторений. Затем отдохни и перейди к отжиманиям с высоким тазом. Направляй голову между кистями и немного вперёд; остановись до касания пола и не переноси вес на голову. Подход заканчивается при потере контроля.",
+      "location": "home-basic",
+      "difficulty": "advanced",
+      "structure": "Разведение ленты → строгие подтягивания → отжимания с высоким тазом → растяжка груди",
+      "hero": "strict_pullup",
+      "focusExercise": "strict_pullup",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 4,
+          "max": 7,
+          "restSeconds": 105,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp068-kettlebell-hinge-and-wall-hold",
+      "title": "Становая тяга гири и стульчик у стены",
+      "goal": "Отработать подъём гири от пола и статическое удержание ног без груза",
+      "description": "В тяге отведи таз назад, возьми гирю двумя руками и встань, опираясь на всю стопу. Ставь её на пол мягко, не прогибайся назад. Для стульчика положи гирю, упрись спиной в стену и выбери глубину, на которой обе стопы сохраняют опору. Отдельно записывай вес гири и время удержания.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → тяга гири → стульчик у стены → растяжка икр",
+      "hero": "kettlebell_deadlift",
+      "focusExercise": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_sit",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp068-pilates-leg-circles-and-rockback",
+      "title": "Круги ногой лёжа и отведение таза назад на четвереньках",
+      "goal": "Двигать бедром в разных положениях, не компенсируя амплитуду движением поясницы",
+      "description": "Ляг на спину и рисуй поднятой ногой небольшие круги, удерживая таз на полу. Один замкнутый круг — одно повторение. На каждой ноге раздели повторы между двумя направлениями. Затем на четвереньках мягко смещай таз назад, не отрывая ладони и колени и сохраняя исходную форму спины. Верни плечи над ладонями без раскачки.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → круги ногой → отведение таза назад → поза ребёнка",
+      "hero": "pilates_leg_circle",
+      "focusExercise": "pilates_leg_circle",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
