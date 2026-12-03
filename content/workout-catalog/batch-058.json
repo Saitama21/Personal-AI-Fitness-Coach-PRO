@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 58,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp058-upright-bike-and-cable-pallof",
+      "title": "Велотренажёр и жим Палофа на блоке",
+      "goal": "Удержать ровный темп педалирования и отдельно потренировать сопротивление повороту корпуса",
+      "description": "Настрой седло и начни с лёгкого сопротивления. Во время основной части сохраняй темп, при котором можешь говорить фразами. После остановки велосипеда перейди к блоку. Встань боком, выжимай рукоять перед собой без разворота груди. Выполни обе стороны.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Подъём носков сидя → велотренажёр → жим Палофа → растяжка икр",
+      "hero": "stationary_bike",
+      "focusExercise": "stationary_bike",
+      "steps": [
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 1,
+          "min": 600,
+          "max": 780,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp058-step-down-and-rear-delt-fly",
+      "title": "Спуск с низкой ступени и разведение гантелей в наклоне",
+      "goal": "Отработать мягкое касание пяткой и отдельно нагрузить задние дельты",
+      "description": "С низкой устойчивой ступени опускай пятку свободной ноги к полу, не перенося на неё вес. Вернись вверх усилием опорной ноги. Затем возьми лёгкие гантели, наклонись от таза и разведи руки, сохраняя мягкие локти и неподвижный корпус.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Ягодичный мост без груза → спуск со ступени → разведение гантелей в наклоне → растяжка груди",
+      "hero": "forward_step_down",
+      "focusExercise": "forward_step_down",
+      "steps": [
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "rear_delt_fly",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp058-supported-shoulder-neck-and-wrist",
+      "title": "Маятник плечом, повороты головы и растяжка запястья",
+      "goal": "Мягко подвигать плечом и шеей, затем растянуть разгибатели предплечья",
+      "description": "Обопрись одной рукой на устойчивую столешницу. Дай второй руке свободно висеть и слегка покачивай её движением корпуса. Потом сядь и медленно поворачивай голову, не поднимая плеч. В конце мягко согни кисть вытянутой руки второй ладонью, не дави на пальцы.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → маятник с опорой → повороты головы сидя → растяжка разгибателей запястья",
+      "hero": "supported_shoulder_pendulum",
+      "focusExercise": "supported_shoulder_pendulum",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "supported_shoulder_pendulum",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_neck_rotation",
+          "sets": 2,
+          "min": 2,
+          "max": 3,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_extensor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
