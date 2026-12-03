@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 56,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp056-rope-and-quadruped-rotation",
+      "title": "Скакалка короткими сериями и повороты на четвереньках",
+      "goal": "Отработать низкие приземления и отдельно мягко повернуть грудную клетку",
+      "description": "Перед прыжками расчисти место сверху и вокруг. Крути скакалку кистями, прыгай невысоко и приземляйся мягко. Если теряется ритм, остановись и начни снова. После последнего интервала восстанови дыхание, затем в упоре на четвереньках направляй свободный локоть вверх, оставляя таз над коленями.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → скакалка → повороты на четвереньках → растяжка икр",
+      "hero": "jump_rope_basic_bounce",
+      "focusExercise": "jump_rope_basic_bounce",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 3,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp056-double-kettlebell-squat-and-shrug",
+      "title": "Присед с двумя гирями и шраги с гантелями",
+      "goal": "Нагрузить ноги в приседе и отдельно отработать подъём плеч без раскачки",
+      "description": "Держи две гири у плеч, локти близко к корпусу. Приседай между стопами, не теряя опору пятками, затем вернись в стойку. Для шрагов замени гири на гантели: поднимай плечи вверх и опускай медленно, не вращая ими и не сгибая локти. Вес для двух движений выбирай отдельно.",
+      "location": "home-gym",
+      "difficulty": "advanced",
+      "structure": "Присед без веса → присед с двумя гирями → шраги → растяжка груди",
+      "hero": "double_kettlebell_front_squat",
+      "focusExercise": "double_kettlebell_front_squat",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "db_shrug",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp056-seated-heel-raise-and-upright-rotation",
+      "title": "Подъём пяток и повороты грудной клетки сидя",
+      "goal": "Мягко подвигать стопами и грудной клеткой в положении сидя",
+      "description": "Сядь на устойчивую скамью. Поднимай пятки, сохраняя контакт передней части стоп с полом и не прижимая колени руками. Для поворотов пересядь на устойчивый стул, скрести руки, оставь таз неподвижным и мягко поверни грудную клетку. В конце встань и потяни кисть другой рукой до лёгкого натяжения, не нажимая резко.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Вращение предплечий → подъём пяток → повороты грудной клетки → растяжка сгибателей кисти",
+      "hero": "seated_upright_thoracic_rotation",
+      "focusExercise": "seated_upright_thoracic_rotation",
+      "steps": [
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_unloaded_heel_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_upright_thoracic_rotation",
+          "sets": 2,
+          "min": 4,
+          "max": 5,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
