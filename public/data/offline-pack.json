@@ -205,7 +205,7 @@
       "path": "/assets/exercise-expansion/004/supported_side_steps-thumb.webp",
       "bytes": 4506,
       "sha256": "eb560f020ba7ea9cf5793f88baab76e7caaf4a741b78df5a748d1687c1a39695",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/005/cat_cow-full.webp",

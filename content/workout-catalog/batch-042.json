@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "batch": 42,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp042-fitball-curl-and-pallof",
+      "title": "Фитбол и блок: сгибание ног и жим Палофа",
+      "goal": "Разделить сгибание коленей с опорой пятками и удержание корпуса от поворота",
+      "description": "Ляг на коврик, поставь пятки на фитбол. Подними таз, оставив плечи и затылок на полу. Подкатывай мяч пятками и возвращай его без резкого опускания таза. Для жима встань боком к тросу и подбери сопротивление, с которым плечи и таз не разворачиваются.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Отведение таза назад → сгибание ног на фитболе → антивращение на блоке → растяжка сгибателей бедра",
+      "hero": "swiss_ball_hamstring_curl",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "swiss_ball_hamstring_curl"
+    },
+    {
+      "id": "exp042-rope-waves-and-shoulder-taps",
+      "title": "Волны канатом и касания плеч в упоре",
+      "goal": "Разделить интервалы с канатом и медленный перенос опоры между ладонями",
+      "description": "Перед началом проверь низкое крепление каната и свободное место. Делай небольшие волны попеременно, не запрокидывая корпус. Закончив интервалы, положи концы и восстанови дыхание. В упоре расставь стопы шире и после касания полностью возвращай ладонь на пол. Одно касание считается повторением для соответствующей руки.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → интервалы канатом → касания плеч в упоре → растяжка груди",
+      "hero": "battle_rope_waves",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 7,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 80,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "plank_shoulder_tap",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 28,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "battle_rope_waves"
+    },
+    {
+      "id": "exp042-band-pulldown-and-hammer-curl",
+      "title": "Резинка и гантели: тяга сверху и молотковые сгибания",
+      "goal": "Раздельно нагрузить вертикальную тягу лентой и сгибание локтей нейтральным хватом",
+      "description": "Проверь состояние резинки и верхний фиксатор до натяжения. Тяни рукояти к плечам спереди; плавно возвращай руки, не раскачиваясь. Для молотковых сгибаний возьми две гантели, держи ладони направленными друг к другу и не подбрасывай вес корпусом.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → тяга ленты сверху → молотковые сгибания → растяжка предплечий",
+      "hero": "band_anchored_pulldown",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 4,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hammer_curl",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "band_anchored_pulldown"
+    },
+    {
+      "id": "exp042-adductor-roller-and-side-steps",
+      "title": "Ролик для приводящих и приставные шаги у поручня",
+      "goal": "Разделить мягкую работу с роликом и контролируемый боковой шаг",
+      "description": "Разомнись у закреплённого поручня. На ролике двигайся коротко по мягкой части внутренней поверхности бедра, обходи пах и колено. Затем шагай вдоль поручня: после первого шага подтяни вторую стопу, не скрещивая ноги. Выполни серию в каждом направлении.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Марш у опоры → прокатка внутренней поверхности бедра → приставные шаги → спокойная растяжка",
+      "hero": "supported_side_steps",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "foam_roll_adductors",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 45,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 24,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "supported_side_steps"
+    }
+  ]
+}
