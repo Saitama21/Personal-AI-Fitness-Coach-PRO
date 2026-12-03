@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "batch": 34,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp034-suspension-y-and-suitcase",
+      "title": "Подвесные петли и одна гантель: Y-разведение и переноска",
+      "goal": "Совместить движение лопаток и устойчивость корпуса при переноске одной гантели",
+      "description": "Проверь неподвижное верхнее крепление петель. Для Y-разведения начни почти вертикально, не прогибайся в пояснице. Затем освободи прямой участок пола и не наклоняйся к гантели при ходьбе. Отсчитай отдельный отрезок для каждой руки.",
+      "location": "combined",
+      "difficulty": "intermediate",
+      "structure": "Разминка на полу → Y-разведение → переноска каждой рукой → растяжка",
+      "hero": "suspension_y_fly",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suitcase_carry",
+          "sets": 4,
+          "min": 23,
+          "max": 35,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp034-treadmill-and-supported-tandem",
+      "title": "Дорожка и поручень: ходьба и шаги пятка к носку",
+      "goal": "Разделить длительную ходьбу и спокойную практику равновесия на неподвижном полу",
+      "description": "Иди по дорожке с уклоном 0%, сохраняя возможность говорить полными фразами. Сбавь скорость, останови полотно и только потом сойди. Шаги пятка к носку делай вдоль отдельной неподвижной опоры, не на полотне; одно переступание — один повтор.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Подвижность голеностопа → непрерывная ходьба → шаги у поручня → растяжка икр",
+      "hero": "treadmill_walk",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 960,
+          "max": 1200,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_to_toe_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "treadmill_walk"
+    },
+    {
+      "id": "exp034-supported-row-and-incline-rear-delt",
+      "title": "Спина и задняя дельта: рычажная тяга и разведение на наклонной скамье",
+      "goal": "Укрепить горизонтальную тягу и отдельно нагрузить заднюю часть плеча",
+      "description": "Отрегулируй опору тяги, чтобы не тянуться к рукоятям корпусом. Для разведения возьми лёгкие гантели и ляг грудью на наклонную скамью. Оставь локти мягкими и не поднимай плечи.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → тяга с опорой → разведение с гантелями → растяжка",
+      "hero": "machine_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_row",
+          "sets": 5,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 95,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "incline_rear_delt_raise",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp034-supported-row-and-incline-rear-delt-thumb.webp"
+    },
+    {
+      "id": "exp034-floor-press-and-unilateral-carry",
+      "title": "Гантели без скамьи: жим с пола и переноска одной рукой",
+      "goal": "Совместить горизонтальный жим и сопротивление боковому наклону при ходьбе",
+      "description": "В жиме мягко коснись пола плечом и не отбивай локти. Для переноски подбери нагрузку отдельно от жима. Иди по свободному проходу прямо; затем положи гантель, поменяй руку и повтори отрезок.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → жим с пола → переноска каждой рукой → растяжка",
+      "hero": "floor_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "floor_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 100,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suitcase_carry",
+          "sets": 4,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp034-floor-press-and-unilateral-carry-thumb.webp"
+    },
+    {
+      "id": "exp034-aerobic-v-and-step-jacks",
+      "title": "Кардио без прыжков: V-шаг и приставные шаги с подъёмом рук",
+      "goal": "Удерживать умеренный ритм, переходя от шагов вперёд-назад к движению в стороны",
+      "description": "Нужен нескользкий участок пола. В V-шаге один цикл — два шага по диагонали вперёд и два назад; здесь считаем время, а не число циклов. Во второй части делай приставные шаги с подъёмом рук в удобной амплитуде. Не превращай шаги в прыжки.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Неглубокие приседания для разминки → четыре отрезка V-шагов → четыре боковых отрезка → растяжка груди",
+      "hero": "low_impact_aerobic_v_step",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 4,
+          "min": 75,
+          "max": 90,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 4,
+          "min": 60,
+          "max": 80,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "low_impact_aerobic_v_step"
+    }
+  ]
+}

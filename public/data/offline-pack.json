@@ -2542,6 +2542,18 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp034-floor-press-and-unilateral-carry-thumb.webp",
+      "bytes": 6554,
+      "sha256": "1ace8221a48ff73cbdce3a146a2ab4adeaa166f1942081b5085439f155e72224",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp034-supported-row-and-incline-rear-delt-thumb.webp",
+      "bytes": 7346,
+      "sha256": "c4e6c377de6f925ac591af8ed0aea73721881ce8291853f09c025f82de5512bf",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
