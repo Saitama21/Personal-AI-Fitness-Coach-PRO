@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": 39,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp039-cable-arms-and-farmer",
+      "title": "Нижний блок и гантели: сгибание рук и переноска",
+      "goal": "Разделить сгибание локтей с сопротивлением блока и удержание двух гантелей при ходьбе",
+      "description": "На нижнем блоке держи плечи неподвижно, рукоять возвращай под контролем. Для ходьбы возьми две одинаковые гантели, выбери свободный ровный проход, держи корпус прямо и не ускоряйся ради времени.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → сгибание на нижнем блоке → переноска двух гантелей → растяжка кисти",
+      "hero": "cable_curl",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "cable_curl",
+          "sets": 4,
+          "min": 9,
+          "max": 14,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 4,
+          "min": 30,
+          "max": 45,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp039-cable-arms-and-farmer-thumb.webp"
+    },
+    {
+      "id": "exp039-single-leg-hinge-and-floor-squeeze",
+      "title": "Гантели дома: тяга на одной ноге и жим с пола",
+      "goal": "Совместить односторонний тазобедренный наклон и горизонтальный жим без скамьи",
+      "description": "В тяге переноси вес на опорную ногу и наклоняйся от таза, не разворачивая его. Не тянись к полу ценой равновесия. Для жима ляг на пол и держи гантели рядом друг с другом, не отбивай локти от пола.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка таза → румынская тяга на одной ноге → жим соприкасающихся гантелей → растяжка",
+      "hero": "single_leg_db_rdl",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_squeeze_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp039-fitball-heel-curl-and-floor-taps",
+      "title": "Фитбол и коврик: сгибание ног и касания пяток",
+      "goal": "Разделить сгибание ног с опорой пяток на мяч и управление корпусом на полу",
+      "description": "Поставь пятки на фитбол, опирайся на плечи и подкатывай мяч сгибанием коленей. Перед вторым блоком убери мяч. Лёжа с согнутыми ногами, поочерёдно тянись к пяткам, не дёргай головой; считай касания на каждую сторону.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка таза → сгибание ног на фитболе → касания пяток на полу → растяжка ягодичных",
+      "hero": "swiss_ball_hamstring_curl",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 4,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_taps",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp039-side-steps-and-bridges",
+      "title": "Дома без прыжков: боковые шаги и ягодичный мост",
+      "goal": "Добавить к лёгкой аэробной работе отдельный блок для ягодичных на коврике",
+      "description": "В боковых отрезках оставляй одну стопу на полу и поднимай руки в комфортном диапазоне. Сбавь темп перед переходом на пол. В мосту толкайся пятками и поднимай таз без переразгибания поясницы.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Разминка таза → четыре отрезка боковых шагов → ягодичный мост → растяжка лёжа",
+      "hero": "low_impact_step_jack",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 4,
+          "min": 150,
+          "max": 180,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 4,
+          "min": 8,
+          "max": 13,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "low_impact_step_jack"
+    }
+  ]
+}
