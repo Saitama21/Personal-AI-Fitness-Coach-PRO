@@ -2596,6 +2596,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp043-barbell-bench-and-hanging-knees-thumb.webp",
+      "bytes": 11798,
+      "sha256": "ef81e3ee717df81a6b6ebaa38d39f484cdfa8879d57f17eb8440b27955b46b58",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
