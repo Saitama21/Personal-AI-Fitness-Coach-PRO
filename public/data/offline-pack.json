@@ -409,7 +409,7 @@
       "path": "/assets/exercise-expansion/006/yoga_warrior_2-thumb.webp",
       "bytes": 11608,
       "sha256": "96d98bbe884bd71795cc8d786ba91f2359194f5839bb432bf2400465425e8e38",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/machine_hip_adduction-end-full.webp",
