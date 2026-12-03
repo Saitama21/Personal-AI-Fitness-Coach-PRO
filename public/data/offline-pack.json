@@ -925,7 +925,7 @@
       "path": "/assets/exercise-expansion/014/standing_knee_raise_cross_tap-thumb.webp",
       "bytes": 3032,
       "sha256": "0b2455e14158ca5f2225c47740bf5d9b0c534b4fff8ecd6c2c532f91de8ed479",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-full.webp",
