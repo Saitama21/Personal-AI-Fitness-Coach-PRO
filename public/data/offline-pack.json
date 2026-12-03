@@ -2644,6 +2644,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp065-cable-face-pull-and-elbow-curl-thumb.webp",
+      "bytes": 7552,
+      "sha256": "5e60bc4e44803a8706381e14537c4fd5ddb3922ec56d9744ae45c41059ba92a0",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",

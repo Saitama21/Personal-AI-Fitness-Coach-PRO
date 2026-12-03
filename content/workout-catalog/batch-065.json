@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 65,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp065-goblet-squat-and-easy-rowing",
+      "title": "Присед с гантелью у груди и ровная гребля",
+      "goal": "Совместить умеренную нагрузку на ноги и ровную работу на гребном тренажёре",
+      "description": "Разомнись приседом без веса. В рабочих подходах держи одну гантель близко к груди и оставляй всю стопу на полу. После отдыха переходи к гребле в темпе, при котором сохраняется порядок движений: сначала ноги, затем корпус и руки; на возврате наоборот. Не повышай темп, если после приседов теряется контроль.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → присед с гантелью → ровная гребля → растяжка икр",
+      "hero": "indoor_rowerg",
+      "focusExercise": "indoor_rowerg",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "goblet_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 1,
+          "min": 360,
+          "max": 480,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp065-cable-face-pull-and-elbow-curl",
+      "title": "Тяга каната к лицу и сгибание рук на нижнем блоке",
+      "goal": "Нагрузить заднюю часть плеч и сгибатели локтя с отдельной настройкой блока",
+      "description": "Сначала выставь канат примерно на высоту лица и тяни его концы к вискам, сохраняя устойчивый корпус. Затем переставь блок вниз, возьми рукоять хватом снизу и сгибай локти без движения плеч. Подбирай сопротивление отдельно для каждого упражнения, не переноси число с первого на второе.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разведение ленты → тяга каната к лицу → сгибание рук на нижнем блоке → растяжка груди",
+      "hero": "face_pull",
+      "coverThumb": "/assets/workouts/exp065-cable-face-pull-and-elbow-curl-thumb.webp",
+      "focusExercise": "face_pull",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "face_pull",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_curl",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp065-adductor-roller-and-butterfly",
+      "title": "Прокатывание внутренней стороны бедра и бабочка",
+      "goal": "Перейти от мягкого давления роликом к спокойной растяжке приводящих мышц",
+      "description": "Опирайся на предплечья и поставь ролик под внутреннюю сторону согнутого бедра. Двигай тело на несколько сантиметров за раз, не заходя на колено и паховую область. Повтори другой ногой. Для бабочки сядь, соедини подошвы и наклонись от таза только до лёгкого натяжения, не нажимая на колени.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → прокатывание приводящих → бабочка → поза ребёнка",
+      "hero": "foam_roll_adductors",
+      "focusExercise": "butterfly_stretch",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "foam_roll_adductors",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "butterfly_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 25,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
