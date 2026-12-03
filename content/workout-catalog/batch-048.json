@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "batch": 48,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp048-slam-ball-and-quiet-step-jacks",
+      "title": "Слэмбол и шаговые интервалы без прыжков",
+      "goal": "Развести короткие мощные броски и аэробные отрезки с мягкой постановкой стопы",
+      "description": "Используй мяч с минимальным отскоком и разрешённое для бросков покрытие. Бросай мяч вниз перед собой, дождись остановки мяча, поднимай его без рывка и восстанавливайся между сериями. Затем убери мяч с прохода и выполняй спокойные шаги в стороны, без прыжка.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка приседом → броски мяча вниз → шаговые интервалы → растяжка груди",
+      "hero": "medicine_ball_slam",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "medicine_ball_slam",
+          "sets": 4,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 85,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 4,
+          "min": 55,
+          "max": 75,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "medicine_ball_slam"
+    },
+    {
+      "id": "exp048-chair-rise-and-ankle-pump",
+      "title": "Вставание со стула и движения стопами сидя",
+      "goal": "Потренировать вставание и отдельную подвижность стоп без внешнего веса",
+      "description": "Поставь устойчивый стул без колёс на нескользкий пол. Наклонись чуть вперёд и встань без рывка, затем медленно сядь. Для движений стопы приподними одну ногу, сохраняя колено неподвижным. Направь носок от себя и верни к голени: это одно повторение.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Шаги сидя → вставание со стула → движения стопами → спокойный поворот грудной клетки",
+      "hero": "chair_sit_to_stand",
+      "steps": [
+        {
+          "exerciseId": "seated_hip_march",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_upright_thoracic_rotation",
+          "sets": 2,
+          "min": 3,
+          "max": 5,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "chair_sit_to_stand"
+    },
+    {
+      "id": "exp048-single-arm-cable-row-and-floor-pushups",
+      "title": "Тяга блока одной рукой и отжимания от пола",
+      "goal": "Тренировать горизонтальную тягу по сторонам и симметричный жим без внешнего веса",
+      "description": "Упрись стопами в платформу нижнего блока. Тяни рукоять к себе одной рукой, не разворачивая таз и плечи. Закончив обе стороны, перейди на пол. На отжиманиях держи корпус на одной линии; закончи подход до провисания таза.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → тяга блока поочерёдно → отжимания от пола → растяжка груди",
+      "hero": "single_arm_cable_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_cable_row",
+          "sets": 4,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pushup",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "single_arm_cable_row",
+      "coverThumb": "/assets/workouts/exp048-single-arm-cable-row-and-floor-pushups-thumb.webp"
+    },
+    {
+      "id": "exp048-tree-and-pilates-leg-circles",
+      "title": "Стойка «Дерево» и круги ногой лёжа",
+      "goal": "Потренировать равновесие стоя и отдельно контролировать таз при движении ноги",
+      "description": "В «Дереве» прижми подошву к внутренней части голени, не дави на колено стоящей ноги. При необходимости слегка держись за стену. На полу черти небольшой круг выпрямленной ногой, не перекатывая таз. Один законченный круг считается повторением. Для каждой ноги сделай половину кругов в одну сторону и половину в другую.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Спокойная подготовка на коврике → «Дерево» → круги ногой лёжа → расслабление в позе ребёнка",
+      "hero": "yoga_tree",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_tree",
+          "sets": 4,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 4,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "yoga_tree"
+    }
+  ]
+}
