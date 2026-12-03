@@ -85,7 +85,7 @@
       "path": "/assets/exercise-expansion/002/single_leg_balance-thumb.webp",
       "bytes": 3402,
       "sha256": "dbe6b54466b9104c1a71bcb95ff692ed4b90746b618341d1a69b91b2f2d2c1b2",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/002/treadmill_walk-full.webp",
@@ -517,7 +517,7 @@
       "path": "/assets/exercise-expansion/007/pilates_tabletop_hundred-thumb.webp",
       "bytes": 4602,
       "sha256": "3e121239ff5a18566b28b71c8d9af7da1e96c904a19f3678100d1c42da5bf638",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/butterfly_stretch-full.webp",
@@ -1105,7 +1105,7 @@
       "path": "/assets/exercise-expansion/018/quadruped_bent_knee_hip_extension-thumb.webp",
       "bytes": 4226,
       "sha256": "043ceacde7db727864b0d20c323415d9ba8f37aef2aa2b4d4ebf94c7fc3dbc8f",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/018/yoga_low_cobra-full.webp",
