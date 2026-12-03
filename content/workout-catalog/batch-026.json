@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "batch": 26,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp026-barbell-bench-and-row",
+      "title": "Штанга: жим лёжа и тяга в наклоне",
+      "goal": "Раздельно нагрузить грудь и спину одной штангой с полным отдыхом",
+      "description": "После лёгкой разминки сделай разминочные подходы жима. Для рабочих подходов настрой страховочные упоры или попроси партнёра страховать. После жима перенастрой вес для тяги; корпус держи неподвижно и отдыхай до восстановления дыхания.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "W-подъём → жим лёжа → тяга в наклоне → растяжка груди",
+      "hero": "barbell_bench_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "barbell_bench_press",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "barbell_row",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "doorway_pec_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp026-barbell-bench-and-row-thumb.webp"
+    },
+    {
+      "id": "exp026-leg-press-and-ball-curl",
+      "title": "Жим ногами и сгибание ног на фитболе",
+      "goal": "Сочетать опорный жим ногами со сгибанием коленей на подвижной опоре",
+      "description": "Подготовь голеностопы. На жиме опускай платформу лишь до глубины, на которой таз остаётся на спинке. Для фитбола освободи место; при подтягивании мяча сохраняй одну линию плеч и таза, не выгибай поясницу.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка голеностопа → жим ногами → сгибание ног на фитболе → растяжка икр",
+      "hero": "swiss_ball_hamstring_curl",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "leg_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp026-chair-rise-and-lateral-reach",
+      "title": "Стул и опора: вставание и боковое касание",
+      "goal": "Сочетать контролируемое вставание с удержанием опорной ноги при движении вбок",
+      "description": "Придвинь стул без колёс к стене. Начни с переноса веса без шага. При вставании садись медленно. Для касания носком стой у неподвижной опоры и возвращай свободную ногу без переноса веса на неё.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Перенос веса → вставание со стула → боковое касание носком → растяжка икр",
+      "hero": "chair_sit_to_stand",
+      "steps": [
+        {
+          "exerciseId": "lateral_weight_shift",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_stance_lateral_toe_reach",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 23,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp026-warrior-ii-and-low-cobra",
+      "title": "Йога: воин II и низкая кобра",
+      "goal": "Отработать устойчивую широкую стойку и короткое разгибание грудного отдела лёжа",
+      "description": "Начни с кошки-коровы в комфортной амплитуде. В воине II переднее колено направляй вдоль стопы. В кобре приподнимай грудь невысоко без сильного упора ладонями и без запрокидывания головы. Заверши позой ребёнка.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → воин II → низкая кобра → поза ребёнка",
+      "hero": "yoga_warrior_2",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 3,
+          "min": 17,
+          "max": 28,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_low_cobra",
+          "sets": 2,
+          "min": 8,
+          "max": 14,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 32,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp026-slamball-and-cable-press",
+      "title": "Слэмбол и жим от груди на блоках",
+      "goal": "Развести короткие мощные броски и контролируемый жим с сопротивлением тросов",
+      "description": "Бросай только мяч без отскока на предназначенное покрытие со свободным пространством. Полностью останови мяч перед следующим повторением. После бросков и отдыха на блоках начни с лёгкого сопротивления, возвращай рукояти медленно.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → броски слэмбола → жим от груди на блоках → растяжка",
+      "hero": "medicine_ball_slam",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "medicine_ball_slam",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_chest_press",
+          "sets": 4,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "doorway_pec_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 23,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
