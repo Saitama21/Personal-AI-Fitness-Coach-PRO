@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "batch": 15,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp015-cycling-and-bilateral-carry",
+      "title": "Велотренажёр и гантели: ровный темп и переноска",
+      "goal": "Тренировать выносливость и устойчивость при ходьбе с двумя гантелями",
+      "description": "Крути педали в разговорном темпе. Полностью останови велотренажёр, затем перейди к переноске на свободной ровной дорожке. Подбирай вес для ходьбы отдельно, указывай массу одной гантели.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Непрерывная езда → три прохода с гантелями → лёгкая растяжка",
+      "hero": "stationary_bike",
+      "steps": [
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 1,
+          "min": 720,
+          "max": 900,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp015-arm-mobility-and-quiet-steps",
+      "title": "Тихое кардио: боковые шаги и касание коленей",
+      "goal": "Тренировать ритм и координацию дома без прыжков",
+      "description": "Начни с небольших шагов, не подпрыгивай. Касайся противоположной рукой поднятого колена, не старайся поднять его любой ценой. После законченных серий восстанови дыхание, затем мягко раскрывай грудную клетку.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Отдельные серии боковых шагов → шаги с касанием → растяжка",
+      "hero": "low_impact_step_jack",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 3,
+          "min": 30,
+          "max": 40,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_knee_raise_cross_tap",
+          "sets": 3,
+          "min": 30,
+          "max": 40,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp015-ankles-and-support-bracing",
+      "title": "Брусья и голеностоп: упор и подъёмы на носки",
+      "goal": "Сочетать статическую опору рук и активную работу стоп",
+      "description": "Начни у стены и не отрывай пятку в движении коленом вперёд. В упоре не проваливай плечи. Для подъёмов на носки выйди из упора, поставь стопы на пол за пределами брусьев.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Подвижность у стены → статический упор → подъёмы на носки",
+      "hero": "parallel_bar_support_hold",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 3,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "calf_raise",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp015-back-of-leg-and-stable-chair",
+      "title": "Стул и коврик: разгибание бедра и планка",
+      "goal": "Тренировать разгибание бедра с опорой и устойчивость корпуса",
+      "description": "Стул не должен скользить: используй устойчивый стул без колёс. Отводи ногу назад, не запрокидывая корпус. Перед планкой убери стул с площадки; держи положение до того, как поясница начинает провисать.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Мягкая подготовка на четвереньках → работа бедра у стула → планка",
+      "hero": "supported_standing_straight_leg_hip_extension",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "supported_standing_straight_leg_hip_extension",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "plank",
+          "sets": 2,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp015-spine-rotation-and-length",
+      "title": "Мягкие повороты лёжа и вытяжение на полу",
+      "goal": "Двигать грудную клетку и управлять положением плеч в напольных позах",
+      "description": "В «Раскрытии» не уводи колени вместе с рукой. Из положения на четвереньках перейди в «Собаку мордой вниз», при необходимости слегка согни колени. Если запястьям неприятно, закончи в позе ребёнка без упора на прямые руки.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Раскрытие грудного отдела → умеренное удержание → поза ребёнка",
+      "hero": "yoga_downward_dog",
+      "steps": [
+        {
+          "exerciseId": "open_book",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_downward_dog",
+          "sets": 3,
+          "min": 12,
+          "max": 18,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp015-mini-band-and-hallway-balance",
+      "title": "Мини-лента и поручень: шаги и точная стойка",
+      "goal": "Тренировать боковое перемещение под сопротивлением и баланс без сопротивления",
+      "description": "Для боковых шагов выбери лёгкую мини-ленту. Сними её до следующего блока и встань вдоль устойчивого поручня. В стойке пятка к носку одинаково проработай обе постановки ног.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Боковые шаги с лентой → тандемная стойка → мягкая растяжка",
+      "hero": "band_lateral_walk",
+      "steps": [
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

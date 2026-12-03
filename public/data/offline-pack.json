@@ -385,7 +385,7 @@
       "path": "/assets/exercise-expansion/006/yoga_downward_dog-thumb.webp",
       "bytes": 4000,
       "sha256": "9425e627b18d3c0bdd3142b862298315b969f005f49f5572d8e54e1a38d361bd",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/yoga_tree-full.webp",
@@ -865,7 +865,7 @@
       "path": "/assets/exercise-expansion/013/low_impact_step_jack-thumb.webp",
       "bytes": 3502,
       "sha256": "ab696624a9a6ff821ae5215a80c89b13043245e25b28c53817b5224c09f39484",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/013/wrist_extensor_stretch-full.webp",
@@ -1225,7 +1225,7 @@
       "path": "/assets/exercise-expansion/023/supported_standing_straight_leg_hip_extension-thumb.webp",
       "bytes": 3264,
       "sha256": "8022bf396b195a9596cd7115ae6d2a36f77bc9d5c9690b88bfefaccd263f55d3",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-full.webp",
