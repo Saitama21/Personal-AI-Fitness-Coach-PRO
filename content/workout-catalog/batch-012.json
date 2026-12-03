@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "batch": 12,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp012-rope-to-level-walking",
+      "title": "От скакалки к ходьбе на дорожке",
+      "goal": "Тренировать ритм приземления и ровный темп ходьбы",
+      "description": "Сначала сделай короткие серии невысоких прыжков на свободной площадке. Закончи прыжки и убери скакалку перед переходом к дорожке. На дорожке не беги: держи темп, при котором хватает дыхания для разговора.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Шаги без прыжков → короткие серии со скакалкой → ходьба",
+      "hero": "treadmill_walk",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 480,
+          "max": 600,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp012-rotation-and-wall-band-lift",
+      "title": "Грудной отдел и подъём рук с мини-лентой",
+      "goal": "Упражнять поворот грудной клетки и движение лопаток при подъёме рук",
+      "description": "Повороты выполняй на обе стороны в небольшом диапазоне. Затем у стены удерживай предплечья на опоре и не отклоняй корпус назад, когда ведёшь их вверх.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Поворот на четвереньках → подъём с лёгкой мини-лентой → растяжка грудных",
+      "hero": "band_wall_slide",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_wall_slide",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp012-chair-ankle-and-seated-legs",
+      "title": "Стул: активные движения голеностопа и бедра",
+      "goal": "Поддерживать подвижность ног в положении сидя, без отягощения",
+      "description": "Возьми устойчивый стул без колёс. Если нужно, держись за края сиденья. Поднимай колено только настолько, чтобы не наклоняться. Для движений стопой один повтор — плавное движение носка от себя и к себе; затем смена ноги. Подъёмы колена считай суммарно, чередуя стороны.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Подъём носков с пятками на полу → движения стопой → подъём колена",
+      "hero": "seated_hip_march",
+      "steps": [
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_hip_march",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp012-farmer-and-lateral-dumbbell",
+      "title": "Гантели: боковой выпад и переноска двумя руками",
+      "goal": "Тренировать боковой шаг под нагрузкой и устойчивость при ходьбе",
+      "description": "В боковом выпаде считай повтор после возврата в центр, выполни обе стороны. Для переноски выбери отдельный подходящий вес на одну гантель, расчисти прямой проход и держи плечи ровно. Начни с заметно лёгких гантелей.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка на месте → выпады в стороны → переноска",
+      "hero": "dumbbell_lateral_lunge",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_lateral_lunge",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 3,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp012-yoga-balance-and-low-cobra",
+      "title": "Йога: баланс стоя и низкая кобра",
+      "goal": "Упражнять равновесие на одной ноге и мягкое разгибание грудного отдела",
+      "description": "В «Дереве» ставь стопу ниже колена, не дави на сустав. Переходи на пол без спешки. В низкой кобре опирай ладони легко, живот остаётся на коврике или полу.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Мягкое движение на четвереньках → баланс → кобра → поза ребёнка",
+      "hero": "yoga_tree",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_tree",
+          "sets": 3,
+          "min": 12,
+          "max": 18,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_low_cobra",
+          "sets": 2,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

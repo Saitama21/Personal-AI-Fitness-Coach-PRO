@@ -241,7 +241,7 @@
       "path": "/assets/exercise-expansion/005/dumbbell_lateral_lunge-thumb.webp",
       "bytes": 3532,
       "sha256": "1bcd0bb1965500d7052f424f6a2e136f0bb8c7e5e9f697ceda7679e2605f4893",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/005/indoor_rowerg-full.webp",
@@ -397,7 +397,7 @@
       "path": "/assets/exercise-expansion/006/yoga_tree-thumb.webp",
       "bytes": 2714,
       "sha256": "58804cc1e648370bd1e751e0ba01bfa373de9f6a6069a5da0d8a4dc3f16adeac",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/yoga_warrior_2-full.webp",
