@@ -2656,6 +2656,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp067-one-arm-press-and-bench-pullover-thumb.webp",
+      "bytes": 6090,
+      "sha256": "5198b61310be76b57a61c8cdf1db1832ddaafcdc112a11fca497671603f40185",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
