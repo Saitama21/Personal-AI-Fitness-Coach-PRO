@@ -2446,6 +2446,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp025-incline-bench-press-row-and-y-thumb.webp",
+      "bytes": 11410,
+      "sha256": "74ab74e3d6f779843d8e7fa8778bd11da29729d2f2947e606e8da6d4729e5186",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",

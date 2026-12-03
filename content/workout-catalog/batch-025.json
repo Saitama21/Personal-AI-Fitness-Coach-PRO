@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "batch": 25,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp025-incline-bench-press-row-and-y",
+      "title": "Наклонная скамья: жим, тяга и подъём буквой Y",
+      "goal": "Раздельно нагрузить грудь и спину и закончить работу лопаток лёгким весом",
+      "description": "Начни с лёгкой разминки на полу. На устойчивой наклонной скамье сначала выжимай гантели, затем перевернись для тяги с опорой груди. В подъёме рук буквой Y возьми заметно более лёгкие гантели и не пожимай плечами.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка → наклонный жим → тяга с опорой груди → подъём Y → растяжка",
+      "hero": "incline_dumbbell_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "incline_dumbbell_press",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "chest_supported_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "incline_y_raise",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp025-incline-bench-press-row-and-y-thumb.webp"
+    },
+    {
+      "id": "exp025-hip-machine-two-directions-and-bridge",
+      "title": "Тренажёры таза: отведение, сведение и мост",
+      "goal": "Раздельно нагрузить мышцы, отводящие, приводящие и разгибающие бедро",
+      "description": "Разогрей таз мягким отведением назад на четвереньках. Для отведения настрой упоры снаружи бёдер, для сведения изнутри; на каждой станции начни с небольшой нагрузки. Затем сделай мост на полу без отягощения.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Плавная разминка → отведение в тренажёре → сведение → мост без груза → растяжка",
+      "hero": "machine_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "leg_abduction",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 3,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 22,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp025-rope-work-and-steady-row",
+      "title": "Скакалка короткими сериями и ровная гребля",
+      "goal": "Сменить короткую работу на ногах непрерывным аэробным отрезком",
+      "description": "Начни с шагов без прыжков. Прыгай низко и тихо, с запасом места для скакалки. После серий перейди к лёгкой гребле и сохраняй ровный ритм без спринта. Закончи растяжкой икр после полной остановки тренажёра.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Шаги без прыжка → три короткие серии со скакалкой → один ровный гребной блок → растяжка",
+      "hero": "indoor_rowerg",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 1,
+          "min": 480,
+          "max": 600,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp025-tree-downward-dog-and-hip-flexors",
+      "title": "Йога: дерево, опора на ладони и раскрытие бедра",
+      "goal": "Тренировать равновесие стоя и мягкую подвижность плеч и таза",
+      "description": "Начни спокойным движением позвоночника. В дереве не ставь стопу на коленный сустав. В собаке мордой вниз сохраняй мягкие колени, если не хватает амплитуды. Для растяжки сгибателей бедра не прогибай поясницу.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → дерево → собака мордой вниз → растяжка сгибателей бедра",
+      "hero": "yoga_tree",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_tree",
+          "sets": 3,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_downward_dog",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 22,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp025-single-leg-hinge-carry-and-side-plank",
+      "title": "Гантели: одноногий наклон, переноска и боковая планка",
+      "goal": "Нагрузить заднюю цепь на одной ноге и проверить устойчивость стоя и лёжа",
+      "description": "После лёгкой разминки выполни наклон на одной ноге без разворота таза. Для переноски возьми две гантели с одинаковым весом и освободи проход. Затем отложи отягощения и держи боковую планку с локтем под плечом.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Разминка таза → одноногий наклон с гантелью → переноска двух гантелей → боковое удержание",
+      "hero": "single_leg_db_rdl",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 3,
+          "min": 22,
+          "max": 35,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 3,
+          "min": 13,
+          "max": 20,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}
