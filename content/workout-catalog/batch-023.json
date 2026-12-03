@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "batch": 23,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp023-seated-knee-flexion-and-extension",
+      "title": "Зал: сгибание и разгибание коленей сидя",
+      "goal": "Отдельно нагрузить мышцы задней и передней поверхности бедра",
+      "description": "Разомни ноги приседаниями без веса. На каждом тренажёре совмести колено с осью рычага и заново настрой валик: при сгибании сопротивление сзади нижней части голени, при разгибании спереди. Возвращай груз плавно.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → сгибание коленей → разгибание → мягкая растяжка",
+      "hero": "machine_leg_extension",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_leg_curl",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp023-kettlebell-hinge-step-and-shoulder-tap",
+      "title": "Одна гиря, спуск со ступени и устойчивость корпуса",
+      "goal": "Развивать тазобедренную тягу, одноногий контроль и устойчивость в упоре",
+      "description": "После разминки поднимай гирю близко к телу. Поставь её в стороне до спусков: на невысокой нескользкой ступени свободной пяткой коснись пола без переноса веса. В упоре переноси вес плавно и не разворачивай таз при касании плеча.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка таза → становая с гирей → спуск вперёд → касания плеч в упоре",
+      "hero": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 3,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "plank_shoulder_tap",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp023-light-dumbbells-rotator-and-wrist",
+      "title": "Лёгкие гантели: наружная ротация плеча и кисть",
+      "goal": "Раздельно тренировать наружную ротацию плеча, разгибание и боковое движение кисти",
+      "description": "Начни с расслабленного маятника каждой рукой. Возьми лёгкую гантель и сохраняй локоть у рёбер лёжа на боку. Для разгибания и бокового движения кисти подбери подходящий вес заново; опирай предплечье и не помогай локтем.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Маятник → наружная ротация → разгибание запястий → движение кисти к большому пальцу",
+      "hero": "side_lying_db_external_rotation",
+      "steps": [
+        {
+          "exerciseId": "supported_shoulder_pendulum",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "side_lying_db_external_rotation",
+          "sets": 2,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_extension",
+          "sets": 2,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_db_wrist_radial_deviation",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp023-bodyweight-squat-pike-and-plank",
+      "title": "Без инвентаря: присед, жим в уголке и упор",
+      "goal": "Нагрузить ноги и плечи и завершить основной блок контролем таза",
+      "description": "Разомнись шагами без прыжка. В приседе сохраняй опору всей стопой. В отжиманиях уголком не ставь голову на пол; если не сохраняется контроль, уменьши амплитуду или закончи подход. В планке касайся плеч без поворота таза.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Шаги в стороны → присед → отжимания уголком → касания плеч → заминка",
+      "hero": "pike_pushup",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "plank_shoulder_tap",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 18,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp023-barbell-hinge-and-machine-quads",
+      "title": "Штанга и разгибатель: задняя и передняя цепи",
+      "goal": "Тренировать тазобедренный наклон и отдельно разгибание коленей",
+      "description": "Разомнись без нагрузки на четвереньках. Делай наклон со штангой только при уверенной технике: используй стойку с упорами, закрепи диски и оставляй запас. Не опускайся глубже, если спина начинает округляться; затем перейди на разгибатель и настрой валик.",
+      "location": "gym",
+      "difficulty": "advanced",
+      "structure": "Разминка таза → наклон со штангой → разгибатель → икры сидя → заминка",
+      "hero": "barbell_good_morning",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "barbell_good_morning",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
