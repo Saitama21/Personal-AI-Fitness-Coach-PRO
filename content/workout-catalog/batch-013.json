@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": 13,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp013-slamball-and-side-bracing",
+      "title": "Слэмбол: бросок и боковая устойчивость",
+      "goal": "Сочетать короткие серии бросков и отдельную работу корпуса на боку",
+      "description": "Используй только слэмбол с малым отскоком и пол, пригодный для бросков. Не лови мяч на отскоке: дождись остановки и подними его через тазобедренные суставы. После бросков уйди из рабочей зоны для планки.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Репетиция наклона → умеренные серии бросков → боковая планка",
+      "hero": "medicine_ball_slam",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "medicine_ball_slam",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp013-pull-at-mid-anchor-and-floor-press",
+      "title": "Эспандер и гантели: тяга к корпусу и жим с пола",
+      "goal": "Нагрузить горизонтальные тягу и жим с разным оборудованием",
+      "description": "Зафиксируй ленту на уровне корпуса по инструкции производителя и не тяни крепление рывком. Сделай все тяги, затем перейди к жиму: локти касаются пола мягко, без отбива.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка плеч → горизонтальная тяга → жим с пола",
+      "hero": "band_anchored_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "floor_press",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp013-fitball-wall-and-calf-support",
+      "title": "Фитбол у стены: присед и работа икр",
+      "goal": "Тренировать вставание из приседа и отдельно подъём на носки",
+      "description": "Нужны нескользкий пол, устойчивая стена и мяч подходящего размера. Не садись на мяч: он катится между стеной и спиной. Для подъёма на носки убери мяч и используй стену для лёгкой поддержки, если нужно.",
+      "location": "home-gym",
+      "difficulty": "beginner",
+      "structure": "Мобилизация у стены → присед с фитболом → подъёмы на носки",
+      "hero": "stability_ball_wall_squat",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stability_ball_wall_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "calf_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp013-one-bell-and-pike-press",
+      "title": "Одна гиря и пол: наклон и вертикальный жим без веса",
+      "goal": "Тренировать тазобедренный наклон и плечевой пояс без жима гири над головой",
+      "description": "Гирю поднимай с пола через тазобедренные суставы. После всех подходов убери её из зоны упора. В отжимании уголком сокращай амплитуду, если не получается удержать плечи и корпус.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Репетиция наклона → тяга гири → отжимание уголком",
+      "hero": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp013-bars-and-band-horizontal-pull",
+      "title": "Брусья и эспандер: упор и горизонтальная тяга",
+      "goal": "Чередовать статическую работу плечевого пояса и тягу с лентой",
+      "description": "Проверь устойчивость брусьев и начни с короткого упора, не опускаясь в отжимание. Перед тягой проверь фиксатор ленты на уровне корпуса. Не крепи ленту к переносным брусьям.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Повороты на четвереньках → упор на брусьях → тяга лентой",
+      "hero": "parallel_bar_support_hold",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 3,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

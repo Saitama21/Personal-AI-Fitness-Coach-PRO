@@ -1165,7 +1165,7 @@
       "path": "/assets/exercise-expansion/021/stability_ball_wall_squat-thumb.webp",
       "bytes": 3484,
       "sha256": "847635caab937e2492e9df109dc40a4b62dc5ff3279e1b25969fed35031553d5",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/021/supported_shoulder_pendulum-full.webp",
