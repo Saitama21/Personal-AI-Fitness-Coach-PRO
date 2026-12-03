@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 59,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp059-goblet-squat-and-incline-supported-row",
+      "title": "Присед с гантелью у груди и тяга с опорой на скамью",
+      "goal": "Нагрузить ноги в приседе и спину горизонтальной тягой без удержания корпуса в наклоне",
+      "description": "В приседе держи одну гантель близко к груди, опирайся на всю стопу и направляй колени по линии носков. Для тяги установи наклонную скамью, упрись грудью и стопами, тяни две гантели к бокам, не отрывая грудь. Нагрузку подбирай отдельно для двух упражнений.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → присед с гантелью → тяга на наклонной скамье → растяжка груди",
+      "hero": "chest_supported_row",
+      "coverThumb": "/assets/workouts/exp059-goblet-squat-and-incline-supported-row-thumb.webp",
+      "focusExercise": "goblet_squat",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "goblet_squat",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "chest_supported_row",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp059-clamshell-and-hollow-brace",
+      "title": "Раскрытие колена лёжа и удержание корпуса на спине",
+      "goal": "Разделить движение бедра и статическое удержание корпуса",
+      "description": "Ляг на бок и согни ноги. Поднимай верхнее колено, оставляя стопы вместе и не перекатывая таз назад. Затем ляг на спину и удерживай плечи и ноги над полом так, чтобы поясница не отрывалась. Если поясница отрывается, согни колени или закончи удержание раньше.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → раскрытие колена → удержание корпуса лёжа → поза ребёнка",
+      "hero": "clamshell",
+      "focusExercise": "clamshell",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "clamshell",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hollow_hold",
+          "sets": 3,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp059-supported-march-and-line-walk",
+      "title": "Марш на месте и ходьба пятка к носку у опоры",
+      "goal": "Попрактиковать перенос веса на месте и в движении вдоль поручня",
+      "description": "Встань рядом с закреплённым поручнем и поднимай колени по очереди без спешки. Затем пройди вдоль поручня, ставя пятку перед носком другой стопы. Один шаг — одна постановка стопы; возвращайся обычной ходьбой, не иди назад по линии.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Колено к стене → марш у опоры → ходьба пятка к носку → растяжка икр",
+      "hero": "heel_to_toe_walk",
+      "focusExercise": "heel_to_toe_walk",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "supported_march",
+          "sets": 3,
+          "min": 30,
+          "max": 45,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_to_toe_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
