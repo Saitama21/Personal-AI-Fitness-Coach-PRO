@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 57,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp057-one-leg-hinge-and-lateral-raise",
+      "title": "Тяга на одной ноге и подъём гантелей в стороны",
+      "goal": "Отработать наклон от таза в одноопорной стойке и отдельно нагрузить средние пучки дельт",
+      "description": "В тяге держи гантель рукой, противоположной опорной ноге. Слегка согни опорное колено, отведи таз назад и не разворачивай его. Затем встань на обе стопы и поднимай более лёгкие гантели в стороны без рывка, не выше уровня плеч.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Ягодичный мост без груза → тяга на одной ноге → подъём гантелей в стороны → растяжка груди",
+      "hero": "single_leg_db_rdl",
+      "focusExercise": "single_leg_db_rdl",
+      "steps": [
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "lateral_raise",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp057-strict-pull-up-and-dumbbell-floor-press",
+      "title": "Строгие подтягивания и жим гантелей на полу",
+      "goal": "Нагрузить спину вертикальной тягой, затем грудь горизонтальным жимом",
+      "description": "Подтянись к закреплённой перекладине без маха ногами и опустись подконтрольно. Не доводи подход до раскачивания. Для жима ляг на пол и поставь стопы на опору. Опускай гантели, пока плечи мягко не коснутся пола; не отбивайся локтями.",
+      "location": "home-gym",
+      "difficulty": "advanced",
+      "structure": "Кошка-корова → строгие подтягивания → жим гантелей на полу → растяжка груди",
+      "hero": "strict_pullup",
+      "focusExercise": "strict_pullup",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "floor_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 100,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp057-inner-thigh-roller-and-half-kneel-stretch",
+      "title": "Ролик для внутренней поверхности бедра и растяжка в полувыпаде",
+      "goal": "Мягко поработать с внутренней и передней поверхностями бёдер в разных положениях",
+      "description": "Веди ролик медленно по мышечной части внутренней поверхности бедра, не заходя на пах и колено. Регулируй давление предплечьями. Затем из положения на одном колене слегка подкрути таз и подай его вперёд, не прогибая поясницу. Выполни обе стороны и не усиливай натяжение через боль.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → ролик для приводящих → растяжка в полувыпаде → поза ребёнка",
+      "hero": "foam_roll_adductors",
+      "focusExercise": "foam_roll_adductors",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "foam_roll_adductors",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
