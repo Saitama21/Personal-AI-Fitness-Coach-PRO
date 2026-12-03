@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 52,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp052-straight-arm-cable-and-farmer-carry",
+      "title": "Тяга прямыми руками на блоке и перенос гантелей",
+      "goal": "Поработать над разгибанием плеча, затем отдельно потренировать хват под нагрузкой",
+      "description": "На верхнем блоке держи локти мягкими, но не сгибай их сильнее при движении. Веди канат к бёдрам без раскачивания и плавно возвращай. Для переноса возьми две одинаковые гантели, расчисти проход и в конце остановись, прежде чем поставить их на пол.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → тяга прямыми руками → перенос двух гантелей → растяжка груди",
+      "hero": "farmer_walk",
+      "focusExercise": "straight_arm_pulldown",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "straight_arm_pulldown",
+          "sets": 4,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 4,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp052-supported-leg-balance-and-hip-extension",
+      "title": "Баланс на одной ноге и отведение ноги назад с опорой",
+      "goal": "Раздельно потренировать устойчивость на опорной ноге и разгибание бедра",
+      "description": "Начни с движения колена к стене, не отрывая пятку. Затем удерживай равновесие рядом с закреплённой опорой: касайся её, если теряешь устойчивость. Для отведения держись за устойчивый стул и веди ногу назад без наклона вперёд и прогиба поясницы.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Колено к стене → баланс на одной ноге → отведение ноги назад → растяжка икр",
+      "hero": "single_leg_balance",
+      "focusExercise": "single_leg_balance",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_leg_balance",
+          "sets": 3,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_standing_straight_leg_hip_extension",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp052-external-rotation-and-hammer-curl",
+      "title": "Наружная ротация плеча лёжа и молотковые сгибания",
+      "goal": "Раздельно нагрузить наружные ротаторы плеча и сгибатели локтя",
+      "description": "Для ротации лёжа возьми лёгкую гантель и не отрывай локоть от рёбер. Стоп, если движение требует поворота всего корпуса. Для молотковых сгибаний можно взять другой вес: держи большой палец вверх и не качай корпусом. Закончи повторы одной рукой, затем другой.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Маятник с опорой → ротация плеча лёжа → молотковые сгибания → мягкая растяжка груди",
+      "hero": "side_lying_db_external_rotation",
+      "focusExercise": "side_lying_db_external_rotation",
+      "steps": [
+        {
+          "exerciseId": "supported_shoulder_pendulum",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "side_lying_db_external_rotation",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hammer_curl",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
