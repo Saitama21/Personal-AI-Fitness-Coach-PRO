@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "batch": 28,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp028-cable-side-raise-and-single-row",
+      "title": "Блок: одноручная тяга и отведение руки",
+      "goal": "Нагрузить спину и боковую часть плеча с одной рукоятью и независимой дозировкой на стороны",
+      "description": "Сначала тяни рукоять к боку, не разворачивая грудную клетку. После тяги переставь рукоять на нижнюю точку и снизь сопротивление. В отведении поднимай руку в сторону без наклона корпуса.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → тяга одной рукой → отведения на нижнем блоке → растяжка",
+      "hero": "cable_lateral_raise",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_cable_row",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_lateral_raise",
+          "sets": 3,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 24,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp028-cable-side-raise-and-single-row-thumb.webp",
+      "focusExercise": "single_arm_cable_row"
+    },
+    {
+      "id": "exp028-strict-pullups-and-floor-pushups",
+      "title": "Турник и пол: строгие подтягивания и отжимания",
+      "goal": "Нагрузить вертикальную тягу и горизонтальный жим без внешнего веса",
+      "description": "Используй закреплённый турник. В подтягиваниях держи ноги спокойно, не раскачиваясь. После блока тяги отдохни перед отжиманиями на полу. Прекращай подход до провисания таза и не жертвуй амплитудой ради числа повторений.",
+      "location": "home-gym",
+      "difficulty": "advanced",
+      "structure": "Лёгкая работа лопаток → строгие подтягивания → отжимания на полу → растяжка",
+      "hero": "strict_pullup",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 4,
+          "max": 8,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pushup",
+          "sets": 4,
+          "min": 8,
+          "max": 13,
+          "restSeconds": 100,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 19,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp028-one-dumbbell-press-carry-and-floor-control",
+      "title": "Одна гантель: жим стоя, переноска и диагональ на полу",
+      "goal": "Сохранить устойчивость корпуса в жиме, ходьбе и разноимённом вытяжении",
+      "description": "Возьми гантель, которую контролируешь в жиме. В переноске груза держи плечи ровно и освободи проход. На полу сначала поставь ладони под плечами, затем вытяни противоположные руку и ногу без разворота таза.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → жим одной гантели → переноска в одной руке → диагональ на четвереньках",
+      "hero": "suitcase_carry",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_dumbbell_press",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suitcase_carry",
+          "sets": 3,
+          "min": 18,
+          "max": 28,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp028-one-dumbbell-press-carry-and-floor-control-thumb.webp"
+    },
+    {
+      "id": "exp028-dumbbell-hinge-adduction-and-calf",
+      "title": "Ноги в зале: наклон с гантелями, сведение бёдер и икры",
+      "goal": "Раздельно нагрузить разгибание бедра, приведение бедра и подъём пяток",
+      "description": "Проверь наклон в разминке. В румынской тяге опускай гантели вдоль ног до комфортной амплитуды без округления спины. В сведении настрой упоры с внутренней стороны бёдер. Для подъёмов пяток сядь так, чтобы передняя часть стоп устойчиво стояла на платформе.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Отведение таза назад → румынская тяга → сведение бёдер → подъём на носки → растяжка",
+      "hero": "machine_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "romanian_deadlift",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 9,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 24,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp028-standing-shoulder-and-side-mobility",
+      "title": "Подвижность стоя: маятник для плеча и боковые наклоны",
+      "goal": "Спокойно пройти подвижность плеча и корпуса без внешней нагрузки",
+      "description": "Начни с лёгких боковых шагов. Для маятника обопрись одной рукой, а другую расслабь: движение небольшое. Затем выпрямись для боковых наклонов, не поворачивая грудную клетку. Закончи мягкой растяжкой груди стоя.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Шаги без прыжка → маятник с опорой → боковые наклоны → растяжка груди",
+      "hero": "supported_shoulder_pendulum",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "supported_shoulder_pendulum",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_unloaded_trunk_side_bend",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

@@ -1177,7 +1177,7 @@
       "path": "/assets/exercise-expansion/021/supported_shoulder_pendulum-thumb.webp",
       "bytes": 3098,
       "sha256": "668954fde3f42a390683f4e08374c0154cbaebf81b0d04d509ead8e76a7ce262",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/022/seated_hip_march-full.webp",
@@ -2461,6 +2461,18 @@
       "path": "/assets/workouts/exp027-cable-seated-row-fly-and-triceps-thumb.webp",
       "bytes": 8398,
       "sha256": "3a2316ab254e5f153548f2d03524284033f247e7ed614ecafad84a9ff01e7eab",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp028-cable-side-raise-and-single-row-thumb.webp",
+      "bytes": 7046,
+      "sha256": "9a242f214fda1513e52ca988fe098fe4cd118f2689e1fc44e99cdc16b980306a",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp028-one-dumbbell-press-carry-and-floor-control-thumb.webp",
+      "bytes": 4098,
+      "sha256": "ff8c784b0cad29d2d2622d362fcdda8ea4b6aa946a34cbef245c0acc74a33c40",
       "core": true
     },
     {
