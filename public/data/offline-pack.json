@@ -2662,6 +2662,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp070-barbell-row-and-cable-brace-thumb.webp",
+      "bytes": 8300,
+      "sha256": "e7f41fafcd99917e8ffed93ab3b879bdcfebba125b267521c4386dc455144bdd",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
