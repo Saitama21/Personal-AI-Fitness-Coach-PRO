@@ -2530,6 +2530,18 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp033-full-body-reverse-lunge-pushup-and-bug-thumb.webp",
+      "bytes": 8020,
+      "sha256": "0e0a8616b36d1c947fe737682c0da7d50eba4d372aefe7d3d79ffa714aa30b83",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp033-supported-row-two-wrist-directions-thumb.webp",
+      "bytes": 6740,
+      "sha256": "beb09de32156cd78a45d75ff1b1dca6fe660b098f2304a23c602e97aea41632c",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",

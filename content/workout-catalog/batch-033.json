@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "batch": 33,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp033-rope-waves-and-rowing-intervals",
+      "title": "Канаты и эргометр: короткие волны и интервальная гребля",
+      "goal": "Разделить короткие усилия рук и более длинные умеренные отрезки всем телом",
+      "description": "Разомни плечи, проверь нижнее крепление каната. Делай короткие волны с устойчивыми ногами, останавливайся до потери техники. После отдыха перейди к гребле, отталкивайся ногами и не ускоряйся до спринта.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → три серии волн → два гребных отрезка по 5–6 минут → растяжка",
+      "hero": "indoor_rowerg",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 3,
+          "min": 12,
+          "max": 18,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 2,
+          "min": 300,
+          "max": 360,
+          "restSeconds": 75,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "indoor_rowerg"
+    },
+    {
+      "id": "exp033-supported-row-two-wrist-directions",
+      "title": "Гантели и опора: одноручная тяга и работа кисти в двух направлениях",
+      "goal": "Укрепить тягу одной рукой и отдельно отработать разгибание и лучевое отведение кисти",
+      "description": "Используй устойчивую скамью для опоры в тяге, не разворачивай корпус. Затем сядь и возьми заметно меньшие гантели для разгибания кистей. В лучевом отведении прижми предплечье к опоре, двигай кистью к большому пальцу без разворота предплечья.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → одноручная тяга → разгибание кистей → лучевое отведение → растяжка",
+      "hero": "dumbbell_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_row",
+          "sets": 3,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_extension",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_db_wrist_radial_deviation",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp033-supported-row-two-wrist-directions-thumb.webp"
+    },
+    {
+      "id": "exp033-band-walk-hip-extension-and-tree",
+      "title": "Мини-лента и опора: боковые шаги, бедро назад и дерево",
+      "goal": "Разделить боковое движение с сопротивлением, разгибание бедра и устойчивую стойку",
+      "description": "Перед работой перенеси вес с ноги на ногу. Шагай в сторону с натянутой мини-лентой, не сводя колени. Сними ленту перед разгибанием ноги назад у устойчивого стула. Для дерева используй стоящую рядом неподвижную опору и ставь стопу на голень, не на колено.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Перенос веса → боковые шаги с мини-лентой → разгибание бедра у стула → дерево",
+      "hero": "band_lateral_walk",
+      "steps": [
+        {
+          "exerciseId": "lateral_weight_shift",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_standing_straight_leg_hip_extension",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_tree",
+          "sets": 2,
+          "min": 12,
+          "max": 19,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp033-pilates-saw-reverse-curl-and-fold",
+      "title": "Пилатес: пила сидя, обратное скручивание и наклон",
+      "goal": "Разделить поворот грудного отдела, небольшой подъём таза и наклон сидя",
+      "description": "Начни с мягкого движения позвоночника. В пиле поворачивай грудную клетку к одной стопе, оставляя обе седалищные кости на полу. Выполни обе стороны. В обратном скручивании не махай ногами. Перейди в сидячее положение и выполни наклоны вперёд без рывков.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → пила сидя → обратные скручивания → наклон сидя",
+      "hero": "pilates_saw",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 3,
+          "min": 4,
+          "max": 7,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "reverse_crunch",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp033-full-body-reverse-lunge-pushup-and-bug",
+      "title": "Тело без инвентаря: обратные выпады, отжимания и мёртвый жук",
+      "goal": "Собрать работу ног, горизонтальный жим и устойчивость корпуса без внешнего веса",
+      "description": "Разомни таз, затем шагай в выпад назад и возвращайся через переднюю стопу без отягощения. При отжиманиях держи поясницу нейтрально и заканчивай подход до провисания таза. На полу в мёртвом жуке уменьши размах, если теряешь контакт поясницы с ковриком.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Подготовка таза → обратные выпады → отжимания → мёртвый жук → растяжка",
+      "hero": "pushup",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "reverse_lunge",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pushup",
+          "sets": 3,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 23,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp033-full-body-reverse-lunge-pushup-and-bug-thumb.webp"
+    },
+    {
+      "id": "exp033-kettlebell-hinge-and-two-floor-braces",
+      "title": "Одна гиря: тяга с пола и два положения корпуса",
+      "goal": "Разделить движение таза с гирей и стабилизацию корпуса на полу",
+      "description": "После подготовки тазобедренных суставов тяни гирю близко к телу. Отложи её до напольных блоков. В разноимённом вытяжении работай по диагонали, а в лодочке укороти рычаг, если поясница теряет опору.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Разминка таза → тяга гири → разноимённое вытяжение → лодочка",
+      "hero": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hollow_hold",
+          "sets": 3,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}
