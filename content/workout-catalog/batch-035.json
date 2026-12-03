@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "batch": 35,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp035-two-bands-for-shoulders",
+      "title": "Плечи дома: мини-лента у стены и длинная лента перед грудью",
+      "goal": "Отработать подъём рук и горизонтальное разведение с разным положением ленты",
+      "description": "Надень мини-ленту на запястья. Скользи предплечьями по стене вверх без прогиба. Затем сними петлю и возьми длинную ленту двумя руками; при разведении не поднимай плечи и не отпускай ленту рывком.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Подготовка лопаток → скольжение с мини-лентой → разведение с длинной лентой → растяжка груди",
+      "hero": "band_wall_slide",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_wall_slide",
+          "sets": 3,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp035-one-bell-and-unloaded-split",
+      "title": "Ноги дома: тяга одной гири и присед в разножке без веса",
+      "goal": "Разделить тазобедренное движение с гирей и присед в устойчивой разножке",
+      "description": "Поднимай одну гирю с пола, сохраняя опору всей стопой. Убери гирю из зоны движения. Для приседа в разножке не делай шаг на каждом повторе: стопы на месте, таз опускается, больше нагрузки приходится на переднюю ногу. Выполни обе стороны без отягощения.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка таза → тяга гири → присед в разножке без веса → растяжка передней поверхности бедра",
+      "hero": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 4,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "split_squat",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp035-pike-press-and-heel-taps",
+      "title": "Корпус и плечи на полу: отжимания уголком и касания пяток",
+      "goal": "Отработать жим с высоким тазом и отдельно — контроль корпуса лёжа",
+      "description": "В отжимании оставляй таз высоко и останавливайся до касания пола головой. После передышки ляг на спину для поочерёдных касаний пяток; двигайся плавно и не тяни шею. Считай касания отдельно для каждой стороны.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Подготовка грудного отдела → отжимания уголком → касания пяток → поза ребёнка",
+      "hero": "pike_pushup",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 115,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_taps",
+          "sets": 4,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp035-cycle-and-rope-main-blocks",
+      "title": "Велотренажёр и скакалка: ровное педалирование и короткие прыжки",
+      "goal": "Сочетать умеренное кардио на велосипеде с короткой практикой ритма со скакалкой",
+      "description": "Начни с суставной разминки вне тренажёра. Настрой седло и крути педали в темпе, в котором можешь говорить фразами. Закончив, останови педали и перейди в свободную зону. Прыгай невысоко, приземляйся мягко; паузы между короткими сериями не сокращай.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка голеностопа → ровное педалирование → короткие серии со скакалкой → растяжка икр",
+      "hero": "stationary_bike",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 1,
+          "min": 840,
+          "max": 1080,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 5,
+          "min": 15,
+          "max": 23,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "stationary_bike"
+    },
+    {
+      "id": "exp035-low-cobra-and-butterfly",
+      "title": "Мягкая йога на полу: низкая кобра и бабочка",
+      "goal": "Разделить мягкое разгибание грудного отдела и расслабленное положение бёдер сидя",
+      "description": "В низкой кобре приподними грудь невысоко, сохрани таз на полу и не запрокидывай голову. Затем сядь, соедини стопы, оставь колени там, где положение комфортно. Не дави на них руками.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → низкая кобра → бабочка сидя → поза ребёнка",
+      "hero": "yoga_low_cobra",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_low_cobra",
+          "sets": 3,
+          "min": 12,
+          "max": 18,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "butterfly_stretch",
+          "sets": 3,
+          "min": 25,
+          "max": 38,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 51,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp051-aerobic-v-and-side-bend",
+      "title": "V-шаг без прыжков и боковые наклоны",
+      "goal": "Потренировать ритм шага по четырём счётам и подвижность корпуса",
+      "description": "Один цикл V-шага: шаг правой и левой по диагонали вперёд, затем шаг правой и левой назад в исходную стойку. После каждого интервала меняй ведущую ногу. Не скрещивай стопы и не ускоряйся за счёт прыжков. После интервалов сделай небольшие наклоны вбок без разворота груди.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Подъём на носки → V-шаг → наклоны вбок → растяжка приводящих",
+      "hero": "low_impact_aerobic_v_step",
+      "focusExercise": "low_impact_aerobic_v_step",
+      "steps": [
+        {
+          "exerciseId": "calf_raise",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 8,
+          "min": 30,
+          "max": 40,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_unloaded_trunk_side_bend",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp051-kettlebell-hinge-and-one-arm-overhead-press",
+      "title": "Тяга гири с пола и жим гантели одной рукой",
+      "goal": "Отработать подъём нагрузки от пола и односторонний жим над головой раздельными сериями",
+      "description": "Ставь гирю между стопами, отводи таз назад и выпрямляйся без запрокидывания корпуса. После тяги возьми одну гантель: жми от плеча, не отклоняясь в сторону и не выталкивая вес ногами. Сделай обе стороны, затем отдохни. Вес гири и гантели подбирай отдельно.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → тяга гири → жим гантели одной рукой → растяжка сгибателей бедра",
+      "hero": "kettlebell_deadlift",
+      "focusExercise": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 4,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_arm_dumbbell_press",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp051-low-cobra-and-figure-four",
+      "title": "Низкая кобра и растяжка ягодиц лёжа",
+      "goal": "Мягко сменить направление движения после сидячего дня без силовой нагрузки",
+      "description": "В низкой кобре слегка приподними грудь, оставь таз на полу и не выпрямляй локти до упора. Затем повернись на спину, положи лодыжку на противоположное бедро и подтягивай к себе нескрещённое бедро, не дави на колено. Дыши спокойно, не ищи максимальный диапазон.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → низкая кобра → растяжка «четвёрка» → поза ребёнка",
+      "hero": "yoga_low_cobra",
+      "focusExercise": "yoga_low_cobra",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_low_cobra",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

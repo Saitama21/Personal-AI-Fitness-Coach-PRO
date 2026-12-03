@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": 16,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp016-row-and-upper-back-mobility",
+      "title": "Гребля и раскрытие грудного отдела",
+      "goal": "Тренировать ровный аэробный ритм и затем раскрывать грудной отдел на полу",
+      "description": "Коротко отработай лёгкий гребок. Два основных отрезка пройди без рывка и без спринта; между ними спокойно отдохни. После полной остановки тренажёра перейди к поворотам лёжа.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Два ровных гребных отрезка → мягкая заминка на полу",
+      "hero": "indoor_rowerg",
+      "steps": [
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 2,
+          "min": 360,
+          "max": 420,
+          "restSeconds": 75,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "open_book",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp016-wall-squat-and-hip-lateral-band",
+      "title": "Мини-лента и стена: боковой шаг и удержание",
+      "goal": "Развивать контроль таза при боковом шаге и статическую выносливость ног",
+      "description": "Начни с лёгких шагов на месте. Надень мини-ленту для боковых шагов, не своди колени внутрь. Перед удержанием сними ленту; глубину подбери так, чтобы положение было устойчивым.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Шаги на месте → боковые шаги с лентой → удержание у стены",
+      "hero": "wall_sit",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_sit",
+          "sets": 3,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp016-leg-extension-and-unloaded-ankles",
+      "title": "Квадрицепс и стопы: тренажёр и лёгкая работа сидя",
+      "goal": "Сочетать разгибание коленей с отягощением и подвижность стоп",
+      "description": "Настрой передний валик и ось тренажёра. Делай разгибания под контролем, не ударяй плитами. После рабочих подходов переходи на скамью: поднимай пятки, не поднимая носки. Заминку сидя выполняй без отягощения.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Разгибание коленей → подъёмы пяток сидя → движения стопой",
+      "hero": "machine_leg_extension",
+      "steps": [
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_unloaded_heel_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp016-hands-and-neck-at-chair",
+      "title": "Стул: повороты головы и подвижность кистей",
+      "goal": "Поддерживать спокойное движение шеи и предплечий без гантелей",
+      "description": "Сядь на устойчивый стул. Голову поворачивай в удобном диапазоне, не тяни её рукой. Для поворота предплечий оставь плечи неподвижными. Заверши мягкой растяжкой кистей поочерёдно, без продавливания.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Активные повороты головы → повороты предплечий → растяжка кистей",
+      "hero": "seated_forearm_rotation",
+      "steps": [
+        {
+          "exerciseId": "seated_neck_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_extensor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp016-bar-and-anti-rotation-machine",
+      "title": "Турник и блок: вертикальная тяга и антивращение",
+      "goal": "Развивать вертикальную тягу без раскачивания и устойчивость корпуса под боковой нагрузкой",
+      "description": "После подтягиваний опустись с турника на пол и переходи к блоку. Для жима Палофа поставь рукоять на уровень груди, выбирай такое сопротивление, чтобы плечи не разворачивались. Обе стороны выполняй отдельно.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка грудного отдела → подтягивания → жим Палофа",
+      "hero": "strict_pullup",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 3,
+          "max": 5,
+          "restSeconds": 115,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 50,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp050-cross-taps-and-rockback",
+      "title": "Шаги с касанием колена и мягкий наклон на четвереньках",
+      "goal": "Отдельно потренировать перекрёстную координацию стоя и сгибание бёдер в упоре",
+      "description": "Без прыжка подними колено и потянись к нему противоположной ладонью. Не тяни колено выше ради касания; мягко верни стопу и смени сторону. После интервалов восстанови дыхание. На четвереньках отводи таз назад, сохраняя опору на ладони, и плавно возвращайся.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → интервалы с касанием коленей → отведение таза назад → поза ребёнка",
+      "hero": "standing_knee_raise_cross_tap",
+      "focusExercise": "standing_knee_raise_cross_tap",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "standing_knee_raise_cross_tap",
+          "sets": 5,
+          "min": 60,
+          "max": 90,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp050-leg-extension-and-cable-row",
+      "title": "Разгибание ног и тяга блока сидя",
+      "goal": "Раздельно нагрузить квадрицепсы и выполнить горизонтальную тягу с опорой",
+      "description": "Настрой валик над стопой, совмести колени с осью рычага и разгибай ноги плавно. Для тяги перейди на нижний блок, упрись стопами в платформу. Подтягивай рукоять к корпусу, не раскачиваясь. Подбирай сопротивление независимо для каждого тренажёра.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разгибание колена без груза → разгибание ног в тренажёре → тяга блока к корпусу → растяжка бёдер",
+      "hero": "machine_leg_extension",
+      "focusExercise": "machine_leg_extension",
+      "steps": [
+        {
+          "exerciseId": "seated_knee_extension_unloaded",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_cable_row",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp050-fitball-squat-and-band-pull-apart",
+      "title": "Присед с фитболом у стены и разведение ленты",
+      "goal": "Развести движение ног с опорой мяча и работу плеч с лёгким сопротивлением",
+      "description": "Помести фитбол между стеной и спиной, оставь стопы немного впереди и плавно сгибай колени. Не держи ленту во время приседа. Во втором блоке встань устойчиво и разводи руки с лентой перед грудью; возвращай их плавно без рывка.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движение голеностопа у стены → присед с фитболом → разведение ленты → растяжка груди",
+      "hero": "stability_ball_wall_squat",
+      "focusExercise": "stability_ball_wall_squat",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stability_ball_wall_squat",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 61,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp061-mini-band-and-floor-adduction",
+      "title": "Шаги с мини-лентой и приведение ноги лёжа",
+      "goal": "Потренировать наружную и внутреннюю стороны бедра разными движениями",
+      "description": "Поставь мини-ленту выше колен и сделай короткие шаги в обе стороны. Шаг вбок и подтягивание второй стопы считаются одним повторением. Затем ляг на бок, поставь верхнюю стопу на пол перед нижней ногой и подними нижнюю ногу без переката таза. Для растяжки встань широко и перенеси таз к согнутому колену; натяжение чувствуется в прямой ноге.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Присед без веса → шаги с мини-лентой → приведение лёжа → растяжка в широкой стойке",
+      "hero": "band_lateral_walk",
+      "focusExercise": "band_lateral_walk",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_hip_adduction",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp061-two-bell-squat-and-dumbbell-carry",
+      "title": "Присед с двумя гирями и перенос двух гантелей",
+      "goal": "Отработать присед с нагрузкой у плеч и ходьбу с нагрузкой в опущенных руках",
+      "description": "Сначала разомнись приседом без веса. В рабочих подходах держи две гири у плеч и направляй колени по линии носков. Затем возьми пару одинаковых гантелей, освободи проход и иди короткими шагами без наклонов корпуса. Вес приседа записывай отдельно от веса одной гантели в переносе. Закончи проход раньше, если ухудшается хват.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → присед с двумя гирями → ходьба с парой гантелей → растяжка икр",
+      "hero": "double_kettlebell_front_squat",
+      "focusExercise": "double_kettlebell_front_squat",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "farmer_walk",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp061-pilates-pulses-and-heel-reaches",
+      "title": "Сотня пилатеса и касания пяток лёжа",
+      "goal": "Удерживать ноги неподвижно во время движений рук и контролировать небольшой боковой наклон корпуса",
+      "description": "В сотне держи колени над тазом, мелко двигай руками и дыши без задержки. Один взмах вверх и вниз — одно повторение; делать ровно сто не нужно. Для касаний поставь обе стопы на пол. Потянись рукой к одноимённой пятке, вернись к центру и сменяй сторону. Одно касание с возвратом — одно повторение на эту сторону. Не тяни голову вперёд.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → сотня с согнутыми ногами → касания пяток → поза ребёнка",
+      "hero": "pilates_tabletop_hundred",
+      "focusExercise": "pilates_tabletop_hundred",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_tabletop_hundred",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_taps",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 25,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

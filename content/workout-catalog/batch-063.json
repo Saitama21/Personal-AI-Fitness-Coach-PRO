@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 63,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp063-tree-and-seated-spine",
+      "title": "Поза дерева и мягкое округление спины сидя",
+      "goal": "Потренировать равновесие стоя и спокойное движение позвоночника сидя",
+      "description": "В позе дерева поставь подошву на внутреннюю сторону голени, не дави на колено. Смотри в неподвижную точку и поменяй ногу после удержания. Затем сядь, оставь пятки на полу и с выдохом мягко округли верх спины, вытягивая руки вперёд. Вернись в исходное положение без рывка и не тянись через боль.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → поза дерева → растяжка позвоночника сидя → поза ребёнка",
+      "hero": "yoga_tree",
+      "focusExercise": "yoga_tree",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_tree",
+          "sets": 3,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 25,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp063-seated-cable-row-and-side-raise",
+      "title": "Горизонтальная тяга блока и разведение гантелей",
+      "goal": "Нагрузить спину тягой и добавить работу средней части плеч без жима",
+      "description": "В тяге сядь лицом к нижнему блоку, упрись стопами и веди рукоять к животу без раскачки. Для разведения возьми две лёгкие гантели, слегка согни локти и поднимай руки в стороны до комфортной высоты, не выше плеч. Записывай сопротивление блока отдельно от веса гантелей.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разведение ленты → горизонтальная тяга на блоке → разведение гантелей → растяжка груди",
+      "hero": "seated_cable_row",
+      "coverThumb": "/assets/workouts/exp063-seated-cable-row-and-side-raise-thumb.webp",
+      "focusExercise": "seated_cable_row",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_cable_row",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "lateral_raise",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp063-high-band-pull-and-wall-slide",
+      "title": "Тяга ленты сверху и скольжение по стене с мини-лентой",
+      "goal": "Разделить вертикальную тягу и движение лопаток при подъёме рук",
+      "description": "Длинную ленту закрепи в рассчитанной на нагрузку верхней точке. Проверь ленту и крепление перед натяжением. Встань на колени под креплением и веди локти вниз, не отклоняя корпус. Потом используй отдельную мини-ленту на запястьях: скользи предплечьями по стене вверх без прогиба поясницы. В этих упражнениях килограммы не записывают.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → тяга длинной ленты сверху → скольжение с мини-лентой → растяжка трицепса",
+      "hero": "band_anchored_pulldown",
+      "focusExercise": "band_anchored_pulldown",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_wall_slide",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

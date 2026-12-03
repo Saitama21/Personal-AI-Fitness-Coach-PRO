@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 55,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp055-cable-press-and-fitball-leg-curl",
+      "title": "Жим на блоках и сгибание ног на фитболе",
+      "goal": "Раздельно нагрузить грудь и заднюю поверхность бедра",
+      "description": "На двух блоках встань в разножку, выжимай рукояти вперёд без разворота корпуса. Затем освободи место на полу и ляг на коврик, уложив обе пятки на мяч. Подтяни его сгибанием коленей, удерживая таз, и откати медленно, не прогибая поясницу.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Ягодичный мост без груза → жим на блоках → сгибание ног на фитболе → растяжка груди",
+      "hero": "swiss_ball_hamstring_curl",
+      "focusExercise": "cable_chest_press",
+      "steps": [
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "cable_chest_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp055-rope-waves-and-slow-bicycle-crunch",
+      "title": "Волны канатом и медленный «велосипед» на коврике",
+      "goal": "Сделать короткие интервалы с канатом и отдельно потренировать поворот корпуса на полу",
+      "description": "Проверь нижнее крепление каната и оставь свободный проход. Чередуй руки, направляя волны к креплению; не поднимай плечи к ушам. На полу не тяни голову руками: поверни грудную клетку к противоположному колену и вернись. Одно повторение считается за один поворот, стороны чередуются.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → интервалы с канатом → медленный «велосипед» → поза ребёнка",
+      "hero": "battle_rope_waves",
+      "focusExercise": "battle_rope_waves",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 3,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bicycle_crunch",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp055-pilates-leg-circles-and-spine-stretch",
+      "title": "Пилатес: круги ногой и вытяжение спины сидя",
+      "goal": "Удержать таз неподвижным при движении бедра и отработать плавный наклон сидя",
+      "description": "Лёжа на спине, черти небольшой круг поднятой ногой, не перекатывая таз. Один круг — одно повторение; в первом подходе на каждой ноге веди круги внутрь, во втором — наружу. Сядь и мягко потянись руками вперёд, округляя спину без рывка, затем вернись вертикально.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → круги ногой → вытяжение спины сидя → поза ребёнка",
+      "hero": "pilates_leg_circle",
+      "focusExercise": "pilates_leg_circle",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 50,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

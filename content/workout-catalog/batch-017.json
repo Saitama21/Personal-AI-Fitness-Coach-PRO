@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": 17,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp017-step-down-and-adductor-mobility",
+      "title": "Низкая ступень: контроль спуска и широкая стойка",
+      "goal": "Управлять опусканием на одной ноге и мягко двигаться в широкой стойке",
+      "description": "Разогрейся шагами на месте рядом с неподвижной опорой. На невысокой нескользкой ступени легко коснись пола свободной пяткой, не перенося на неё вес. В широкой стойке не углубляйся через натяжение.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Шаги на месте с опорой → контролируемый спуск → растяжка приводящих",
+      "hero": "forward_step_down",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp017-calf-machine-and-ankle-range",
+      "title": "Икры в тренажёре и подвижность у стены",
+      "goal": "Развивать силу икр сидя в тренажёре и отдельно двигать голеностоп без отягощения",
+      "description": "У стены проверь, что пятка остаётся на полу при движении колена. В тренажёре опусти вес под контролем и верни рычаг на упор перед подъёмом с сиденья. Заверши лёгкой растяжкой без пружин.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Колено к стене → подъёмы на носки сидя с весом → растяжка икры",
+      "hero": "machine_seated_calf",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp017-standing-frontal-mobility",
+      "title": "Широкая стойка и боковые наклоны",
+      "goal": "Развивать боковое движение корпуса и контроль опоры без шага и инвентаря",
+      "description": "Выполни позу воина II на обе стороны с коленом по направлению носков. В боковых наклонах вернись в вертикаль после каждого повторения; не поворачивай грудь. Заверши лёгкой растяжкой груди стоя.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Поза воина II → боковые наклоны → растяжка груди",
+      "hero": "yoga_warrior_2",
+      "steps": [
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 38,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_unloaded_trunk_side_bend",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp017-mini-band-overhead-shoulder-control",
+      "title": "Мини-лента: контроль плеч у стены",
+      "goal": "Потренировать подъём рук с лёгким сопротивлением без тяжёлого жима",
+      "description": "Начни расслабленным маятником каждой рукой, используя устойчивую опору. Для скольжения выбери лёгкую мини-ленту и сохраняй контакт предплечий со стеной. После этого сними ленту и мягко потяни трицепс без давления на локоть.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Маятник по сторонам → подъём предплечий по стене → растяжка трицепса",
+      "hero": "band_wall_slide",
+      "steps": [
+        {
+          "exerciseId": "supported_shoulder_pendulum",
+          "sets": 1,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_wall_slide",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp017-one-bell-and-band-pull",
+      "title": "Одна гиря и тяга ленты к корпусу",
+      "goal": "Совместить тазобедренную тягу и тягу к корпусу без скамьи",
+      "description": "На четвереньках отведи таз назад без раскачивания. Поднимай гирю близко к телу, не отклоняясь в верхней точке. Затем полностью поставь гирю на пол и переходи к горизонтальной тяге ленты; до начала подхода проверь надёжность крепления.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Тазобедренная разминка → становая тяга гири → горизонтальная тяга ленты",
+      "hero": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

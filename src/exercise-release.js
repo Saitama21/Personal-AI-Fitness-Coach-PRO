@@ -1,7 +1,7 @@
 import {existsSync,readFileSync} from "node:fs";
 const read=file=>JSON.parse(readFileSync(new URL("./exercise-release-data/"+file,import.meta.url)));
 const priorityFile=new URL("./exercise-release-data/priority-pulls.json",import.meta.url);
-const originalCards=[...read("verified-52.json").cards,...(existsSync(priorityFile)?read("priority-pulls.json").cards:[])];
+const originalCards=[...read("verified-52.json").cards,...(existsSync(priorityFile)?read("priority-pulls.json").cards:[]),...read("preview-batch-002.json").cards,...read("preview-batch-003.json").cards,...read("preview-batch-004.json").cards];
 const photoOverrides=read("photo-overrides.json");
 for(const [id,photo] of Object.entries(photoOverrides)){
  const original=originalCards.find(c=>c.id===id);
@@ -35,7 +35,7 @@ const muscleAliases={
  "Большая ягодичная мышца":"Ягодичные",
  "Задняя поверхность бедра":"Бицепс бедра"
 };
-export const trainingEquip=card=>[...new Set(card.equipment.map(v=>releaseEquipmentToken[v]??v))].filter((v,_,all)=>v!=="bodyweight"||all.length===1);
+export const trainingEquip=card=>card.integration?.equipment??[...new Set(card.equipment.map(v=>releaseEquipmentToken[v]??v))].filter((v,_,all)=>v!=="bodyweight"||all.length===1);
 const range=value=>value?value[0]===value[1]?String(value[0]):value.join("–"):null;
 export function releaseEngineExercise(card){
  const type=plannerCatalog[card.id];
@@ -44,14 +44,15 @@ export function releaseEngineExercise(card){
  const timed=card.measurement.includes("time") && !card.measurement.includes("reps");
  return {
   id:card.id,name:card.nameRu,muscle:muscles[0],muscleGroups:muscles,equipment:[...gear,...card.location],
-  pattern:type?.[0]??card.subcategory,unit:timed?"сек.":weighted.has(card.id)?"кг":"повт.",
+  pattern:type?.[0]??card.subcategory,unit:timed?"сек.":(card.integration?.kind==="weight"||weighted.has(card.id))?"кг":"повт.",
   defaultReps:range(timed?card.prescription.workSeconds:card.prescription.repetitions)??"8–12",
   rest:card.prescription.restSeconds[0],cues:card.technique,avoid:card.mistakes.map(m=>m.error),
   contraindication:card.precautions.join(" "),alternative:card.regressions[0],
   movementPattern:type?.[0]??card.subcategory,primaryMuscle:muscles[0],secondaryMuscles:muscles.slice(1),
-  difficulty:card.difficulty,laterality:unilateral.has(card.id)?"unilateral":"bilateral",
+  difficulty:card.difficulty,laterality:(card.integration?.perSide??unilateral.has(card.id))?"unilateral":"bilateral",
+  ...(card.integration?{perSide:card.integration.perSide, ...(timed?{timeMeaning:card.integration.kind}:{})}:{}),
   exerciseType:type?.[1]??"accessory",requiredEquipmentOptions:[gear],
-  recommendedSetRange:card.prescription.sets,recommendedRpeRange:[6,8],
+  recommendedSetRange:card.prescription.sets,recommendedRpeRange:card.integration?(card.category==="cardio"?[3,5]:["mobility","stretching","balance"].includes(card.category)?[3,4]:[4,6]):[6,8],
   progression:card.progressions[0],regression:card.regressions[0],
   visualReady:true,visualIssue:null,visual:card.photo.full.path,productionReady:Boolean(type)
  };

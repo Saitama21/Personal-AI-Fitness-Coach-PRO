@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "batch": 5,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 7,
+  "cards": [
+    {
+      "id": "exp005-neck-thorax-and-triceps",
+      "title": "Подвижность шеи, грудной клетки и плеч",
+      "goal": "Мягкая подвижность верхней части тела",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Небольшие повороты головы → повороты грудной клетки → растяжка плеча стоя",
+      "hero": "seated_upright_thoracic_rotation",
+      "description": "Нужен устойчивый стул без колёс. Сначала поворачивай только голову и возвращай её в центр; затем двигай грудной клеткой, сохраняя таз на сиденье. В конце встань для растяжки над головой. Во всех трёх движениях обе стороны выполняются отдельно.",
+      "steps": [
+        {
+          "exerciseId": "seated_neck_rotation",
+          "sets": 2,
+          "min": 2,
+          "max": 3,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_upright_thoracic_rotation",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp005-gentle-mat-low-cobra",
+      "title": "Мягкая йога на полу: отведение таза и низкая кобра",
+      "goal": "Подвижность таза и мягкое разгибание грудного отдела",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Разогрев на четвереньках → отведение таза → низкая кобра → поза ребёнка",
+      "hero": "yoga_low_cobra",
+      "description": "Вначале двигается таз при неподвижных ладонях и коленях. После перехода на живот приподними грудь невысоко, локти оставь согнутыми и не отрывай таз от пола. Поза ребёнка завершает занятие; не выжимай амплитуду и не задерживай дыхание.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_low_cobra",
+          "sets": 2,
+          "min": 6,
+          "max": 12,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp005-bench-seated-quads-calves",
+      "title": "На скамье: колени и подъёмы пяток без отягощения",
+      "goal": "Активная работа квадрицепсов и икр сидя",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Переход к работе сидя → разгибание колена каждой ногой → подъём обеих пяток",
+      "hero": "seated_unloaded_heel_raise",
+      "description": "Возьми устойчивую скамью такой высоты, чтобы обе передние части стоп уверенно касались пола. При разгибании колена фиксируй бедро и выполни серию на каждую ногу; затем поднимай обе пятки одновременно без давления руками. Это не тренировка с отягощением.",
+      "steps": [
+        {
+          "exerciseId": "standing_unloaded_trunk_side_bend",
+          "sets": 1,
+          "min": 3,
+          "max": 5,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_knee_extension_unloaded",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_unloaded_heel_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

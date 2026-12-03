@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": 18,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp018-floor-abduction-and-hip-extension",
+      "title": "На полу: разгибание бедра и ракушка",
+      "goal": "Раздельно потренировать разгибание и наружный поворот бедра без инвентаря",
+      "description": "Сначала отведи таз назад на четвереньках в удобной амплитуде. Затем поднимай согнутую ногу без прогиба поясницы. В ракушке держи стопы вместе, поднимай только верхнее колено и не разворачивай таз назад.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Плавная разминка таза → разгибание бедра → ракушка на боку",
+      "hero": "quadruped_bent_knee_hip_extension",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "quadruped_bent_knee_hip_extension",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "clamshell",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp018-fitball-curl-and-adductor-machine",
+      "title": "Зал: сгибание ног на мяче и сведение бёдер",
+      "goal": "Развивать сгибание коленей на мяче и приведение бёдер с отдельной нагрузкой",
+      "description": "Начни с движений таза на четвереньках. На нескользкой поверхности прикатывай устойчивый фитбол пятками, сохраняя опору плечами. Затем настрой амплитуду на тренажёре сведения бёдер без резкого натяжения.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка таза → сгибание коленей с фитболом → сведение бёдер в тренажёре",
+      "hero": "swiss_ball_hamstring_curl",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp018-high-band-and-pike-press",
+      "title": "Высокое крепление ленты и жим в уголке",
+      "goal": "Нагрузить вертикальную тягу и жим с опорой на пол",
+      "description": "Разомни грудной отдел на четвереньках. Проверь, что высокий анкер не смещается, и тяни рукояти спереди, не за голову. Отложи ленту перед отжиманиями уголком; не опирайся головой на пол.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Разминка грудного отдела → вертикальная тяга ленты → отжимания уголком",
+      "hero": "band_anchored_pulldown",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 3,
+          "min": 4,
+          "max": 7,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp018-pilates-arm-pulses-and-saw",
+      "title": "Пилатес: пульсация рук и поворот сидя",
+      "goal": "Удерживать таз и управлять дыханием лёжа, затем повернуть грудную клетку сидя",
+      "description": "Подготовь позвоночник на четвереньках. В «сотне» считай одно движение рук вверх и вниз за повторение; не задерживай дыхание и закончи подход до потери контроля. В «пиле» сохраняй опору обеими седалищными костями.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Мягкая разминка спины → короткие серии «сотни» → «пила» на обе стороны",
+      "hero": "pilates_tabletop_hundred",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_tabletop_hundred",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp018-march-and-single-leg-hold",
+      "title": "Равновесие у опоры: шаги на месте и стойка на одной ноге",
+      "goal": "Контролировать переход от шагов на месте к одноногому удержанию и отдельно отпускать икры",
+      "description": "Поставь устойчивую опору в пределах руки. Начни с чередующихся шагов на месте, держась за опору. В стойке придерживайся при необходимости, затем мягко растяни икры у стены.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Шаги на месте с опорой → удержание на одной ноге → растяжка у стены",
+      "hero": "single_leg_balance",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_leg_balance",
+          "sets": 3,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

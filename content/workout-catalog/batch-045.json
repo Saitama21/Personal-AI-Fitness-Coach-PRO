@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "batch": 45,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp045-tabletop-hundred-and-open-book",
+      "title": "Пилатес на коврике: подготовительная «Сотня» и раскрытие лёжа на боку",
+      "goal": "Удерживать положение таза при работе рук и отдельно двигать грудной клеткой",
+      "description": "В подготовительной «Сотне» согни ноги и держи колени над тазом. Делай небольшие движения руками, не задерживая дыхание. Для раскрытия ляг на бок и оставь колени вместе: веди плечо и руку назад лишь настолько, насколько таз остаётся на месте. В счёте один подъём и опускание рук — один небольшой импульс.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → подготовительная «Сотня» → раскрытие на обе стороны → поза ребёнка",
+      "hero": "pilates_tabletop_hundred",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_tabletop_hundred",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "open_book",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 65,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "pilates_tabletop_hundred"
+    },
+    {
+      "id": "exp045-rope-skipping-and-tandem-hold",
+      "title": "Скакалка и равновесие: прыжки и стойка пятка к носку",
+      "goal": "Развести интервалы с прыжками и спокойное упражнение на равновесие",
+      "description": "Проверь свободное место над головой и нескользкий пол. Прыгай невысоко, вращай скакалку кистями и мягко приземляйся. После интервалов убери скакалку и дождись спокойного дыхания. Для узкой стойки встань рядом с поручнем; меняй переднюю ногу после подхода.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Разминка в марше → прыжки со скакалкой → тандемная стойка у опоры → растяжка икр",
+      "hero": "jump_rope_basic_bounce",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 7,
+          "min": 30,
+          "max": 45,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 3,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "jump_rope_basic_bounce"
+    },
+    {
+      "id": "exp045-hip-adductor-and-side-lunge",
+      "title": "Приведение бёдер в тренажёре и боковой выпад с гантелями",
+      "goal": "Раздельно тренировать приведение бедра сидя и боковой перенос нагрузки стоя",
+      "description": "Начни с боковых шагов у опоры. В тренажёре не растягивай ноги усилием рычага: подбери стартовую ширину и своди бёдра без рывка. Перед выпадами восстановись и возьми лёгкие гантели. Шагай на всю стопу, отводи таз назад и отталкивайся ведущей ногой, чтобы вернуться.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Приставные шаги → сведение бёдер в тренажёре → боковой выпад с гантелями → растяжка внутренней поверхности бедра",
+      "hero": "machine_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_lateral_lunge",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "machine_hip_adduction"
+    },
+    {
+      "id": "exp045-single-dumbbell-press-and-band-walk",
+      "title": "Гантель и мини-лента: жим одной рукой и боковые шаги",
+      "goal": "Тренировать вертикальный жим без наклона корпуса и отдельно движение бёдер с сопротивлением",
+      "description": "Поставь стопы устойчиво и выжимай одну гантель, не наклоняясь к свободной стороне. Затем отложи гантель и надень мини-ленту. Шагай вбок коротко, не позволяя ленте стягивать колени внутрь. Закончив серию, смени направление.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → жим одной рукой над головой → шаги с мини-лентой → растяжка трицепса",
+      "hero": "single_arm_dumbbell_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_dumbbell_press",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "single_arm_dumbbell_press",
+      "coverThumb": "/assets/workouts/exp045-single-dumbbell-press-and-band-walk-thumb.webp"
+    }
+  ]
+}

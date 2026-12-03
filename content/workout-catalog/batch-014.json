@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "batch": 14,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp014-three-direction-supported-steps",
+      "title": "Поручень: шаги вперёд, в сторону и на месте",
+      "goal": "Тренировать смену направления шага с доступной опорой",
+      "description": "Для поддержки используй неподвижный поручень. Шаги выполняй спокойно, держи взгляд вперёд. В ходьбе пятка к носку считай каждую постановку ноги; в боковых шагах — шаг с приставлением.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Маршируем у поручня → ходим пятка к носку → шагаем боком",
+      "hero": "heel_to_toe_walk",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 30,
+          "max": 40,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_to_toe_walk",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp014-adductors-active-and-roller",
+      "title": "Приводящие: активная работа и ролик",
+      "goal": "Совместить лёгкое приведение ноги лёжа и спокойную работу с роликом",
+      "description": "Начни в положении на боку: подними нижнюю ногу, не разворачивая таз. Закончи мягким прокатыванием, не дави на паховую область или сустав. Стороны меняй после каждой части подхода.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Мягкое движение таза → приведение ноги → прокатывание",
+      "hero": "side_lying_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "side_lying_hip_adduction",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "foam_roll_adductors",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp014-upright-cycle-and-standing-hip",
+      "title": "Велотренажёр и стул: ровный темп и работа бедра",
+      "goal": "Развивать аэробную выносливость и контролируемое разгибание бедра стоя",
+      "description": "Крути педали ровно, без рывков. Останови тренажёр полностью, затем у устойчивого стула отведи прямую ногу назад: движение небольшое, поясница не прогибается.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Длинный аэробный блок → разгибание бедра у стула → мягкая растяжка",
+      "hero": "stationary_bike",
+      "steps": [
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 1,
+          "min": 840,
+          "max": 1020,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_standing_straight_leg_hip_extension",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp014-low-impact-and-standing-yoga",
+      "title": "Низкоударные шаги и поза воина II",
+      "goal": "Чередовать умеренное движение и устойчивую позу стоя",
+      "description": "Не превращай V-шаг в прыжок. Меняй ведущую ногу между короткими сериями. После ровного ритма остановись, восстанови дыхание и только потом переходи в позу воина. Колено направляй вслед за стопой, стойку укороти при необходимости.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Подготовка без прыжков → V-шаг → устойчивое удержание",
+      "hero": "low_impact_aerobic_v_step",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 2,
+          "min": 30,
+          "max": 40,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp014-scapular-panel-and-dumbbell-hinge",
+      "title": "Подвесные петли и гантели: лопатки и наклон",
+      "goal": "Тренировать подъём рук в петлях и тазобедренный наклон",
+      "description": "Проверь верхнее крепление и начни Y-разведение почти стоя. Для тяги сначала смести таз назад без веса, затем возьми гантели и выполняй движение у ног. Не превращай наклон в глубокий присед.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Репетиция наклона → Y-разведение → румынская тяга",
+      "hero": "suspension_y_fly",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "romanian_deadlift",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp014-doorframe-and-forearm-control",
+      "title": "Проём и скамья: грудь, плечо и предплечье",
+      "goal": "Отдельно развивать лёгкую наружную ротацию и контроль сгибателей кисти",
+      "description": "Для наружной ротации лежи на боку и возьми лёгкую гантель. Для кистей сядь на скамью, опирая предплечья: движение идёт только в запястьях. Заверши мягкой растяжкой у прочного дверного проёма.",
+      "location": "home-gym",
+      "difficulty": "beginner",
+      "structure": "Наружная ротация → сгибание кистей → мягкая растяжка",
+      "hero": "side_lying_db_external_rotation",
+      "steps": [
+        {
+          "exerciseId": "side_lying_db_external_rotation",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_flexion",
+          "sets": 2,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "doorway_pec_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

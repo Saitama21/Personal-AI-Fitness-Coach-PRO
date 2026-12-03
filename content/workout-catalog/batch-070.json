@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 70,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp070-barbell-row-and-cable-brace",
+      "title": "Тяга штанги в наклоне и жим Палофа на блоке",
+      "goal": "Потренировать горизонтальную тягу и сопротивление боковому вращению",
+      "description": "Сохраняй наклон в тяге штанги: подводи гриф к нижним рёбрам без подброса корпусом. Записывай общий вес штанги. После тяги встань боком к блоку и выжимай рукоять от груди, удерживая плечи и таз ровно. Выполни обе стороны с одним сопротивлением; отдельно запиши значение блока.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → тяга штанги → жим Палофа → растяжка груди",
+      "hero": "barbell_row",
+      "focusExercise": "barbell_row",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "barbell_row",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp070-barbell-row-and-cable-brace-thumb.webp"
+    },
+    {
+      "id": "exp070-ankle-wall-and-tandem-balance",
+      "title": "Колено к стене и стойка пятка к носку",
+      "goal": "Совместить подвижность голеностопа и удержание узкой стойки у опоры",
+      "description": "Начни с движений стопой сидя на устойчивом стуле. У стены веди переднее колено вперёд по линии стопы и возвращай назад; пятка остаётся на полу. Затем встань рядом с устойчивой опорой, поставь одну стопу перед другой и удерживай положение с открытыми глазами. Повтори с другой передней ногой. Не используй передвижной стул как опору для баланса.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движения стопой сидя → колено к стене → стойка пятка к носку → растяжка икр",
+      "hero": "knee_to_wall_mobility",
+      "focusExercise": "knee_to_wall_mobility",
+      "steps": [
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp070-anchored-band-row-and-lateral-lunge",
+      "title": "Тяга ленты к корпусу и боковые выпады",
+      "goal": "Совместить горизонтальную тягу и перенос нагрузки на одну ногу во фронтальной плоскости",
+      "description": "Закрепи ленту на надёжном анкере примерно на уровне нижних рёбер. Веди рукояти к корпусу и возвращай руки без рывка; сопротивление ленты не пересчитывай в кг. Положи ленту и перейди в свободную зону: шагни вбок, поставь всю ведущую стопу и отведи таз к согнутой ноге. Вернись в стойку и смени сторону. Используй две гантели одинаковой массы, записывай массу одной гантели.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → горизонтальная тяга ленты → боковые выпады с гантелями → растяжка груди",
+      "hero": "band_anchored_row",
+      "focusExercise": "band_anchored_row",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_lateral_lunge",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,859 @@
+{
+  "schemaVersion": 1,
+  "batch": 2,
+  "plannedWorkouts": 19,
+  "plannedNewExercises": 24,
+  "cards": [
+    {
+      "id": "exp002-home-squat-push-stability",
+      "title": "Домашняя база: присед, жим и устойчивый корпус",
+      "goal": "Силовая база всего тела",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Разогрев позвоночника → присед и жим → стабилизация корпуса",
+      "hero": "bodyweight_squat",
+      "description": "Спокойная силовая практика без инвентаря: сначала присед и отжимание с колен, затем динамический контроль корпуса. Это не замена тренировке с тягами.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "knee_pushup",
+          "sets": 3,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp002-home-squat-push-stability-thumb.webp"
+    },
+    {
+      "id": "exp002-home-hips-single-side",
+      "title": "Таз и опора на одну ногу без инвентаря",
+      "goal": "Односторонняя устойчивость нижней части тела",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Двусторонний мост → разножка → работа ягодичных на боку",
+      "hero": "clamshell",
+      "description": "Сначала симметричный подъём таза, затем сплит-присед без веса и отведение бедра лёжа для контроля положения таза.",
+      "steps": [
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "split_squat",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "clamshell",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-home-push-core-strength",
+      "title": "Домашние жимы: грудь, плечи и контроль корпуса",
+      "goal": "Сила верхней части тела",
+      "difficulty": "intermediate",
+      "location": "home-none",
+      "structure": "Горизонтальный жим → жим на плечи → боковая опора",
+      "hero": "pike_pushup",
+      "description": "Два разных направления жима без отягощения, затем боковая стабилизация. На каждом жиме оставляй запас, не работай до отказа.",
+      "steps": [
+        {
+          "exerciseId": "pushup",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 95,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 90,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 45,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-wall-lower-mobility",
+      "title": "Голеностоп и передняя поверхность бедра у стены",
+      "goal": "Подвижность нижней части тела",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Динамика голеностопа → мягкие удержания икры и бедра",
+      "hero": "wall_calf_stretch",
+      "description": "Перенос колена к стене под контролем сменяют мягкие удержания икры и передней поверхности бедра. Подходит как отдельный короткий сеанс мобильности.",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-chair-ankle-thigh-balance",
+      "title": "Ноги и равновесие с опорой на стул",
+      "goal": "Повседневная устойчивость",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Подготовка стоп → вставание → узкая стойка → подъёмы пяток",
+      "hero": "chair_sit_to_stand",
+      "description": "Тренировка вставания и контроля опоры. Устойчивый стул без колёс для вставаний, рядом прочная опора для стойки и подъёмов пяток.",
+      "steps": [
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "calf_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-band-pull-and-brace",
+      "title": "Домашние тяги с лентами и спокойный кор",
+      "goal": "Тяги верхней части тела",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Лопатки → горизонтальная тяга → тяга сверху → контроль корпуса",
+      "hero": "band_anchored_row",
+      "description": "Две тяги с лентой в разных направлениях и «Мёртвый жук» после них. Нужны безопасные крепления на уровне груди и сверху; проверь ленту и оба крепления.",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 25,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-home-dumbbell-quad-carry",
+      "title": "Гантели дома: ноги и переноска на одной стороне",
+      "goal": "Силовая выносливость нижней части тела",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Присед → боковой выпад → односторонняя переноска",
+      "hero": "suitcase_carry",
+      "description": "Присед и боковой выпад нагружают ноги в двух плоскостях. Односторонняя переноска завершает работу на устойчивость корпуса. Для ходьбы освободи прямой проход.",
+      "steps": [
+        {
+          "exerciseId": "goblet_squat",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_lateral_lunge",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suitcase_carry",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp002-home-dumbbell-quad-carry-thumb.webp"
+    },
+    {
+      "id": "exp002-kettlebell-hinge-squat-core",
+      "title": "Гиревой фундамент: тяга, присед и корпус",
+      "goal": "Сила ног и задней цепи",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Тазобедренное движение → присед с двумя гирями → антиразгибание",
+      "hero": "double_kettlebell_front_squat",
+      "description": "Тяга одной гири позволяет отработать движение от таза, затем присед с парой гирь даёт нагрузку ногам. Завершение без веса; обе гири должны подходить по весу.",
+      "steps": [
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 95,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-gym-cable-rotation-control",
+      "title": "Блочная тяга и устойчивость к повороту",
+      "goal": "Верх спины и антивращение",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Тяга сверху → тяга к лицу → жим Палофа на обе стороны",
+      "hero": "face_pull",
+      "description": "Горизонтальная работа лопаток дополняет тягу сверху. Жим Палофа удерживает разворот корпуса, а не заменяет тяговое упражнение.",
+      "steps": [
+        {
+          "exerciseId": "neutral_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 75,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "face_pull",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 50,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp002-gym-cable-rotation-control-thumb.webp"
+    },
+    {
+      "id": "exp002-gym-machines-leg-work",
+      "title": "Тренажёры: ноги без свободного веса",
+      "goal": "Гипертрофия ног",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Сгибание колена → жим ногами → разгибание колена → икры",
+      "hero": "machine_leg_extension",
+      "description": "Задняя поверхность бедра получает отдельную работу перед жимом ногами; разгибание колена и подъём на носки сидя добавляют локальные подходы.",
+      "steps": [
+        {
+          "exerciseId": "seated_leg_curl",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "leg_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 105,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 3,
+          "min": 10,
+          "max": 13,
+          "restSeconds": 65,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 55,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-low-impact-treadmill-endurance",
+      "title": "Дорожка: спокойная ходьба и подвижность",
+      "goal": "Кардио и общая выносливость",
+      "difficulty": "beginner",
+      "location": "gym",
+      "structure": "Подготовка голеностопа → ходьба → мягкая работа икры",
+      "hero": "treadmill_walk",
+      "description": "Основной блок — ходьба в темпе, при котором можно говорить. Один рабочий отрезок — четыре-пять минут; между отрезками спокойное восстановление.",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 1,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 3,
+          "min": 240,
+          "max": 300,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp002-row-relaxed-intervals",
+      "title": "Гребля: короткие отрезки с контролем техники",
+      "goal": "Кардио и выносливость",
+      "difficulty": "beginner",
+      "location": "gym",
+      "structure": "Разминка спины → гребные отрезки → подвижность грудного отдела",
+      "hero": "indoor_rowerg",
+      "description": "Пять рабочих отрезков по 60–75 секунд без спринта. Гребля остаётся главным блоком; ротацию грудной клетки делай после в спокойном темпе.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 5,
+          "min": 60,
+          "max": 75,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "open_book",
+          "sets": 1,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp002-pilates-breath-hips",
+      "title": "Пилатес: дыхание, таз и короткий рычаг",
+      "goal": "Пилатес и контроль корпуса",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Нейтральный таз → дыхание и пульсы рук → круги ногой",
+      "hero": "pilates_leg_circle",
+      "description": "Три упражнения лёжа. В «Сотне» повтор — пульс рук; дыши в комфортном ритме. В кругах повтор — один плавный круг на рабочую ногу, таз не разворачивай.",
+      "steps": [
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_tabletop_hundred",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-fitball-legs-controlled",
+      "title": "Фитбол: присед у стены и сгибание ног",
+      "goal": "Сила ног и контроль таза",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Присед у стены → сгибание голени на мяче → стабилизация",
+      "hero": "swiss_ball_hamstring_curl",
+      "description": "Фитбол нужен и для приседа, и для сгибания голени; возле стены оставь место. В сгибании таз держи спокойно, не пытайся увеличить амплитуду ценой опоры.",
+      "steps": [
+        {
+          "exerciseId": "stability_ball_wall_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-chair-gentle-mobility",
+      "title": "Подвижность на устойчивом стуле: стопа, бедро и грудная клетка",
+      "goal": "Мягкая подвижность сидя",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Движение стопы → подъём колена → поворот грудной клетки",
+      "hero": "seated_hip_march",
+      "description": "Не нужна работа стоя. Подъём колена, движения стопой и поворот грудной клетки выполняются сидя на устойчивом стуле. В повороте держи обе стопы на полу и не поворачивай таз. В подъёме коленей считай каждое поднятое колено одним повторением, чередуя ноги.",
+      "steps": [
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_hip_march",
+          "sets": 2,
+          "min": 10,
+          "max": 16,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_upright_thoracic_rotation",
+          "sets": 2,
+          "min": 3,
+          "max": 5,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-step-slow-single-control",
+      "title": "Низкая ступень: контролируемое опускание и баланс",
+      "goal": "Контроль опоры на одной ноге",
+      "difficulty": "beginner",
+      "location": "home-basic",
+      "structure": "Опускание со ступени → статический баланс → отведение линии носка",
+      "hero": "forward_step_down",
+      "description": "Возьми низкую устойчивую ступень и поставь рядом опору. Сначала касайся пяткой пола, контролируя спуск; в боковом касании не переноси весь вес на свободную ногу.",
+      "steps": [
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_balance",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_stance_lateral_toe_reach",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-wrist-control-db",
+      "title": "Предплечья с гантелью: хват и движение кисти",
+      "goal": "Силовая выносливость предплечий",
+      "difficulty": "beginner",
+      "location": "home-gym",
+      "structure": "Сгибание кисти → разгибание → лучевое отведение → мягкая растяжка",
+      "hero": "seated_db_wrist_extension",
+      "description": "Работай с лёгкими гантелями с опорой предплечий на скамью; при лучевом отведении бери одну гантель. Меняется направление движения кисти, а не скорость повторов. Движения не заменяют работу на бицепс.",
+      "steps": [
+        {
+          "exerciseId": "seated_db_wrist_flexion",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_extension",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_db_wrist_radial_deviation",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_extensor_stretch",
+          "sets": 1,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp002-cardio-no-jumps-coordination",
+      "title": "Кардио без прыжков: V-шаг и перекрёстная координация",
+      "goal": "Низкоударное кардио и общая выносливость",
+      "difficulty": "beginner",
+      "location": "home-none",
+      "structure": "Приставные шаги → V-шаг → перекрёстные подъёмы колен",
+      "hero": "low_impact_aerobic_v_step",
+      "description": "Работай отрезками в секундах: в V-шаге один цикл — два шага вперёд по диагонали и два назад. Шаги без подпрыгивания; для темпа оставь возможность говорить.",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 2,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 25,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 5,
+          "min": 35,
+          "max": 60,
+          "restSeconds": 30,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_knee_raise_cross_tap",
+          "sets": 3,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp002-single-leg-db-hinge-split",
+      "title": "Гантели: односторонний тазобедренный контроль",
+      "goal": "Сила и стабильность одной ноги",
+      "difficulty": "intermediate",
+      "location": "home-gym",
+      "structure": "Румынская тяга на одной ноге → сплит-присед → боковая опора",
+      "hero": "single_leg_db_rdl",
+      "description": "Румынская тяга идёт первой, пока баланс не утомлён. Сплит-присед нагружает опорную ногу иначе; боковая планка завершает контроль туловища.",
+      "steps": [
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 4,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 85,
+          "rpeTarget": 7,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "split_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 45,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

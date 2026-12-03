@@ -105,3 +105,18 @@ test("catalogue uses measured resistance, not a planned estimate or a guessed mi
   const mixed = scenario([{...e,sets:e.sets.map((s,i)=>({...s,weight:i===2?12:15}))}],cat);
   assert.equal(mixed.recommendations[0].suggestsProgress,false);
 });
+
+test("loaded carries keep seconds and kilograms independent, also on old logs without weight", () => {
+  for(const exerciseId of ["suitcase_carry","farmer_walk"]){
+    const e=entry(["duration",["dumbbells"],"сек.",12],{exerciseId,sets:[{reps:24,weight:12,done:true}]});
+    const result=scenario([e]);
+    assert.equal(result.analysis.metrics.volume,0);
+    assert.equal(result.recommendations[0].action,"Увеличить время работы");
+    assert.match(result.recommendations[0].note,/Оставь прежний вес/);
+    assert.equal(result.recommendations[0].displayLoad,null);
+    const old=scenario([{...e,sets:[{reps:24,weight:0,done:true}]}]);
+    assert.equal(old.recommendations[0].action,"Недостаточно данных");
+    assert.equal(old.recommendations[0].suggestsProgress,false);
+    assert.equal(sameRecordedLoad(e,{...e,equipmentUsed:[]}),false);
+  }
+});

@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "batch": 29,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp029-bike-steady-and-seated-calves",
+      "title": "Велотренажёр: ровный отрезок и подъёмы пяток сидя",
+      "goal": "Сделать непрерывный аэробный отрезок, затем отдельно нагрузить икры",
+      "description": "Начни с лёгкого движения голеностопов. Педалируй в темпе, в котором ещё можешь говорить, без спринтов. Останови тренажёр перед переходом к отдельной работе икр. В подъёмах пяток не раскачивай вес.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Разминка голеностопа → 16–19 минут педалирования → подъём пяток на тренажёре → растяжка",
+      "hero": "stationary_bike",
+      "steps": [
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 1,
+          "min": 960,
+          "max": 1140,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 24,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "stationary_bike"
+    },
+    {
+      "id": "exp029-flat-bench-fly-press-and-kickback",
+      "title": "Горизонтальная скамья: жим, разведение и разгибание руки",
+      "goal": "Сначала выполнить жим, затем более лёгкое сведение рук и локальную работу трицепса",
+      "description": "На устойчивой горизонтальной скамье сделай отдельный разминочный подход жима. В разведении снизь вес и не опускай локти ниже комфортного положения плеч. В разгибании обопрись свободной рукой на скамью, удерживай плечо неподвижно и меняй сторону после каждого подхода.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "W-разминка → жим на горизонтальной скамье → разведение на скамье → разгибание в наклоне → растяжка",
+      "hero": "dumbbell_bench_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_bench_press",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_fly",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "triceps_kickback",
+          "sets": 3,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 23,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp029-flat-bench-fly-press-and-kickback-thumb.webp"
+    },
+    {
+      "id": "exp029-barbell-curl-overhead-triceps-and-wrist",
+      "title": "Руки: сгибание со штангой, трицепс и сгибание кистей",
+      "goal": "Разделить сгибание и разгибание локтя и закончить работой кистей",
+      "description": "Начни с лёгкой работы предплечий сидя. Поднимай штангу без инерции корпуса. Для разгибания над головой возьми отдельную гантель, держи её обеими руками. В сгибании кистей опирай предплечья на бёдра и используй заметно меньший вес.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Повороты предплечий → сгибание со штангой → разгибание над головой → сгибание кистей → растяжка",
+      "hero": "barbell_curl",
+      "steps": [
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "barbell_curl",
+          "sets": 4,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "overhead_triceps_extension",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_flexion",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp029-barbell-curl-overhead-triceps-and-wrist-thumb.webp"
+    },
+    {
+      "id": "exp029-kettlebell-deadlift-and-pallof",
+      "title": "Гиря и блок: становая тяга и сопротивление повороту",
+      "goal": "Отдельно тренировать разгибание бедра с гирей и устойчивость корпуса под боковой тягой троса",
+      "description": "После разминки выполни становую с гирей, отводя таз назад и оставляя гирю близко к телу. Затем отложи гирю. Жим Палофа выполняй с небольшим сопротивлением, сохраняя грудную клетку и таз развёрнутыми вперёд. Смени сторону после каждого подхода.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка таза → становая с гирей → жим Палофа → мягкая растяжка груди",
+      "hero": "pallof_press",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 24,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp029-kettlebell-deadlift-and-pallof-thumb.webp"
+    },
+    {
+      "id": "exp029-floor-bridge-adduction-and-squat",
+      "title": "Дом без инвентаря: мост, приведение бедра и присед",
+      "goal": "Перенести работу таза из положения лёжа в присед с собственным весом",
+      "description": "Разомни бёдра на четвереньках. В мосте дави пятками в пол и поднимай таз без прогиба. В приведении нижней ноги верхнюю стопу поставь за нижней ногой и повтори на обе стороны. В последнем блоке поднимись и приседай в комфортной глубине.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Разминка таза → ягодичный мост → приведение бедра лёжа → присед → растяжка",
+      "hero": "side_lying_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_hip_adduction",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp029-tandem-step-and-lateral-target",
+      "title": "Поручень: стойка, узкий шаг и боковое касание носком",
+      "goal": "Проверить равновесие в узкой стойке и отдельно в боковом движении свободной ногой",
+      "description": "Оставайся у закреплённой опоры. Сначала удерживай стойку пятка к носку, меняя переднюю ногу. Затем сделай короткую проходку вдоль опоры: один шаг считается одним повторением. В касаниях в сторону оставь вес на опорной ноге, а не на свободном носке.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Перенос веса → стойка в линию → шаги в линию → боковое касание",
+      "hero": "heel_to_toe_walk",
+      "steps": [
+        {
+          "exerciseId": "lateral_weight_shift",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 2,
+          "min": 12,
+          "max": 22,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "heel_to_toe_walk",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_stance_lateral_toe_reach",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

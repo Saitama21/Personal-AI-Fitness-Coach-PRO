@@ -21,7 +21,8 @@
           "max": 8,
           "restSeconds": 30,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "seated_toe_raise",
@@ -30,7 +31,8 @@
           "max": 12,
           "restSeconds": 35,
           "rpeTarget": 5,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "heel_to_toe_walk",
@@ -39,7 +41,8 @@
           "max": 8,
           "restSeconds": 40,
           "rpeTarget": 4,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         }
       ]
     },
@@ -60,7 +63,8 @@
           "max": 10,
           "restSeconds": 35,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "half_kneel_hip_flexor_stretch",
@@ -69,7 +73,8 @@
           "max": 30,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "butterfly_stretch",
@@ -78,7 +83,8 @@
           "max": 30,
           "restSeconds": 30,
           "rpeTarget": 3,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         }
       ]
     },
@@ -99,7 +105,8 @@
           "max": 8,
           "restSeconds": 30,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "quadruped_thoracic_rotation",
@@ -108,7 +115,8 @@
           "max": 8,
           "restSeconds": 35,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "doorway_pec_stretch",
@@ -117,7 +125,8 @@
           "max": 30,
           "restSeconds": 30,
           "rpeTarget": 3,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         }
       ]
     },
@@ -138,7 +147,8 @@
           "max": 12,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "wrist_flexor_stretch",
@@ -147,7 +157,8 @@
           "max": 25,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "seated_neck_side_stretch",
@@ -156,7 +167,8 @@
           "max": 20,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -177,7 +189,8 @@
           "max": 25,
           "restSeconds": 30,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "single_leg_balance",
@@ -186,7 +199,8 @@
           "max": 25,
           "restSeconds": 35,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "supported_side_steps",
@@ -195,7 +209,8 @@
           "max": 8,
           "restSeconds": 35,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -216,7 +231,8 @@
           "max": 8,
           "restSeconds": 55,
           "rpeTarget": 5,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "supported_march",
@@ -225,7 +241,8 @@
           "max": 40,
           "restSeconds": 40,
           "rpeTarget": 4,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "tandem_stance",
@@ -234,7 +251,8 @@
           "max": 25,
           "restSeconds": 30,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -255,7 +273,8 @@
           "max": 20,
           "restSeconds": 40,
           "rpeTarget": 5,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "dead_bug",
@@ -264,7 +283,8 @@
           "max": 8,
           "restSeconds": 40,
           "rpeTarget": 5,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "pilates_leg_circle",
@@ -273,7 +293,8 @@
           "max": 6,
           "restSeconds": 35,
           "rpeTarget": 5,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -294,7 +315,8 @@
           "max": 8,
           "restSeconds": 30,
           "rpeTarget": 4,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "pilates_saw",
@@ -303,7 +325,8 @@
           "max": 6,
           "restSeconds": 35,
           "rpeTarget": 5,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "cat_cow",
@@ -312,7 +335,8 @@
           "max": 8,
           "restSeconds": 30,
           "rpeTarget": 4,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "yoga_child_pose",
@@ -321,7 +345,8 @@
           "max": 30,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": false
+          "perSide": false,
+          "phase": "cooldown"
         }
       ]
     },
@@ -342,7 +367,8 @@
           "max": 30,
           "restSeconds": 35,
           "rpeTarget": 5,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "yoga_downward_dog",
@@ -351,7 +377,8 @@
           "max": 25,
           "restSeconds": 40,
           "rpeTarget": 5,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "yoga_child_pose",
@@ -360,7 +387,8 @@
           "max": 35,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": false
+          "perSide": false,
+          "phase": "cooldown"
         }
       ]
     },
@@ -381,7 +409,8 @@
           "max": 25,
           "restSeconds": 40,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "yoga_warrior_2",
@@ -390,7 +419,8 @@
           "max": 25,
           "restSeconds": 35,
           "rpeTarget": 4,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "butterfly_stretch",
@@ -399,7 +429,8 @@
           "max": 35,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": false
+          "perSide": false,
+          "phase": "cooldown"
         }
       ]
     },
@@ -420,7 +451,8 @@
           "max": 10,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": false
+          "perSide": false,
+          "phase": "warmup"
         },
         {
           "exerciseId": "stationary_bike",
@@ -429,7 +461,8 @@
           "max": 300,
           "restSeconds": 60,
           "rpeTarget": 5,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "wall_calf_stretch",
@@ -438,7 +471,8 @@
           "max": 25,
           "restSeconds": 25,
           "rpeTarget": 3,
-          "perSide": true
+          "perSide": true,
+          "phase": "cooldown"
         }
       ]
     },
@@ -459,7 +493,8 @@
           "max": 30,
           "restSeconds": 35,
           "rpeTarget": 4,
-          "perSide": false
+          "perSide": false,
+          "phase": "warmup"
         },
         {
           "exerciseId": "treadmill_walk",
@@ -468,7 +503,8 @@
           "max": 240,
           "restSeconds": 60,
           "rpeTarget": 4,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "standing_chest_stretch",
@@ -477,7 +513,8 @@
           "max": 30,
           "restSeconds": 20,
           "rpeTarget": 3,
-          "perSide": false
+          "perSide": false,
+          "phase": "cooldown"
         }
       ]
     },
@@ -498,7 +535,8 @@
           "max": 8,
           "restSeconds": 30,
           "rpeTarget": 4,
-          "perSide": false
+          "perSide": false,
+          "phase": "warmup"
         },
         {
           "exerciseId": "indoor_rowerg",
@@ -507,7 +545,8 @@
           "max": 140,
           "restSeconds": 70,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "dead_bug",
@@ -516,7 +555,8 @@
           "max": 8,
           "restSeconds": 45,
           "rpeTarget": 5,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -537,7 +577,8 @@
           "max": 12,
           "restSeconds": 35,
           "rpeTarget": 5,
-          "perSide": false
+          "perSide": false,
+          "phase": "warmup"
         },
         {
           "exerciseId": "jump_rope_basic_bounce",
@@ -546,7 +587,8 @@
           "max": 30,
           "restSeconds": 45,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "side_lying_quad_stretch",
@@ -555,7 +597,8 @@
           "max": 30,
           "restSeconds": 20,
           "rpeTarget": 3,
-          "perSide": true
+          "perSide": true,
+          "phase": "cooldown"
         }
       ]
     },
@@ -576,7 +619,8 @@
           "max": 30,
           "restSeconds": 45,
           "rpeTarget": 7,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "pallof_press",
@@ -585,7 +629,8 @@
           "max": 10,
           "restSeconds": 50,
           "rpeTarget": 6,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "side_plank",
@@ -594,7 +639,8 @@
           "max": 25,
           "restSeconds": 40,
           "rpeTarget": 6,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -615,7 +661,8 @@
           "max": 6,
           "restSeconds": 75,
           "rpeTarget": 7,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "bodyweight_squat",
@@ -624,7 +671,8 @@
           "max": 10,
           "restSeconds": 50,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "bird_dog",
@@ -633,7 +681,8 @@
           "max": 8,
           "restSeconds": 40,
           "rpeTarget": 5,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -654,7 +703,8 @@
           "max": 8,
           "restSeconds": 60,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "dumbbell_bent_over_row",
@@ -663,7 +713,8 @@
           "max": 10,
           "restSeconds": 75,
           "rpeTarget": 7,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "prone_w_raise",
@@ -672,7 +723,8 @@
           "max": 12,
           "restSeconds": 40,
           "rpeTarget": 5,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         }
       ]
     },
@@ -693,7 +745,8 @@
           "max": 6,
           "restSeconds": 110,
           "rpeTarget": 7,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "parallel_bar_support_hold",
@@ -702,7 +755,8 @@
           "max": 25,
           "restSeconds": 75,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "hollow_hold",
@@ -711,7 +765,8 @@
           "max": 25,
           "restSeconds": 45,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         }
       ]
     },
@@ -732,7 +787,8 @@
           "max": 8,
           "restSeconds": 90,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "reverse_lunge",
@@ -741,7 +797,8 @@
           "max": 8,
           "restSeconds": 60,
           "rpeTarget": 6,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         },
         {
           "exerciseId": "dead_bug",
@@ -750,7 +807,8 @@
           "max": 8,
           "restSeconds": 40,
           "rpeTarget": 5,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     },
@@ -771,7 +829,8 @@
           "max": 7,
           "restSeconds": 105,
           "rpeTarget": 7,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "glute_bridge",
@@ -780,7 +839,8 @@
           "max": 12,
           "restSeconds": 60,
           "rpeTarget": 6,
-          "perSide": false
+          "perSide": false,
+          "phase": "main"
         },
         {
           "exerciseId": "band_lateral_walk",
@@ -789,7 +849,8 @@
           "max": 10,
           "restSeconds": 45,
           "rpeTarget": 6,
-          "perSide": true
+          "perSide": true,
+          "phase": "main"
         }
       ]
     }

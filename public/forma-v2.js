@@ -3,8 +3,8 @@ import { prescriptionLabel } from "./prescription-label.js";
 import { progressSeries } from "./glass-metrics.js?v=glass-9";
 import { workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import { todayGlass,glassProgress } from "./glass-views.js?v=glass-9";
-import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=catalog-preview-1";
-import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout } from './catalog.js?v=catalog-preview-1';
+import { resolveExercisePhoto, resolveWorkoutPhoto } from "./exercise-cards.js?v=catalog-preview-2-dev-2";
+import { trainers, levels, muscles, equipFilters, equipmentLabels, filterCatalog, catalogWorkout, workoutFocusLabel } from './catalog.js?v=catalog-preview-2-dev-2';
 
 // Feather v4.29.2 outlines where applicable (MIT, see /licenses/feather-MIT.txt).
 const strokes = {
@@ -79,7 +79,7 @@ export function catalogResults(s, library) {
   const rows = filterCatalog(s.catalog,{...s.filters,saved:s.saved,profile:s.profile},library);
   return '<p class="v2-results-note" role="status">'+(!s.catalog.length?'Каталог недоступен':rows.length+' из '+s.catalog.length+' тренировок')+'</p>'
    +(!rows.length ? empty('Тренировки не найдены',s.catalog.length?'Измени запрос или фильтры.':'Для первого открытия нужно подключение к сети.')
-   : '<div class="v2-results">'+rows.map((c,i)=>'<article class="v2-result"><button class="v2-result-main" data-action="catalog-open" data-id="'+c.id+'">'+cardPhoto(c,i<5,s,true)+'<span><b>'+esc(c.title)+'</b><small>'+esc(c.trainerName)+' · '+esc(c.muscleGroups[0])+'</small><small class="v2-duration">'+c.durationMinutes+' мин'+(c.visualReview?' · Проверка фото':'')+'</small></span></button>'+saved(c.id,s)+'</article>').join('')+'</div>');
+   : '<div class="v2-results">'+rows.map((c,i)=>'<article class="v2-result"><button class="v2-result-main" data-action="catalog-open" data-id="'+c.id+'">'+cardPhoto(c,i<5,s,true)+'<span><b>'+esc(c.title)+'</b><small>'+esc(c.trainerName)+' · '+esc(workoutFocusLabel(c))+'</small><small class="v2-duration">'+c.durationMinutes+' мин'+(c.visualReview?' · Проверка фото':'')+'</small></span></button>'+saved(c.id,s)+'</article>').join('')+'</div>');
 }
 
 export function filtersView(s, library) {
@@ -99,11 +99,11 @@ export function detailView(s, card, library) {
  const active=s.activeWorkout, conflict=active&&active.catalogId!==card.id;
  const coverExercise=library.get(card.cover.exerciseId);
  let panel='';
- if(s.detailTab==='overview') panel='<p>'+esc(card.description)+'</p><h2>Рабочие мышцы</h2><ul class="v2-muscles">'+card.muscleGroups.map(name=>'<li>'+esc(name)+'</li>').join('')+'</ul><p class="subtle">Разминка: '+card.warmupMinutes+' мин</p>'+(card.goal?'<p class="subtle">'+esc(card.goal)+' · '+esc(card.structure)+'</p><p class="subtle">'+esc(card.warmup)+'</p><p class="subtle">Завершение: '+esc(card.cooldown)+'</p>':'');
+ if(s.detailTab==='overview') panel='<p>'+esc(card.description)+'</p><h2>Рабочие мышцы</h2><ul class="v2-muscles">'+card.muscleGroups.map(name=>'<li>'+esc(name)+'</li>').join('')+'</ul>'+(card.supportingMuscleGroups?.length?'<p class="subtle">Дополнительно: '+esc(card.supportingMuscleGroups.join(', '))+'</p>':'')+(card.warmupMinutes?'<p class="subtle">Разминка: '+card.warmupMinutes+' мин</p>':'')+(card.goal?'<p class="subtle">'+esc(card.goal)+' · '+esc(card.structure)+'</p><p class="subtle">'+esc(card.warmup)+'</p><p class="subtle">Завершение: '+esc(card.cooldown)+'</p>':'');
  if(s.detailTab==='sets') { const prescriptions=new Map(catalogWorkout(card,library).exercises.map(e=>[e.id,e]));panel=card.exercises.map(e=>{const c=s.exerciseCards.find(t=>t.id===e.exerciseId);const variant=c?.illustrationVariants?.bodyweight&&prescriptions.get(e.exerciseId)?.loadMode==='bodyweight'?'bodyweight':null;const picture=resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId,card.trainerId,card,variant)||resolveExercisePhoto(s.exerciseCards,s.catalog,e.exerciseId,null,null,variant);return '<button class="v2-menu-row lg-workout-step" data-exercise="'+e.exerciseId+'">'+(picture?'<i>'+photo(picture)+'</i>':'')+'<span><b>'+esc(c?.name || library.get(e.exerciseId)?.name || e.exerciseId)+'</b><small>'+e.sets+' × '+esc(prescriptionLabel({unit:e.holdSecondsMin != null?'сек.':null,repRange:{min:e.holdSecondsMin??e.repsMin,max:e.holdSecondsMax??e.repsMax},perSide:e.perSide}))+' · отдых '+e.restSeconds+' сек.'+(card.batch?' · RPE '+e.rpeTarget:'')+'</small>'+(c?'<small>'+esc(c.primaryMuscle.name)+'</small>':'')+'</span>'+icon('next')+'</button>';}).join(''); }
  if(s.detailTab==='tips') panel='<ul class="v2-muscles">'+[...(card.safety||[]),...(coverExercise?.cues||[])].map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
  return '<section class="v2-page v2-detail"><div class="v2-cover">'+cardPhoto(card,true,s)+ico('К каталогу','go-catalog','arrow')+'</div>'
-  +'<header class="v2-detail-head"><h1>'+esc(card.title)+'</h1>'+saved(card.id,s)+'</header><p class="subtle">'+esc(card.trainerName)+' · '+esc(card.muscleGroups.join(', '))+'</p>'
+  +'<header class="v2-detail-head"><h1>'+esc(card.title)+'</h1>'+saved(card.id,s)+'</header><p class="subtle">'+esc(card.trainerName)+' · '+esc(card.focusLabel || card.muscleGroups.join(', '))+'</p>'
   +'<div class="v2-detail-meta"><span>'+icon('time')+card.durationMinutes+' мин</span><span>'+icon('bars')+levels[card.difficulty]+'</span><span>'+icon('dumbbell')+esc(card.equipment.map(k=>equipmentLabels[k]||k).join(', ')||'Свой вес')+'</span></div>'
   +(card.visualReview?'<p class="v2-network" role="note">№119 · Иллюстрация ожидает визуальной проверки</p>':'')
   +'<div class="v2-tabs" aria-label="Информация о тренировке">'+tabs.map(([id,l])=>chip(l,'v2-detail-tab',id,s.detailTab)).join('')+'</div><div class="v2-detail-panel">'+panel+'</div>'

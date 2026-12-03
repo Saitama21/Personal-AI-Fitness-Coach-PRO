@@ -66,3 +66,12 @@ test("preview filters equipment without inferring gear, preserves RPE and separa
  assert.notEqual(pilates.cover.src,pilates.cover.source);
  assert.deepEqual(catalogWorkout(pilates,library).exercises.map(e=>e.rpeTarget),pilates.exercises.map(e=>e.rpeTarget));
 });
+
+test("catalog permits timed weighted carries without putting weight on other timed exercises", async () => {
+  const {exerciseLoadFields}=await import("../public/engine/recommendation-copy.js");
+  for (const id of ["suitcase_carry","farmer_walk"]) {
+    assert.deepEqual(exerciseLoadFields(["dumbbells"],true,id),{equipmentUsed:["dumbbells"],unit:"сек.",loadMode:"external"});
+  }
+  assert.equal(exerciseLoadFields(["bodyweight"],true,"side_plank").loadMode,"none");
+  assert.equal(exerciseLoadFields(["dumbbells"],true,"another_timed_exercise").loadMode,"none");
+});

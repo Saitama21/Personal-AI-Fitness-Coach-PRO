@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 69,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp069-single-leg-hinge-and-fitball-curl",
+      "title": "Тяга на одной ноге и сгибание ног на фитболе",
+      "goal": "Нагрузить заднюю поверхность бедра через движение в тазобедренном суставе и сгибание коленей",
+      "description": "Сначала выполняй наклоны с одной гантелью, пока легко удерживать равновесие. Держи гантель в руке напротив опорной ноги, веди свободную ногу назад и не разворачивай таз. Запиши массу одной гантели. Затем на нескользком полу поставь обе пятки на фитбол и подтягивай его сгибанием коленей. Сократи амплитуду, если таз проваливается или мяч уходит в сторону.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → тяга на одной ноге → сгибание ног на фитболе → растяжка ягодиц лёжа",
+      "hero": "single_leg_db_rdl",
+      "focusExercise": "single_leg_db_rdl",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp069-rope-waves-and-cross-taps",
+      "title": "Волны канатом и перекрёстные касания стоя",
+      "goal": "Чередовать короткую работу рук с низкоударной координационной нагрузкой стоя",
+      "description": "Выполни серии небольших попеременных волн, держа по концу каната в каждой руке. Перед переходом положи канат на пол и отойди в свободную зону. Затем поочерёдно поднимай колени и легко касайся бедра противоположной ладонью. Двигайся без прыжков и спешки; в обоих блоках записывай секунды, а не число повторов.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Шаги с подъёмом рук → волны канатом → перекрёстные касания стоя → растяжка груди",
+      "hero": "battle_rope_waves",
+      "focusExercise": "battle_rope_waves",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 1,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 3,
+          "min": 12,
+          "max": 18,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_knee_raise_cross_tap",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp069-mat-saw-and-bird-dog",
+      "title": "Пила сидя и диагонали на четвереньках",
+      "goal": "Совместить мягкий поворот грудной клетки и контроль таза при движении рук и ног",
+      "description": "В пиле сядь на обе седалищные кости. Поверни грудную клетку, мягко потянись противоположной рукой к стопе, поднимись и вернись в центр. Затем на четвереньках тянись противоположными рукой и ногой, не раскрывая таз. Возврат в исходную опору завершает повтор; в каждом упражнении указанная норма относится к каждой стороне.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → пила сидя → диагонали на четвереньках → поза ребёнка",
+      "hero": "pilates_saw",
+      "focusExercise": "pilates_saw",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "batch": 43,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp043-barbell-bench-and-hanging-knees",
+      "title": "Жим штанги лёжа и подъём коленей в висе",
+      "goal": "Раздельно нагрузить горизонтальный жим и контроль таза в висе",
+      "description": "Для жима выставь ограничители на стойке, проверь их с пустым грифом, при необходимости попроси страхующего. Начни с разминочных подходов. После жима отдохни и перейди к надёжной перекладине. В висе дождись остановки качания, подними согнутые колени и опусти ноги под контролем.",
+      "location": "gym",
+      "difficulty": "advanced",
+      "structure": "Подготовка лопаток → жим штанги лёжа → подъём коленей в висе → растяжка груди",
+      "hero": "barbell_bench_press",
+      "focusExercise": "barbell_bench_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "barbell_bench_press",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 135,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hanging_knee_raise",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp043-barbell-bench-and-hanging-knees-thumb.webp"
+    },
+    {
+      "id": "exp043-parallel-support-and-dead-bug",
+      "title": "Брусья и коврик: упор на руках и «Мёртвый жук»",
+      "goal": "Разделить удержание в упоре на прямых руках и контроль поясницы лёжа",
+      "description": "Начни с движения лопаток без веса. На устойчивых брусьях удерживай корпус без раскачивания и спокойно сойди на опору до потери положения плеч. На коврике опускай противоположные руку и ногу только настолько, насколько можешь сохранить положение поясницы.",
+      "location": "combined",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → удержание на брусьях → движения противоположными рукой и ногой → растяжка предплечий",
+      "hero": "parallel_bar_support_hold",
+      "focusExercise": "parallel_bar_support_hold",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 3,
+          "min": 16,
+          "max": 25,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 28,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp043-wall-slides-and-seated-neck-turns",
+      "title": "Скольжение рук с мини-лентой и повороты головы сидя",
+      "goal": "Раздельно двигать лопатками под лёгким сопротивлением и тренировать поворот головы без нагрузки",
+      "description": "На стене веди предплечья вверх, сохраняя лёгкое натяжение ленты, не поднимай рёбра вслед за руками. Для поворотов сядь на устойчивый стул, оставь плечи и грудную клетку неподвижными; поверни голову до комфортной точки и вернись, не помогая рукой.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Свободное покачивание руки → скольжение рук с лентой → повороты головы сидя → растяжка груди",
+      "hero": "band_wall_slide",
+      "focusExercise": "band_wall_slide",
+      "steps": [
+        {
+          "exerciseId": "supported_shoulder_pendulum",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_wall_slide",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_neck_rotation",
+          "sets": 2,
+          "min": 2,
+          "max": 3,
+          "restSeconds": 50,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp043-stationary-cycle-and-balance",
+      "title": "Велотренажёр и равновесие: удержание на одной ноге",
+      "goal": "Совместить ровное педалирование и самостоятельный блок одноногой устойчивости",
+      "description": "Настрой седло так, чтобы колено оставалось немного согнутым в нижней точке. Крути педали без рывков. После остановки восстанови дыхание и перейди к закреплённой опоре. Ненадолго подними свободную стопу и удерживай таз ровно. При необходимости коснись опоры и затем повтори другой ногой.",
+      "location": "home-gym",
+      "difficulty": "beginner",
+      "structure": "Марш у опоры → ровное педалирование → удержание на одной ноге → растяжка икр",
+      "hero": "stationary_bike",
+      "focusExercise": "stationary_bike",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 1,
+          "min": 780,
+          "max": 960,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_balance",
+          "sets": 3,
+          "min": 15,
+          "max": 24,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

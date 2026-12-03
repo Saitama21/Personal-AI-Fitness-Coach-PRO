@@ -5,10 +5,10 @@ import { localCoachReply } from "./coach-local.js?v=glass-7";
 import { dumbbellRestriction, previewDumbbellAdaptation, previewPlanUpdate, capAdaptedPlan } from "./coach-adaptation.js";
 import { checkedProfileEdit, dumbbellModes, equipmentNames, inventoryDumbbells, sexNames } from "./profile-edit.js";
 import { analyzeWorkout, canPerformExercise, findExerciseAlternatives, isCompatibleReplacementUnit, generatePlan, setExerciseCatalog, resolveExerciseEquipment, constrainPrescriptionLoad } from "./engine/plan-engine.js";
-import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=catalog-preview-1";
-import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=catalog-preview-1";
-import { defaultFilters, catalogWorkout } from "./catalog.js?v=catalog-preview-1";
-import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=catalog-preview-1";
+import { exerciseFilters, resolveExercisePhoto, removeRetiredVisuals } from "./exercise-cards.js?v=catalog-preview-2-dev-2";
+import { exerciseLibraryView, exerciseResults, exerciseCardView } from "./exercise-cards-view.js?v=catalog-preview-2-dev-2";
+import { defaultFilters, catalogWorkout } from "./catalog.js?v=catalog-preview-2-dev-2";
+import { icon, photo, homeView, trainersView, catalogView, catalogResults, filtersView, detailView, progressView, profileView } from "./forma-v2.js?v=catalog-preview-2-dev-2";
 import { addSetLog, removeLastSetLog, workoutStatus, recordedRpe } from "./workout-state.js?v=glass-2";
 import {
   installRuntimeDiagnostics,
@@ -25,7 +25,8 @@ import {
 import {
   WORKOUT_CHECKPOINT_MS, startWorkoutClock, restoreWorkoutClock, checkpointWorkoutClock,
   pauseWorkoutClock, resumeWorkoutClock, workoutClockSnapshot, workoutClockSeconds,
-  formatWorkoutDuration, historicDuration, parseWorkoutDuration, manuallyCorrectDuration
+  formatWorkoutDuration, historicDuration, parseWorkoutDuration, manuallyCorrectDuration,
+  intervalComplete, intervalSide, startSetInterval
 } from "./workout-timer.js";
 
 installRuntimeDiagnostics();
@@ -62,7 +63,7 @@ const state = {
   messages: [
     { role: "ai", text: "Привет. Я работаю по локальным правилам, без языковой модели. Могу показать адаптацию к инвентарю, объяснить текущую программу и сверить записанную нагрузку." }
   ],
-  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.10-catalog.1" },
+  config: { aiEnabled: false, mode: "local", version: "2.0.0-glass.10-catalog.2-dev.1" },
   deferredInstall: null,
   auditRunning: false,
   lastAuditReport: null
@@ -344,11 +345,14 @@ function holdTimerMarkup(exercise){
  if(setIndex<0)return "";
  const planned=Math.max(1,Number(exercise.setLogs[setIndex]?.reps)||exercise.repRange?.min||20);
  const remaining=timer?holdRemaining(timer):planned*1000;
- const label=!timer?"Запустить":remaining===0?"Повторить":timer.pausedMs!=null?"Продолжить":"Пауза";
- return `<section class="v2-panel lg-hold"><div><small>Удержание · подход ${setIndex+1}</small><output id="holdClock" aria-label="Время удержания">${formatCountdown(Math.ceil(remaining/1000))}</output></div>
+ const completed=intervalComplete(timer,exercise.perSide);
+ const side=intervalSide(timer,exercise.perSide);
+ const label=!timer?"Запустить":remaining===0?completed.action:timer.pausedMs!=null?"Продолжить":"Пауза";
+ const isMovement=recordedLoadKind(exercise)==="duration";
+ return `<section class="v2-panel lg-hold"><div><small>${isMovement?"Рабочий интервал":"Удержание"} · подход ${setIndex+1}${side?` · сторона ${side}/2`:""}</small><output id="holdClock" aria-label="${isMovement?"Время рабочего интервала":"Время удержания"}">${formatCountdown(Math.ceil(remaining/1000))}</output></div>
   <button class="primary-button" data-action="toggle-hold" ${restRemainingSeconds()>0&&!timer?"disabled":""}>${label}</button>
   ${timer?'<button class="v2-ico" data-action="reset-hold" aria-label="Сбросить таймер">'+icons.rotate+'</button>':''}
-  <small id="holdComplete" role="status">${timer&&remaining===0?"Время вышло. Отметь подход, когда закончишь.":""}</small></section>`;
+  <small id="holdComplete" role="status">${timer&&remaining===0?completed.note:""}</small></section>`;
 }
 function paintHoldTimer(){
  const clock=$("#holdClock"),timer=state.holdTimer;
@@ -359,8 +363,10 @@ function paintHoldTimer(){
  if(clock.textContent!==text)clock.textContent=text;
  if(remaining===0 && !timer.notified){
    timer.notified=true;
-   toggle.textContent="Повторить";
-   $("#holdComplete").textContent="Время вышло. Отметь подход, когда закончишь.";
+   const step=state.activeWorkout?.exercises[state.workoutIndex];
+   const completed=intervalComplete(timer,step?.perSide);
+   toggle.textContent=completed.action;
+   $("#holdComplete").textContent=completed.note;
    navigator.vibrate?.(120);saveState();
  }
 }
@@ -386,7 +392,17 @@ function performanceSummary(entry) {
   const sets = (entry?.sets || []).filter((set) => set.done !== false);
   if (!sets.length) return "нет завершённых подходов";
   const reps = sets.map((set) => Number(set.reps) || 0);
-  if (entry?.unit === "сек.") return `${reps.join(" / ")} сек.`;
+  if (entry?.unit === "сек.") {
+    const side = entry.perSide || entry.target?.includes("на сторону") ? " на сторону" : "";
+    const durations = `${reps.join(" / ")} сек.${side}`;
+    const known = sets.filter(set => Number(set.weight) > 0);
+    if (!known.length) return durations;
+    const fmt = value => new Intl.NumberFormat("ru-RU",{maximumFractionDigits:2}).format(value);
+    if (known.length===sets.length && sets.every(set=>Number(set.weight)===Number(sets[0].weight))) {
+      return `${fmt(sets[0].weight)} кг · ${durations}`;
+    }
+    return sets.map((set,i)=>`${reps[i]} сек.${side}${Number(set.weight)>0?` · ${fmt(set.weight)} кг`:""}`).join(" / ");
+  }
   const weights = sets.map((set) => Number(set.weight) || 0);
   const positiveWeights = weights.filter((value) => value > 0);
   if (positiveWeights.length && new Set(positiveWeights).size === 1) {
@@ -484,7 +500,7 @@ function applySquatPause() {
 
 function exerciseInventory(meta) {
   const equipmentUsed=resolveExerciseEquipment(meta,state.profile);
-  return {...exerciseLoadFields(equipmentUsed,meta.unit==="сек."),dumbbellMode:equipmentUsed.includes("dumbbells")?state.profile?.dumbbellMode:null,maxDumbbellKg:equipmentUsed.includes("dumbbells")?state.profile?.maxDumbbellKg:null};
+  return {...exerciseLoadFields(equipmentUsed,meta.unit==="сек.",meta.id),dumbbellMode:equipmentUsed.includes("dumbbells")?state.profile?.dumbbellMode:null,maxDumbbellKg:equipmentUsed.includes("dumbbells")?state.profile?.maxDumbbellKg:null};
 }
 
 function makeReplacementExercise(previous, replacementMeta, setCount) {
@@ -821,7 +837,7 @@ function refreshSessionLoadFields(workout) {
   for (const exercise of workout.exercises) {
     let equipment = exercise.equipmentUsed;
     if (!equipment?.length && card && !exercise.replacedFrom) equipment = original.find(item=>item.id===exercise.id)?.equipmentUsed;
-    if (equipment?.length) Object.assign(exercise, exerciseLoadFields(equipment,exercise.unit === "сек."));
+    if (equipment?.length) Object.assign(exercise, exerciseLoadFields(equipment,exercise.unit === "сек.",exercise.id));
   }
 }
 
@@ -874,6 +890,7 @@ function renderWorkout() {
   const loadKind = recordedLoadKind(exercise);
   const loadEditable = exercise.loadMode === "external";
   const loadLabel = loadKind === "resistance" ? "Сопротивление" : "Вес";
+  const kgPerDumbbell = loadEditable && exercise.unit === "сек." && exercise.equipmentUsed?.includes("dumbbells");
   const loadHeading = loadEditable ? `${loadLabel}, кг` : "Нагрузка";
   const allSets = workout.exercises.flatMap(e => e.setLogs);
   const progress = (allSets.filter(item => item.done).length / Math.max(1, allSets.length)) * 100;
@@ -897,7 +914,7 @@ function renderWorkout() {
       <p class="compact-set-caption">${pendingIndex >= 0 ? `Текущий подход: ${pendingIndex + 1} из ${exercise.setLogs.length}` : "Все подходы отмечены"}</p>
       ${exercise.formVariant === "pause" ? '<p class="subtle v2-target">В оставшихся подходах: пауза 1–2 сек. в комфортной глубине.</p>' : ""}
       <div class="sets-grid"><span class="label">Сет</span><span class="label">${loadHeading}</span><span class="label">${exercise.unit === "сек." ? "Время" : "Повт."}</span><span class="label">Готово</span>
-        ${exercise.setLogs.map((set, index) => `<span class="set-index${index === pendingIndex ? " is-current" : ""}">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${escapeHtml(set.weight)}" placeholder="—" ${loadEditable ? "" : "disabled"} aria-label="${loadEditable ? `${loadLabel} подхода ${index+1}, кг` : `Внешний вес не записывается в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${escapeHtml(set.reps)}" aria-label="${exercise.unit === "сек." ? "Время" : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
+        ${exercise.setLogs.map((set, index) => `<span class="set-index${index === pendingIndex ? " is-current" : ""}">${index + 1}</span><input class="set-input" inputmode="decimal" data-set-weight="${index}" value="${escapeHtml(set.weight)}" placeholder="—" ${loadEditable ? "" : "disabled"} aria-label="${loadEditable ? `${loadLabel} подхода ${index+1}, кг${kgPerDumbbell ? " на одну гантель" : ""}` : `Внешний вес не записывается в подходе ${index+1}`}"/><input class="set-input" inputmode="numeric" data-set-reps="${index}" value="${escapeHtml(set.reps)}" ${exercise.unit==="сек."&&exercise.perSide&&state.holdTimer?.exerciseId===exercise.id&&state.holdTimer.setIndex===index?"readonly":""} aria-label="${exercise.unit === "сек." ? (exercise.perSide ? "Время на сторону" : "Время") : "Повторения"} подхода ${index+1}"/><button class="set-check ${set.done ? "done" : ""}" data-set-done="${index}" aria-pressed="${set.done}" aria-label="Отметить подход ${index+1}">${icons.check}</button>`).join("")}
       </div>
       ${restTimerMarkup(exercise)}${holdTimerMarkup(exercise)}
       <div class="compact-workout-tools">
@@ -1376,6 +1393,7 @@ async function finishWorkout(readiness = { sleep: 7, energy: 7, mood: 8 }, note 
     exerciseId: exercise.id,
     name: exerciseName(exercise),
     unit: exercise.unit,
+    ...(exercise.unit === "сек." && exercise.perSide ? {perSide:true}: {}),
     equipmentUsed:exercise.equipmentUsed ?? null,
     dumbbellMode:exercise.dumbbellMode ?? null,
     maxDumbbellKg:exercise.maxDumbbellKg ?? null,
@@ -1606,6 +1624,9 @@ document.addEventListener("click", async (event) => {
     const exercise = state.activeWorkout.exercises[state.workoutIndex];
     const set=exercise.setLogs[index];
     if(!set)return;
+    const timer=state.holdTimer;
+    if(!set.done&&exercise.unit==="сек."&&exercise.perSide&&timer?.exerciseId===exercise.id&&timer.setIndex===index&&
+        (intervalSide(timer,true)!==2 || holdRemaining(timer)>0))return toast("Заверши отсчёт на обеих сторонах или сбрось таймер для ручной отметки.");
     if(!set.done&&exercise.equipmentUsed?.includes("dumbbells")&&exercise.maxDumbbellKg){
       const entered=Number(set.weight);
       if(exercise.dumbbellMode==="fixed"&&entered!==exercise.maxDumbbellKg)return toast(`В профиле указано ${exercise.maxDumbbellKg} кг на одну гантель. Проверь вес перед отметкой.`);
@@ -1671,8 +1692,9 @@ document.addEventListener("click", async (event) => {
     if(!old || holdRemaining(old)===0){
       if(restRemainingSeconds()>0)return;
       const i=timedSet(exercise);if(i<0)return;
-      const duration=Math.max(1,Math.min(3600,Number(exercise.setLogs[i].reps)||exercise.repRange?.min||20));
-      state.holdTimer={exerciseId:exercise.id,setIndex:i,until:Date.now()+duration*1000,pausedMs:null,notified:false};
+      const previous=old?.exerciseId===exercise.id&&old.setIndex===i?old:null;
+      const seconds=Number(exercise.setLogs[i].reps)||exercise.repRange?.min||20;
+      state.holdTimer=startSetInterval({exerciseId:exercise.id,setIndex:i,seconds,perSide:exercise.perSide,previous},Date.now());
     } else if(old.pausedMs!=null){
       old.until=Date.now()+old.pausedMs;old.pausedMs=null;
     } else old.pausedMs=holdRemaining(old);
@@ -2046,7 +2068,7 @@ function reportPhotoWorker(){
   const timer=setTimeout(()=>channel.port1.close(),3000);
   channel.port1.onmessage=({data})=>{
     clearTimeout(timer);channel.port1.close();
-    if(data.cache!=="forma-ai-v2-liquid-glass-10-catalog-1")return;
+    if(data.cache!=="forma-ai-v2-liquid-glass-10-catalog-2-dev-2")return;
     document.documentElement.dataset.formaPhotoWorker=data.cache;
   };
   active.postMessage({type:"FORMA_PHOTO_STATUS"},[channel.port2]);

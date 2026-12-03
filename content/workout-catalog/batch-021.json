@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "batch": 21,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp021-steady-walk-and-standing-mobility",
+      "title": "Непрерывная ходьба и подвижность стоя",
+      "goal": "Пройти непрерывный аэробный отрезок без бега и мягко завершить занятие",
+      "description": "До дорожки сделай простые шаги на месте у опоры. На дорожке начни легко и выходи на ровный разговорный темп без повышения наклона. Закончи ходьбу плавным замедлением, дождись остановки полотна, затем переходи к наклонам и растяжке.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Шаги с опорой → один непрерывный отрезок ходьбы → наклоны и икры",
+      "hero": "treadmill_walk",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 1080,
+          "max": 1200,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_unloaded_trunk_side_bend",
+          "sets": 2,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp021-dumbbell-floor-press-row-and-hinge",
+      "title": "Гантели без скамьи: жим, тяга и наклон на одной ноге",
+      "goal": "Соединить горизонтальные жим и тягу с односторонней работой задней цепи",
+      "description": "Начни лёгким движением таза на четвереньках. В жиме мягко касайся локтями пола; в тяге удерживай корпус неподвижным. Для одноногого наклона выбери меньший вес и короткую амплитуду, если таз разворачивается.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Разминка таза → жим с пола → тяга в наклоне → одноногий наклон → растяжка",
+      "hero": "dumbbell_bent_over_row",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "floor_press",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_bent_over_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp021-leg-press-adductors-and-seated-calves",
+      "title": "Зал: жим ногами, приводящие и икры",
+      "goal": "Нагрузить ноги в трёх отдельных движениях на тренажёрах",
+      "description": "После приседа без веса начни с жима ногами в диапазоне, где таз не отрывается от сиденья. Затем настрой упоры для сведения бёдер и отдельно выполни подъёмы на носки сидя. Перед переходом на другой тренажёр верни рычаги на упоры.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Присед без веса → жим ногами → сведение бёдер → подъём на носки сидя → растяжка",
+      "hero": "machine_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "leg_press",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 9,
+          "max": 14,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 22,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp021-cable-back-unilateral-and-pallof",
+      "title": "Блок: вертикальная тяга, тяга одной рукой и Палоф",
+      "goal": "Совместить два направления тяги и контроль корпуса против поворота",
+      "description": "Начни движением грудного отдела на четвереньках. В вертикальном блоке тяни нейтральной рукоятью к груди. В тяге одной рукой и в жиме Палофа делай одинаковое число повторений на каждую сторону без разворота таза.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка грудного отдела → вертикальная тяга → тяга одной рукой → жим Палофа → растяжка",
+      "hero": "single_arm_cable_row",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "neutral_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_arm_cable_row",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pallof_press",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp021-cable-back-unilateral-and-pallof-thumb.webp"
+    },
+    {
+      "id": "exp021-floor-control-four-point-to-side",
+      "title": "Кор без инвентаря: спина, четвереньки и боковая опора",
+      "goal": "Развивать устойчивость корпуса в трёх положениях без внешней нагрузки",
+      "description": "На спине разгибай разноимённые руку и ногу без прогиба. На четвереньках не поворачивай таз. В боковой планке держи локоть под плечом; при потере прямой линии закончи подход раньше.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Спокойная разминка → разноимённые движения на спине → опора на четвереньках → боковая планка → заминка",
+      "hero": "side_plank",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 3,
+          "min": 15,
+          "max": 23,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp021-floor-control-four-point-to-side-thumb.webp"
+    }
+  ]
+}

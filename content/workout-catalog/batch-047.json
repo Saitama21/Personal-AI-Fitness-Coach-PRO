@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "batch": 47,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp047-treadmill-and-open-book",
+      "title": "Ходьба на дорожке и раскрытие грудного отдела лёжа",
+      "goal": "Провести непрерывный аэробный отрезок, затем отдельно поработать над грудным поворотом",
+      "description": "На дорожке держи скорость, при которой можешь говорить. Полностью останови полотно, сойди и восстанови дыхание. Для раскрытия ляг на бок, оставь колени вместе и веди плечо назад до комфортной точки, не поворачивая таз.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Марш у опоры → ровная ходьба → раскрытие грудного отдела → растяжка икр",
+      "hero": "treadmill_walk",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 40,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 840,
+          "max": 1020,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "open_book",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "treadmill_walk"
+    },
+    {
+      "id": "exp047-band-row-and-wrist-flexion",
+      "title": "Горизонтальная тяга резинки и сгибание кистей с гантелями",
+      "goal": "Развести тягу к корпусу и дозированную нагрузку на сгибатели запястья",
+      "description": "Проверь целостность резинки и неподвижный фиксатор на уровне нижних рёбер. Тяни рукояти к нижним рёбрам без отклонения корпуса. Для кистей сядь, положи предплечья на бёдра ладонями вверх и возьми лёгкие гантели, не перекатывая их на пальцы.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → тяга резинки → сгибание кистей → растяжка предплечий",
+      "hero": "band_anchored_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_flexion",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "band_anchored_row"
+    },
+    {
+      "id": "exp047-pike-pushup-and-reverse-crunch",
+      "title": "Жим с высоким тазом и обратные скручивания",
+      "goal": "Отдельно нагрузить плечи в жиме и отработать подкручивание таза лёжа",
+      "description": "Для жима подними таз, оставив опору на ладони и носки. Согни локти, опусти голову только до удобной глубины и выжми себя без рывка. Затем ляг на спину: подкручивай таз вверх без маха ногами и медленно возвращай его на пол.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Подготовка грудного отдела → жим с высоким тазом → обратные скручивания → растяжка груди",
+      "hero": "pike_pushup",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 4,
+          "min": 5,
+          "max": 9,
+          "restSeconds": 100,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "reverse_crunch",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "pike_pushup"
+    },
+    {
+      "id": "exp047-kettlebell-deadlift-and-tandem",
+      "title": "Тяга гири с пола и тандемная стойка у опоры",
+      "goal": "Развести двустороннее силовое усилие и спокойное удержание на узкой опоре",
+      "description": "Поставь одну гирю между стопами. Отводи таз назад, не тяни гирю из округлённой спины. После подходов убери гирю, восстанови дыхание и встань у закреплённой опоры. Поставь пятку к носку, удерживай стойку без гири, затем смени переднюю ногу.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Подготовка наклона → тяга гири с пола → узкая стойка → растяжка сгибателей бедра",
+      "hero": "kettlebell_deadlift",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 4,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 110,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 3,
+          "min": 16,
+          "max": 24,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "kettlebell_deadlift"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exercises": 135,
+  "exercises": 168,
   "workouts": 200,
   "images": [
     {
@@ -13,7 +13,7 @@
       "path": "/assets/exercise-expansion/001/farmer_walk-thumb.webp",
       "bytes": 4758,
       "sha256": "0968cca3b5fd8fbae6ec9cdc3d165b97604a9cb02cf90fc25460012c35fec437",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/001/kettlebell_deadlift-end-full.webp",
@@ -37,7 +37,7 @@
       "path": "/assets/exercise-expansion/001/kettlebell_deadlift-thumb.webp",
       "bytes": 4366,
       "sha256": "3ba7f99ceb986bd30ad34828cbe3be9f57cd46280673a5ab84a98c40e176776d",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/001/stationary_bike-full.webp",
@@ -49,7 +49,7 @@
       "path": "/assets/exercise-expansion/001/stationary_bike-thumb.webp",
       "bytes": 4518,
       "sha256": "1c175139d50b13fc29a7b4748e805d3f261151a9b838267ba97a5789c0461f9c",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/001/wall_sit-full.webp",
@@ -61,7 +61,7 @@
       "path": "/assets/exercise-expansion/001/wall_sit-thumb.webp",
       "bytes": 4138,
       "sha256": "ca67dba88ef894157ed326d16f21f5b41aed1f316fefeeefee184820fa6e84bb",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/002/clamshell-full.webp",
@@ -73,7 +73,7 @@
       "path": "/assets/exercise-expansion/002/clamshell-thumb.webp",
       "bytes": 3968,
       "sha256": "cab8df17eeda7037cf2358e1aa9e75ef9d6381b0a11e95f6df1b120594f3418f",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/002/single_leg_balance-full.webp",
@@ -85,7 +85,7 @@
       "path": "/assets/exercise-expansion/002/single_leg_balance-thumb.webp",
       "bytes": 3402,
       "sha256": "dbe6b54466b9104c1a71bcb95ff692ed4b90746b618341d1a69b91b2f2d2c1b2",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/002/treadmill_walk-full.webp",
@@ -97,7 +97,7 @@
       "path": "/assets/exercise-expansion/002/treadmill_walk-thumb.webp",
       "bytes": 4456,
       "sha256": "0f82ad8c5b13f42b7d97b1a9c57ad96feb04aea376db0be953cd9bacd9e9a1cb",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/003/tandem_stance-full.webp",
@@ -121,7 +121,7 @@
       "path": "/assets/exercise-expansion/003/wall_calf_stretch-thumb.webp",
       "bytes": 2828,
       "sha256": "d045e29b56ebda3a77d64aaf8f74e48d8456f36165ebf6ea0df242f62eac9e97",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/004/chair_sit_to_stand-end-full.webp",
@@ -145,7 +145,7 @@
       "path": "/assets/exercise-expansion/004/chair_sit_to_stand-thumb.webp",
       "bytes": 5928,
       "sha256": "0e7d540e33b9186eaf51cd4be701016d25c0e1708321cd7d048354215befc374",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/004/heel_to_toe_walk-full.webp",
@@ -157,7 +157,7 @@
       "path": "/assets/exercise-expansion/004/heel_to_toe_walk-thumb.webp",
       "bytes": 4268,
       "sha256": "60dbf8303ce963761313b257aafd8385f293c11a3c3517c455f3c18b6bbee264",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/004/seated_neck_side_stretch-full.webp",
@@ -181,7 +181,7 @@
       "path": "/assets/exercise-expansion/004/seated_toe_raise-thumb.webp",
       "bytes": 5416,
       "sha256": "a7b95163dfc555be0f920985a17f1c5f2aa3685f5582afb2493734407f04d2de",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/004/side_lying_quad_stretch-full.webp",
@@ -205,7 +205,7 @@
       "path": "/assets/exercise-expansion/004/supported_side_steps-thumb.webp",
       "bytes": 4506,
       "sha256": "eb560f020ba7ea9cf5793f88baab76e7caaf4a741b78df5a748d1687c1a39695",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/005/cat_cow-full.webp",
@@ -241,7 +241,7 @@
       "path": "/assets/exercise-expansion/005/dumbbell_lateral_lunge-thumb.webp",
       "bytes": 3532,
       "sha256": "1bcd0bb1965500d7052f424f6a2e136f0bb8c7e5e9f697ceda7679e2605f4893",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/005/indoor_rowerg-full.webp",
@@ -265,7 +265,7 @@
       "path": "/assets/exercise-expansion/005/indoor_rowerg-thumb.webp",
       "bytes": 4814,
       "sha256": "aeef1f44e9fe8c9edc20ccaead8841ad5e11e8fa96257ba31066045a41d4b356",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/005/open_book-full.webp",
@@ -277,7 +277,7 @@
       "path": "/assets/exercise-expansion/005/open_book-thumb.webp",
       "bytes": 4654,
       "sha256": "406fd826381a0b521320adacc37c0c9e95749960aadc43c005799131a86a4ed7",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/005/supported_march-full.webp",
@@ -325,7 +325,7 @@
       "path": "/assets/exercise-expansion/006/barbell_good_morning-thumb.webp",
       "bytes": 4152,
       "sha256": "a518dc3a0ebe4950d6eebf8051556f7da6c3920fa29340cc364f551a1db986c3",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/half_kneel_hip_flexor_stretch-full.webp",
@@ -361,7 +361,7 @@
       "path": "/assets/exercise-expansion/006/strict_pullup-thumb.webp",
       "bytes": 3886,
       "sha256": "1c9a0b61d8b0c9dc5387c503fd0d0ce0bcdd87eeb4424e38ea49a745eac4b83f",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/yoga_child_pose-full.webp",
@@ -385,7 +385,7 @@
       "path": "/assets/exercise-expansion/006/yoga_downward_dog-thumb.webp",
       "bytes": 4000,
       "sha256": "9425e627b18d3c0bdd3142b862298315b969f005f49f5572d8e54e1a38d361bd",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/yoga_tree-full.webp",
@@ -397,7 +397,7 @@
       "path": "/assets/exercise-expansion/006/yoga_tree-thumb.webp",
       "bytes": 2714,
       "sha256": "58804cc1e648370bd1e751e0ba01bfa373de9f6a6069a5da0d8a4dc3f16adeac",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/006/yoga_warrior_2-full.webp",
@@ -409,7 +409,7 @@
       "path": "/assets/exercise-expansion/006/yoga_warrior_2-thumb.webp",
       "bytes": 11608,
       "sha256": "96d98bbe884bd71795cc8d786ba91f2359194f5839bb432bf2400465425e8e38",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/machine_hip_adduction-end-full.webp",
@@ -433,7 +433,7 @@
       "path": "/assets/exercise-expansion/007/machine_hip_adduction-thumb.webp",
       "bytes": 5584,
       "sha256": "5d5b6d70c79999d785d16cba713ac8be652997cb768ee691fb982feed6f7729b",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/machine_leg_extension-full.webp",
@@ -457,7 +457,7 @@
       "path": "/assets/exercise-expansion/007/machine_leg_extension-thumb.webp",
       "bytes": 5322,
       "sha256": "a0cd5d2fe3afcf5aa096d4225ce39841ff6bb19147fbfe7c0e5d3516f8ff1d93",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/machine_seated_calf-full.webp",
@@ -469,7 +469,7 @@
       "path": "/assets/exercise-expansion/007/machine_seated_calf-thumb.webp",
       "bytes": 4764,
       "sha256": "18baa929cbeb526e05b0a5c8a1ff2b5ef695170bbdcead0027b77668e3398a30",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/pilates_leg_circle-full.webp",
@@ -481,7 +481,7 @@
       "path": "/assets/exercise-expansion/007/pilates_leg_circle-thumb.webp",
       "bytes": 2930,
       "sha256": "8140032f1ec606cfaa5f12330248be0afde7e191f1c32fd1b4b4f753e6a03f14",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/pilates_saw-full.webp",
@@ -493,7 +493,7 @@
       "path": "/assets/exercise-expansion/007/pilates_saw-thumb.webp",
       "bytes": 4500,
       "sha256": "0c6b8a6bf74d5f4f9770dd7921fdf64a42cb42d865457d281aa4d2d37211f7ff",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/pilates_spine_stretch-full.webp",
@@ -505,7 +505,7 @@
       "path": "/assets/exercise-expansion/007/pilates_spine_stretch-thumb.webp",
       "bytes": 4248,
       "sha256": "d5887cb76fc4dd4623bdb353fcc05316ce28dc886efdb86fc5ce451cc06e06d6",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/pilates_tabletop_hundred-full.webp",
@@ -517,7 +517,7 @@
       "path": "/assets/exercise-expansion/007/pilates_tabletop_hundred-thumb.webp",
       "bytes": 4602,
       "sha256": "3e121239ff5a18566b28b71c8d9af7da1e96c904a19f3678100d1c42da5bf638",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/butterfly_stretch-full.webp",
@@ -541,7 +541,7 @@
       "path": "/assets/exercise-expansion/008/doorway_pec_stretch-thumb.webp",
       "bytes": 4270,
       "sha256": "c510cb814dcb0709b20bcd44748701c0ac76d1b4d7e135f75be87079d0371125",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/double_kettlebell_front_squat-full.webp",
@@ -553,7 +553,7 @@
       "path": "/assets/exercise-expansion/008/double_kettlebell_front_squat-thumb.webp",
       "bytes": 6930,
       "sha256": "669518a242a44ebf1cc2fbc2d28c71332e205875d6a88766f3903a2990ba44da",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/jump_rope_basic_bounce-full.webp",
@@ -565,7 +565,7 @@
       "path": "/assets/exercise-expansion/008/jump_rope_basic_bounce-thumb.webp",
       "bytes": 3404,
       "sha256": "73692d9ceb8d1c8b18928c3f3cd44736c8111ec8a11c2e6311f49efb1110833a",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/knee_to_wall_mobility-full.webp",
@@ -577,7 +577,7 @@
       "path": "/assets/exercise-expansion/008/knee_to_wall_mobility-thumb.webp",
       "bytes": 5344,
       "sha256": "476db9143f2ecf5fbaf0eacc7061e6646dc67ee72b90b494812eec28dfa20207",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/pike_pushup-full.webp",
@@ -601,7 +601,7 @@
       "path": "/assets/exercise-expansion/008/pike_pushup-thumb.webp",
       "bytes": 7168,
       "sha256": "fd23f3c4cf7d8cf9ba146273ff4713b580b27dcca8d27d6221a028e72bfec709",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/quadruped_thoracic_rotation-full.webp",
@@ -613,7 +613,7 @@
       "path": "/assets/exercise-expansion/008/quadruped_thoracic_rotation-thumb.webp",
       "bytes": 6544,
       "sha256": "c4a8b0e1f328b89b595caeb9caebcc3df147b6ed01b98aed84616113b7d3584e",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/008/seated_forearm_rotation-full.webp",
@@ -625,7 +625,7 @@
       "path": "/assets/exercise-expansion/008/seated_forearm_rotation-thumb.webp",
       "bytes": 6314,
       "sha256": "96ddc6b1cf5cdf6236d3c23d0676a041681cf4208fa9786f57cd09653cd3b731",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/band_lateral_walk-full.webp",
@@ -637,7 +637,7 @@
       "path": "/assets/exercise-expansion/009/band_lateral_walk-thumb.webp",
       "bytes": 5956,
       "sha256": "4be64bcf4c95fe19518cfc5280e889fe1b1fbe6eacce9d6bb7896f5c9101c5ac",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/band_wall_slide-full.webp",
@@ -649,7 +649,7 @@
       "path": "/assets/exercise-expansion/009/band_wall_slide-thumb.webp",
       "bytes": 5194,
       "sha256": "2a437464a227b7b96afd90fd653dba0bd2c83f3a60c3f51b74baeaf2fddefd00",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/battle_rope_waves-full.webp",
@@ -661,7 +661,7 @@
       "path": "/assets/exercise-expansion/009/battle_rope_waves-thumb.webp",
       "bytes": 4206,
       "sha256": "ddb711f29c238a5d29195b5e987ec9091bc4ba5b8967cb85154eaa354353020c",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/009/jumping_jack-full.webp",
@@ -673,7 +673,7 @@
       "path": "/assets/exercise-expansion/009/jumping_jack-thumb.webp",
       "bytes": 2960,
       "sha256": "2c52be7ec78b5edc94c0a047d3dd16b064c4fad284973c40bb8ad2a2fde7b9c3",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/010/alternating_butt_kicks-full.webp",
@@ -709,7 +709,7 @@
       "path": "/assets/exercise-expansion/010/medicine_ball_slam-thumb.webp",
       "bytes": 3414,
       "sha256": "1fa330055f3196975461ea6f67c466e184a323e8716d6d6f7aca71afc0f16cdc",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/010/parallel_bar_support_hold-full.webp",
@@ -721,7 +721,7 @@
       "path": "/assets/exercise-expansion/010/parallel_bar_support_hold-thumb.webp",
       "bytes": 6562,
       "sha256": "ff935df49be9968bddc26f3e0928f9201f7654f96560b820b93dfc0518608bee",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/010/suspension_y_fly-full.webp",
@@ -745,7 +745,487 @@
       "path": "/assets/exercise-expansion/010/suspension_y_fly-thumb.webp",
       "bytes": 6046,
       "sha256": "e802154e8811534ee0e21bc6130e367e6624925d49a7667601b16766375503ce",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/011/db_shrug-full.webp",
+      "bytes": 41576,
+      "sha256": "63a59e112c5eafcefd0aa47065a4b2857be8945d53ede33efcb8d4c430034ebe",
       "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/db_shrug-thumb.webp",
+      "bytes": 2886,
+      "sha256": "34507a54b1d96626f0eaefd13b0e2de7e35a2cf4f3b2b2f1bd07a3d0cab194f6",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/011/single_leg_db_rdl-full.webp",
+      "bytes": 58100,
+      "sha256": "4c10f93ff58a76e0ac5820fcd5b6b4b0537382c9313f8026fe8f0be3b6a7a0db",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/single_leg_db_rdl-thumb.webp",
+      "bytes": 3596,
+      "sha256": "c83078898ee33b65b34013a53fa285b4b2faa5267f2053b6e3ee0014f601ad6e",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-full.webp",
+      "bytes": 46340,
+      "sha256": "19e343ce443df7485d64c7e5527fd29b677432575079142b059b355edf65e8dd",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/standing_overhead_triceps_stretch-thumb.webp",
+      "bytes": 2550,
+      "sha256": "dc6f11ed5654b0e45f7130c697b37a22e3d847219abdf2db610422e50bfbe778",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-full.webp",
+      "bytes": 47488,
+      "sha256": "b30c59b118d2f51e83042fda75c46dd0ecfcfe0446b793e0e8e58a0c706d50d7",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-setup-full.webp",
+      "bytes": 50230,
+      "sha256": "4c6b6ae9a102c2b6c561129933957bcd6f8e88b977011822569598dfdf47abd7",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-setup-thumb.webp",
+      "bytes": 3510,
+      "sha256": "f2ff9d2f044b43bd43cfa7875827a3a7dee8bc787879d7c818437f11c626b7c2",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/011/swiss_ball_hamstring_curl-thumb.webp",
+      "bytes": 3574,
+      "sha256": "f516e12ccba002ff916606dd38ca2b5698ecf754e9e64a4168849cc4f6b0f1e3",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/012/forward_step_down-full.webp",
+      "bytes": 60758,
+      "sha256": "af9e9240309f684ac29c60b30bc750ea47d4ed057aa80def83f90d67a6f80720",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/012/forward_step_down-thumb.webp",
+      "bytes": 5124,
+      "sha256": "0d3ddf98e861d8e119692171a035b8b4d73df19188703ae59da8ebfb57ff1730",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/012/seated_db_wrist_extension-full.webp",
+      "bytes": 71310,
+      "sha256": "74413b11bb08abb75c2e295c6fe952ab8ef6be4a69158a3250f90bf1fce55c92",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/012/seated_db_wrist_extension-thumb.webp",
+      "bytes": 4840,
+      "sha256": "f275957a66240ae467705f4aac9153b927e2fcd0c12bb870ed873091048a3be3",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/012/seated_db_wrist_flexion-full.webp",
+      "bytes": 105478,
+      "sha256": "dc3dcaee4eb0ba46e7b1c5a9ce22b052efa882afff7afee141536e579605120b",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/012/seated_db_wrist_flexion-thumb.webp",
+      "bytes": 9516,
+      "sha256": "7754b784ed0d088beca17ddace41da88097b8ac3b21b9e9e287285f05356b1e0",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/013/lateral_weight_shift-full.webp",
+      "bytes": 32260,
+      "sha256": "af9f8b75d55ee2e267648e82d4f81f253f09cd75fca203b0cc324bdf283625bc",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/013/lateral_weight_shift-thumb.webp",
+      "bytes": 3636,
+      "sha256": "cc0b47537d7438a438983bc28f0aa46d22bdbdffb0f2e5487ea7c08cd0b14003",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/013/low_impact_step_jack-full.webp",
+      "bytes": 32296,
+      "sha256": "bd0a3b9ababe8ed9daa78e59e6467b782d6bba478a0d6ba9ea6c46a758b95b1f",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/013/low_impact_step_jack-thumb.webp",
+      "bytes": 3502,
+      "sha256": "ab696624a9a6ff821ae5215a80c89b13043245e25b28c53817b5224c09f39484",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/013/wrist_extensor_stretch-full.webp",
+      "bytes": 34660,
+      "sha256": "aee6186e27170177009205337695a401977e8a424a70f2f4e3e1119d1b111292",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/013/wrist_extensor_stretch-thumb.webp",
+      "bytes": 4066,
+      "sha256": "363abe24d62b670d2246f038c00e56d75a8638ad37afc8cf06cec1344700b890",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-full.webp",
+      "bytes": 28694,
+      "sha256": "1eaaf4da1da067acb0392dca27d35b04f0b762aacbfa22e25801134443640b5e",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-full.webp",
+      "bytes": 29918,
+      "sha256": "75fabe274c0f23391ab0da735c4bee9103a5f692ccd1625d6bf7c918bd137d2c",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-setup-thumb.webp",
+      "bytes": 3670,
+      "sha256": "d77241f88be1a3e54c790fc01255660be169723c7e3c136fbe09a09f1a979794",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/quadruped_rockback-thumb.webp",
+      "bytes": 3716,
+      "sha256": "9f5d89bd0f9b43e1e5cf4c1c1254fcef8cb92672e2408114df4213f5b8c513e4",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/seated_knee_extension_unloaded-full.webp",
+      "bytes": 31146,
+      "sha256": "90e7e0f206f1d3c02e93aadb7d144b1de1817437c3ac848dfeb232f8981a28d0",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/seated_knee_extension_unloaded-thumb.webp",
+      "bytes": 3640,
+      "sha256": "d451d32313c1d9a5071a580c1e0d71df7e0499882806e325788795e708674cd3",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/standing_knee_raise_cross_tap-full.webp",
+      "bytes": 25476,
+      "sha256": "1cd3daff9017fe2c9e778a749cb16dbbd0c3896a1a6fe6f522fa79a54afc0694",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/standing_knee_raise_cross_tap-thumb.webp",
+      "bytes": 3032,
+      "sha256": "0b2455e14158ca5f2225c47740bf5d9b0c534b4fff8ecd6c2c532f91de8ed479",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-full.webp",
+      "bytes": 27846,
+      "sha256": "bf89031733ddf36b4be1034f1950428f84831465cc2b8db87c4308482d9dac29",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-setup-full.webp",
+      "bytes": 26882,
+      "sha256": "6738f73746290cf31bd54012228789b5d2b0d0b3c2ae74258c300dff9176d229",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-setup-thumb.webp",
+      "bytes": 3268,
+      "sha256": "ee22947622161b61a07a484eaefecf5a83098a16b65aba2c99b9cc6ca29ddc78",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/014/supported_db_wrist_radial_deviation-thumb.webp",
+      "bytes": 3374,
+      "sha256": "2bed92983e3b30c37cf22a079f350a9c134c5c60e86ac5da235ca7883c00be1e",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_adductors-full.webp",
+      "bytes": 51852,
+      "sha256": "9a8ab767ed33ee08a63cd4c56504ea80f2c24c120a26520afa86a1018f8e032c",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_adductors-thumb.webp",
+      "bytes": 5116,
+      "sha256": "bb62c5784b6c4de548c891c62ca6c0eb9381a44aab36f9ef0a00332fe2993315",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-full.webp",
+      "bytes": 46532,
+      "sha256": "bac46b6fc15976479ce80aff238df590ee2cb8872ff89b115132b1b6d3ff0e60",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-intermediate-full.webp",
+      "bytes": 45048,
+      "sha256": "c9944ea8df61b65717f43bd34f727c9f4397c35cbe5cfb6e52af9fe7c68233d9",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-intermediate-thumb.webp",
+      "bytes": 4792,
+      "sha256": "149673c62335ec79beb95105b16c51ecd9e7fb3772b14e375db6e74502491591",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/foam_roll_single_calf-thumb.webp",
+      "bytes": 4710,
+      "sha256": "6491bb42941c46d324a0d932c27ecccf06e4b30b2892af366f00210b20b54051",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/015/single_leg_stance_lateral_toe_reach-full.webp",
+      "bytes": 25314,
+      "sha256": "8fad462af0392f6e48c495efb1fa2997c2d716c1b03b8adac0fb91c33d7a5cb4",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/015/single_leg_stance_lateral_toe_reach-thumb.webp",
+      "bytes": 3316,
+      "sha256": "e7877d08d7fc7a0a009550e657017c1776731a03db5e6be03304376fe79bd909",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-end-full.webp",
+      "bytes": 31162,
+      "sha256": "b00debbceeb97a0b8fa113a4112a99e8737b723de4569d6ca05d513b2548efbb",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-end-thumb.webp",
+      "bytes": 3804,
+      "sha256": "a6a9805e2f78d53ad9731f0bb03bb44677ec959621ddaaeed676a628b8de2e5e",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-full.webp",
+      "bytes": 30754,
+      "sha256": "d1ee00c4e5308f776eff84f6ad3eed80e1cc6b091b81ef779c6626b2b0f992ab",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/low_impact_aerobic_v_step-thumb.webp",
+      "bytes": 3612,
+      "sha256": "9046898f44404f6c55689ebc10719c7a23087b05629dc944ed6cd2afd505d2f8",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-full.webp",
+      "bytes": 40476,
+      "sha256": "8f669315988e7a54466359e1541c7f45cb56f9a9ee72c6a9ea50112ea56c2336",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-setup-full.webp",
+      "bytes": 45726,
+      "sha256": "76a998722c69afa1296cb78871ea4f7ffab53e47db2a1e475aa7ec4a4626b55a",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-setup-thumb.webp",
+      "bytes": 4294,
+      "sha256": "b3a7283f37cf9155daa179bd5a37024ae6515423c91c07389e8b58be38dc5359",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/side_lying_db_external_rotation-thumb.webp",
+      "bytes": 4554,
+      "sha256": "840cc798fdb5f0f7cf52f9e2641bf74e5b2916d85d11a8afb780a6fbdd6ee183",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/016/standing_adductor_stretch-full.webp",
+      "bytes": 26942,
+      "sha256": "46694ccc81cab12e588f7055aace77f245dff0d0109b2e6093b6a73db8e46b56",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/016/standing_adductor_stretch-thumb.webp",
+      "bytes": 3370,
+      "sha256": "489d6125e9247675f74f102463d27b7c1a1c552aed5cfea47080daf3e43d5a56",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/seated_neck_rotation-full.webp",
+      "bytes": 27186,
+      "sha256": "4a4b5328951d0ab6ad6fca89d8cd35d561d0359f0401623278b25070eb82b7cf",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/seated_neck_rotation-thumb.webp",
+      "bytes": 3166,
+      "sha256": "a34af5d48dfacd6d7d00b0b7a8bd27f8c98af2a20dcebcc28da2603eb75eec12",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-setup-v2-full.webp",
+      "bytes": 36966,
+      "sha256": "baf3824c32b22aa258ea512877948dbaeb1d2165c46e4b578e5f1c9e7b6d9a63",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-setup-v2-thumb.webp",
+      "bytes": 5040,
+      "sha256": "ae807c8688c682c55cfc32ef5515ff289d30bcd21cca9573ecd49a8bd6274d89",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-v2-full.webp",
+      "bytes": 36398,
+      "sha256": "160ba4fbfc8d212133df45f26b42d97c3c4f9cc510092c9c65512767159c3ef4",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/017/side_lying_hip_adduction-v2-thumb.webp",
+      "bytes": 4936,
+      "sha256": "348e6d8efcb480f73131c2673c2ce7a8383102edf01c30ad149e07cba3fcbcf6",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/018/quadruped_bent_knee_hip_extension-full.webp",
+      "bytes": 31862,
+      "sha256": "32cc547e30c6e83af3fe4128e45c2e23d4ef97a2a9f26f2b3e0a441300aab193",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/018/quadruped_bent_knee_hip_extension-thumb.webp",
+      "bytes": 4226,
+      "sha256": "043ceacde7db727864b0d20c323415d9ba8f37aef2aa2b4d4ebf94c7fc3dbc8f",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/018/yoga_low_cobra-full.webp",
+      "bytes": 28750,
+      "sha256": "aed61f554a4df01a40db965445c627f5ff304ab2e12f44d14aa7e81bafed3d19",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/018/yoga_low_cobra-thumb.webp",
+      "bytes": 3456,
+      "sha256": "39894854d991fb1a5234134460544946aa642cb768dc22e27a081ae30de7d181",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/019/supine_figure_four_glute_stretch-full.webp",
+      "bytes": 33546,
+      "sha256": "33a7c4ff436d04c52937ac11cc49610c51042ef235ef25a76036ebc4490ed3df",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/019/supine_figure_four_glute_stretch-thumb.webp",
+      "bytes": 3772,
+      "sha256": "bb0e09ba62714789c985ee083359076c91894f2b13f4e193ffa9763c7558bc5d",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-full.webp",
+      "bytes": 27678,
+      "sha256": "36e2b45078ea8eaeb986da67b2ac9fe35a4c425776e65df1fe7c663d70894c47",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/020/seated_unloaded_heel_raise-thumb.webp",
+      "bytes": 3324,
+      "sha256": "9880f8971e28e5f349253856f21ca32161c7f1c7d3c917cb78396f7352aca40b",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-full.webp",
+      "bytes": 23724,
+      "sha256": "53f49f61329d694ab68514acfc97474f8c8eb2f9b3b22e7f118bd9da8de060f7",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/020/standing_unloaded_trunk_side_bend-thumb.webp",
+      "bytes": 3092,
+      "sha256": "a36e01ba0034e133f802d76157dbad23eb9f6e185c7d6293d9e3ad41b11631dc",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/021/stability_ball_wall_squat-full.webp",
+      "bytes": 30934,
+      "sha256": "4b9dea217a8b9cc7ba57d5fcaa10f6cc250db770d517464b371121f08e799a45",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/021/stability_ball_wall_squat-thumb.webp",
+      "bytes": 3484,
+      "sha256": "847635caab937e2492e9df109dc40a4b62dc5ff3279e1b25969fed35031553d5",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/021/supported_shoulder_pendulum-full.webp",
+      "bytes": 27680,
+      "sha256": "bf11a8328a260390316a2a1f61392c743442fa9f92265c64743be7d6ad021c3d",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/021/supported_shoulder_pendulum-thumb.webp",
+      "bytes": 3098,
+      "sha256": "668954fde3f42a390683f4e08374c0154cbaebf81b0d04d509ead8e76a7ce262",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/022/seated_hip_march-full.webp",
+      "bytes": 29120,
+      "sha256": "823ae89b250046a4a94ba8bef28eaca01b2aa53ed811efdb78934027f37425e9",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/022/seated_hip_march-thumb.webp",
+      "bytes": 3612,
+      "sha256": "5d196075fe7b52b381204dca8f25a1a189710a3590958a5e262dee22bbd74316",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/022/seated_upright_thoracic_rotation-full.webp",
+      "bytes": 26388,
+      "sha256": "5675f9e3dcf4fb3d9a7b3e69ba633053d8686785493246f0b575ccebce7c6acd",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/022/seated_upright_thoracic_rotation-thumb.webp",
+      "bytes": 3496,
+      "sha256": "8b89ef14dcd248bcdcfdc25cee13e518f41b355edb8b14ff455beb5b63ef0af0",
+      "core": true
+    },
+    {
+      "path": "/assets/exercise-expansion/023/seated_unloaded_ankle_pump-full.webp",
+      "bytes": 27142,
+      "sha256": "0f3ecb4f04c0a8d02564499f859e439789ad1ec06a60f5740b11b20938390d20",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/023/seated_unloaded_ankle_pump-thumb.webp",
+      "bytes": 3578,
+      "sha256": "1f34ed98f375a07e9dbf71eda8e91c6a60d17390343f97431493acc5146e398e",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/023/supported_standing_straight_leg_hip_extension-full.webp",
+      "bytes": 25912,
+      "sha256": "e45130273223ee0eea40c21f716793cdbe280e3ab10ec14277e68df5ec42ee64",
+      "core": false
+    },
+    {
+      "path": "/assets/exercise-expansion/023/supported_standing_straight_leg_hip_extension-thumb.webp",
+      "bytes": 3264,
+      "sha256": "8022bf396b195a9596cd7115ae6d2a36f77bc9d5c9690b88bfefaccd263f55d3",
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-full.webp",
@@ -769,7 +1249,7 @@
       "path": "/assets/exercise-expansion/release-pulls/band_anchored_pulldown-thumb.webp",
       "bytes": 5952,
       "sha256": "220c741192a342a6f5d6ffb2a2474e068c2b7592f5a1adf7f65dacfe1279ea3c",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/release-pulls/band_anchored_row-full.webp",
@@ -781,7 +1261,7 @@
       "path": "/assets/exercise-expansion/release-pulls/band_anchored_row-thumb.webp",
       "bytes": 7100,
       "sha256": "accc26316246b483bf076cb5dbb94fef325daba95aba48aa9b3a9bbd05afadba",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/release-pulls/dumbbell_bent_over_row-full.webp",
@@ -793,7 +1273,7 @@
       "path": "/assets/exercise-expansion/release-pulls/dumbbell_bent_over_row-thumb.webp",
       "bytes": 8626,
       "sha256": "287d577c23cb3098a272adcbdaf12e0b5e29fe278d907cfa4b1be57dcfc4e35e",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/release-pulls/reverse_lunge-bodyweight-bottom-full.webp",
@@ -1915,6 +2395,276 @@
       "path": "/assets/workouts/exp001-yoga-standing-floor-thumb.webp",
       "bytes": 11204,
       "sha256": "e3dde864d8897fdb06e2bdf48f3c6fb044020d336593eba38221b72e42a0eee5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp002-gym-cable-rotation-control-thumb.webp",
+      "bytes": 6518,
+      "sha256": "a4c3a81fc630988270b8cbac8dd414b3a2987633a99cd3d07628ac3cad6c6268",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp002-home-dumbbell-quad-carry-thumb.webp",
+      "bytes": 3500,
+      "sha256": "ee8eaa3f2929d0836db5fea65a224daf2e6fbe4319d1ab799e7fd0b9f3b34b5e",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp002-home-squat-push-stability-thumb.webp",
+      "bytes": 4174,
+      "sha256": "abf398fb130e9de7e39364ae22bc3e2d61ad7f6b8cddd0ed0ba1f467c18007c7",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp021-cable-back-unilateral-and-pallof-thumb.webp",
+      "bytes": 10282,
+      "sha256": "cd01dd230e5a85ac5a516df44242ee4e4b6b3f6e2e5f8883af3d7956c452c0b0",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp021-floor-control-four-point-to-side-thumb.webp",
+      "bytes": 7540,
+      "sha256": "0b75f55acefaaaa6871e7d5d6df26dffcb1237890cbd4b78ab23bf56738781d8",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp022-cable-elbows-and-delts-thumb.webp",
+      "bytes": 7576,
+      "sha256": "263823291be535daa6d239fd4587e844b9545e7257d5344049dc82711a3bd6df",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp024-dumbbells-press-hammer-and-triceps-thumb.webp",
+      "bytes": 7850,
+      "sha256": "829cbb260dd94c0bf90a97590308e61fcb154c64e82f61eb771487d4c8f1f0b5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp024-push-pull-press-machines-thumb.webp",
+      "bytes": 8474,
+      "sha256": "13196910840ffd2d07d2130fb9ae6a376ad0830baee4a975246b53fdd36e75c5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp025-incline-bench-press-row-and-y-thumb.webp",
+      "bytes": 11410,
+      "sha256": "74ab74e3d6f779843d8e7fa8778bd11da29729d2f2947e606e8da6d4729e5186",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp026-barbell-bench-and-row-thumb.webp",
+      "bytes": 11798,
+      "sha256": "ef81e3ee717df81a6b6ebaa38d39f484cdfa8879d57f17eb8440b27955b46b58",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp027-cable-seated-row-fly-and-triceps-thumb.webp",
+      "bytes": 8398,
+      "sha256": "3a2316ab254e5f153548f2d03524284033f247e7ed614ecafad84a9ff01e7eab",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp028-cable-side-raise-and-single-row-thumb.webp",
+      "bytes": 7046,
+      "sha256": "9a242f214fda1513e52ca988fe098fe4cd118f2689e1fc44e99cdc16b980306a",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp028-one-dumbbell-press-carry-and-floor-control-thumb.webp",
+      "bytes": 4098,
+      "sha256": "ff8c784b0cad29d2d2622d362fcdda8ea4b6aa946a34cbef245c0acc74a33c40",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp029-barbell-curl-overhead-triceps-and-wrist-thumb.webp",
+      "bytes": 4662,
+      "sha256": "7c4dda2b1ce488dc297c746f6806a8b2475949f18fe45559efe48260ff303d2a",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp029-flat-bench-fly-press-and-kickback-thumb.webp",
+      "bytes": 6472,
+      "sha256": "a1ef5a256a914d26d0670b18468201ee0923b4ffc8da66b6ac810c6c4ba0f9dc",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp029-kettlebell-deadlift-and-pallof-thumb.webp",
+      "bytes": 5424,
+      "sha256": "082f11d96cbb012b371d560c597cd83e59f85576f8fb144c3d3d750c229f50c5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp030-incline-row-rear-raise-and-rotation-thumb.webp",
+      "bytes": 6752,
+      "sha256": "ecd09dffd16870781275eca3e2ec3d6a48e376b7a8afdad540670524d2b91fb7",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp031-knee-pushups-front-plank-and-crunch-thumb.webp",
+      "bytes": 6814,
+      "sha256": "9576adbcd908a2210e510fa36c99607e904a4352f427d4c07343c2230f420fee",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp031-one-arm-press-curl-and-front-raise-thumb.webp",
+      "bytes": 3690,
+      "sha256": "c2af276702e6f6395944fd3e89e1b921b90e0f59038251c4f245e9ea936e4ded",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp031-wide-row-and-straight-arm-pull-thumb.webp",
+      "bytes": 9590,
+      "sha256": "fbc761967db206ac4aa0696df1ec7a8efa379b66ef2ab4bad088b0db4d2969dc",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp032-bench-pullover-and-supported-row-thumb.webp",
+      "bytes": 6752,
+      "sha256": "ecd09dffd16870781275eca3e2ec3d6a48e376b7a8afdad540670524d2b91fb7",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp032-cables-press-row-and-anti-rotation-thumb.webp",
+      "bytes": 7496,
+      "sha256": "2a076fbcee060bad43383e61a3f1683641535fdbf8fc583a49e5e0fca7b32702",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp033-full-body-reverse-lunge-pushup-and-bug-thumb.webp",
+      "bytes": 8020,
+      "sha256": "0e0a8616b36d1c947fe737682c0da7d50eba4d372aefe7d3d79ffa714aa30b83",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp033-supported-row-two-wrist-directions-thumb.webp",
+      "bytes": 6740,
+      "sha256": "beb09de32156cd78a45d75ff1b1dca6fe660b098f2304a23c602e97aea41632c",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp034-floor-press-and-unilateral-carry-thumb.webp",
+      "bytes": 6554,
+      "sha256": "1ace8221a48ff73cbdce3a146a2ab4adeaa166f1942081b5085439f155e72224",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp034-supported-row-and-incline-rear-delt-thumb.webp",
+      "bytes": 7346,
+      "sha256": "c4e6c377de6f925ac591af8ed0aea73721881ce8291853f09c025f82de5512bf",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp036-barbell-row-pushup-hollow-thumb.webp",
+      "bytes": 8910,
+      "sha256": "88393fd1c029e359c108590b44224c2dd777e35f9ee2b9fd227c6176bea6b00e",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp036-leg-press-and-dead-bug-thumb.webp",
+      "bytes": 12072,
+      "sha256": "c3fbdea7af5f2b03ca76ad0e5ff2b200690f345e11e2f7af2975268f2febf597",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp037-machine-press-and-cable-row-thumb.webp",
+      "bytes": 8152,
+      "sha256": "951a751ac8cbdb197a97e0e5a9d219f0afd7cddb9566921329810e0c2088a1dc",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp038-squeeze-and-incline-y-thumb.webp",
+      "bytes": 6734,
+      "sha256": "dc8af82a27d9b92f0359e6ff49009b97b155b69763524b8dcffdf5466f2b3ec1",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp039-cable-arms-and-farmer-thumb.webp",
+      "bytes": 6614,
+      "sha256": "5747d750c3d4d077b61c2de857dda1b5f60d02161415cf4b3cf80e1096e3376a",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp040-neutral-pulldown-and-side-raise-thumb.webp",
+      "bytes": 6150,
+      "sha256": "9c399104b98f11939dc3583361387b4c9d6f78e32397ea68cab890ab0e224497",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp040-single-cable-row-and-loaded-carry-thumb.webp",
+      "bytes": 8922,
+      "sha256": "f47a875a9725d0106fea3e77935f0821651687a927c6c93d1301bc39d4355efe",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp043-barbell-bench-and-hanging-knees-thumb.webp",
+      "bytes": 11798,
+      "sha256": "ef81e3ee717df81a6b6ebaa38d39f484cdfa8879d57f17eb8440b27955b46b58",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp044-dumbbell-floor-press-and-cable-curl-thumb.webp",
+      "bytes": 6554,
+      "sha256": "1ace8221a48ff73cbdce3a146a2ab4adeaa166f1942081b5085439f155e72224",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp045-single-dumbbell-press-and-band-walk-thumb.webp",
+      "bytes": 3690,
+      "sha256": "c2af276702e6f6395944fd3e89e1b921b90e0f59038251c4f245e9ea936e4ded",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp048-single-arm-cable-row-and-floor-pushups-thumb.webp",
+      "bytes": 8922,
+      "sha256": "f47a875a9725d0106fea3e77935f0821651687a927c6c93d1301bc39d4355efe",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp049-cable-side-raise-and-hanging-knees-thumb.webp",
+      "bytes": 7046,
+      "sha256": "9a242f214fda1513e52ca988fe098fe4cd118f2689e1fc44e99cdc16b980306a",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp059-goblet-squat-and-incline-supported-row-thumb.webp",
+      "bytes": 6752,
+      "sha256": "ecd09dffd16870781275eca3e2ec3d6a48e376b7a8afdad540670524d2b91fb7",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp063-seated-cable-row-and-side-raise-thumb.webp",
+      "bytes": 8398,
+      "sha256": "3a2316ab254e5f153548f2d03524284033f247e7ed614ecafad84a9ff01e7eab",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp064-hanging-knees-and-rope-face-pull-thumb.webp",
+      "bytes": 5514,
+      "sha256": "1a00f934cb11617bcd290233d6fb40285f0710d8f8aa32d3a3aeb6221be29fd4",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp065-cable-face-pull-and-elbow-curl-thumb.webp",
+      "bytes": 7552,
+      "sha256": "5e60bc4e44803a8706381e14537c4fd5ddb3922ec56d9744ae45c41059ba92a0",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp066-single-cable-row-and-squeeze-press-thumb.webp",
+      "bytes": 8922,
+      "sha256": "f47a875a9725d0106fea3e77935f0821651687a927c6c93d1301bc39d4355efe",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp067-one-arm-press-and-bench-pullover-thumb.webp",
+      "bytes": 6090,
+      "sha256": "5198b61310be76b57a61c8cdf1db1832ddaafcdc112a11fca497671603f40185",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp070-barbell-row-and-cable-brace-thumb.webp",
+      "bytes": 8300,
+      "sha256": "e7f41fafcd99917e8ffed93ab3b879bdcfebba125b267521c4386dc455144bdd",
       "core": true
     },
     {

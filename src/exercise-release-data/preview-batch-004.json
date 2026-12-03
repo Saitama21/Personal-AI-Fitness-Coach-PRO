@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "foam_roll_single_calf",
+      "status": "ready",
+      "movementSignature": "seated_roller_transverse_unilateral_calf_contact_roll",
+      "nameRu": "Прокатывание икры на массажном ролике",
+      "nameEn": "Single-Calf Foam Roll",
+      "category": "mobility",
+      "subcategory": "foam_roller_calf",
+      "muscles": {
+        "primary": [
+          "Икроножная мышца",
+          "Камбаловидная мышца"
+        ],
+        "secondary": [
+          "Плечевой пояс и мышцы корпуса"
+        ]
+      },
+      "equipment": [
+        "foam_roller"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Сядь на пол. Положи ролик поперёк голени под мягкую часть одной икры. Другую ногу согни и поставь стопу на пол. Упрись ладонями сзади.",
+      "technique": [
+        "Распредели опору между ладонями и согнутой ногой, чтобы давление было умеренным.",
+        "Небольшими смещениями тела прокати икру по ролику вперёд и назад.",
+        "Работай по мягкой части голени, останавливаясь до подколенной ямки и ахиллова сухожилия."
+      ],
+      "breathing": "Дыши спокойно, не задерживая дыхание.",
+      "mistakes": [
+        {
+          "error": "Ролик заходит под колено или на сухожилие",
+          "fix": "Укороти проход, не прокатывай края мягкого участка."
+        }
+      ],
+      "precautions": [
+        "Используй мягкий ролик. Не дави на ушиб, рану или резко болезненный участок; прекрати при онемении."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          35
+        ],
+        "restSeconds": [
+          20,
+          50
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Сильнее опирайся на согнутую ногу и начни с короткого участка."
+      ],
+      "progressions": [
+        "Контролируй одинаково медленный темп по всей удобной длине."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "ivan",
+        "phase": "setup",
+        "alt": "Иван сидит с опорой на ладони и согнутую ногу, разместив поперечный ролик под икрой второй ноги.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Различимы обе ладони, подошва согнутой ноги и контакт ролика с мягкой частью икры, не с ахилловым сухожилием.",
+        "additional": [
+          {
+            "phase": "intermediate",
+            "alt": "Иван немного приподнял таз на ладонях и опорной стопе, удерживая икру на ролике.",
+            "full": {
+              "path": "/assets/exercise-expansion/015/foam_roll_single_calf-intermediate-full.webp",
+              "width": 1200,
+              "height": 800,
+              "bytes": 45048,
+              "sha256": "c9944ea8df61b65717f43bd34f727c9f4397c35cbe5cfb6e52af9fe7c68233d9"
+            },
+            "thumb": {
+              "path": "/assets/exercise-expansion/015/foam_roll_single_calf-intermediate-thumb.webp",
+              "width": 360,
+              "height": 240,
+              "bytes": 4792,
+              "sha256": "149673c62335ec79beb95105b16c51ecd9e7fb3772b14e375db6e74502491591"
+            }
+          }
+        ],
+        "full": {
+          "path": "/assets/exercise-expansion/015/foam_roll_single_calf-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 46532,
+          "sha256": "bac46b6fc15976479ce80aff238df590ee2cb8872ff89b115132b1b6d3ff0e60"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/015/foam_roll_single_calf-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 4710,
+          "sha256": "6491bb42941c46d324a0d932c27ecccf06e4b30b2892af366f00210b20b54051"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/exercise-library/foam-roll-calves",
+          "use": "Сверка движения и оборудования; оригинальная техника на русском."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "foam_roller"
+        ],
+        "kind": "duration",
+        "perSide": true
+      }
+    },
+    {
+      "id": "foam_roll_adductors",
+      "status": "ready",
+      "movementSignature": "prone_open_hip_flexed_knee_transverse_adductor_roll",
+      "nameRu": "Прокатывание внутренней поверхности бедра на ролике",
+      "nameEn": "Adductor Foam Roll",
+      "category": "mobility",
+      "subcategory": "foam_roller_adductor",
+      "muscles": {
+        "primary": [
+          "Приводящие мышцы бедра"
+        ],
+        "secondary": [
+          "Мышцы живота и плечевого пояса"
+        ]
+      },
+      "equipment": [
+        "foam_roller"
+      ],
+      "difficulty": "beginner",
+      "location": [
+        "home",
+        "gym"
+      ],
+      "startingPosition": "Ляг на живот с опорой на предплечья. Отведи одно бедро в сторону, согни колено и подложи ролик поперёк под внутреннюю сторону бедра.",
+      "technique": [
+        "Оставь вторую ногу вытянутой на полу. Удерживай предплечья в устойчивой опоре.",
+        "Перемещай тело на несколько сантиметров, чтобы ролик шёл по мягкой внутренней части бедра.",
+        "Не доходи до паховой области и внутренней стороны колена; смени сторону."
+      ],
+      "breathing": "Дыши ровно, не прижимая живот к полу с усилием.",
+      "mistakes": [
+        {
+          "error": "Ролик уходит под колено или таз сильно скручивается",
+          "fix": "Верни ролик к середине бедра и сократи амплитуду."
+        }
+      ],
+      "precautions": [
+        "Не дави на сустав и не прокатывай отёк или травмированную область. Если движение вызывает острую боль, остановись."
+      ],
+      "prescription": {
+        "sets": [
+          1,
+          2
+        ],
+        "repetitions": null,
+        "workSeconds": [
+          15,
+          30
+        ],
+        "restSeconds": [
+          20,
+          50
+        ]
+      },
+      "measurement": [
+        "time"
+      ],
+      "regressions": [
+        "Положи больше веса на предплечья и работай по короткому участку."
+      ],
+      "progressions": [
+        "Выполняй более медленные проходы при том же давлении."
+      ],
+      "alternatives": [],
+      "photo": {
+        "trainer": "diana",
+        "phase": "setup",
+        "alt": "Диана опирается на предплечья; массажный ролик под внутренней поверхностью отведённого бедра.",
+        "origin": "FORMA AI generated virtual trainer",
+        "visualCheck": "pass",
+        "reviewDate": "2026-12-02",
+        "reviewNote": "Ролик касается мягкого участка отведённого бедра, не лежит под коленом. Обе ноги и предплечья видны полностью.",
+        "additional": [],
+        "full": {
+          "path": "/assets/exercise-expansion/015/foam_roll_adductors-full.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 51852,
+          "sha256": "9a8ab767ed33ee08a63cd4c56504ea80f2c24c120a26520afa86a1018f8e032c"
+        },
+        "thumb": {
+          "path": "/assets/exercise-expansion/015/foam_roll_adductors-thumb.webp",
+          "width": 360,
+          "height": 240,
+          "bytes": 5116,
+          "sha256": "bb62c5784b6c4de548c891c62ca6c0eb9381a44aab36f9ef0a00332fe2993315"
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.nasm.org/resource-center/exercise-library/foam-roll-adductors",
+          "use": "Сверка движения и оборудования; оригинальная техника на русском."
+        }
+      ],
+      "integration": {
+        "equipment": [
+          "foam_roller"
+        ],
+        "kind": "duration",
+        "perSide": true
+      }
+    }
+  ]
+}

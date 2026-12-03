@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "batch": 40,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp040-neutral-pulldown-and-side-raise",
+      "title": "На блоках: тяга нейтральным хватом и подъём руки в сторону",
+      "goal": "Разделить вертикальную тягу и изолированную работу плеча на нижнем блоке",
+      "description": "Для тяги возьми нейтральную рукоять, закрепи бёдра под упором и веди локти вниз. На нижнем блоке снизь сопротивление. Отводи руку в сторону без наклона корпуса; выполни одинаковое число повторений с каждой стороны.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → тяга верхнего блока → отведение руки на нижнем блоке → растяжка",
+      "hero": "neutral_pulldown",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "neutral_pulldown",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 115,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_lateral_raise",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp040-neutral-pulldown-and-side-raise-thumb.webp"
+    },
+    {
+      "id": "exp040-treadmill-and-kettlebell",
+      "title": "Дорожка и гиря: быстрая ходьба и тяга с пола",
+      "goal": "Провести умеренное кардио и отдельно отработать силовой наклон",
+      "description": "На дорожке выбирай скорость, при которой можешь разговаривать. Останови полотно и восстанови дыхание перед гирей. Поднимай одну гирю с пола между стоп, не превращай тягу в продолжение кардио и не сокращай отдых.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка таза → ходьба на дорожке → тяга гири → растяжка сгибателей бедра",
+      "hero": "treadmill_walk",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 840,
+          "max": 1020,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "kettlebell_deadlift",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "treadmill_walk"
+    },
+    {
+      "id": "exp040-thoracic-open-book-hip-rock",
+      "title": "Подвижность на полу: раскрытие грудного отдела и отведение таза назад",
+      "goal": "Разделить вращение грудной клетки и мягкий наклон в тазобедренных суставах",
+      "description": "В раскрытии держи колени вместе и не поворачивай таз вслед за плечом. На четвереньках отводи таз назад с опорой на ладони. В заминке растягивай сгибатели бедра без прогиба поясницы.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → раскрытие лёжа на боку → отведение таза назад → растяжка с колена",
+      "hero": "open_book",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "open_book",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp040-single-cable-row-and-loaded-carry",
+      "title": "Тяга блока и переноска: работа одной стороной",
+      "goal": "Отработать одностороннюю тягу и противодействие наклону при переноске",
+      "description": "Для тяги сядь перед нижним блоком и упрись стопами в платформу. Сохраняй грудную клетку и таз направленными вперёд, не разворачивайся за рукоятью. Для переноски возьми одну гантель и освободи проход. Отсчитывай время отдельно для каждой руки, останавливайся до потери ровной стойки.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → тяга блока одной рукой → переноска в каждой руке → растяжка кисти",
+      "hero": "single_arm_cable_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_cable_row",
+          "sets": 4,
+          "min": 7,
+          "max": 11,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suitcase_carry",
+          "sets": 4,
+          "min": 24,
+          "max": 36,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp040-single-cable-row-and-loaded-carry-thumb.webp"
+    }
+  ]
+}

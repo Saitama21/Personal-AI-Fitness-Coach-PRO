@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "batch": 30,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp030-rope-and-step-down",
+      "title": "Скакалка и ступень: короткие серии и контроль спуска",
+      "goal": "После короткой ударной работы отработать медленное опускание с низкой платформы",
+      "description": "Разомни голеностоп у стены. Для скакалки освободи проход, приземляйся тихо и прекращай серию при потере ритма. Убери скакалку перед спуском со ступени. Используй низкую устойчивую нескользящую платформу, касайся пола свободной пяткой без переноса веса.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Голеностоп у стены → скакалка → спуск со ступени → растяжка икр",
+      "hero": "forward_step_down",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jump_rope_basic_bounce",
+          "sets": 3,
+          "min": 28,
+          "max": 36,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 26,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp030-high-band-pull-lateral-walk-and-taps",
+      "title": "Две ленты: вертикальная тяга, шаги вбок и упор",
+      "goal": "Разнести вертикальную тягу, боковое движение ног и работу корпуса в упоре",
+      "description": "Для вертикальной тяги используй длинную ленту и надёжное верхнее крепление. Затем возьми отдельную мини-ленту для шагов в сторону, сохраняя натяжение. Убери обе ленты и переходи к касаниям плеч без разворота таза.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Лёгкая разминка лопаток → вертикальная тяга ленты → боковые шаги → касания плеч",
+      "hero": "band_anchored_pulldown",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_lateral_walk",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "plank_shoulder_tap",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 60,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp030-bars-support-and-mat-shoulders",
+      "title": "Брусья и коврик: упор и подъём рук буквой W",
+      "goal": "Различить удержание тела на выпрямленных руках и активное движение лопаток без веса",
+      "description": "Сначала сделай лёгкие повороты грудного отдела. На закреплённых брусьях удерживай корпус на прямых руках, не провисая между плечами. Сойди на пол и выполни подъём рук буквой W лёжа, не прогибаясь в пояснице.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Повороты грудного отдела → удержание на брусьях → подъём W → мягкая растяжка",
+      "hero": "parallel_bar_support_hold",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 3,
+          "min": 12,
+          "max": 20,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp030-incline-row-rear-raise-and-rotation",
+      "title": "Наклонная скамья: тяга, задние дельты и ротация",
+      "goal": "Нагрузить тягу с опорой груди, заднюю часть плеч и наружную ротацию в отдельных блоках",
+      "description": "Начни с мягких раскрытий грудной клетки лёжа. На наклонной скамье используй рабочую пару для тяги и меньшие гантели для разведения. Для наружной ротации ляг на бок и возьми ещё более лёгкую гантель. Локоть остаётся у бока.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Грудной отдел → тяга с опорой грудью → разведение на скамье → наружная ротация → растяжка",
+      "hero": "chest_supported_row",
+      "steps": [
+        {
+          "exerciseId": "open_book",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chest_supported_row",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "incline_rear_delt_raise",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_db_external_rotation",
+          "sets": 2,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp030-incline-row-rear-raise-and-rotation-thumb.webp"
+    },
+    {
+      "id": "exp030-knee-extension-and-fitball-curl",
+      "title": "Разгибание коленей в тренажёре и сгибание на фитболе",
+      "goal": "Сочетать разгибание колена под сопротивлением и контролируемое сгибание ног на мяче",
+      "description": "В разгибании настрой тренажёр так, чтобы ось движения была рядом с коленями. Для сгибания ног перейди на коврик, освободи место и положи пятки на фитбол. Подтяни мяч без рывка и не выгибай поясницу.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Лёгкие вставания → разгибание ног → сгибание ног на мяче → растяжка квадрицепса",
+      "hero": "machine_leg_extension",
+      "steps": [
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp030-pilates-saw-and-bridge",
+      "title": "Пилатес: поворот сидя и ягодичный мост",
+      "goal": "Отдельно контролировать поворот грудного отдела и подъём таза без груза",
+      "description": "Начни с мягких движений позвоночника. В пиле поворачивай грудную клетку, не поднимая седалищные кости. Для моста поставь обе стопы на пол и поднимай таз без чрезмерного прогиба. Заверши подходом спокойной растяжки приводящих.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → пила сидя → ягодичный мост → бабочка",
+      "hero": "pilates_saw",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 3,
+          "min": 4,
+          "max": 7,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "glute_bridge",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "butterfly_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

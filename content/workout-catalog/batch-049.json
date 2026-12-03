@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 49,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp049-cable-side-raise-and-hanging-knees",
+      "title": "Отведение руки на блоке и подъём коленей в висе",
+      "goal": "Развести дозированную нагрузку на плечо и контроль таза в висе",
+      "description": "На нижнем блоке возьми рукоять дальней рукой, поднимай её вбок без наклона и повтори другой рукой. Перед висом восстановись. Поднимай согнутые колени без раскачивания, плавно возвращая ноги вниз.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → отведение руки → подъём коленей в висе → растяжка груди",
+      "hero": "cable_lateral_raise",
+      "focusExercise": "cable_lateral_raise",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "cable_lateral_raise",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hanging_knee_raise",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp049-cable-side-raise-and-hanging-knees-thumb.webp"
+    },
+    {
+      "id": "exp049-seated-march-and-calf-roller",
+      "title": "Марш сидя и прокатка икр на ролике",
+      "goal": "Активно двигать бёдрами без отягощения и отдельно мягко прокатать икры",
+      "description": "Сядь на устойчивый стул и поднимай колени по очереди, оставляя корпус ровным. Подъём левой и правой ноги вместе считается одним циклом. На полу прокатывай мягкую часть икры небольшими движениями, не заходя на ахиллово сухожилие или под колено.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движения стоп сидя → марш на стуле → прокатка икр → растяжка у стены",
+      "hero": "seated_hip_march",
+      "focusExercise": "seated_hip_march",
+      "steps": [
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_hip_march",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "foam_roll_single_calf",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 45,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp049-bent-knee-hip-extension-and-side-bend",
+      "title": "Разгибание бедра на четвереньках и боковые наклоны стоя",
+      "goal": "Раздельно двигать тазобедренным суставом под контролем таза и мягко наклонять корпус в сторону",
+      "description": "На четвереньках уведи согнутое колено назад и вверх, не прогибая поясницу. Выполни обе стороны. Встань и плавно скользи ладонью вдоль бедра, сохраняя обе стопы на полу и не разворачивая грудную клетку.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Отведение таза назад → разгибание бедра на четвереньках → боковой наклон стоя → поза ребёнка",
+      "hero": "quadruped_bent_knee_hip_extension",
+      "focusExercise": "quadruped_bent_knee_hip_extension",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "quadruped_bent_knee_hip_extension",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_unloaded_trunk_side_bend",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

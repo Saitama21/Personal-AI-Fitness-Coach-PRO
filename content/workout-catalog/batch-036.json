@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "batch": 36,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp036-fitball-and-anchored-row",
+      "title": "Домашняя тренировка с фитболом и лентой: присед и тяга",
+      "goal": "Сочетать присед с опорой на фитбол и горизонтальную тягу резинки",
+      "description": "Ставь фитбол между стеной и спиной, стопы держи на нескользком полу. После приседов убери мяч. Тяни ленту к корпусу от крепления на уровне груди; перед работой проверь фиксацию и состояние ленты.",
+      "location": "home-gym",
+      "difficulty": "beginner",
+      "structure": "Подготовка таза → присед с фитболом → тяга длинной ленты → растяжка груди",
+      "hero": "stability_ball_wall_squat",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stability_ball_wall_squat",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 100,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 4,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp036-slamball-then-steady-row",
+      "title": "Слэмбол и гребля: короткие броски перед ровным темпом",
+      "goal": "Разделить короткую взрывную работу и спокойную греблю",
+      "description": "Освободи зону бросков и используй слэмбол, который не отскакивает высоко, на подходящем для ударов покрытии. Сделай управляемые короткие серии, затем перейди на гребной эргометр. Греби умеренно, не соревнуйся за скорость.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка плеч → короткие серии бросков → непрерывная гребля → растяжка",
+      "hero": "medicine_ball_slam",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "medicine_ball_slam",
+          "sets": 4,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 1,
+          "min": 900,
+          "max": 1080,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "indoor_rowerg"
+    },
+    {
+      "id": "exp036-bench-calf-and-roller",
+      "title": "Голень: подъёмы пяток на скамье и мягкая работа с роликом",
+      "goal": "Сначала выполнить активные движения голеностопом, затем мягко прокатать мышцы голени",
+      "description": "Сядь на устойчивую скамью и поднимай пятки без груза, оставляя переднюю часть стоп на полу. Для ролика перейди на пол; прокатывай икру коротким движением и не дави на сухожилие или область под коленом.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движения стопами у стены → подъёмы пяток на скамье → икры на ролике → растяжка у стены",
+      "hero": "seated_unloaded_heel_raise",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_unloaded_heel_raise",
+          "sets": 4,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "foam_roll_single_calf",
+          "sets": 2,
+          "min": 24,
+          "max": 38,
+          "restSeconds": 45,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp036-barbell-row-pushup-hollow",
+      "title": "Штанга и коврик: тяга, отжимания и лодочка",
+      "goal": "Выполнить горизонтальную тягу с внешним весом и две самостоятельные задачи на полу",
+      "description": "В тяге штанги держи наклон неизменным и веди гриф к нижним рёбрам. Затем поставь штангу на пол вне рабочей зоны. В отжимании не провисай в пояснице, в лодочке укороти рычаг, если таз теряет устойчивое положение.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → тяга штанги → отжимания → удержание лодочки",
+      "hero": "barbell_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "barbell_row",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 110,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pushup",
+          "sets": 4,
+          "min": 6,
+          "max": 11,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hollow_hold",
+          "sets": 3,
+          "min": 16,
+          "max": 24,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp036-barbell-row-pushup-hollow-thumb.webp"
+    },
+    {
+      "id": "exp036-leg-press-and-dead-bug",
+      "title": "Жим ногами и мёртвый жук: тренажёр и контроль корпуса",
+      "goal": "Разместить основную нагрузку на жиме ногами, затем отдельно отработать движение противоположных конечностей",
+      "description": "Перед жимом настрой спинку и ограничители; сохраняй опору всей стопой и не отрывай таз от сиденья. Поставь платформу на фиксатор после подхода. На коврике выпрямляй противоположные руку и ногу только до тех пор, пока сохраняется положение корпуса.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Подготовка таза → жим ногами → мёртвый жук → растяжка икр",
+      "hero": "leg_press",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "leg_press",
+          "sets": 4,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 120,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dead_bug",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp036-leg-press-and-dead-bug-thumb.webp"
+    }
+  ]
+}

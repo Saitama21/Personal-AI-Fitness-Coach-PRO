@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 67,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp067-aerobic-v-steps-and-supported-balance",
+      "title": "Шаги буквой V и равновесие на одной ноге",
+      "goal": "Разучить шаги по диагонали, затем спокойно удерживать равновесие у опоры",
+      "description": "Сначала сделай несколько боковых шагов вдоль закреплённого поручня. Для шага буквой V шагни по диагонали вперёд каждой стопой и верни их по очереди; один цикл занимает четыре счёта. Не подпрыгивай и периодически меняй ведущую ногу. Затем остановись у поручня и выполни удержание на каждой ноге, при необходимости касаясь опоры.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Шаги у поручня → шаги буквой V → равновесие на одной ноге → растяжка икр",
+      "hero": "low_impact_aerobic_v_step",
+      "focusExercise": "low_impact_aerobic_v_step",
+      "steps": [
+        {
+          "exerciseId": "supported_side_steps",
+          "sets": 1,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 3,
+          "min": 30,
+          "max": 40,
+          "restSeconds": 40,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_balance",
+          "sets": 2,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp067-one-arm-press-and-bench-pullover",
+      "title": "Жим одной гантели стоя и пуловер на скамье",
+      "goal": "Отработать жим над плечом и контролируемое движение одной гантели дугой",
+      "description": "Для жима стой на обеих стопах и поднимай гантель над плечом без бокового наклона. Повтори другой рукой с той же нагрузкой. Для пуловера ляг вдоль устойчивой скамьи, упрись стопами и держи одну гантель двумя руками. Опускай её только в комфортной для плеч амплитуде, не прогибай поясницу. Для пуловера заново подбери вес.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Разведение ленты → жим одной гантели → пуловер на скамье → растяжка груди",
+      "hero": "dumbbell_pullover",
+      "coverThumb": "/assets/workouts/exp067-one-arm-press-and-bench-pullover-thumb.webp",
+      "focusExercise": "single_arm_dumbbell_press",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_dumbbell_press",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_pullover",
+          "sets": 2,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp067-open-book-and-figure-four",
+      "title": "Открытая книга и растяжка ягодиц лёжа",
+      "goal": "Разделить мягкий поворот грудной клетки и статическую растяжку ягодиц",
+      "description": "Для открытой книги ляг на бок, оставь колени вместе и мягко отведи верхнюю руку назад вместе с грудной клеткой. Не тяни кисть к полу через усилие. Затем ляг на спину, положи лодыжку одной ноги на бедро другой и мягко подтяни нижнее бедро, не давя на колено. Удерживай положение только при лёгком натяжении, затем смени сторону.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → открытая книга → растяжка ягодиц → поза ребёнка",
+      "hero": "open_book",
+      "focusExercise": "open_book",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "open_book",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

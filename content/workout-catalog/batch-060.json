@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "batch": 60,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp060-row-and-cable-fly",
+      "title": "Тяга гантелей в наклоне и сведение рук на блоках",
+      "goal": "Нагрузить спину горизонтальной тягой, затем грудь сведением рук без дополнительного жима",
+      "description": "Для тяги отведи таз назад и тяни обе гантели к нижним рёбрам, не поднимая корпус. На блоках установи рукояти примерно на высоте груди. Встань в лёгкой разножке и своди рукояти дугой, не меняя угол в локтях. Сопротивление блоков подбирай отдельно от веса гантелей.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разведение ленты → тяга двух гантелей → сведение на блоках → растяжка груди",
+      "hero": "dumbbell_bent_over_row",
+      "focusExercise": "dumbbell_bent_over_row",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_bent_over_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_fly",
+          "sets": 3,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp060-quiet-steps-and-butt-kicks",
+      "title": "Шаги с подъёмом рук и лёгкий бег с захлёстом",
+      "goal": "Постепенно повысить темп без снарядов: от шагов до коротких отрезков лёгкого бега",
+      "description": "В шаге с подъёмом рук оставляй одну стопу на полу. Во второй части легко беги на месте, сгибая ноги по очереди. Не тяни пятку к ягодице силой и не гонись за высотой. Интервал считают по времени, а не по числу касаний. Если бег не подходит, оставайся на шаговом темпе и не добавляй ударную нагрузку.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Шаги буквой V → шаги с подъёмом рук → короткий бег → боковые наклоны стоя",
+      "hero": "low_impact_step_jack",
+      "focusExercise": "low_impact_step_jack",
+      "steps": [
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 3,
+          "min": 35,
+          "max": 45,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "alternating_butt_kicks",
+          "sets": 3,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_unloaded_trunk_side_bend",
+          "sets": 1,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp060-calf-roller-and-wall-stretch",
+      "title": "Прокатывание икры и растяжка у стены",
+      "goal": "Спокойно проработать икры: сначала прокатывание, затем статическая растяжка",
+      "description": "Разомни стопы сидя: носок от себя и обратно к голени — одно повторение. Затем прокатывай икру от участка выше ахиллова сухожилия до участка ниже колена, не давя на сустав и сухожилие. У стены оставляй заднюю пятку на полу и держи заднее колено прямым без усилия на переразгибание. Прокатывание и растяжку выполни на обе ноги.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движения стопой сидя → прокатывание икры → растяжка у стены",
+      "hero": "foam_roll_single_calf",
+      "focusExercise": "wall_calf_stretch",
+      "steps": [
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "foam_roll_single_calf",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    }
+  ]
+}

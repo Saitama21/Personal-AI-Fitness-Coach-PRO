@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "batch": 54,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp054-high-band-pull-and-standing-press",
+      "title": "Тяга резинки сверху и жим гантелей стоя",
+      "goal": "Отдельно выполнить вертикальную тягу и вертикальный жим дома",
+      "description": "Проверь верхнее крепление ленты под лёгким натяжением. На коленях веди рукояти к плечам, не наклоняясь назад; возвращай их медленно. Затем убери ленту из зоны движения и жми две гантели от плеч стоя, без толчка ногами и прогиба поясницы.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → тяга резинки сверху → жим двух гантелей → растяжка груди",
+      "hero": "band_anchored_pulldown",
+      "focusExercise": "band_anchored_pulldown",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_dumbbell_press",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp054-band-row-and-seated-heel-raise",
+      "title": "Тяга резинки к рёбрам и подъём пяток сидя",
+      "goal": "Потренировать горизонтальную тягу и движение стоп без осевой нагрузки от снаряда",
+      "description": "Закрепи ленту на неподвижной опоре на уровне нижних рёбер. Тяни рукояти к себе без раскачивания. Затем сядь, поставь стопы на пол и поднимай пятки без груза на коленях. Опускай пятки плавно, оставляя носки на полу.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → тяга резинки к рёбрам → подъём пяток сидя → растяжка груди",
+      "hero": "band_anchored_row",
+      "focusExercise": "band_anchored_row",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_unloaded_heel_raise",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp054-warrior-and-floor-adduction",
+      "title": "Воин II и подъём нижней ноги лёжа",
+      "goal": "Удержать широкую стойку и отдельно поработать приводящими мышцами бедра",
+      "description": "В Воине II направь согнутое колено по линии носка, не углубляй стойку ради позы. Лёжа на боку, поставь стопу верхней ноги на пол позади нижней и невысоко поднимай прямую нижнюю ногу, не перекатывая таз. Повтори обе стороны.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → Воин II → подъём нижней ноги лёжа → растяжка приводящих стоя",
+      "hero": "yoga_warrior_2",
+      "focusExercise": "yoga_warrior_2",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 3,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_hip_adduction",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 50,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp054-treadmill-and-tandem-stability",
+      "title": "Ходьба на дорожке и баланс пятка к носку",
+      "goal": "Сочетать ровную ходьбу с отдельной практикой статического равновесия",
+      "description": "Закрепи аварийный клип и начни дорожку с лёгкого темпа. После ходьбы останови полотно полностью. Для баланса встань на пол рядом с неподвижным поручнем, поставь пятку одной ноги перед носком другой и меняй переднюю ногу после удержания.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Колено к стене → ходьба на дорожке → баланс у опоры → растяжка икр",
+      "hero": "treadmill_walk",
+      "focusExercise": "treadmill_walk",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 660,
+          "max": 840,
+          "restSeconds": 90,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 3,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

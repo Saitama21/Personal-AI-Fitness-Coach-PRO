@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "batch": 6,
+  "plannedWorkouts": 8,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp006-cycle-two-long-aerobic-blocks",
+      "title": "Велотренажёр: два длинных ровных отрезка",
+      "goal": "Умеренная аэробная выносливость",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Подготовка → два отрезка по 11–13 минут → мягкая заминка",
+      "hero": "stationary_bike",
+      "description": "Выбери посадку с небольшим сгибанием колена в нижней точке педали. После разогрева крути педали двумя длинными отрезками в темпе, в котором ещё можно говорить короткими фразами. Между ними две минуты очень лёгкого педалирования, а не попытка проехать быстрее.",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 1,
+          "min": 35,
+          "max": 45,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 2,
+          "min": 660,
+          "max": 780,
+          "restSeconds": 120,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp006-rower-and-treadmill-aerobic",
+      "title": "Гребля и ходьба: две аэробные станции",
+      "goal": "Аэробная выносливость со сменой движения",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Мягкая подготовка → гребля сериями → ходьба на дорожке → заминка",
+      "hero": "indoor_rowerg",
+      "description": "Сначала выполни интервалы гребли, затем перейди к двум отрезкам ходьбы на дорожке. Не соревнуйся по скорости; удерживай управляемый разговорный темп. Гребок начинай ногами, после завершения отрезка плавно замедляй дорожку.",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 5,
+          "max": 6,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "indoor_rowerg",
+          "sets": 4,
+          "min": 160,
+          "max": 210,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 2,
+          "min": 300,
+          "max": 360,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp006-slam-ball-with-ropes",
+      "title": "Набивной мяч и канаты: мощность и интервалы",
+      "goal": "Скоростно-силовая работа и короткая интервальная выносливость",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Разминка → броски мяча сериями → интервалы волн → заминка",
+      "hero": "medicine_ball_slam",
+      "description": "Нужны невозвратный мяч для бросков, подходящий пол и закреплённый канат. Сделай броски первыми, пока можешь сохранять точность, и только затем перейди к волнам. Один бросок с контролируемым возвратом в исходную позицию — одно повторение. Интервалы волн записывай по секундам.",
+      "steps": [
+        {
+          "exerciseId": "low_impact_step_jack",
+          "sets": 1,
+          "min": 35,
+          "max": 45,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "medicine_ball_slam",
+          "sets": 4,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 85,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 4,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 70,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp006-barbell-hinge-row-strength",
+      "title": "Штанга: тазобедренный наклон и тяга к корпусу",
+      "goal": "Сила задней цепи и горизонтальной тяги",
+      "difficulty": "advanced",
+      "location": "gym",
+      "structure": "Отработка наклона без веса → силовые подходы → завершающий контроль корпуса",
+      "hero": "barbell_good_morning",
+      "description": "Используй стойку и замки. Сначала отрепетируй наклон без веса. Затем делай наклоны со штангой умеренно и без отказа; в тяге не увеличивай вес ценой раскачки. Заверши разноимённым вытягиванием руки и ноги на полу, не добавляя отягощения.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 25,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "barbell_good_morning",
+          "sets": 4,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 115,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "barbell_row",
+          "sets": 4,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp006-double-bell-squat-fixed-dumbbell",
+      "title": "Гири и гантели: присед и односторонняя тяга",
+      "goal": "Сила ног и одноногий тазобедренный контроль",
+      "difficulty": "intermediate",
+      "location": "combined",
+      "structure": "Подготовка на полу → присед с парой гирь → наклон с гантелью на одной ноге → заминка",
+      "hero": "double_kettlebell_front_squat",
+      "description": "Сначала сделай приседы с двумя гирями у плеч. Затем выполни тягу на одной ноге с лёгкой гантелью, контролируя таз. На наклонах отдельный счёт для каждой ноги. Нужны именно пара гирь и подходящая гантель; это не тренировочная схема с одной гирей.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 4,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 115,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "single_leg_db_rdl",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp006-gym-leg-extension-and-calves",
+      "title": "Разгибание колена и икры на двух тренажёрах",
+      "goal": "Локальная силовая выносливость передней поверхности бедра и икр",
+      "difficulty": "intermediate",
+      "location": "gym",
+      "structure": "Разогрев без веса → разгибания колена → икры сидя → мягкая заминка",
+      "hero": "machine_seated_calf",
+      "description": "Сначала настрой валик разгибания ног, затем перейди к тренажёру икр с опорой под передней частью стоп. Сравнивай записи только в том же тренажёре, а не вес между разными аппаратами. Обе ноги работают вместе в обоих упражнениях.",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_leg_extension",
+          "sets": 4,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 75,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 4,
+          "min": 10,
+          "max": 15,
+          "restSeconds": 70,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp006-pike-hips-and-rotation-free",
+      "title": "Без инвентаря: вертикальный жим и опора на одной стороне",
+      "goal": "Сила плеч и управление тазом без оборудования",
+      "difficulty": "intermediate",
+      "location": "home-none",
+      "structure": "Подготовка → отжимания уголком → разгибание бедра → опора на боку",
+      "hero": "pike_pushup",
+      "description": "На отжиманиях уголком держи таз высоко и оставляй запас. Затем из опоры на ладонях и коленях разгибай бедро с согнутым коленом; заканчивай боковой планкой. В работе бедра и планке выполняй обе стороны; вертикальной тяги в занятии нет.",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 1,
+          "min": 4,
+          "max": 6,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pike_pushup",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 95,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_bent_knee_hip_extension",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 2,
+          "min": 15,
+          "max": 25,
+          "restSeconds": 50,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp006-band-high-anchor-and-press",
+      "title": "Верхнее крепление ленты и жим на полу",
+      "goal": "Вертикальная тяга лентой и горизонтальный жим",
+      "difficulty": "intermediate",
+      "location": "home-basic",
+      "structure": "Разогрев → вертикальная тяга → жим на полу → мягкая заминка",
+      "hero": "band_anchored_pulldown",
+      "description": "Убедись, что верхний фиксатор рассчитан на натяжение, и опустись на колени так, чтобы лента тянула сверху. После тяги отжимайся с колен без ленты. Это два направления нагрузки; для тяги нельзя подменять закреплённую ленту свободной.",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 20,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 65,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "knee_pushup",
+          "sets": 4,
+          "min": 6,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 15,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "batch": 27,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp027-cable-seated-row-fly-and-triceps",
+      "title": "Блоки: тяга сидя, сведение рук и трицепс",
+      "goal": "Отработать тягу и сведение раздельно, а затем закончить разгибанием локтей",
+      "description": "Разомни плечи лёжа. На горизонтальной тяге не раскачивай корпус. Для сведения выставь две рукояти и оставь локти слегка согнутыми. Закончи разгибаниями с канатом на верхнем блоке, сохраняя локти у корпуса.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → сидячая тяга → сведение на блоках → разгибание с канатом → растяжка",
+      "hero": "seated_cable_row",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_cable_row",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "cable_fly",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "triceps_pushdown",
+          "sets": 3,
+          "min": 9,
+          "max": 13,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "doorway_pec_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp027-cable-seated-row-fly-and-triceps-thumb.webp"
+    },
+    {
+      "id": "exp027-standing-cardio-and-light-bounce",
+      "title": "Кардио дома: шаги, лёгкие прыжки и координация",
+      "goal": "Сочетать умеренные интервалы с прыжками с менее ударными движениями стоя",
+      "description": "Освободи место и начни с V-шага. В прыжках мягко приземляйся, а в лёгком беге не пытайся пяткой достать ягодицу любой ценой. В касаниях колена замедлись и держи равновесие. Если прыжки не подходят, выбери отдельную тренировку без прыжков.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "V-шаг → короткие прыжки → лёгкий бег на месте → касания колена → растяжка",
+      "hero": "jumping_jack",
+      "steps": [
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 2,
+          "min": 30,
+          "max": 40,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jumping_jack",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "alternating_butt_kicks",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_knee_raise_cross_tap",
+          "sets": 3,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 45,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_lying_quad_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp027-dumbbells-lateral-lunge-row-and-squeeze",
+      "title": "Две гантели: боковой выпад, тяга и жим на полу",
+      "goal": "Проработать движение вбок и две противоположные работы верхней части тела без скамьи",
+      "description": "Разомни таз и колени. В выпаде переноси таз над ногой, в которую шагаешь. Для тяги держи устойчивый наклон корпуса. Жим выполняй лёжа, удерживая соприкасающиеся гантели нейтральным хватом; используй вес, который контролируешь на всём пути.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Присед без груза → боковые выпады с гантелями → тяга двух гантелей → жим на полу → растяжка",
+      "hero": "dumbbell_lateral_lunge",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_lateral_lunge",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_bent_over_row",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_squeeze_press",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 20,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp027-pullup-bar-pulls-and-knees",
+      "title": "Перекладина: строгие подтягивания и подъём коленей",
+      "goal": "Разделить вертикальную тягу и работу корпуса в висе",
+      "description": "Проверь крепление перекладины и свободное пространство. Сделай подтягивания без рывка и с запасом повторов. После полного отдыха переходи к подъёмам коленей. Останови подход, если начинаешь раскачиваться или хват слабеет.",
+      "location": "home-gym",
+      "difficulty": "advanced",
+      "structure": "Разогрев плеч → строгие подтягивания → колени в висе → спокойная растяжка",
+      "hero": "strict_pullup",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 4,
+          "max": 7,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "hanging_knee_raise",
+          "sets": 3,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 22,
+          "max": 32,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp027-pilates-heel-taps-circles-and-fold",
+      "title": "Пилатес: касания пяток, круг ногой и наклон сидя",
+      "goal": "По отдельности контролировать корпус при касаниях и движении одной ноги",
+      "description": "Начни с мягких сгибаний и разгибаний позвоночника. В касаниях пяткой и кругах ногой выбери такую амплитуду, чтобы таз оставался спокойным. В наклоне сидя удлиняй движение вперёд на выдохе, не тяни себя руками.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → касания пяток → круги ногой → наклон сидя",
+      "hero": "pilates_leg_circle",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "heel_taps",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 3,
+          "min": 4,
+          "max": 7,
+          "restSeconds": 50,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

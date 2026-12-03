@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": 66,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp066-warrior-and-side-plank",
+      "title": "Воин II и боковая планка",
+      "goal": "Отдельно удерживать устойчивую стойку и линию корпуса с опорой на предплечье",
+      "description": "В позе воина держи обе стопы на полу и направляй переднее колено вдоль носка. Глубину выбирай такую, чтобы сохранялась опора. Для боковой планки поставь локоть прямо под плечо, вытяни ноги и подними таз. Дыши спокойно, меняй сторону после каждого удержания и прекращай подход, если таз провисает.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → воин II → боковая планка → поза ребёнка",
+      "hero": "yoga_warrior_2",
+      "focusExercise": "side_plank",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "yoga_warrior_2",
+          "sets": 2,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "side_plank",
+          "sets": 3,
+          "min": 15,
+          "max": 22,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 1,
+          "min": 25,
+          "max": 30,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp066-single-cable-row-and-squeeze-press",
+      "title": "Тяга блока одной рукой и жим с прижатыми гантелями",
+      "goal": "Потренировать тягу без разворота корпуса и жим на полу нейтральным хватом",
+      "description": "Упрись стопами и тяни рукоять блока одной рукой, не поворачивая грудную клетку; выполни одинаковое число повторений другой рукой. Для жима ляг на пол и прижми плоские грани двух гантелей друг к другу. Опускай их до мягкого касания плечами пола, затем жми вверх без залома запястий. Сопротивление блока и вес гантелей подбирай отдельно.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Разведение ленты → одноручная тяга блока → жим на полу → растяжка груди",
+      "hero": "single_arm_cable_row",
+      "coverThumb": "/assets/workouts/exp066-single-cable-row-and-squeeze-press-thumb.webp",
+      "focusExercise": "dumbbell_squeeze_press",
+      "steps": [
+        {
+          "exerciseId": "band_pull_apart",
+          "sets": 1,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_cable_row",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_squeeze_press",
+          "sets": 3,
+          "min": 9,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp066-seated-toe-and-forearm-mobility",
+      "title": "Подъём носков и повороты предплечий сидя",
+      "goal": "Дать стопам и предплечьям немного движения, не вставая со стула",
+      "description": "Сядь на устойчивый стул без колёс. Разомнись попеременным подъёмом коленей: правая и левая нога вместе составляют один цикл. Затем поднимай носки обеих стоп, сохраняя опору на пятках. Для поворотов предплечья прижми локоть к боку и мягко разверни ладонь вверх и обратно вниз; это одно повторение. Чередуй стороны и не форсируй амплитуду.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Марш сидя → подъём носков → повороты предплечий → мягкий боковой наклон головы",
+      "hero": "seated_toe_raise",
+      "focusExercise": "seated_toe_raise",
+      "steps": [
+        {
+          "exerciseId": "seated_hip_march",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_toe_raise",
+          "sets": 2,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 30,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_neck_side_stretch",
+          "sets": 1,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
