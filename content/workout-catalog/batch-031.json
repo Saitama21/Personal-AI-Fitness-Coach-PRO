@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "batch": 31,
+  "plannedWorkouts": 6,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp031-wide-row-and-straight-arm-pull",
+      "title": "Блоки: широкая тяга и тяга прямыми руками",
+      "goal": "Разделить горизонтальную тягу с участием локтей и тягу верхнего блока почти прямыми руками",
+      "description": "После лёгких поворотов грудной клетки сядь на станцию горизонтальной тяги, поставь стопы на упоры. Широкую рукоять тяни без раскачивания. На верхнем блоке снизь сопротивление и веди рукоять к бёдрам с мягкими локтями, не переразгибая поясницу.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Повороты грудного отдела → широкая тяга сидя → тяга верхнего блока прямыми руками → растяжка",
+      "hero": "wide_grip_seated_row",
+      "steps": [
+        {
+          "exerciseId": "quadruped_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "wide_grip_seated_row",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "straight_arm_pulldown",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp031-wide-row-and-straight-arm-pull-thumb.webp"
+    },
+    {
+      "id": "exp031-two-bells-and-step-control",
+      "title": "Две гири и ступень: присед и медленный спуск",
+      "goal": "Сочетать симметричный силовой присед и односторонний спуск без груза",
+      "description": "Разомни голеностоп у стены. Держи две гири у плеч, не упирая их в шею. После приседаний убери гири с прохода и работай на низкой устойчивой платформе: коснись пола свободной пяткой, сохраняя вес на опорной ноге.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка сустава → присед с двумя гирями → спуск со ступени без груза → растяжка икр",
+      "hero": "double_kettlebell_front_squat",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 26,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp031-knee-pushups-front-plank-and-crunch",
+      "title": "Коврик: отжимания с колен, планка и скручивания",
+      "goal": "Разучить жим с коротким рычагом, неподвижный упор и контролируемый подъём таза",
+      "description": "На отжиманиях с колен удерживай линию от плеч до колен. Затем в планке опирайся на предплечья и не давай пояснице прогибаться. В обратных скручиваниях слегка подкручивай таз без маха ногами.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Мягкая разминка позвоночника → отжимания с колен → планка → обратные скручивания → растяжка",
+      "hero": "knee_pushup",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "knee_pushup",
+          "sets": 3,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "plank",
+          "sets": 3,
+          "min": 12,
+          "max": 22,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "reverse_crunch",
+          "sets": 3,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "yoga_child_pose",
+          "sets": 2,
+          "min": 20,
+          "max": 30,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp031-knee-pushups-front-plank-and-crunch-thumb.webp"
+    },
+    {
+      "id": "exp031-one-arm-press-curl-and-front-raise",
+      "title": "Гантели стоя: жим одной рукой, сгибание рук и подъём перед собой",
+      "goal": "Раздельно дозировать жим, сгибание локтей и лёгкий подъём рук перед корпусом",
+      "description": "Разомни руки без веса, затем жми одной рукой без бокового наклона и меняй сторону. Сгибай руки по очереди, не раскачиваясь. Для подъёма перед собой возьми заметно более лёгкие гантели и остановись около высоты плеч.",
+      "location": "home-basic",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → жим одной рукой → сгибание рук → подъём перед собой → растяжка",
+      "hero": "single_arm_dumbbell_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "single_arm_dumbbell_press",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "dumbbell_curl",
+          "sets": 3,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 75,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "front_raise",
+          "sets": 3,
+          "min": 8,
+          "max": 11,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_overhead_triceps_stretch",
+          "sets": 2,
+          "min": 16,
+          "max": 23,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp031-one-arm-press-curl-and-front-raise-thumb.webp"
+    },
+    {
+      "id": "exp031-chair-ankle-pump-and-hip-extension",
+      "title": "Стул и опора: подвижность голеностопа и отведение ноги назад",
+      "goal": "Отдельно отработать движения стопы сидя и разгибание бедра стоя",
+      "description": "Сядь устойчиво и двигай стопой без рывка, не раскачивая голенью. Встань за устойчивый стул, удерживай его спинку и отводи прямую ногу назад без наклона корпуса. Для движения вбок в конце придерживайся неподвижной опоры.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Подъём коленей сидя → движения стопой → разгибание бедра стоя → плавный перенос веса",
+      "hero": "supported_standing_straight_leg_hip_extension",
+      "steps": [
+        {
+          "exerciseId": "seated_hip_march",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supported_standing_straight_leg_hip_extension",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "lateral_weight_shift",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp031-adductors-roller-and-controlled-step",
+      "title": "Ролик и ступень: внутренняя поверхность бедра и контроль опоры",
+      "goal": "После мягкой работы с роликом отработать устойчивый спуск со ступени",
+      "description": "Разогрей таз спокойным движением назад на четвереньках. Прокатывай внутреннюю поверхность бедра без давления на пах и коленный сустав. Для спуска убери ролик и поставь устойчивую низкую ступень; контролируй опорную ногу. Заверши мягкой растяжкой в широкой стойке.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Разминка таза → прокатывание приводящих → спуск со ступени → растяжка в широкой стойке",
+      "hero": "foam_roll_adductors",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "foam_roll_adductors",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_adductor_stretch",
+          "sets": 2,
+          "min": 17,
+          "max": 23,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

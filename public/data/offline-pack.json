@@ -961,7 +961,7 @@
       "path": "/assets/exercise-expansion/015/foam_roll_adductors-thumb.webp",
       "bytes": 5116,
       "sha256": "bb62c5784b6c4de548c891c62ca6c0eb9381a44aab36f9ef0a00332fe2993315",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/015/foam_roll_single_calf-full.webp",
@@ -2497,6 +2497,24 @@
       "path": "/assets/workouts/exp030-incline-row-rear-raise-and-rotation-thumb.webp",
       "bytes": 6752,
       "sha256": "ecd09dffd16870781275eca3e2ec3d6a48e376b7a8afdad540670524d2b91fb7",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp031-knee-pushups-front-plank-and-crunch-thumb.webp",
+      "bytes": 6814,
+      "sha256": "9576adbcd908a2210e510fa36c99607e904a4352f427d4c07343c2230f420fee",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp031-one-arm-press-curl-and-front-raise-thumb.webp",
+      "bytes": 3690,
+      "sha256": "c2af276702e6f6395944fd3e89e1b921b90e0f59038251c4f245e9ea936e4ded",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp031-wide-row-and-straight-arm-pull-thumb.webp",
+      "bytes": 9590,
+      "sha256": "fbc761967db206ac4aa0696df1ec7a8efa379b66ef2ab4bad088b0db4d2969dc",
       "core": true
     },
     {
