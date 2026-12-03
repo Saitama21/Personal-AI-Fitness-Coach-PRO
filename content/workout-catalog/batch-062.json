@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "batch": 62,
+  "plannedWorkouts": 3,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp062-hammer-curl-and-wrist-flexion",
+      "title": "Молотковое сгибание и сгибание кистей с гантелями",
+      "goal": "Раздельно нагрузить сгибатели локтя и кисти, не смешивая рабочие веса",
+      "description": "Разомни предплечья поворотами кистей сидя. В молотковом сгибании поднимай гантели по очереди нейтральным хватом: большой палец вверх, локоть остаётся у корпуса. Для сгибаний кистей сядь на скамью, положи предплечья на бёдра ладонями вверх и возьми более лёгкие гантели. Не перекатывай их на кончики пальцев.",
+      "location": "home-gym",
+      "difficulty": "beginner",
+      "structure": "Повороты предплечья сидя → молотковое сгибание → сгибание кистей → растяжка сгибателей кисти",
+      "hero": "seated_db_wrist_flexion",
+      "focusExercise": "seated_db_wrist_flexion",
+      "steps": [
+        {
+          "exerciseId": "seated_forearm_rotation",
+          "sets": 1,
+          "min": 7,
+          "max": 8,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "hammer_curl",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_db_wrist_flexion",
+          "sets": 2,
+          "min": 10,
+          "max": 12,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wrist_flexor_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp062-low-step-descent-and-hip-extension",
+      "title": "Спуск с низкой ступени и разгибание бедра на четвереньках",
+      "goal": "Отработать контролируемое опускание на одной опорной ноге и работу ягодиц без внешнего веса",
+      "description": "Выбери низкую неподвижную платформу. Не отрывая опорную стопу, медленно опусти пятку второй ноги к полу, слегка коснись и вернись вверх усилием опорной ноги. На четвереньках держи колено рабочей ноги согнутым. Поднимай бедро только до той высоты, на которой таз остаётся неподвижным, а поясница не прогибается. Выполни оба движения на обе стороны.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Присед без веса → спуск со ступени → разгибание бедра на четвереньках → растяжка сгибателей бедра",
+      "hero": "forward_step_down",
+      "focusExercise": "forward_step_down",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 1,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "quadruped_bent_knee_hip_extension",
+          "sets": 2,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp062-treadmill-and-suspension-shoulders",
+      "title": "Ходьба на дорожке и подъём рук в букву Y в петлях",
+      "goal": "Совместить ровную ходьбу и спокойную работу лопаток в подвесных петлях",
+      "description": "Начни с устойчивого темпа на дорожке, используй аварийную клипсу. Для перехода сбавь скорость, дождись полной остановки полотна и только затем сойди. Для Y-подъёма используй закреплённые сверху петли и начни с небольшого наклона: сохраняй туловище прямым, поднимай руки диагонально без рывка и не пожимай плечами. Не делай упражнение с неподтверждённым креплением.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Кошка-корова → ходьба на дорожке → Y-подъём в подвесных петлях → растяжка груди",
+      "hero": "treadmill_walk",
+      "focusExercise": "treadmill_walk",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 1,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 420,
+          "max": 540,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "suspension_y_fly",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 1,
+          "min": 20,
+          "max": 25,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

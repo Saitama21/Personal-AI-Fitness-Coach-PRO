@@ -841,7 +841,7 @@
       "path": "/assets/exercise-expansion/012/seated_db_wrist_flexion-thumb.webp",
       "bytes": 9516,
       "sha256": "7754b784ed0d088beca17ddace41da88097b8ac3b21b9e9e287285f05356b1e0",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/013/lateral_weight_shift-full.webp",
