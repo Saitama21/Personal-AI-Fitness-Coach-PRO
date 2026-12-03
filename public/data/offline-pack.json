@@ -493,7 +493,7 @@
       "path": "/assets/exercise-expansion/007/pilates_saw-thumb.webp",
       "bytes": 4500,
       "sha256": "0c6b8a6bf74d5f4f9770dd7921fdf64a42cb42d865457d281aa4d2d37211f7ff",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/007/pilates_spine_stretch-full.webp",
@@ -2491,6 +2491,12 @@
       "path": "/assets/workouts/exp029-kettlebell-deadlift-and-pallof-thumb.webp",
       "bytes": 5424,
       "sha256": "082f11d96cbb012b371d560c597cd83e59f85576f8fb144c3d3d750c229f50c5",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp030-incline-row-rear-raise-and-rotation-thumb.webp",
+      "bytes": 6752,
+      "sha256": "ecd09dffd16870781275eca3e2ec3d6a48e376b7a8afdad540670524d2b91fb7",
       "core": true
     },
     {
