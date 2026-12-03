@@ -277,7 +277,7 @@
       "path": "/assets/exercise-expansion/005/open_book-thumb.webp",
       "bytes": 4654,
       "sha256": "406fd826381a0b521320adacc37c0c9e95749960aadc43c005799131a86a4ed7",
-      "core": false
+      "core": true
     },
     {
       "path": "/assets/exercise-expansion/005/supported_march-full.webp",
@@ -2581,6 +2581,18 @@
       "path": "/assets/workouts/exp039-cable-arms-and-farmer-thumb.webp",
       "bytes": 6614,
       "sha256": "5747d750c3d4d077b61c2de857dda1b5f60d02161415cf4b3cf80e1096e3376a",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp040-neutral-pulldown-and-side-raise-thumb.webp",
+      "bytes": 6150,
+      "sha256": "9c399104b98f11939dc3583361387b4c9d6f78e32397ea68cab890ab0e224497",
+      "core": true
+    },
+    {
+      "path": "/assets/workouts/exp040-single-cable-row-and-loaded-carry-thumb.webp",
+      "bytes": 8922,
+      "sha256": "f47a875a9725d0106fea3e77935f0821651687a927c6c93d1301bc39d4355efe",
       "core": true
     },
     {
