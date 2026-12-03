@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": 38,
+  "plannedWorkouts": 4,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp038-squeeze-and-incline-y",
+      "title": "Гантели: жим с пола и Y-подъём на наклонной скамье",
+      "goal": "Разделить горизонтальный жим и контроль лопаток в подъёме рук по диагонали",
+      "description": "На полу удерживай две гантели рядом друг с другом; опускай с контролем. Для Y-подъёма возьми гораздо более лёгкие гантели, опирайся грудью на наклонную скамью и не поднимай плечи к ушам.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Разминка лопаток → жим соприкасающихся гантелей → Y-подъём → растяжка",
+      "hero": "dumbbell_squeeze_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "dumbbell_squeeze_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 105,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "incline_y_raise",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp038-squeeze-and-incline-y-thumb.webp"
+    },
+    {
+      "id": "exp038-pullup-and-straight-arm-cable",
+      "title": "Турник и верхний блок: подтягивания и тяга прямыми руками",
+      "goal": "Сначала выполнить силовые подтягивания, затем проработать движение плеча с настраиваемым сопротивлением",
+      "description": "На устойчивой перекладине подтягивайся без маха ногами, останавливайся до отказа. После отдыха настрой лёгкое сопротивление высокого блока. Тяни рукоять к бёдрам с мягкими локтями, не выпрямляй спину рывком.",
+      "location": "gym",
+      "difficulty": "advanced",
+      "structure": "Подготовка лопаток → подтягивания → тяга блока прямыми руками → растяжка",
+      "hero": "strict_pullup",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 4,
+          "min": 4,
+          "max": 7,
+          "restSeconds": 125,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "straight_arm_pulldown",
+          "sets": 4,
+          "min": 9,
+          "max": 14,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp038-mat-saw-and-hip-rotation",
+      "title": "Пилатес на коврике: пила и наружное вращение бедра",
+      "goal": "Отдельно отработать поворот туловища сидя и движение бедра лёжа на боку",
+      "description": "В пиле тянись к противоположной стопе, не приподнимая таз. Затем ляг на бок, согни колени, оставь пятки вместе и подними верхнее колено только до начала разворота таза. В каждом упражнении выполняй обе стороны.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Кошка-корова → пила сидя → ракушка без ленты → растяжка ягодичных лёжа",
+      "hero": "pilates_saw",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 4,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 70,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "clamshell",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 5,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "supine_figure_four_glute_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp038-jumping-jack-and-bodyweight-lunge",
+      "title": "Дома: короткие прыжковые интервалы и обратные выпады",
+      "goal": "Дополнить интервалы с прыжками контролируемыми обратными выпадами без веса",
+      "description": "Подготовь нескользкий участок, на прыжках приземляйся мягко. Между сериями восстанови дыхание. К выпадам переходи после паузы: шагай назад без груза, возвращайся через переднюю стопу. Сделай одинаковое число повторений на обе стороны.",
+      "location": "home-none",
+      "difficulty": "intermediate",
+      "structure": "Разминка приседом → короткие интервалы прыжков → обратные выпады → растяжка",
+      "hero": "jumping_jack",
+      "steps": [
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "jumping_jack",
+          "sets": 6,
+          "min": 22,
+          "max": 32,
+          "restSeconds": 65,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "reverse_lunge",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ],
+      "focusExercise": "jumping_jack"
+    }
+  ]
+}
