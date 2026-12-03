@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "batch": 11,
+  "plannedWorkouts": 7,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp011-bike-and-treadmill-machine-change",
+      "title": "Велотренажёр и дорожка: два ровных блока",
+      "goal": "Развивать аэробную выносливость без бега",
+      "description": "Начни педалирование плавно. Останови велотренажёр и спокойно перейди к дорожке. Иди без наклона, держи темп, при котором можешь говорить фразами. Стретчинг выполняй после остановки дорожки.",
+      "location": "gym",
+      "difficulty": "beginner",
+      "structure": "Велотренажёр → ходьба на дорожке → растяжка икр",
+      "hero": "stationary_bike",
+      "steps": [
+        {
+          "exerciseId": "stationary_bike",
+          "sets": 1,
+          "min": 660,
+          "max": 840,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "treadmill_walk",
+          "sets": 1,
+          "min": 600,
+          "max": 780,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp011-battle-rope-and-up-down-control",
+      "title": "Канаты и стул: интервалы волн и вставания",
+      "goal": "Тренировать короткие интервалы без бросков и прыжков",
+      "description": "Проверь нижнее крепление канатов. Волны делай в устойчивой стойке, со свободным участком перед собой. Для вставаний переставь стул за пределы зоны каната. Один интервал волн — непрерывная работа двух рук до конца таймера.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Короткая подготовка → три интервала волн → вставания",
+      "hero": "battle_rope_waves",
+      "steps": [
+        {
+          "exerciseId": "supported_march",
+          "sets": 2,
+          "min": 25,
+          "max": 35,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "battle_rope_waves",
+          "sets": 3,
+          "min": 15,
+          "max": 20,
+          "restSeconds": 55,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 3,
+          "min": 8,
+          "max": 10,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp011-two-kettlebells-and-wall-ankle",
+      "title": "Две гири и стена: присед и икры",
+      "goal": "Тренировать присед с весом перед корпусом и подвижность голеностопа",
+      "description": "Проверь движение колена к стене до силового блока. В основном упражнении используй две гири одинакового подходящего веса. В конце растягивай икры у стены уже без веса.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка голеностопа → три силовых подхода → растяжка",
+      "hero": "double_kettlebell_front_squat",
+      "steps": [
+        {
+          "exerciseId": "knee_to_wall_mobility",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 3,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 75,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp011-floor-pilates-seated-and-supine",
+      "title": "Пилатес: контроль таза и поворот сидя",
+      "goal": "Координировать движения ног лёжа и грудной клетки сидя",
+      "description": "В кругах не переносись всем тазом вслед за ногой: уменьши круг, если положение таза меняется. Одно повторение — полный круг одной ногой. В «Пиле» один переход с возвратом к центру составляет повторение на выбранную сторону.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Лёгкая мобилизация → круги ногой лёжа → повороты сидя",
+      "hero": "pilates_leg_circle",
+      "steps": [
+        {
+          "exerciseId": "cat_cow",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "pilates_leg_circle",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_saw",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 40,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp011-rear-delts-and-vertical-bar",
+      "title": "Турник и гантели: подтягивания и задняя дельта",
+      "goal": "Развивать вертикальную тягу и отдельно заднюю часть плеча",
+      "description": "Подтягивайся без раскачивания и оставляй запас; после основного блока возьми заметно более лёгкие гантели для разведения на наклонной скамье. Начни с пробного подтягивания, не выполняй занятие до отказа.",
+      "location": "home-gym",
+      "difficulty": "advanced",
+      "structure": "Лёгкий блок плечевого пояса → подтягивания → разведение с опорой",
+      "hero": "strict_pullup",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 4,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "strict_pullup",
+          "sets": 3,
+          "min": 3,
+          "max": 5,
+          "restSeconds": 120,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "incline_rear_delt_raise",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 70,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp011-fitball-curl-and-seated-spine",
+      "title": "Фитбол и коврик: сгибания ног и наклон сидя",
+      "goal": "Тренировать заднюю поверхность бедра и контролировать плавное сгибание корпуса без гантелей",
+      "description": "На фитболе не спеши: держи пятки устойчиво и опускай таз, если он начинает провисать. Во второй части убери мяч и пересядь на коврик: наклонись плавно и вернись в вертикальное положение, это одно повторение.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Движения таза и спины → сгибания ног → наклоны сидя",
+      "hero": "swiss_ball_hamstring_curl",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 6,
+          "max": 8,
+          "restSeconds": 30,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "swiss_ball_hamstring_curl",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "pilates_spine_stretch",
+          "sets": 3,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 55,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        }
+      ]
+    },
+    {
+      "id": "exp011-hip-adduction-and-calf-gym",
+      "title": "Тренажёры: приводящие мышцы и икры",
+      "goal": "Укреплять внутреннюю поверхность бедра и икры отдельными блоками",
+      "description": "Настрой упоры тренажёра сведения бёдер перед нагрузкой. Своди ноги без рывка и остановись до дискомфорта. После основного блока переходи к подъёмам пяток сидя, с другим рабочим весом.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Контролируемое сведение бёдер → подъёмы пяток → подвижность голеностопа",
+      "hero": "machine_hip_adduction",
+      "steps": [
+        {
+          "exerciseId": "machine_hip_adduction",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "machine_seated_calf",
+          "sets": 3,
+          "min": 10,
+          "max": 14,
+          "restSeconds": 80,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "wall_calf_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 25,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}
