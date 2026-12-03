@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "batch": 37,
+  "plannedWorkouts": 5,
+  "plannedNewExercises": 0,
+  "cards": [
+    {
+      "id": "exp037-aerobic-squat-and-bird-dog",
+      "title": "Дома без инвентаря: аэробный V-шаг, присед и вытяжение",
+      "goal": "Начать с продолжительных шаговых отрезков, затем выполнить присед и контроль корпуса",
+      "description": "На нескользком полу дважды шагни по диагонали вперёд и дважды назад: это один цикл, но веди отсчёт по времени. После отрезков выполняй присед без прыжка. В вытяжении на четвереньках работай противоположными рукой и ногой, без разворота таза.",
+      "location": "home-none",
+      "difficulty": "beginner",
+      "structure": "Подготовка таза → четыре аэробных отрезка → приседы → вытяжение по диагонали",
+      "hero": "low_impact_aerobic_v_step",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "low_impact_aerobic_v_step",
+          "sets": 4,
+          "min": 120,
+          "max": 150,
+          "restSeconds": 45,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bodyweight_squat",
+          "sets": 3,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 75,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "bird_dog",
+          "sets": 3,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 60,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        }
+      ],
+      "focusExercise": "low_impact_aerobic_v_step"
+    },
+    {
+      "id": "exp037-bars-and-low-step",
+      "title": "Площадка: упор на брусьях и медленный спуск со ступени",
+      "goal": "Разделить статическую опору руками и динамический контроль одной ноги",
+      "description": "Проверь устойчивость брусьев и ступени. Держи корпус спокойно в упоре, без раскачивания. На ступени опускай свободную пятку к полу без толчка; используй неподвижную опору при необходимости. Сменяй ногу после серии.",
+      "location": "combined",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → статический упор → спуски с низкой ступени → растяжка",
+      "hero": "parallel_bar_support_hold",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "parallel_bar_support_hold",
+          "sets": 5,
+          "min": 10,
+          "max": 18,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "forward_step_down",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 85,
+          "rpeTarget": 6,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp037-machine-press-and-cable-row",
+      "title": "В зале: жим вверх в тренажёре и горизонтальная тяга блока",
+      "goal": "Сочетать вертикальный жим и горизонтальную тягу с раздельными настройками нагрузки",
+      "description": "Для жима отрегулируй сиденье и не прогибай поясницу. Тягу выполняй на отдельном нижнем блоке с упорами для стоп. Веди рукоять к корпусу, не раскачиваясь и не поднимая плеч. Подбирай сопротивление отдельно для каждого движения.",
+      "location": "gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка лопаток → жим вверх в тренажёре → тяга блока сидя → растяжка груди",
+      "hero": "machine_shoulder_press",
+      "steps": [
+        {
+          "exerciseId": "prone_w_raise",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "machine_shoulder_press",
+          "sets": 4,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 110,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_cable_row",
+          "sets": 5,
+          "min": 8,
+          "max": 12,
+          "restSeconds": 95,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "standing_chest_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "cooldown"
+        }
+      ],
+      "coverThumb": "/assets/workouts/exp037-machine-press-and-cable-row-thumb.webp"
+    },
+    {
+      "id": "exp037-chair-standing-and-tandem",
+      "title": "Стул и поручень: вставание и удержание узкой стойки",
+      "goal": "Совместить подъём из сидячего положения и тренировку равновесия с опорой рядом",
+      "description": "Поставь устойчивый стул у стены. При вставании опирайся всей стопой и садись под контролем. Затем встань у прочного поручня, поставь пятку ближе к носку другой ноги и держи опору наготове. Сделай паузу перед сменой положения ног.",
+      "location": "home-basic",
+      "difficulty": "beginner",
+      "structure": "Движения стопой сидя → вставания → стойка пятка к носку → мягкий поворот грудной клетки сидя",
+      "hero": "chair_sit_to_stand",
+      "steps": [
+        {
+          "exerciseId": "seated_unloaded_ankle_pump",
+          "sets": 2,
+          "min": 6,
+          "max": 9,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "chair_sit_to_stand",
+          "sets": 4,
+          "min": 7,
+          "max": 10,
+          "restSeconds": 95,
+          "rpeTarget": 5,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "tandem_stance",
+          "sets": 4,
+          "min": 16,
+          "max": 26,
+          "restSeconds": 65,
+          "rpeTarget": 4,
+          "perSide": true,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "seated_upright_thoracic_rotation",
+          "sets": 2,
+          "min": 5,
+          "max": 7,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    },
+    {
+      "id": "exp037-double-kettlebell-and-high-band",
+      "title": "Две гири и верхнее крепление: присед и тяга ленты",
+      "goal": "Совместить присед с двумя гирями и вертикальную тягу с резинкой при отдельных дозировках",
+      "description": "Держи гири у плеч, выбери вес, с которым таз и колени сохраняют контроль. Заверши весь блок и убери гири. Для тяги проверь отдельный надёжный верхний фиксатор и ленту; тяни локти вниз и не уводи корпус назад.",
+      "location": "home-gym",
+      "difficulty": "intermediate",
+      "structure": "Подготовка таза → присед с двумя гирями → вертикальная тяга резинки → растяжка сгибателей бедра",
+      "hero": "double_kettlebell_front_squat",
+      "steps": [
+        {
+          "exerciseId": "quadruped_rockback",
+          "sets": 2,
+          "min": 5,
+          "max": 8,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": false,
+          "phase": "warmup"
+        },
+        {
+          "exerciseId": "double_kettlebell_front_squat",
+          "sets": 4,
+          "min": 6,
+          "max": 10,
+          "restSeconds": 115,
+          "rpeTarget": 7,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "band_anchored_pulldown",
+          "sets": 4,
+          "min": 9,
+          "max": 14,
+          "restSeconds": 90,
+          "rpeTarget": 6,
+          "perSide": false,
+          "phase": "main"
+        },
+        {
+          "exerciseId": "half_kneel_hip_flexor_stretch",
+          "sets": 2,
+          "min": 18,
+          "max": 25,
+          "restSeconds": 35,
+          "rpeTarget": 3,
+          "perSide": true,
+          "phase": "cooldown"
+        }
+      ]
+    }
+  ]
+}

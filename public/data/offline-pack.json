@@ -2566,6 +2566,12 @@
       "core": true
     },
     {
+      "path": "/assets/workouts/exp037-machine-press-and-cable-row-thumb.webp",
+      "bytes": 8152,
+      "sha256": "951a751ac8cbdb197a97e0e5a9d219f0afd7cddb9566921329810e0c2088a1dc",
+      "core": true
+    },
+    {
       "path": "/assets/workouts/ivan-gym-arms-strength.webp",
       "bytes": 35458,
       "sha256": "deecf95edbf4e35f9cdc4f68757d27a2cba669108f96ded79abb11741dbeaa58",
